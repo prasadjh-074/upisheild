@@ -1,0 +1,155 @@
+{
+  "event_time_v2": {
+    "train": {
+      "rows": 3046861,
+      "positive_count": 2297,
+      "positive_prevalence": 0.0007538906435180338,
+      "threshold": 1.0,
+      "candidate_count": 0,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 2297,
+      "precision": 0.0,
+      "recall": 0.0,
+      "auprc": 0.13709029242427423,
+      "precision_95_ci_wilson": {
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    },
+    "validation": {
+      "rows": 1015920,
+      "positive_count": 1083,
+      "positive_prevalence": 0.001066028821167021,
+      "threshold": 1.0,
+      "candidate_count": 0,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 1083,
+      "precision": 0.0,
+      "recall": 0.0,
+      "auprc": 0.11373289892873904,
+      "precision_95_ci_wilson": {
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    },
+    "development": {
+      "rows": 507601,
+      "positive_count": 443,
+      "positive_prevalence": 0.0008727327172326296,
+      "threshold": 1.0,
+      "candidate_count": 0,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 443,
+      "precision": 0.0,
+      "recall": 0.0,
+      "auprc": 0.015308942258247691,
+      "precision_95_ci_wilson": {
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    },
+    "confirmation_holdout": {
+      "rows": 507963,
+      "positive_count": 1354,
+      "positive_prevalence": 0.0026655484749873513,
+      "threshold": 1.0,
+      "candidate_count": 0,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 1354,
+      "precision": 0.0,
+      "recall": 0.0,
+      "auprc": 0.043959729425498015,
+      "precision_95_ci_wilson": {
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    }
+  },
+  "event_time_v1": {
+    "available": true,
+    "model_sha256": "23cbb6e6a6bed72585716d14674baa529c625cc235261d954fa0b686f362f7e5",
+    "threshold": 0.7762833593347094,
+    "splits": {
+      "train": {
+        "rows": 3046861,
+        "positive_count": 2297,
+        "positive_prevalence": 0.0007538906435180338,
+        "threshold": 0.7762833593347094,
+        "candidate_count": 23,
+        "true_positives": 23,
+        "false_positives": 0,
+        "false_negatives": 2274,
+        "precision": 1.0,
+        "recall": 0.01001306051371354,
+        "auprc": 0.149659219275244,
+        "precision_95_ci_wilson": {
+          "lower": 0.8568833815495731,
+          "upper": 1.0
+        }
+      },
+      "validation": {
+        "rows": 1015920,
+        "positive_count": 1083,
+        "positive_prevalence": 0.001066028821167021,
+        "threshold": 0.7762833593347094,
+        "candidate_count": 11,
+        "true_positives": 10,
+        "false_positives": 1,
+        "false_negatives": 1073,
+        "precision": 0.9090909090909091,
+        "recall": 0.009233610341643583,
+        "auprc": 0.1094119260450113,
+        "precision_95_ci_wilson": {
+          "lower": 0.6226415635484043,
+          "upper": 0.9837678271141151
+        }
+      },
+      "development": {
+        "rows": 507601,
+        "positive_count": 443,
+        "positive_prevalence": 0.0008727327172326296,
+        "threshold": 0.7762833593347094,
+        "candidate_count": 55,
+        "true_positives": 1,
+        "false_positives": 54,
+        "false_negatives": 442,
+        "precision": 0.01818181818181818,
+        "recall": 0.002257336343115124,
+        "auprc": 0.016030186954706295,
+        "precision_95_ci_wilson": {
+          "lower": 0.003216780454841077,
+          "upper": 0.09605776062162397
+        }
+      },
+      "confirmation_holdout": {
+        "rows": 507963,
+        "positive_count": 1354,
+        "positive_prevalence": 0.0026655484749873513,
+        "threshold": 0.7762833593347094,
+        "candidate_count": 98,
+        "true_positives": 9,
+        "false_positives": 89,
+        "false_negatives": 1345,
+        "precision": 0.09183673469387756,
+        "recall": 0.0066469719350073855,
+        "auprc": 0.04436814663999533,
+        "precision_95_ci_wilson": {
+          "lower": 0.04906921514558326,
+          "upper": 0.1653960829129315
+        }
+      }
+    }
+  },
+  "threshold_selection": {
+    "status": "failed",
+    "selection_succeeded": false,
+    "selected_threshold": null,
+    "fallback_used": true,
+    "fallback_threshold": 1.0,
+    "outcome": "no threshold qualified; explicit safe fallback 1.0 retained for manual review only"
+  }
+}

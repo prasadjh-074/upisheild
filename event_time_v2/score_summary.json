@@ -1,0 +1,7 @@
+{
+  "alert_count": 0,
+  "alerts_sha256": "fb1504db7f4784e8db5a23360fdfa25ba3a8b93472c12c44d6867c2560cadea1",
+  "release_status": "manual_review_only",
+  "rows_scored": 5078345,
+  "threshold": 1
+}

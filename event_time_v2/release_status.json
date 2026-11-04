@@ -1,0 +1,7 @@
+{
+  "release_status": "manual_review_only",
+  "model_sha256": "51c1dc36bbd887033b85679d496d2ca0e96dce33020d06a7b3ca3d9f1d9f5700",
+  "threshold_sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+  "automated_actions_allowed": false,
+  "reason": "isolated v2 experiment; no promotion from this experiment"
+}

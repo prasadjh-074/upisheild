@@ -1,0 +1,24 @@
+version: '3.8'
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: upishield-redis
+    ports:
+      - "6379:6379"
+    command: redis-server --save "" --appendonly no
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 2s
+      timeout: 2s
+      retries: 15
+  api:
+    build: .
+    depends_on:
+      redis:
+        condition: service_healthy
+    environment:
+      UPISHIELD_REDIS_ADDR: redis:6379
+      UPISHIELD_CANDIDATE_TTL: 24h
+    command: ["-addr", "0.0.0.0:8080"]
+    ports:
+      - "127.0.0.1:8080:8080"

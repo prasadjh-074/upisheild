@@ -1,0 +1,44 @@
+# Datasets and extracted features
+*.csv
+*.parquet
+ground_truth_rings.json
+HI-Small_Patterns.txt
+LI-Small_Patterns.txt
+*_threshold_policy_report.json
+threshold_policy_report.json
+source_order_threshold_policy_report.json
+
+# ML Models
+lgbm_model.txt
+lgbm_threshold.txt
+
+# Python Virtual Env
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local agent tooling, generated workbooks, and build output
+.agents/
+.codex/
+.pptx-build/
+node_modules/
+/reports/final/node_modules/
+/main
+/outputs/
+*.xlsx
+*.bak
+/reports/final/UPIShield_VTU_Presentation*.pptx
+!/reports/final/UPIShield_VTU_Presentation_m6_final_20261104.pptx
+/reports/final/build_deck.mjs
+/reports/final/qa*/
+/reports/final/deck_qa*/
+
+# Local secrets and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# OS Files
+.DS_Store

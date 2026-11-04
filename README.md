@@ -1,0 +1,230 @@
+# UPIShield
+
+UPIShield is an event-time laundering-risk research system. The current
+release is a deterministic, manual-review-only candidate pipeline with a
+controlled event-time replayer, a local review API, an optional Redis-backed
+candidate store, and an M6 comparison of streaming, daily-batch, and
+weekly-batch availability.
+
+This workspace is evidence-first. Existing models, thresholds, features,
+alerts, release-status files, M6 outputs, and review workbooks are preserved;
+commands that regenerate outputs should use a new output directory or metrics
+path.
+
+Large transaction and feature CSVs, trained model/threshold artifacts,
+review workbooks, and local environment files are intentionally excluded from
+GitHub. Supply the authorized source data and generated artifacts locally to
+run the full replay, training, or scoring workflows; small Go parity fixtures
+remain in the repository.
+
+The consolidated verification record is `reports/verification_20261103.md`.
+
+The exact supplied synopsis is the source of truth for the worked example and
+targets. It identifies Dr. Ambedkar Institute of Technology, the ISE Programme,
+course ISM606, team Prasad Jagadish Hemadri, Rida Fatima, and Shibi Skandhan,
+and guide Dr. Girija S.
+
+## Current verified status
+
+The full ordered event-time dataset contains 5,078,345 rows and 15,018
+timestamp groups. The official final-detector M6 run is in
+`event_time/m6_final_20261103/weekly_batch_metrics.json`. All three modes
+produce identical detector results and 591,590 candidates. Candidate
+availability differs by policy: streaming is immediate, daily closes at the
+next fixed UTC day boundary, and weekly closes at the next Monday 00:00 UTC
+boundary. The weekly policy keeps the rolling 24-hour graph continuous across
+week boundaries and applies a complete timestamp group only after all of its
+detections have been derived.
+
+Final-detector time-to-flag medians are 22,260 s (streaming), 64,140 s
+(daily), and 312,660 s (weekly); p90 values are 241,860 s, 298,380 s, and
+639,120 s. Escaped labelled amounts are ₹182,146,417,280.8152,
+₹182,304,881,674.1976, and ₹182,886,084,719.6931 respectively. AUPRC is
+inapplicable because these are deterministic binary rule candidates without
+calibrated scores. These results do not support a claim that laundering is
+flagged within seconds.
+
+The prior-detector M6 comparison remains unchanged under
+`event_time/m6/weekly_batch_metrics.json` as a historical baseline only. It
+has 513,267 candidates and time-to-flag medians of 31,980 s, 79,380 s, and
+319,380 s. It is not mixed into the final-detector charts or comparison table.
+
+The exact six-transfer synopsis pass-through example is covered by deterministic
+tests. The detector projects the current edge without mutating the graph, so
+the 11:30 row produces `FANIN_3,FANOUT_3,HOLD_45M,PASSTHRU_96`; streaming
+time-to-flag is 90 minutes from the first labelled transfer. The pass-through
+ratio is 57,500/60,000 and rounds to `PASSTHRU_96`.
+
+M6 candidates are deterministic binary rule candidates, so AUPRC does not
+apply to that comparison. Pattern-level transaction recall is unavailable:
+`ml/ground_truth_rings.json` uses account-name/timestamp records that do not
+map reliably to numeric event-time source rows. The existing audit records this
+limitation in `event_time/observability_audit/report.json`.
+
+## Build and tests
+
+```sh
+GOCACHE=/tmp/upisheild-go-cache go test ./...
+```
+
+Relevant Python checks can be run with the project environment:
+
+```sh
+PYTHONPATH=ml venv/bin/python -m unittest \
+  ml.test_threshold_policy \
+  ml.test_evaluate_locked_threshold \
+  ml.test_event_time_v2 \
+  ml.test_feedback_workflow \
+  ml.test_analyze_event_time_failure \
+  ml.test_train_event_time_lgbm
+```
+
+## Event-time replay
+
+`cmd/replayer` validates the ordered source, preserves source-row order within
+equal timestamps, and derives candidates from pre-group graph state. A no-
+pacing core measurement with API delivery disabled is:
+
+```sh
+GOCACHE=/tmp/upisheild-go-cache go run ./cmd/replayer \
+  -input event_time/ordered_transactions.csv \
+  -speed 0 -policy rules -api-url '' \
+  -metrics-out event_time/benchmarks/replay_full_no_pacing_rules_final_20261103.json
+```
+
+The final verified run took 78.152845541 s at 64,979.66 rows/s. Processing latency
+was p50 0.002292 ms, p95 0.004542 ms, and p99 0.006250 ms. Peak Go heap was
+748,278,848 bytes and peak Go runtime system memory was 974,687,720 bytes.
+There were no late/rejected events or work-budget exhaustions; the branching
+cap was reached for some searches. These are core processing measurements and
+exclude HTTP delivery, browser rendering, deliberate replay pacing, and
+post-label time-to-flag.
+
+The user reran the full replay in regular macOS Terminal under `/usr/bin/time -l`
+on 2026-11-04. That run processed 5,078,345 rows in 76.104 s at 66,728.82
+rows/s. macOS reported maximum resident set size of 975,699,968 bytes
+(about 930 MiB) and peak memory footprint of 947,422,504 bytes. The measured
+maximum RSS is below the synopsis's 2 GB target for this run. The earlier
+managed-shell sampling attempt was blocked; see
+`event_time/benchmarks/replay_full_no_pacing_rules_osrss_20261104.md` and the
+native-terminal metrics evidence beside it. This is a single-machine run, not a
+cross-machine memory guarantee.
+
+The bounded API delivery procedure is documented in
+`event_time/benchmarks/api_delivery_sample_50k_20261103.md`. It could not be
+measured in this managed environment because binding to `127.0.0.1:8080` was
+rejected by the sandbox.
+
+## M6 modes
+
+The official final-detector run is reproducible with:
+
+```sh
+GOCACHE=/tmp/upisheild-go-cache go run ./cmd/batchsim \
+  -mapping event_time/ordered_transactions.csv \
+  -out-dir event_time/m6_final_20261103 \
+  -graph-window-seconds 86400 -max-accounts 520000
+```
+
+The final run writes `streaming_flags.csv`, `daily_batch_flags.csv`,
+`weekly_batch_flags.csv`, `weekly_batch_metrics.json`, and this README under
+`event_time/m6_final_20261103/`. A second deterministic rerun used the same
+flags under `/private/tmp/upisheild-m6-final-rerun-20261104`; all three flag
+files were byte-identical and semantic metrics matched after excluding
+generated time, output paths, runtime, and throughput. The prior-detector
+files under `event_time/m6/` were not overwritten.
+
+Compare the final generated weekly flags with
+`event_time/m6_final_20261103/weekly_batch_flags.csv` and compare the JSON
+metrics with `event_time/m6_final_20261103/weekly_batch_metrics.json`.
+The final partial week is closed at the following Monday 00:00 UTC boundary,
+not at the dataset end. Escaped money counts each labelled laundering
+transaction at most once and requires neither endpoint to have been flagged
+strictly before that transaction.
+
+## Review API, Redis, and fallback
+
+The API is bound to localhost by default and every candidate is
+`manual_review_only`. No route or request field enables automated blocking.
+Routes are `/health`, `/risk/{account}`, `/api/flags`, `/events`, and the
+embedded dashboard at `/`.
+
+Redis-enabled local mode:
+
+```sh
+docker compose up -d redis
+UPISHIELD_REDIS_ADDR=127.0.0.1:6379 UPISHIELD_CANDIDATE_TTL=24h \
+  go run ./cmd/api -addr 127.0.0.1:8080
+```
+
+The candidate TTL defaults to 24 hours and refreshes when a newer candidate
+for the account is stored. The active backend appears in `/health` as
+`"store":"redis"` or `"store":"memory"`.
+
+In-memory fallback mode:
+
+```sh
+UPISHIELD_REDIS_ADDR= go run ./cmd/api -addr 127.0.0.1:8080
+```
+
+The Compose file defines Redis plus the API service and publishes the API only
+on `127.0.0.1:8080`. Live Redis/API verification was completed from the user's
+regular macOS Terminal on 2026-11-04 using isolated Redis 8.10.2 on port 16379
+and the API on port 18080. `/health` reported `store: redis`; a POST returned
+202 and the candidate was retrievable from `/risk/{account}` with
+`manual_review_only: true`. A 10,000-request benchmark completed with 10,000
+successes, zero errors, p50 0.078 ms, p95 0.093 ms, and p99 0.117 ms on
+darwin/arm64 with 8 CPUs. This local run met the synopsis's 10 ms lookup p99
+target. The account TTL refreshed toward 24 hours after a new candidate, and
+the corrected live Redis TTL-refresh test passed. The user-run transcript
+showed Redis subscribers connected; it did not include an SSE event frame, so
+live SSE payload delivery remains unconfirmed here. The live evidence is in
+`event_time/benchmarks/live_redis_api_verification_20261104.md`.
+
+The real HTTP lookup benchmark is:
+
+```sh
+go run ./cmd/riskbench \
+  -api-url http://127.0.0.1:8080 \
+  -redis-addr 127.0.0.1:6379 \
+  -account 42 -warmup 100 -samples 10000
+```
+
+It reports sample count, errors, p50, p95, p99, Redis version, and machine
+details. The verified local p99 was 0.117 ms; this is a single-machine
+measurement, not a production-wide latency guarantee.
+
+## Dashboard demo
+
+The existing local dashboard replays protected M6 candidates without changing
+the source CSV:
+
+```sh
+go run ./cmd/dashboarddemo \
+  -addr 127.0.0.1:8080 \
+  -input event_time/m6_final_20261103/streaming_flags.csv -rate 5
+```
+
+Open `http://127.0.0.1:8080/`. This local demo is manual-review-only.
+
+## Charts, diagrams, and final deliverables
+
+Charts are in `reports/charts/`, with generator source in
+`reports/charts/generate_charts.py`. Architecture and UML sources are in
+`reports/diagrams/`. The VTU-format engineering report and presentation are in
+`reports/final/`; the report uses the exact synopsis metadata, presents the
+official final-detector M6 results, and labels the preserved prior-detector
+M6 outputs as historical baseline figures.
+
+## Protected evidence and delivery limitations
+
+The release status remains `manual_review_only`. No model was retrained and no
+threshold or feature was tuned. Protected source data and prior M6/review
+outputs remain unchanged; the verification record identifies their hashes.
+
+The project is being prepared for GitHub delivery as `prasadjh-074/upisheild`.
+Large transaction/feature CSVs, model artifacts, review workbooks, local agent
+tooling, virtual environments, and generated QA/build outputs are excluded by
+`.gitignore`. GitHub delivery is not complete until the owner reauthenticates
+the GitHub CLI and approves repository visibility and the final push. The
+saved GitHub CLI credential was invalid during the 2026-11-04 check.

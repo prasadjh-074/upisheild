@@ -1,0 +1,102 @@
+{
+  "read_only": true,
+  "account_attribution": "sender (FromID), matching the existing sender graph features and ML score",
+  "source_rows": 5078345,
+  "ordered_rows": 5078345,
+  "labelled_transactions": 5177,
+  "labelled_sender_accounts": 3376,
+  "first_labelled_coverage_rows": 3376,
+  "first_labelled_summary": {
+    "fan_in_signal": 537,
+    "fan_out_signal": 417,
+    "fewer_than_two_prior_transactions": 470,
+    "no_observable_detector_signal": 2788,
+    "no_prior_account_activity": 116,
+    "no_prior_inbound_activity": 862,
+    "pass_through_signal": 275,
+    "rule_signal": 586,
+    "temporal_signal": 3
+  },
+  "first_labelled_rates": {
+    "fan_in_signal": 0.15906398104265404,
+    "fan_out_signal": 0.12351895734597157,
+    "fewer_than_two_prior_transactions": 0.139218009478673,
+    "no_observable_detector_signal": 0.8258293838862559,
+    "no_prior_account_activity": 0.034360189573459717,
+    "no_prior_inbound_activity": 0.2553317535545024,
+    "pass_through_signal": 0.08145734597156398,
+    "rule_signal": 0.1735781990521327,
+    "temporal_signal": 0.0008886255924170616
+  },
+  "legitimate_sender_transactions": {
+    "count": 5073168,
+    "no_prior_account_activity": 436276,
+    "no_prior_inbound_activity": 1227468,
+    "fewer_than_two_prior_transactions": 704469,
+    "no_rule_signal": 3199236,
+    "rule_signal": 1873932
+  },
+  "legitimate_rates": {
+    "fewer_than_two_prior_transactions": 0.13886175265632836,
+    "no_prior_account_activity": 0.08599675784440806,
+    "no_prior_inbound_activity": 0.2419529572054385,
+    "no_rule_signal": 0.6306189741794477
+  },
+  "first_activity_to_first_label_distribution": {
+    "prior_transaction_count": {
+      "0": 0,
+      "100": 1651,
+      "25": 2,
+      "50": 8,
+      "75": 22,
+      "90": 46,
+      "95": 72,
+      "99": 143,
+      "count": 3376
+    },
+    "seconds_since_first_observed_activity": {
+      "0": 60,
+      "100": 1197360,
+      "25": 271500,
+      "50": 492120,
+      "75": 714000,
+      "90": 852420,
+      "95": 960000,
+      "99": 1102320,
+      "count": 3260
+    }
+  },
+  "legitimate_temporal_sample": {
+    "available": false,
+    "reason": "temporal traversal was intentionally limited to labelled rows; legitimate comparison uses exact rule-state signals over all legitimate rows",
+    "sample_every_n_legitimate_rows": 1000,
+    "sampled_rows": 5073
+  },
+  "detector_configuration": {
+    "branching_cap": 16,
+    "fan_in_threshold": 3,
+    "fan_out_threshold": 3,
+    "graph_window_seconds": 604800,
+    "max_path_hops": 5,
+    "pass_through_max_ratio": 1.2,
+    "pass_through_min_ratio": 0.8,
+    "pass_through_min_volume": 5000,
+    "temporal_window_seconds": 86400
+  },
+  "artifact_hashes": {
+    "features": "a12733c1ec86d8cc7adb20e843e1ecc88ab9970fb3f8272e1b54b7739d73bc36",
+    "ordered_mapping": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+    "source_transactions": "6b1a5d229a353bfeb0303a684c9688322052e4c2111cf1aa95c12af774e090cc"
+  },
+  "ordering": "event_time ordered mapping: Timestamp ascending, then original zero-based SourceRowPosition ascending",
+  "same_timestamp_policy": "derive every row in a timestamp group from graph/history state before the group, then apply all group transactions",
+  "pattern_analysis": {
+    "available": false,
+    "reason": "ml/ground_truth_rings.json contains account-name/timestamp text records that do not map reliably to numeric event-time source rows; no transaction-level pattern join was performed."
+  },
+  "interpretation": {
+    "coverage_limit_definition": "fraction of first labelled sender-account events with prior observable history for a history-dependent detector",
+    "most_events_before_first_label": "must be computed from first_labelled_rates; no mathematical accuracy ceiling is claimed",
+    "recommendation": "freeze classifier development and present UPIShield as a streaming manual-review prototype until label timing and observability are addressed on a separately reserved evaluation set"
+  }
+}

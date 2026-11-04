@@ -1,0 +1,9 @@
+{
+  "fixture": "event_time_v2/feature_parity_fixture.json",
+  "go_state_tests": "internal/eventtimev2/features_test.go",
+  "python_reference_test": "ml/test_event_time_v2.py",
+  "cases": 3,
+  "max_absolute_error": 0.0,
+  "tolerance": 1e-12,
+  "passed": true
+}

@@ -1,0 +1,53 @@
+{
+  "pipeline": "event_time",
+  "mode": "global_batch_sort",
+  "source_path": "HI-Small_Clean.csv",
+  "source_sha256": "6b1a5d229a353bfeb0303a684c9688322052e4c2111cf1aa95c12af774e090cc",
+  "source_sha256_after": "6b1a5d229a353bfeb0303a684c9688322052e4c2111cf1aa95c12af774e090cc",
+  "source_rows": 5078345,
+  "processed_rows": 5078345,
+  "late_rows": 0,
+  "ordered_mapping_path": "event_time/ordered_transactions.csv",
+  "ordered_mapping_sha256": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+  "feature_path": "event_time/ml_features.csv",
+  "feature_sha256": "a12733c1ec86d8cc7adb20e843e1ecc88ab9970fb3f8272e1b54b7739d73bc36",
+  "late_events_path": "event_time/late_events.csv",
+  "late_events_sha256": "bab1e30c6426f416fcfdefda98f19496cc9a31a2389e2c9a953bb0e264a78cdb",
+  "graph_window_seconds": 604800,
+  "graph_account_count": 515088,
+  "lateness_policy": {
+    "allowed_lateness_seconds": 300,
+    "maximum_buffered_events": 250000,
+    "watermark_rule": "live mode uses max_seen_timestamp - allowed_lateness_seconds; batch replay globally sorts the complete source file",
+    "late_event_rule": "timestamps at or behind the current watermark are counted and written to late_events.csv; they are not applied to graph state"
+  },
+  "timestamp_group_policy": "derive every row from pre-group graph state; apply all group transactions after feature emission",
+  "event_ordering": "timestamp ascending, then zero-based original source-row position ascending",
+  "scoring": {
+    "model_path": "event_time/lgbm_model.txt",
+    "model_sha256": "23cbb6e6a6bed72585716d14674baa529c625cc235261d954fa0b686f362f7e5",
+    "model_format": "v4",
+    "lightgbm_version": "4.7.0",
+    "threshold_path": "event_time/lgbm_threshold.txt",
+    "threshold_sha256": "f79554f6af3494f8eac241a18cf82609e57aa9dabbe112ef7bfd39d5ec23e3b5",
+    "threshold": 0.7762833593347094,
+    "alerts_path": "event_time/ml_alerts.csv",
+    "alerts_sha256": "19618204bfac9a09ca2952bd198488c5e4e3ff6f771221efcc6305fd9ff25319",
+    "rows_scored": 5078345,
+    "alert_count": 187,
+    "release_status": "manual_review_only",
+    "temporal_search_counters": {
+      "searches_performed": 374,
+      "edges_examined": 5268,
+      "branching_limit_hits": 192,
+      "work_budget_exhaustions": 0,
+      "paths_rejected_by_timestamp": 4006,
+      "paths_rejected_by_amount_conservation": 1250
+    },
+    "maximum_edges_examined_per_event": 64,
+    "configured_work_budget_per_event": 4096,
+    "configured_branching_cap": 16,
+    "work_budget_limit_reached": false,
+    "branching_limit_reached": true
+  }
+}

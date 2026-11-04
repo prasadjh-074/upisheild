@@ -1,0 +1,5 @@
+# Training runtime used to produce lgbm_model.txt and the validation threshold.
+lightgbm==4.7.0
+numpy==2.5.4
+polars==2.0.0
+scikit-learn==1.9.1

@@ -1,0 +1,145 @@
+{
+  "generated_utc": "2026-11-03T13:24:17.500745+00:00",
+  "pipeline": "event_time_v2",
+  "source_transactions_sha256": "6b1a5d229a353bfeb0303a684c9688322052e4c2111cf1aa95c12af774e090cc",
+  "ordered_mapping_sha256": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+  "features_sha256": "36ed7d9ffe6ea75086265134794a62dafe5bea900300908dab537323e72a6667",
+  "model_sha256": "51c1dc36bbd887033b85679d496d2ca0e96dce33020d06a7b3ca3d9f1d9f5700",
+  "threshold_sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+  "rows": 5078345,
+  "split_method": "60/20/10/10 chronological timestamp groups",
+  "split_ranges": {
+    "train": {
+      "event_time_position_start_inclusive": 0,
+      "event_time_position_end_exclusive": 3046861,
+      "rows": 3046861,
+      "timestamp_start_inclusive": 1661990400,
+      "timestamp_end_inclusive": 1662471300,
+      "positive_count": 2297,
+      "positive_prevalence": 0.0007538906435180338
+    },
+    "validation": {
+      "event_time_position_start_inclusive": 3046861,
+      "event_time_position_end_exclusive": 4062781,
+      "rows": 1015920,
+      "timestamp_start_inclusive": 1662471360,
+      "timestamp_end_inclusive": 1662653520,
+      "positive_count": 1083,
+      "positive_prevalence": 0.001066028821167021
+    },
+    "development": {
+      "event_time_position_start_inclusive": 4062781,
+      "event_time_position_end_exclusive": 4570382,
+      "rows": 507601,
+      "timestamp_start_inclusive": 1662653580,
+      "timestamp_end_inclusive": 1662727560,
+      "positive_count": 443,
+      "positive_prevalence": 0.0008727327172326296
+    },
+    "confirmation_holdout": {
+      "event_time_position_start_inclusive": 4570382,
+      "event_time_position_end_exclusive": 5078345,
+      "rows": 507963,
+      "timestamp_start_inclusive": 1662727620,
+      "timestamp_end_inclusive": 1663517880,
+      "positive_count": 1354,
+      "positive_prevalence": 0.0026655484749873513
+    }
+  },
+  "model_features": [
+    "TxAmount",
+    "Sender_InAmt24h",
+    "Sender_OutAmt24h",
+    "Sender_InDeg",
+    "Sender_OutDeg",
+    "Sender_PassRatio",
+    "Sender_HoldMins",
+    "Receiver_InAmt24h",
+    "Receiver_OutAmt24h",
+    "Receiver_InDeg",
+    "Receiver_OutDeg",
+    "Rule_Hit",
+    "sender_inbound_lag_seconds",
+    "sender_forwarded_amount_fraction_1h"
+  ],
+  "excluded_from_model_features": [
+    "Timestamp",
+    "Is_Laundering",
+    "SourceRowPosition",
+    "EventTimePosition",
+    "split_metadata"
+  ],
+  "causal_features": {
+    "sender_inbound_lag_seconds": {
+      "definition": "current timestamp minus most recent strictly earlier inbound timestamp for sender",
+      "no_prior_value": -1,
+      "same_timestamp_isolation": true
+    },
+    "sender_forwarded_amount_fraction_1h": {
+      "definition": "current outgoing amount divided by sender inbound amount from strictly earlier transactions in preceding 3600 seconds",
+      "no_prior_amount_value": 0.0,
+      "clip_min": 0.0,
+      "clip_max": 1.0,
+      "same_timestamp_isolation": true
+    }
+  },
+  "training": {
+    "lightgbm_version": "4.7.0",
+    "model_format": "v4",
+    "best_iteration": 884,
+    "parameters_inherited_from_event_time_v1": true,
+    "threshold": 1.0,
+    "threshold_selection_succeeded": false,
+    "validation_metrics": {
+      "rows": 1015920,
+      "positive_count": 1083,
+      "positive_prevalence": 0.001066028821167021,
+      "threshold": 1.0,
+      "candidate_count": 0,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 1083,
+      "precision": 0.0,
+      "recall": 0.0,
+      "auprc": 0.11373289892873904,
+      "precision_95_ci_wilson": {
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    },
+    "development_metrics": {
+      "rows": 507601,
+      "positive_count": 443,
+      "positive_prevalence": 0.0008727327172326296,
+      "threshold": 1.0,
+      "candidate_count": 0,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 443,
+      "precision": 0.0,
+      "recall": 0.0,
+      "auprc": 0.015308942258247691,
+      "precision_95_ci_wilson": {
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    },
+    "confirmation_holdout_metrics": {
+      "rows": 507963,
+      "positive_count": 1354,
+      "positive_prevalence": 0.0026655484749873513,
+      "threshold": 1.0,
+      "candidate_count": 0,
+      "true_positives": 0,
+      "false_positives": 0,
+      "false_negatives": 1354,
+      "precision": 0.0,
+      "recall": 0.0,
+      "auprc": 0.043959729425498015,
+      "precision_95_ci_wilson": {
+        "lower": 0.0,
+        "upper": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,642 @@
+{
+  "generated_utc": "2026-11-02T16:18:18.998479+00:00",
+  "sequence_semantics": "original source-row ingestion order; no sort, shuffle, or feature regeneration",
+  "dataset": {
+    "path": "ml_features.csv",
+    "sha256": "e7468079940e1b1e1b1e14b1bf3a2ee5143d219da6a78fdaa726bd61191d97d0",
+    "bytes": 405088968,
+    "rows": 5078345,
+    "block_count": 10,
+    "block_boundary_rule": "block k covers [floor(k*N/B), floor((k+1)*N/B)) for k=0..B-1",
+    "model_features": [
+      "TxAmount",
+      "Sender_InAmt24h",
+      "Sender_OutAmt24h",
+      "Sender_InDeg",
+      "Sender_OutDeg",
+      "Sender_PassRatio",
+      "Sender_HoldMins",
+      "Receiver_InAmt24h",
+      "Receiver_OutAmt24h",
+      "Receiver_InDeg",
+      "Receiver_OutDeg",
+      "Rule_Hit"
+    ],
+    "excluded_model_inputs": [
+      "Timestamp",
+      "Is_Laundering",
+      "source_row_index",
+      "split_metadata"
+    ]
+  },
+  "model": {
+    "path": "lgbm_model.txt",
+    "sha256": "d0e057fd13acd802d5c1f2dd9f6bb22ae86c9886f992e00e098b6689b7399084",
+    "format": "v4",
+    "lightgbm_version": "4.7.0",
+    "threshold": 0.3778567393053992,
+    "threshold_file_path": "lgbm_threshold.txt",
+    "threshold_file_sha256": "cf09116e46c8de159d4861ef2493c5018d131727df19ea4c4780b4b94b29fd2f"
+  },
+  "source_order_split": {
+    "train": {
+      "row_position_start_inclusive": 0,
+      "row_position_end_exclusive": 3047007,
+      "csv_line_start_inclusive": 2,
+      "csv_line_end_inclusive": 3047008,
+      "rows": 3047007
+    },
+    "validation": {
+      "row_position_start_inclusive": 3047007,
+      "row_position_end_exclusive": 4062676,
+      "csv_line_start_inclusive": 3047009,
+      "csv_line_end_inclusive": 4062677,
+      "rows": 1015669
+    },
+    "test": {
+      "row_position_start_inclusive": 4062676,
+      "row_position_end_exclusive": 5078345,
+      "csv_line_start_inclusive": 4062678,
+      "csv_line_end_inclusive": 5078346,
+      "rows": 1015669
+    }
+  },
+  "validation_test_metrics": {
+    "validation": {
+      "row_range": {
+        "row_position_start_inclusive": 3047007,
+        "row_position_end_exclusive": 4062676,
+        "csv_line_start_inclusive": 3047009,
+        "csv_line_end_inclusive": 4062677,
+        "rows": 1015669
+      },
+      "rows": 1015669,
+      "positive_count": 1061,
+      "positive_prevalence": 0.0010446316664188826,
+      "average_predicted_score": 0.0008295649740277572,
+      "average_precision": 0.2668257779677449,
+      "precision_at_threshold": 0.9006622516556292,
+      "recall_at_threshold": 0.1281809613572102,
+      "alert_count": 151,
+      "true_positives": 136,
+      "false_positives": 15,
+      "false_negatives": 925,
+      "precision_95_ci_wilson": {
+        "lower": 0.8425718646816546,
+        "upper": 0.9388725941962329
+      }
+    },
+    "test": {
+      "row_range": {
+        "row_position_start_inclusive": 4062676,
+        "row_position_end_exclusive": 5078345,
+        "csv_line_start_inclusive": 4062678,
+        "csv_line_end_inclusive": 5078346,
+        "rows": 1015669
+      },
+      "rows": 1015669,
+      "positive_count": 1251,
+      "positive_prevalence": 0.001231700485098984,
+      "average_predicted_score": 0.001067873467640946,
+      "average_precision": 0.1941170396288486,
+      "precision_at_threshold": 0.6730769230769231,
+      "recall_at_threshold": 0.11191047162270183,
+      "alert_count": 208,
+      "true_positives": 140,
+      "false_positives": 68,
+      "false_negatives": 1111,
+      "precision_95_ci_wilson": {
+        "lower": 0.6066923951856412,
+        "upper": 0.7331844183560458
+      }
+    }
+  },
+  "contiguous_blocks": [
+    {
+      "block": 1,
+      "row_range": {
+        "row_position_start_inclusive": 0,
+        "row_position_end_exclusive": 507834,
+        "csv_line_start_inclusive": 2,
+        "csv_line_end_inclusive": 507835,
+        "rows": 507834
+      },
+      "rows": 507834,
+      "positive_count": 196,
+      "positive_prevalence": 0.0003859528901176369,
+      "average_predicted_score": 0.0004999387186409291,
+      "average_precision": 0.12390348215412575,
+      "precision_at_threshold": 0.6923076923076923,
+      "recall_at_threshold": 0.04591836734693878,
+      "alert_count": 13,
+      "true_positives": 9,
+      "false_positives": 4,
+      "false_negatives": 187,
+      "precision_95_ci_wilson": {
+        "lower": 0.42369343180549035,
+        "upper": 0.8731929634428948
+      }
+    },
+    {
+      "block": 2,
+      "row_range": {
+        "row_position_start_inclusive": 507834,
+        "row_position_end_exclusive": 1015669,
+        "csv_line_start_inclusive": 507836,
+        "csv_line_end_inclusive": 1015670,
+        "rows": 507835
+      },
+      "rows": 507835,
+      "positive_count": 388,
+      "positive_prevalence": 0.0007640276861579056,
+      "average_predicted_score": 0.0009464639272367008,
+      "average_precision": 0.19631118254565855,
+      "precision_at_threshold": 0.8780487804878049,
+      "recall_at_threshold": 0.09278350515463918,
+      "alert_count": 41,
+      "true_positives": 36,
+      "false_positives": 5,
+      "false_negatives": 352,
+      "precision_95_ci_wilson": {
+        "lower": 0.7445578847902312,
+        "upper": 0.9467666353142228
+      }
+    },
+    {
+      "block": 3,
+      "row_range": {
+        "row_position_start_inclusive": 1015669,
+        "row_position_end_exclusive": 1523503,
+        "csv_line_start_inclusive": 1015671,
+        "csv_line_end_inclusive": 1523504,
+        "rows": 507834
+      },
+      "rows": 507834,
+      "positive_count": 341,
+      "positive_prevalence": 0.0006714792629087458,
+      "average_predicted_score": 0.000998858898769578,
+      "average_precision": 0.164850452097215,
+      "precision_at_threshold": 0.5892857142857143,
+      "recall_at_threshold": 0.0967741935483871,
+      "alert_count": 56,
+      "true_positives": 33,
+      "false_positives": 23,
+      "false_negatives": 308,
+      "precision_95_ci_wilson": {
+        "lower": 0.4587759684643971,
+        "upper": 0.708332257121538
+      }
+    },
+    {
+      "block": 4,
+      "row_range": {
+        "row_position_start_inclusive": 1523503,
+        "row_position_end_exclusive": 2031338,
+        "csv_line_start_inclusive": 1523505,
+        "csv_line_end_inclusive": 2031339,
+        "rows": 507835
+      },
+      "rows": 507835,
+      "positive_count": 627,
+      "positive_prevalence": 0.0012346529876830074,
+      "average_predicted_score": 0.0011556899559945085,
+      "average_precision": 0.21668832513585304,
+      "precision_at_threshold": 0.6893203883495146,
+      "recall_at_threshold": 0.11323763955342903,
+      "alert_count": 103,
+      "true_positives": 71,
+      "false_positives": 32,
+      "false_negatives": 556,
+      "precision_95_ci_wilson": {
+        "lower": 0.5945002023335518,
+        "upper": 0.7705266367837563
+      }
+    },
+    {
+      "block": 5,
+      "row_range": {
+        "row_position_start_inclusive": 2031338,
+        "row_position_end_exclusive": 2539172,
+        "csv_line_start_inclusive": 2031340,
+        "csv_line_end_inclusive": 2539173,
+        "rows": 507834
+      },
+      "rows": 507834,
+      "positive_count": 789,
+      "positive_prevalence": 0.0015536572974633443,
+      "average_predicted_score": 0.001131799039327795,
+      "average_precision": 0.32118236168651426,
+      "precision_at_threshold": 0.897196261682243,
+      "recall_at_threshold": 0.12167300380228137,
+      "alert_count": 107,
+      "true_positives": 96,
+      "false_positives": 11,
+      "false_negatives": 693,
+      "precision_95_ci_wilson": {
+        "lower": 0.825240244677948,
+        "upper": 0.9416208279239807
+      }
+    },
+    {
+      "block": 6,
+      "row_range": {
+        "row_position_start_inclusive": 2539172,
+        "row_position_end_exclusive": 3047007,
+        "csv_line_start_inclusive": 2539174,
+        "csv_line_end_inclusive": 3047008,
+        "rows": 507835
+      },
+      "rows": 507835,
+      "positive_count": 524,
+      "positive_prevalence": 0.0010318312050173776,
+      "average_predicted_score": 0.0008662668996318575,
+      "average_precision": 0.2873880499397684,
+      "precision_at_threshold": 0.9354838709677419,
+      "recall_at_threshold": 0.11068702290076336,
+      "alert_count": 62,
+      "true_positives": 58,
+      "false_positives": 4,
+      "false_negatives": 466,
+      "precision_95_ci_wilson": {
+        "lower": 0.8455248427224711,
+        "upper": 0.9746270944795592
+      }
+    },
+    {
+      "block": 7,
+      "row_range": {
+        "row_position_start_inclusive": 3047007,
+        "row_position_end_exclusive": 3554841,
+        "csv_line_start_inclusive": 3047009,
+        "csv_line_end_inclusive": 3554842,
+        "rows": 507834
+      },
+      "rows": 507834,
+      "positive_count": 567,
+      "positive_prevalence": 0.0011165065749831637,
+      "average_predicted_score": 0.0008449701532119174,
+      "average_precision": 0.29682714785086967,
+      "precision_at_threshold": 0.9404761904761905,
+      "recall_at_threshold": 0.13932980599647266,
+      "alert_count": 84,
+      "true_positives": 79,
+      "false_positives": 5,
+      "false_negatives": 488,
+      "precision_95_ci_wilson": {
+        "lower": 0.8681173717738189,
+        "upper": 0.9743094389085045
+      }
+    },
+    {
+      "block": 8,
+      "row_range": {
+        "row_position_start_inclusive": 3554841,
+        "row_position_end_exclusive": 4062676,
+        "csv_line_start_inclusive": 3554843,
+        "csv_line_end_inclusive": 4062677,
+        "rows": 507835
+      },
+      "rows": 507835,
+      "positive_count": 494,
+      "positive_prevalence": 0.0009727568993866118,
+      "average_predicted_score": 0.0008141598251786057,
+      "average_precision": 0.2335285271481,
+      "precision_at_threshold": 0.8507462686567164,
+      "recall_at_threshold": 0.11538461538461539,
+      "alert_count": 67,
+      "true_positives": 57,
+      "false_positives": 10,
+      "false_negatives": 437,
+      "precision_95_ci_wilson": {
+        "lower": 0.7465960395409149,
+        "upper": 0.9168572656622017
+      }
+    },
+    {
+      "block": 9,
+      "row_range": {
+        "row_position_start_inclusive": 4062676,
+        "row_position_end_exclusive": 4570510,
+        "csv_line_start_inclusive": 4062678,
+        "csv_line_end_inclusive": 4570511,
+        "rows": 507834
+      },
+      "rows": 507834,
+      "positive_count": 478,
+      "positive_prevalence": 0.0009412524565113796,
+      "average_predicted_score": 0.001000817767923408,
+      "average_precision": 0.18242509386207703,
+      "precision_at_threshold": 0.6623376623376623,
+      "recall_at_threshold": 0.10669456066945607,
+      "alert_count": 77,
+      "true_positives": 51,
+      "false_positives": 26,
+      "false_negatives": 427,
+      "precision_95_ci_wilson": {
+        "lower": 0.551246483089225,
+        "upper": 0.7580007814294651
+      }
+    },
+    {
+      "block": 10,
+      "row_range": {
+        "row_position_start_inclusive": 4570510,
+        "row_position_end_exclusive": 5078345,
+        "csv_line_start_inclusive": 4570512,
+        "csv_line_end_inclusive": 5078346,
+        "rows": 507835
+      },
+      "rows": 507835,
+      "positive_count": 773,
+      "positive_prevalence": 0.0015221479417527346,
+      "average_predicted_score": 0.001134929035316187,
+      "average_precision": 0.20325356747324225,
+      "precision_at_threshold": 0.6793893129770993,
+      "recall_at_threshold": 0.11513583441138421,
+      "alert_count": 131,
+      "true_positives": 89,
+      "false_positives": 42,
+      "false_negatives": 684,
+      "precision_95_ci_wilson": {
+        "lower": 0.5953388097642381,
+        "upper": 0.7532186770136112
+      }
+    }
+  ],
+  "walk_forward": {
+    "target_precision": 0.9,
+    "threshold_selection_rule": "lowest threshold meeting target precision on the selection window; maximizes selection-window recall",
+    "final_test_labels_used_for_selection": false,
+    "minimum_alerts_per_window": 25,
+    "credibility_rule": "each later window and the combined later window must have >=25 alerts, point precision >=90%, and Wilson 95% lower bound >=90%",
+    "folds": [
+      {
+        "name": "calibrate block 7, evaluate later blocks",
+        "threshold_selection_range": {
+          "row_position_start_inclusive": 3047007,
+          "row_position_end_exclusive": 3554841,
+          "csv_line_start_inclusive": 3047009,
+          "csv_line_end_inclusive": 3554842,
+          "rows": 507834
+        },
+        "threshold_selected": 0.28676701415109834,
+        "selection_uses_final_test_labels": false,
+        "selection_metrics_at_selected_threshold": {
+          "rows": 507834,
+          "positive_count": 567,
+          "positive_prevalence": 0.0011165065749831637,
+          "average_predicted_score": 0.0008449701532119174,
+          "average_precision": 0.29682714785086967,
+          "precision_at_threshold": 0.9029126213592233,
+          "recall_at_threshold": 0.164021164021164,
+          "alert_count": 103,
+          "true_positives": 93,
+          "false_positives": 10,
+          "false_negatives": 474,
+          "precision_95_ci_wilson": {
+            "lower": 0.8304457619814031,
+            "upper": 0.9464062289605603
+          }
+        },
+        "evaluation_windows": [
+          {
+            "name": "block 8",
+            "row_range": {
+              "row_position_start_inclusive": 3554841,
+              "row_position_end_exclusive": 4062676,
+              "csv_line_start_inclusive": 3554843,
+              "csv_line_end_inclusive": 4062677,
+              "rows": 507835
+            },
+            "rows": 507835,
+            "positive_count": 494,
+            "positive_prevalence": 0.0009727568993866118,
+            "average_predicted_score": 0.0008141598251786057,
+            "average_precision": 0.2335285271481,
+            "precision_at_threshold": 0.7857142857142857,
+            "recall_at_threshold": 0.13360323886639677,
+            "alert_count": 84,
+            "true_positives": 66,
+            "false_positives": 18,
+            "false_negatives": 428,
+            "precision_95_ci_wilson": {
+              "lower": 0.6865066777843957,
+              "upper": 0.8599323345500843
+            }
+          },
+          {
+            "name": "block 9",
+            "row_range": {
+              "row_position_start_inclusive": 4062676,
+              "row_position_end_exclusive": 4570510,
+              "csv_line_start_inclusive": 4062678,
+              "csv_line_end_inclusive": 4570511,
+              "rows": 507834
+            },
+            "rows": 507834,
+            "positive_count": 478,
+            "positive_prevalence": 0.0009412524565113796,
+            "average_predicted_score": 0.001000817767923408,
+            "average_precision": 0.18242509386207703,
+            "precision_at_threshold": 0.5309734513274337,
+            "recall_at_threshold": 0.12552301255230125,
+            "alert_count": 113,
+            "true_positives": 60,
+            "false_positives": 53,
+            "false_negatives": 418,
+            "precision_95_ci_wilson": {
+              "lower": 0.43946269655912307,
+              "upper": 0.6204475448111277
+            }
+          },
+          {
+            "name": "block 10",
+            "row_range": {
+              "row_position_start_inclusive": 4570510,
+              "row_position_end_exclusive": 5078345,
+              "csv_line_start_inclusive": 4570512,
+              "csv_line_end_inclusive": 5078346,
+              "rows": 507835
+            },
+            "rows": 507835,
+            "positive_count": 773,
+            "positive_prevalence": 0.0015221479417527346,
+            "average_predicted_score": 0.001134929035316187,
+            "average_precision": 0.20325356747324225,
+            "precision_at_threshold": 0.5602094240837696,
+            "recall_at_threshold": 0.1384217335058215,
+            "alert_count": 191,
+            "true_positives": 107,
+            "false_positives": 84,
+            "false_negatives": 666,
+            "precision_95_ci_wilson": {
+              "lower": 0.4893166039988341,
+              "upper": 0.6287280880251879
+            }
+          }
+        ],
+        "combined_later_window": {
+          "row_range": {
+            "row_position_start_inclusive": 3554841,
+            "row_position_end_exclusive": 5078345,
+            "csv_line_start_inclusive": 3554843,
+            "csv_line_end_inclusive": 5078346,
+            "rows": 1523504
+          },
+          "rows": 1523504,
+          "positive_count": 1745,
+          "positive_prevalence": 0.0011453858998729245,
+          "average_predicted_score": 0.0009833021979758433,
+          "average_precision": 0.20317242217443932,
+          "precision_at_threshold": 0.6005154639175257,
+          "recall_at_threshold": 0.1335243553008596,
+          "alert_count": 388,
+          "true_positives": 233,
+          "false_positives": 155,
+          "false_negatives": 1512,
+          "precision_95_ci_wilson": {
+            "lower": 0.5510241440441518,
+            "upper": 0.6480359560145627
+          }
+        },
+        "credibly_maintains_target_on_all_later_windows": false
+      },
+      {
+        "name": "calibrate validation blocks 7\u20138, evaluate final test",
+        "threshold_selection_range": {
+          "row_position_start_inclusive": 3047007,
+          "row_position_end_exclusive": 4062676,
+          "csv_line_start_inclusive": 3047009,
+          "csv_line_end_inclusive": 4062677,
+          "rows": 1015669
+        },
+        "threshold_selected": 0.3778567393053992,
+        "selection_uses_final_test_labels": false,
+        "selection_metrics_at_selected_threshold": {
+          "rows": 1015669,
+          "positive_count": 1061,
+          "positive_prevalence": 0.0010446316664188826,
+          "average_predicted_score": 0.0008295649740277572,
+          "average_precision": 0.2668257779677449,
+          "precision_at_threshold": 0.9006622516556292,
+          "recall_at_threshold": 0.1281809613572102,
+          "alert_count": 151,
+          "true_positives": 136,
+          "false_positives": 15,
+          "false_negatives": 925,
+          "precision_95_ci_wilson": {
+            "lower": 0.8425718646816546,
+            "upper": 0.9388725941962329
+          }
+        },
+        "evaluation_windows": [
+          {
+            "name": "block 9",
+            "row_range": {
+              "row_position_start_inclusive": 4062676,
+              "row_position_end_exclusive": 4570510,
+              "csv_line_start_inclusive": 4062678,
+              "csv_line_end_inclusive": 4570511,
+              "rows": 507834
+            },
+            "rows": 507834,
+            "positive_count": 478,
+            "positive_prevalence": 0.0009412524565113796,
+            "average_predicted_score": 0.001000817767923408,
+            "average_precision": 0.18242509386207703,
+            "precision_at_threshold": 0.6623376623376623,
+            "recall_at_threshold": 0.10669456066945607,
+            "alert_count": 77,
+            "true_positives": 51,
+            "false_positives": 26,
+            "false_negatives": 427,
+            "precision_95_ci_wilson": {
+              "lower": 0.551246483089225,
+              "upper": 0.7580007814294651
+            }
+          },
+          {
+            "name": "block 10",
+            "row_range": {
+              "row_position_start_inclusive": 4570510,
+              "row_position_end_exclusive": 5078345,
+              "csv_line_start_inclusive": 4570512,
+              "csv_line_end_inclusive": 5078346,
+              "rows": 507835
+            },
+            "rows": 507835,
+            "positive_count": 773,
+            "positive_prevalence": 0.0015221479417527346,
+            "average_predicted_score": 0.001134929035316187,
+            "average_precision": 0.20325356747324225,
+            "precision_at_threshold": 0.6793893129770993,
+            "recall_at_threshold": 0.11513583441138421,
+            "alert_count": 131,
+            "true_positives": 89,
+            "false_positives": 42,
+            "false_negatives": 684,
+            "precision_95_ci_wilson": {
+              "lower": 0.5953388097642381,
+              "upper": 0.7532186770136112
+            }
+          }
+        ],
+        "combined_later_window": {
+          "row_range": {
+            "row_position_start_inclusive": 4062676,
+            "row_position_end_exclusive": 5078345,
+            "csv_line_start_inclusive": 4062678,
+            "csv_line_end_inclusive": 5078346,
+            "rows": 1015669
+          },
+          "rows": 1015669,
+          "positive_count": 1251,
+          "positive_prevalence": 0.001231700485098984,
+          "average_predicted_score": 0.001067873467640946,
+          "average_precision": 0.1941170396288486,
+          "precision_at_threshold": 0.6730769230769231,
+          "recall_at_threshold": 0.11191047162270183,
+          "alert_count": 208,
+          "true_positives": 140,
+          "false_positives": 68,
+          "false_negatives": 1111,
+          "precision_95_ci_wilson": {
+            "lower": 0.6066923951856412,
+            "upper": 0.7331844183560458
+          }
+        },
+        "credibly_maintains_target_on_all_later_windows": false
+      }
+    ],
+    "any_policy_credibly_maintains_target": false,
+    "assessment": "No threshold policy selected from prior source-row windows credibly maintained at least 90% precision across all later windows while retaining the defined alert volume. Under the stated criterion, the model cannot meet the operating requirement with the available history."
+  },
+  "protected_files_sha256_before_after": {
+    "features": {
+      "before": "e7468079940e1b1e1b1e14b1bf3a2ee5143d219da6a78fdaa726bd61191d97d0",
+      "after": "e7468079940e1b1e1b1e14b1bf3a2ee5143d219da6a78fdaa726bd61191d97d0"
+    },
+    "model": {
+      "before": "d0e057fd13acd802d5c1f2dd9f6bb22ae86c9886f992e00e098b6689b7399084",
+      "after": "d0e057fd13acd802d5c1f2dd9f6bb22ae86c9886f992e00e098b6689b7399084"
+    },
+    "threshold": {
+      "before": "cf09116e46c8de159d4861ef2493c5018d131727df19ea4c4780b4b94b29fd2f",
+      "after": "cf09116e46c8de159d4861ef2493c5018d131727df19ea4c4780b4b94b29fd2f"
+    },
+    "old_alerts": {
+      "before": "936a76a38736cb9e8ce4a819cca5ce2c0d79ae34435dfc49ed79952025e786c0",
+      "after": "936a76a38736cb9e8ce4a819cca5ce2c0d79ae34435dfc49ed79952025e786c0"
+    },
+    "source_order_alerts": {
+      "before": "bcb7af6613d2868240e966d810301045762bcbd192813f881e1fbdbb987a7a92",
+      "after": "bcb7af6613d2868240e966d810301045762bcbd192813f881e1fbdbb987a7a92"
+    }
+  },
+  "notes": [
+    "Per-block performance for source rows before the training boundary is descriptive and in-sample for this fixed model.",
+    "Threshold selection in the walk-forward study is restricted to held-out rows from the existing validation period, which precedes the final test partition.",
+    "No oracle threshold or oracle precision-recall curve was computed on final-test labels.",
+    "The report evaluates ingestion-order features and does not establish strict event-time performance."
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "split_method": "contiguous source-row order; no sort or shuffle",
+  "dataset": {
+    "path": "ml_features.csv",
+    "sha256": "e7468079940e1b1e1b1e14b1bf3a2ee5143d219da6a78fdaa726bd61191d97d0",
+    "bytes": 405088968,
+    "rows": 5078345,
+    "row_position_base": 0,
+    "row_ranges": {
+      "train": {
+        "row_position_start_inclusive": 0,
+        "row_position_end_exclusive": 3047007,
+        "csv_line_start_inclusive": 2,
+        "csv_line_end_inclusive": 3047008,
+        "rows": 3047007
+      },
+      "validation": {
+        "row_position_start_inclusive": 3047007,
+        "row_position_end_exclusive": 4062676,
+        "csv_line_start_inclusive": 3047009,
+        "csv_line_end_inclusive": 4062677,
+        "rows": 1015669
+      },
+      "test": {
+        "row_position_start_inclusive": 4062676,
+        "row_position_end_exclusive": 5078345,
+        "csv_line_start_inclusive": 4062678,
+        "csv_line_end_inclusive": 5078346,
+        "rows": 1015669
+      }
+    }
+  },
+  "source_transactions": {
+    "path": "HI-Small_Clean.csv",
+    "sha256": "6b1a5d229a353bfeb0303a684c9688322052e4c2111cf1aa95c12af774e090cc",
+    "rows": 5078345,
+    "row_ranges": {
+      "train": {
+        "row_position_start_inclusive": 0,
+        "row_position_end_exclusive": 3047007,
+        "csv_line_start_inclusive": 2,
+        "csv_line_end_inclusive": 3047008,
+        "rows": 3047007
+      },
+      "validation": {
+        "row_position_start_inclusive": 3047007,
+        "row_position_end_exclusive": 4062676,
+        "csv_line_start_inclusive": 3047009,
+        "csv_line_end_inclusive": 4062677,
+        "rows": 1015669
+      },
+      "test": {
+        "row_position_start_inclusive": 4062676,
+        "row_position_end_exclusive": 5078345,
+        "csv_line_start_inclusive": 4062678,
+        "csv_line_end_inclusive": 5078346,
+        "rows": 1015669
+      }
+    }
+  },
+  "model_features": [
+    "TxAmount",
+    "Sender_InAmt24h",
+    "Sender_OutAmt24h",
+    "Sender_InDeg",
+    "Sender_OutDeg",
+    "Sender_PassRatio",
+    "Sender_HoldMins",
+    "Receiver_InAmt24h",
+    "Receiver_OutAmt24h",
+    "Receiver_InDeg",
+    "Receiver_OutDeg",
+    "Rule_Hit"
+  ],
+  "excluded_from_model_features": [
+    "Timestamp",
+    "Is_Laundering",
+    "source_row_index",
+    "split_metadata"
+  ],
+  "training": {
+    "lightgbm_version": "4.7.0",
+    "model_format": "v4",
+    "best_iteration": 176,
+    "target_validation_precision": 0.9,
+    "threshold": 0.3778567393053992,
+    "validation_metrics": {
+      "precision": 0.9006622516556292,
+      "recall": 0.1281809613572102,
+      "alerts": 151
+    },
+    "test_metrics": {
+      "precision": 0.6730769230769231,
+      "recall": 0.11191047162270183,
+      "alerts": 208
+    },
+    "parameters": {
+      "objective": "binary",
+      "n_estimators": 1000,
+      "learning_rate": 0.05,
+      "num_leaves": 15,
+      "max_depth": 4,
+      "min_child_samples": 300,
+      "subsample": 0.8,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.9,
+      "reg_lambda": 10.0,
+      "min_split_gain": 0.01,
+      "random_state": 42
+    }
+  }
+}

@@ -1,0 +1,23 @@
+digraph UPIShield {
+  rankdir=LR;
+  node [shape=box, style="rounded,filled", fillcolor="#eef4ff", color="#3568a8"];
+  data [label="Ordered event-time CSV"];
+  replay [label="Controlled replayer"];
+  m6 [label="M6 simulator\nstreaming / daily / weekly"];
+  engine [label="Shared detector engine\n24h rolling graph\nsame-timestamp isolation"];
+  candidate [label="Rule candidates\nmanual_review_only"];
+  store [label="Candidate store"];
+  redis [label="Redis\nTTL + latest account", shape=cylinder, fillcolor="#fff3df"];
+  memory [label="Memory fallback", fillcolor="#fff3df"];
+  api [label="Local review API"];
+  routes [label="/health  /risk/{account}\n/api/flags  /events"];
+  dashboard [label="Embedded dashboard"];
+  reports [label="M6 reports"];
+  data -> replay -> engine -> candidate -> store;
+  data -> m6 -> reports;
+  store -> redis [label="configured"];
+  store -> memory [label="unavailable"];
+  redis -> api;
+  memory -> api;
+  api -> routes -> dashboard;
+}

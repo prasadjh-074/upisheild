@@ -1,0 +1,19 @@
+flowchart LR
+    DATA["Ordered event-time CSV\n5,078,345 rows"] --> REPLAY["Controlled replayer\ncmd/replayer"]
+    DATA --> M6["M6 simulator\nstreaming / daily / weekly"]
+    REPLAY --> ENGINE["Shared detector engine\n24h rolling graph\npre-group same-timestamp isolation"]
+    ENGINE --> CAND["Rule candidates\nmanual_review_only"]
+    CAND --> STORE{ "Candidate store" }
+    STORE -->|Redis configured| REDIS[(Redis\nTTL, latest per account)]
+    STORE -->|Redis unavailable| MEM[(Bounded memory\nfallback)]
+    REDIS --> API["Local review API"]
+    MEM --> API
+    API --> HEALTH["GET /health"]
+    API --> RISK["GET /risk/{account}"]
+    API --> FLAGS["GET /api/flags"]
+    API --> SSE["GET /events\nSSE"]
+    SSE --> DASH["Embedded dashboard"]
+    FLAGS --> DASH
+    M6 --> REPORTS["M6 CSV/JSON reports\nthree-mode comparison"]
+    MODEL["Existing ML model + threshold\nrelease guard"] -.-> CAND
+    MODEL -.->|no automated action| API

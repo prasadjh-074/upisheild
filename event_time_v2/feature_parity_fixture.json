@@ -1,0 +1,36 @@
+{
+  "lookback_seconds": 3600,
+  "no_prior_inbound_lag_seconds": -1,
+  "forwarded_fraction_clip": [0.0, 1.0],
+  "groups": [
+    {
+      "timestamp": 100,
+      "transactions": [
+        {"from_id": 9, "to_id": 1, "amount": 100.0},
+        {"from_id": 1, "to_id": 2, "amount": 25.0}
+      ],
+      "expected_sender_features": [
+        {"sender_id": 1, "amount": 100.0, "lag_seconds": -1, "fraction": 0.0},
+        {"sender_id": 1, "amount": 25.0, "lag_seconds": -1, "fraction": 0.0}
+      ]
+    },
+    {
+      "timestamp": 160,
+      "transactions": [
+        {"from_id": 1, "to_id": 3, "amount": 25.0}
+      ],
+      "expected_sender_features": [
+        {"sender_id": 1, "amount": 25.0, "lag_seconds": 60, "fraction": 0.25}
+      ]
+    },
+    {
+      "timestamp": 3701,
+      "transactions": [
+        {"from_id": 1, "to_id": 4, "amount": 10.0}
+      ],
+      "expected_sender_features": [
+        {"sender_id": 1, "amount": 10.0, "lag_seconds": -1, "fraction": 0.0}
+      ]
+    }
+  ]
+}

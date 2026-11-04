@@ -1,0 +1,24 @@
+sequenceDiagram
+    participant R as Replayer
+    participant E as Detector engine
+    participant S as Candidate store
+    participant X as Redis
+    participant M as Memory fallback
+    participant A as API client
+    participant V as SSE subscribers
+
+    R->>E: ordered transaction group
+    E->>E: derive/detect from pre-group graph state
+    E->>E: apply complete timestamp group
+    E-->>R: manual_review_only candidate
+    R->>S: Put(candidate)
+    alt Redis available
+        S->>X: SET account candidate EX ttl
+        X-->>S: stored and TTL refreshed
+    else Redis unavailable
+        S->>M: mirror candidate and refresh memory TTL
+    end
+    A->>S: GET risk(account)
+    S-->>A: latest candidate or not flagged
+    S-->>V: publish accepted candidate
+    V-->>A: SSE flag event

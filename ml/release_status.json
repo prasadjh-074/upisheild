@@ -1,0 +1,53 @@
+{
+  "release_status": "manual_review_only",
+  "model_path": "lgbm_model.txt",
+  "model_format": "v4",
+  "lightgbm_version": "4.7.0",
+  "model_sha256": "d0e057fd13acd802d5c1f2dd9f6bb22ae86c9886f992e00e098b6689b7399084",
+  "threshold_path": "lgbm_threshold.txt",
+  "threshold": 0.3778567393053992,
+  "threshold_file_sha256": "cf09116e46c8de159d4861ef2493c5018d131727df19ea4c4780b4b94b29fd2f",
+  "history_features_sha256": "e7468079940e1b1e1b1e14b1bf3a2ee5143d219da6a78fdaa726bd61191d97d0",
+  "automated_actions_allowed": false,
+  "history_source_row_end_exclusive": 5078345,
+  "model_training_source_rows": {
+    "start_inclusive": 0,
+    "end_exclusive": 3047007
+  },
+  "threshold_selection_source_rows": {
+    "start_inclusive": 3047007,
+    "end_exclusive": 4062676
+  },
+  "promotion_gate": {
+    "target_point_precision": 0.9,
+    "minimum_wilson_95_lower_bound": 0.9,
+    "minimum_alert_count_per_evaluation_window": 25,
+    "threshold_selection_must_end_at_or_before_evaluation_start": true
+  },
+  "latest_evaluation": {
+    "passed": false,
+    "evaluation_row_start_inclusive": 4062676,
+    "evaluation_row_end_exclusive": 5078345,
+    "threshold_selection_row_end_exclusive": 4062676,
+    "alert_count": 208,
+    "true_positives": 140,
+    "false_positives": 68,
+    "precision": 0.6730769230769231,
+    "wilson_95_lower": 0.6066923951856412,
+    "reason": "Held-out source-order precision is below 90%; Wilson lower bound is below 90%."
+  },
+  "historical_full_file_replay": {
+    "model_sha256": "d0e057fd13acd802d5c1f2dd9f6bb22ae86c9886f992e00e098b6689b7399084",
+    "threshold": 0.3778567393053992,
+    "source_row_range": {
+      "start_inclusive": 0,
+      "end_exclusive": 5078345
+    },
+    "rows_scored": 5078345,
+    "review_candidates": 741,
+    "status": "manual_review_only",
+    "alerts_file": "ml_alerts_v4_source_order.csv",
+    "alerts_file_sha256": "bcb7af6613d2868240e966d810301045762bcbd192813f881e1fbdbb987a7a92"
+  },
+  "last_updated_utc": "2026-11-02T16:20:00Z"
+}

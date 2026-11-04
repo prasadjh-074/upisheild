@@ -1,0 +1,106 @@
+{
+  "evaluation": "single untouched source-order test evaluation",
+  "features": {
+    "path": "ml_features.csv",
+    "sha256": "e7468079940e1b1e1b1e14b1bf3a2ee5143d219da6a78fdaa726bd61191d97d0"
+  },
+  "historical_baseline_only": {
+    "description": "Existing deployed threshold; included only as a historical baseline, not considered for selection or tuning.",
+    "metrics": {
+      "auprc": 0.1941170396288486,
+      "candidate_count": 208,
+      "false_negatives": 1111,
+      "false_positives": 68,
+      "precision": 0.6730769230769231,
+      "promotion_quality_gate": {
+        "minimum_candidates": 25,
+        "minimum_point_precision": 0.9,
+        "minimum_wilson_95_lower_bound": 0.9,
+        "passed": false
+      },
+      "recall": 0.11191047162270183,
+      "threshold": 0.3778567393053992,
+      "true_positives": 140,
+      "wilson_95": {
+        "lower": 0.6066923951856412,
+        "upper": 0.7331844183560458
+      }
+    },
+    "threshold": 0.3778567393053992,
+    "threshold_file": "lgbm_threshold.txt"
+  },
+  "locked_threshold_provenance": {
+    "policy_report": "ml/source_order_threshold_policy_report.json",
+    "selected_by": "validation labels only",
+    "selection_status": "selected",
+    "test_labels_used_for_selection": false,
+    "threshold": 0.6342798965047625,
+    "validation_policy": {
+      "minimum_validation_candidates": 50,
+      "minimum_wilson_95_lower_bound": 0.9,
+      "safe_fallback_threshold": 1.0,
+      "selection_labels": "validation only",
+      "selection_objective": "highest validation recall",
+      "target_point_precision": 0.9,
+      "tie_breaking": [
+        "lower threshold",
+        "higher candidate count",
+        "lower false positives"
+      ],
+      "wilson_confidence": 0.95
+    },
+    "validation_selected_candidate": {
+      "candidate_count": 73,
+      "eligible": true,
+      "false_negatives": 990,
+      "false_positives": 2,
+      "point_precision": 0.9726027397260274,
+      "recall": 0.06691800188501414,
+      "threshold": 0.6342798965047625,
+      "true_positives": 71,
+      "wilson_95_lower": 0.9054985182830946,
+      "wilson_95_upper": 0.9924542413203923
+    },
+    "validation_split": {
+      "csv_line_end_inclusive": 4062677,
+      "csv_line_start_inclusive": 3047009,
+      "row_position_end_exclusive": 4062676,
+      "row_position_start_inclusive": 3047007,
+      "rows": 1015669
+    }
+  },
+  "locked_threshold_test_metrics": {
+    "auprc": 0.1941170396288486,
+    "candidate_count": 79,
+    "false_negatives": 1183,
+    "false_positives": 11,
+    "precision": 0.8607594936708861,
+    "promotion_quality_gate": {
+      "minimum_candidates": 25,
+      "minimum_point_precision": 0.9,
+      "minimum_wilson_95_lower_bound": 0.9,
+      "passed": false
+    },
+    "recall": 0.05435651478816946,
+    "threshold": 0.6342798965047625,
+    "true_positives": 68,
+    "wilson_95": {
+      "lower": 0.7676266841134808,
+      "upper": 0.9204345935539421
+    }
+  },
+  "model": {
+    "path": "lgbm_model.txt",
+    "sha256": "d0e057fd13acd802d5c1f2dd9f6bb22ae86c9886f992e00e098b6689b7399084"
+  },
+  "pipeline": "source_order",
+  "production_automation_authorized": false,
+  "statement": "This is one untouched test evaluation. Test labels were not used to select or revise the locked threshold, and this evaluation does not authorize production automation.",
+  "test_partition": {
+    "csv_line_end_inclusive": 5078346,
+    "csv_line_start_inclusive": 4062678,
+    "row_position_end_exclusive": 5078345,
+    "row_position_start_inclusive": 4062676,
+    "rows": 1015669
+  }
+}

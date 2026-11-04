@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="UPIShield live manual review candidate console">
+  <title>UPIShield | Live review console</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to candidates</a>
+  <header class="topbar">
+    <div class="brand-lockup">
+      <span class="brand-mark" aria-hidden="true">U</span>
+      <div><p class="eyebrow">UPIShield</p><h1>Live review console</h1></div>
+    </div>
+    <div class="status-cluster" aria-live="polite">
+      <span id="status-dot" class="status-dot connecting" aria-hidden="true"></span>
+      <span id="connection-status">Connecting</span>
+    </div>
+  </header>
+
+  <main id="main" class="shell">
+    <section class="hero-grid" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow accent">REAL-TIME SIGNALS</p>
+        <h2 id="page-title">Review candidates as they arrive.</h2>
+        <p class="lede">A focused stream for analysts. Every item stays a candidate until a human review is completed.</p>
+      </div>
+      <div class="manual-card">
+        <span class="manual-icon" aria-hidden="true">!</span>
+        <div><strong>Manual review only</strong><p>Automated actions are disabled for this release.</p></div>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Session summary">
+      <article class="stat-card"><span class="stat-label">Session candidates</span><strong id="session-count">0</strong><span class="stat-note">received in this browser</span></article>
+      <article class="stat-card"><span class="stat-label">Visible queue</span><strong id="queue-count">0</strong><span class="stat-note">most recent items</span></article>
+      <article class="stat-card"><span class="stat-label">Release state</span><strong class="state-value">Manual review</strong><span class="stat-note">review before any action</span></article>
+    </section>
+
+    <section class="queue-section" aria-labelledby="queue-title">
+      <div class="section-heading"><div><p class="eyebrow">INBOX</p><h2 id="queue-title">Latest candidates</h2></div><span id="queue-note" class="muted">Waiting for the first signal…</span></div>
+      <div id="empty-state" class="empty-state"><div class="empty-pulse" aria-hidden="true"></div><h3>No candidates yet</h3><p>Keep this page open while the local replay sends review candidates.</p></div>
+      <div id="candidate-list" class="candidate-list" aria-live="polite" aria-relevant="additions"></div>
+    </section>
+  </main>
+  <footer class="footer"><span>Local demo • in-memory event store</span><span>Candidate signals are not human decisions</span></footer>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

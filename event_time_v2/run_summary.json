@@ -1,0 +1,29 @@
+{
+  "pipeline": "event_time_v2",
+  "source_sha256": "6b1a5d229a353bfeb0303a684c9688322052e4c2111cf1aa95c12af774e090cc",
+  "rows": 5078345,
+  "mapping_sha256": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+  "features_sha256": "36ed7d9ffe6ea75086265134794a62dafe5bea900300908dab537323e72a6667",
+  "graph_window_seconds": 604800,
+  "max_account": 515087,
+  "feature_schema": [
+    "Timestamp",
+    "TxAmount",
+    "Sender_InAmt24h",
+    "Sender_OutAmt24h",
+    "Sender_InDeg",
+    "Sender_OutDeg",
+    "Sender_PassRatio",
+    "Sender_HoldMins",
+    "Receiver_InAmt24h",
+    "Receiver_OutAmt24h",
+    "Receiver_InDeg",
+    "Receiver_OutDeg",
+    "Rule_Hit",
+    "sender_inbound_lag_seconds",
+    "sender_forwarded_amount_fraction_1h",
+    "Is_Laundering"
+  ],
+  "no_prior_inbound_lag_seconds": -1,
+  "forwarded_fraction_clipped_to": 1
+}

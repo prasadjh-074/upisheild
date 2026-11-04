@@ -1,0 +1,165 @@
+# UPIShield verification record — 2026-11-03
+
+## Demonstrated
+
+- The exact supplied synopsis was read directly from the PDF provided for this project. It is a 10-page VTU synopsis and supplies the institute, course, team, guide, worked example, and performance targets.
+- `GOCACHE=/tmp/upisheild-go-cache go test ./...` passed.
+- Relevant Python checks passed with `PYTHONPATH=ml venv/bin/python -m unittest ...`: 18 tests, 0 failures.
+- The exact six-transfer synopsis pass-through test is in
+  `internal/batchsim/simulator_test.go`; the detector test is in
+  `internal/detectors/rules_test.go`. They verify the 57,500/60,000 amount
+  ratio, rounded `PASSTHRU_96`, `FANIN_3`, `FANOUT_3`, `HOLD_45M`, 11:30
+  detection, ₹19,500 amount, and 90-minute streaming time-to-flag. The
+  synopsis does not require `FANIN_3_6H`.
+- The final full no-pacing rules replayer completed with API delivery disabled. Report: `event_time/benchmarks/replay_full_no_pacing_rules_final_20261103.json`.
+- The source mapping hash remained `4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606` before and after replay.
+- The official final-detector M6 run is in `event_time/m6_final_20261103/` and
+  used the full ordered mapping, graph window 86,400 seconds, and max accounts
+  520,000. It processed 5,078,345 rows across 15,018 timestamp groups and
+  emitted 591,590 candidates in each mode.
+- A second run under `/private/tmp/upisheild-m6-final-rerun-20261104`
+  produced byte-identical streaming, daily, and weekly flags. Semantic metrics
+  were identical after excluding generated timestamps, output paths, runtime,
+  and throughput. The prior-detector 513,267-candidate outputs under
+  `event_time/m6/` remain unchanged as historical baseline evidence.
+- Final-detector M6 time-to-flag medians are 22,260 s / 64,140 s / 312,660 s
+  for streaming/daily/weekly; p90 values are 241,860 s / 298,380 s / 639,120 s.
+  Escaped labelled amounts are ₹182,146,417,280.8152 / ₹182,304,881,674.1976 /
+  ₹182,886,084,719.6931. AUPRC is inapplicable to deterministic binary rule
+  candidates.
+- Full replay: 5,078,345 rows, 15,018 timestamp groups, 78.152845541 s, 64,979.6558 rows/s; processing p50/p95/p99 0.002292/0.004542/0.006250 ms; peak Go heap 748,278,848 B; peak Go runtime `Sys` 974,687,720 B; 3,012,071 candidates; zero late/rejected events; zero work-budget exhaustions; 2,231,564 branching-cap hits.
+- The managed-shell OS RSS attempt was blocked, but the user repeated the full replay in regular Terminal. `/usr/bin/time -l` measured maximum RSS 975,699,968 bytes and peak memory footprint 947,422,504 bytes. The 2 GB memory target was met in that one darwin/arm64 run; this is not a cross-machine guarantee. Evidence: `event_time/benchmarks/replay_full_no_pacing_rules_osrss_20261104.md` and `replay_full_no_pacing_rules_osrss_native_20261104.json`.
+- Release status remains `manual_review_only` in `event_time/release_status.json`, `event_time_v2/release_status.json`, and `ml/release_status.json`.
+- The final charts were regenerated from `event_time/m6_final_20261103/weekly_batch_metrics.json`. The DOCX was rendered to `reports/final/qa8` and all eight pages were visually inspected. The refreshed PPTX `reports/final/UPIShield_VTU_Presentation_m6_final_20261104.pptx` passed finalization, rendered all eight slides, and each slide was visually inspected. The legacy final-deck path `reports/final/UPIShield_VTU_Presentation_synopsis_compliance_final_20261103.pptx` was regenerated from the same source so it no longer presents stale M6 figures.
+
+## Official final M6 comparison
+
+| Metric | Streaming | Daily batch | Weekly batch |
+|---|---:|---:|---:|
+| Candidates | 591,590 | 591,590 | 591,590 |
+| Transaction precision | 0.0014214233 | 0.0014214233 | 0.0014214233 |
+| Transaction recall | 0.152984 | 0.152984 | 0.152984 |
+| Escaped labelled transactions | 2,750 | 2,957 | 3,610 |
+| Escaped labelled amount | ₹182,146,417,280.8152 | ₹182,304,881,674.1976 | ₹182,886,084,719.6931 |
+| Time-to-flag count | 615 | 615 | 615 |
+| Time-to-flag median | 22,260 s | 64,140 s | 312,660 s |
+| Time-to-flag p90 | 241,860 s | 298,380 s | 639,120 s |
+| Availability-delay median | 0 s | 40,260 s | 245,640 s |
+| Availability-delay p90 | 0 s | 78,600 s | 320,280 s |
+| AUPRC | N/A | N/A | N/A |
+
+Streaming availability equals the detection event. Daily availability uses the
+exclusive next UTC day boundary. Weekly availability uses the exclusive next
+UTC Monday 00:00 boundary, including the final partial week. Time-to-flag
+credits only a detection at or after the account's first labelled timestamp.
+Escaped money counts each labelled transaction once and only when neither
+endpoint had an available flag strictly before that transaction.
+
+## Synopsis checklist
+
+| Requirement | Status | Evidence |
+|---|---|---|
+| Causal ordered replay and same-timestamp isolation | Achieved | `internal/batchsim/simulator_test.go`; full replay report |
+| Synopsis pass-through worked example with exact synopsis reason codes | Achieved | `internal/batchsim/simulator_test.go` and `internal/detectors/rules_test.go` verify the six transfers, ₹19,500 amount, `FANIN_3,FANOUT_3,HOLD_45M,PASSTHRU_96`, 11:30 detection, 57,500/60,000 ratio, and 90-minute streaming time-to-flag |
+| Full ordered-dataset processing and benchmark | Achieved | `event_time/benchmarks/replay_full_no_pacing_rules_final_20261103.json` |
+| Throughput target >= 5,000 events/s | Achieved | Final no-pacing core replay measured 64,979.6558 rows/s; API delivery disabled |
+| End-to-end p99 <= 1 s | Unavailable | API binding was blocked; core processing p99 is not end-to-end |
+| Lookup p99 <= 10 ms | Achieved in one local run | 10,000 successful lookups, 0 errors; p99 0.117 ms on darwin/arm64 with Redis 8.10.2 |
+| Peak memory <= 2 GB | Achieved in one local run | `/usr/bin/time -l` maximum RSS 975,699,968 B; see native-terminal replay evidence |
+| Within-seconds flagging outcome | Not achieved | Worked example time-to-flag is 90 minutes; final-detector M6 medians are 22,260/64,140/312,660 s |
+| Streaming/daily/weekly final-detector M6 comparison and reproducibility | Achieved | `event_time/m6_final_20261103/weekly_batch_metrics.json`; second run has byte-identical flags and identical semantic metrics |
+| Distinct time-to-flag, availability delay, and escaped-money definitions | Achieved | `event_time/m6_final_20261103/weekly_batch_metrics.json`; `event_time/m6_final_20261103/README.md` |
+| Pattern-level transaction recall | Unavailable | `event_time/observability_audit/report.json` records that `ml/ground_truth_rings.json` cannot be joined reliably to numeric source rows |
+| Manual-review-only release and no automated action path | Achieved | three `release_status.json` files; API safety tests |
+| Redis health, TTL refresh, lookup, and SSE live path | Partial | Health, POST, risk lookup, TTL refresh, and benchmark passed on the user's Mac; live SSE event frame was not captured; full 24 h expiry was not waited out |
+| Redis live health, TTL refresh, and 10,000-request latency | Achieved in one local run | Redis 8.10.2; 10,000/10,000 requests succeeded, 0 errors; p50/p95/p99 0.078/0.093/0.117 ms |
+| Charts/reports/deck reconciled to machine-readable evidence | Achieved | `reports/charts/generate_charts.py`, final M6/replay JSON, rendered DOCX QA, rendered eight-slide PPTX QA |
+| Docker Compose exercised | Partial | `docker-compose.yml` matches Redis/API services; Docker is unavailable in this environment |
+| GitHub delivery readiness | Partial | local `main` snapshot staged; credential invalid, no commit or remote; visibility and final publish approval pending |
+
+## Exact verification commands
+
+```sh
+GOCACHE=/tmp/upisheild-go-cache go test ./...
+PYTHONPATH=ml venv/bin/python -m unittest ml.test_threshold_policy ml.test_evaluate_locked_threshold ml.test_event_time_v2 ml.test_feedback_workflow ml.test_analyze_event_time_failure ml.test_train_event_time_lgbm
+GOCACHE=/tmp/upisheild-go-cache go run ./cmd/replayer -input event_time/ordered_transactions.csv -speed 0 -policy rules -api-url '' -metrics-out event_time/benchmarks/replay_full_no_pacing_rules_final_20261103.json
+GOCACHE=/tmp/upisheild-go-cache go run ./cmd/batchsim -mapping event_time/ordered_transactions.csv -out-dir event_time/m6_final_20261103 -graph-window-seconds 86400 -max-accounts 520000
+GOCACHE=/tmp/upisheild-go-cache go run ./cmd/batchsim -mapping event_time/ordered_transactions.csv -out-dir /private/tmp/upisheild-m6-final-rerun-20261104 -graph-window-seconds 86400 -max-accounts 520000
+PYTHONPATH=ml venv/bin/python -m unittest ml.test_threshold_policy ml.test_evaluate_locked_threshold ml.test_event_time_v2 ml.test_feedback_workflow ml.test_analyze_event_time_failure ml.test_train_event_time_lgbm
+```
+
+The final M6 run and the temporary rerun used the same flags. All three flag
+files compared byte-for-byte, and semantic metric output matched after
+excluding generated timestamps, output paths, runtime, and throughput. The
+prior `event_time/m6/` files were not overwritten.
+
+## Original managed-environment limits
+
+The following restrictions were observed in the managed session before the later user-run Terminal checks recorded below.
+
+- Docker is unavailable: `command -v docker` returned no executable.
+- Port 6379 is occupied by an existing Redis process, but access from this managed sandbox is rejected with `operation not permitted`; that process was not stopped.
+- Redis integration tests with `UPISHIELD_REDIS_TEST_ADDR=127.0.0.1:6379` ran fallback/unit coverage and skipped real Redis integration because the Redis ping was blocked.
+- The API could not bind `127.0.0.1:8080` (`listen tcp 127.0.0.1:8080: bind: operation not permitted`). No API delivery sample or `riskbench` Redis lookup measurement is claimed.
+- Because the live API/Redis path was unavailable, there are no successful samples, errors, Redis version, or lookup p50/p95/p99 measurements to report, and the synopsis lookup p99 <= 10 ms target is unavailable rather than achieved.
+- Processing latency is a detector decision interval, not time-to-flag. The latter is measured from the first labelled event to candidate availability and is much longer on the preserved M6 data.
+- No new Redis/API, OS RSS, Docker, Git initialization, or GitHub checks were
+  attempted in this final-M6 task. Exact unrestricted-terminal commands for
+  the environment-blocked live path remain in `README.md` and
+  `event_time/benchmarks/api_delivery_sample_50k_20261103.md`.
+
+## Live Redis and API verification on 2026-11-04
+
+The initial managed-environment attempt was blocked and is preserved in
+`event_time/benchmarks/live_redis_api_verification_20261104.md`. The user later
+completed the live Redis/API rerun from regular macOS Terminal; that evidence
+supersedes the earlier blocked status for health, POST, risk lookup, TTL
+refresh, Redis tests, and lookup latency. The live SSE event frame and natural
+expiration after the full 24-hour TTL were not captured.
+
+## Protected-artifact audit
+
+The following verified hashes match the pre-task evidence ledger:
+
+```text
+event_time/ml_features.csv a12733c1ec86d8cc7adb20e843e1ecc88ab9970fb3f8272e1b54b7739d73bc36
+event_time/ml_alerts.csv 19618204bfac9a09ca2952bd198488c5e4e3ff6f771221efcc6305fd9ff25319
+event_time/lgbm_model.txt 23cbb6e6a6bed72585716d14674baa529c625cc235261d954fa0b686f362f7e5
+event_time/lgbm_threshold.txt f79554f6af3494f8eac241a18cf82609e57aa9dabbe112ef7bfd39d5ec23e3b5
+event_time/release_status.json bbe59a67fd7252a9bab0b3cec0441411ae9431eea4e92131be026b9cd750f428
+event_time/m6/streaming_flags.csv eda3fce77f3c9758e5f2cb49be42e71addb46d5b0a9b2cd29b15b0cd4c95de7a
+event_time/m6/daily_batch_flags.csv 2f8f0cffdc537de1b7969a5c46752c0eee1841b225ce8ca854e974d17bceb7bc
+event_time/m6/metrics.json 668d24d2ab9d012b2fff37611b579a6660ea900715b0e960832815de353be087
+event_time/ordered_transactions.csv 4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606
+```
+
+New final-detector M6 output hashes:
+
+```text
+event_time/m6_final_20261103/streaming_flags.csv 325d3ca061fb75af3d18c1626a63d9cd94cf07db79cb0b0ecd842b1e8e8b672d
+event_time/m6_final_20261103/daily_batch_flags.csv 8c84fcd5dbb85c29fa887b1c3a7a90b714d72af2422a0a375d9f9294f532f3e3
+event_time/m6_final_20261103/weekly_batch_flags.csv 8456f311e3da9345d08d294ba868a2de91d0f5c416d4140fa50cb2880528ff77
+event_time/m6_final_20261103/weekly_batch_metrics.json e1f9601171d8571578ab9cbaa294414badcb80c27e87af2af92831ac34a7fe42
+outputs/manual_review_queue_annotated_20261102/ml_manual_review_queue_annotated.xlsx 982e94ef49285993b57fa374a9edd3629d47c5aed1565f46d98cc95c83ef2112
+outputs/manual_review_queue_20261102/ml_manual_review_queue.xlsx d74842be09b20d43809a8d4ebe428a468c119416375c4de29aeafd46aaf5c0ea
+outputs/high_priority_review_pack_20261102/ml_high_priority_review_pack.xlsx 310b228705f77244eaeee59026bd7c17c52c68983e6f6b3b6eb6edf0ecc1ce9e
+```
+
+Review workbooks and the other release-status files also matched the recorded
+hashes; no protected model, threshold, feature, alert, M6, review, or release
+artifact was rewritten.
+
+## Repository delivery
+
+The workspace was not a Git checkout at the start of this verification. It is now initialized on local branch `main`, with the reviewable project snapshot staged and no commit created. No Git remote is configured. The GitHub CLI reports an invalid cached credential for `prasadjh-074`; authentication, approved repository visibility, a safe Git commit identity, and final publish authorization are still required before pushing to `prasadjh-074/upisheild`.
+
+## Follow-up measurements on 2026-11-04
+
+The corrected Redis TTL-refresh integration test passed on the user's regular
+Terminal against Redis at `127.0.0.1:16379`. Both
+`UPISHIELD_REDIS_TEST_ADDR=127.0.0.1:16379 go test -count=1 ./cmd/api ./internal/flags`
+packages passed. The live account PTTL rose from 86,361,672 ms to 86,391,242
+ms after a new candidate. The 10,000-request risk benchmark completed with
+10,000 successes and 0 errors; p50/p95/p99 were 0.078/0.093/0.117 ms.
+
+A subsequent full replay in the user's regular macOS Terminal processed 5,078,345 rows in 76.104 s (66,728.82 rows/s). `/usr/bin/time -l` measured maximum RSS 975,699,968 bytes and peak memory footprint 947,422,504 bytes, below the 2 GB target for this run. Go heap was 735,166,648 bytes and runtime `Sys` 966,610,408 bytes. The JSON metrics and measurement details are in `event_time/benchmarks/replay_full_no_pacing_rules_osrss_native_20261104.json` and `event_time/benchmarks/replay_full_no_pacing_rules_osrss_20261104.md`.
