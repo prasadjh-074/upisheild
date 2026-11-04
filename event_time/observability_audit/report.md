@@ -31,7 +31,7 @@ These results describe the coverage limit of history-dependent detection: the fr
 
 The system therefore cannot reasonably flag most events before their first labelled laundering transaction using the current history-dependent signals, even though it can inspect prior history for most accounts. The data supports account-risk assessment after several transactions, but not a claim that current rules or classifier work will cover most first labelled events. Recommendation: freeze classifier development for now and present UPIShield as a streaming manual-review prototype. Any future classifier work should first establish a separately labelled, causally timed evaluation window and a policy for events that are the account's first observable activity.
 
-Pattern-level analysis is unavailable: ml/ground_truth_rings.json contains account-name/timestamp text records that do not map reliably to numeric event-time source rows; no transaction-level pattern join was performed.
+The supplied pattern records now join one-to-one to the raw source rows by exact equality on all 11 transaction columns. The final-detector retrospective pattern overlap is documented in `event_time/pattern_evaluation/pattern_recall.md`. It covers only the 3,209 transactions explicitly listed in the pattern file, not every labelled transaction, and is not a prospective performance guarantee.
 
 ## Limitations
 

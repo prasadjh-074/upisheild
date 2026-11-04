@@ -46,7 +46,7 @@ Feature importance is model usage, not causal attribution. These features are al
 
 ## Error samples and pattern mapping
 
-Saved 25 highest-score test false positives and 25 representative test false negatives in separate CSVs. Samples include event/source positions, time, amount, score, features, and detector reasons where available. Pattern precision/recall unavailable: ml/ground_truth_rings.json is account/ring-level and does not map every transaction to a pattern type.
+Saved 25 highest-score test false positives and 25 representative test false negatives in separate CSVs. Samples include event/source positions, time, amount, score, features, and detector reasons where available. Exact source-row pattern joins are now verified; retrospective final-detector overlap is in `event_time/pattern_evaluation/pattern_recall.json`. This report does not treat that rule-candidate overlap as LightGBM model performance.
 
 ## Answers and next step
 
@@ -55,4 +55,4 @@ Saved 25 highest-score test false positives and 25 representative test false neg
 3. **Likely missing causal signals:** inbound-to-outbound lag/value fraction, counterparty novelty/concentration, transaction velocity/burstiness, and bounded multi-hop flow continuity.
 4. **Smallest safe next experiment:** On a future development copy, add one predeclared causal feature family (inbound-to-outbound lag and forwarded amount fraction), derive it strictly before each event-time group, compare against the unchanged 12-feature model using train/validation only, freeze the choice, and evaluate once on a newly reserved later holdout.
 
-The event-time pattern-file analysis is unavailable because the existing ring file is not a row-level pattern mapping. Keep release status manual review only. No model, threshold, feature, replay, alert, or release artifact was changed.
+The source-row pattern transaction join and rule-candidate overlap are documented in `event_time/pattern_evaluation`. That retrospective detector result is separate from LightGBM performance. Keep release status manual review only. No model, threshold, feature, replay, alert, or release artifact was changed.

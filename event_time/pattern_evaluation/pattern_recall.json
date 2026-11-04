@@ -1,0 +1,270 @@
+{
+  "analysis": "retrospective descriptive overlap; no detector rules or thresholds were tuned",
+  "hashes": {
+    "daily_flags_sha256": "8c84fcd5dbb85c29fa887b1c3a7a90b714d72af2422a0a375d9f9294f532f3e3",
+    "ordered_mapping_sha256": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+    "pattern_file_sha256": "2c546b5ce6009e73851f0139af053cf845f08bf92f3bc82fe1eb937dec2ef39b",
+    "source_transactions_sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+    "streaming_flags_sha256": "325d3ca061fb75af3d18c1626a63d9cd94cf07db79cb0b0ecd842b1e8e8b672d",
+    "weekly_flags_sha256": "8456f311e3da9345d08d294ba868a2de91d0f5c416d4140fa50cb2880528ff77"
+  },
+  "join": {
+    "ambiguous_matches": 0,
+    "distinct_exact_transactions": 3209,
+    "event_mapping_rows": 5078345,
+    "exact_source_matches": 3209,
+    "method": "exact equality of all 11 original transaction columns",
+    "pattern_transaction_records": 3209,
+    "unique_source_rows": 3209,
+    "unmatched_records": 0
+  },
+  "limitations": [
+    "Recall is conditional on the 3,209 transaction rows explicitly listed in HI-Small_Patterns.txt, not all 5,177 labelled transactions.",
+    "This descriptive retrospective overlap does not establish precision, prospective performance, or a real-world accuracy guarantee.",
+    "Daily and weekly modes preserve the same source-row candidates as streaming; availability delay is measured separately by M6."
+  ],
+  "modes": {
+    "daily_batch": {
+      "by_pattern": {
+        "BIPARTITE": {
+          "detected_transactions": 19,
+          "rings": 49,
+          "rings_with_all_transactions_candidate": 2,
+          "rings_with_any_candidate": 13,
+          "transaction_recall": 0.07224334600760456,
+          "transactions": 263
+        },
+        "CYCLE": {
+          "detected_transactions": 39,
+          "rings": 54,
+          "rings_with_all_transactions_candidate": 2,
+          "rings_with_any_candidate": 22,
+          "transaction_recall": 0.13588850174216027,
+          "transactions": 287
+        },
+        "FAN-IN": {
+          "detected_transactions": 26,
+          "rings": 40,
+          "rings_with_all_transactions_candidate": 1,
+          "rings_with_any_candidate": 9,
+          "transaction_recall": 0.08176100628930817,
+          "transactions": 318
+        },
+        "FAN-OUT": {
+          "detected_transactions": 99,
+          "rings": 48,
+          "rings_with_all_transactions_candidate": 3,
+          "rings_with_any_candidate": 25,
+          "transaction_recall": 0.2894736842105263,
+          "transactions": 342
+        },
+        "GATHER-SCATTER": {
+          "detected_transactions": 148,
+          "rings": 51,
+          "rings_with_all_transactions_candidate": 3,
+          "rings_with_any_candidate": 34,
+          "transaction_recall": 0.20670391061452514,
+          "transactions": 716
+        },
+        "RANDOM": {
+          "detected_transactions": 18,
+          "rings": 41,
+          "rings_with_all_transactions_candidate": 3,
+          "rings_with_any_candidate": 12,
+          "transaction_recall": 0.09424083769633508,
+          "transactions": 191
+        },
+        "SCATTER-GATHER": {
+          "detected_transactions": 60,
+          "rings": 44,
+          "rings_with_all_transactions_candidate": 3,
+          "rings_with_any_candidate": 24,
+          "transaction_recall": 0.09584664536741214,
+          "transactions": 626
+        },
+        "STACK": {
+          "detected_transactions": 45,
+          "rings": 43,
+          "rings_with_all_transactions_candidate": 4,
+          "rings_with_any_candidate": 20,
+          "transaction_recall": 0.09656652360515021,
+          "transactions": 466
+        }
+      },
+      "candidate_records": 591590,
+      "distinct_flagged_source_rows": 557188,
+      "pattern_transaction_hits": 454,
+      "pattern_transaction_recall": 0.14147709566843253,
+      "pattern_transactions": 3209,
+      "rings_with_all_transactions_candidate": 21,
+      "rings_with_all_transactions_candidate_fraction": 0.05675675675675676,
+      "rings_with_any_candidate": 159,
+      "rings_with_any_candidate_fraction": 0.4297297297297297
+    },
+    "streaming": {
+      "by_pattern": {
+        "BIPARTITE": {
+          "detected_transactions": 19,
+          "rings": 49,
+          "rings_with_all_transactions_candidate": 2,
+          "rings_with_any_candidate": 13,
+          "transaction_recall": 0.07224334600760456,
+          "transactions": 263
+        },
+        "CYCLE": {
+          "detected_transactions": 39,
+          "rings": 54,
+          "rings_with_all_transactions_candidate": 2,
+          "rings_with_any_candidate": 22,
+          "transaction_recall": 0.13588850174216027,
+          "transactions": 287
+        },
+        "FAN-IN": {
+          "detected_transactions": 26,
+          "rings": 40,
+          "rings_with_all_transactions_candidate": 1,
+          "rings_with_any_candidate": 9,
+          "transaction_recall": 0.08176100628930817,
+          "transactions": 318
+        },
+        "FAN-OUT": {
+          "detected_transactions": 99,
+          "rings": 48,
+          "rings_with_all_transactions_candidate": 3,
+          "rings_with_any_candidate": 25,
+          "transaction_recall": 0.2894736842105263,
+          "transactions": 342
+        },
+        "GATHER-SCATTER": {
+          "detected_transactions": 148,
+          "rings": 51,
+          "rings_with_all_transactions_candidate": 3,
+          "rings_with_any_candidate": 34,
+          "transaction_recall": 0.20670391061452514,
+          "transactions": 716
+        },
+        "RANDOM": {
+          "detected_transactions": 18,
+          "rings": 41,
+          "rings_with_all_transactions_candidate": 3,
+          "rings_with_any_candidate": 12,
+          "transaction_recall": 0.09424083769633508,
+          "transactions": 191
+        },
+        "SCATTER-GATHER": {
+          "detected_transactions": 60,
+          "rings": 44,
+          "rings_with_all_transactions_candidate": 3,
+          "rings_with_any_candidate": 24,
+          "transaction_recall": 0.09584664536741214,
+          "transactions": 626
+        },
+        "STACK": {
+          "detected_transactions": 45,
+          "rings": 43,
+          "rings_with_all_transactions_candidate": 4,
+          "rings_with_any_candidate": 20,
+          "transaction_recall": 0.09656652360515021,
+          "transactions": 466
+        }
+      },
+      "candidate_records": 591590,
+      "distinct_flagged_source_rows": 557188,
+      "pattern_transaction_hits": 454,
+      "pattern_transaction_recall": 0.14147709566843253,
+      "pattern_transactions": 3209,
+      "rings_with_all_transactions_candidate": 21,
+      "rings_with_all_transactions_candidate_fraction": 0.05675675675675676,
+      "rings_with_any_candidate": 159,
+      "rings_with_any_candidate_fraction": 0.4297297297297297
+    },
+    "weekly_batch": {
+      "by_pattern": {
+        "BIPARTITE": {
+          "detected_transactions": 19,
+          "rings": 49,
+          "rings_with_all_transactions_candidate": 2,
+          "rings_with_any_candidate": 13,
+          "transaction_recall": 0.07224334600760456,
+          "transactions": 263
+        },
+        "CYCLE": {
+          "detected_transactions": 39,
+          "rings": 54,
+          "rings_with_all_transactions_candidate": 2,
+          "rings_with_any_candidate": 22,
+          "transaction_recall": 0.13588850174216027,
+          "transactions": 287
+        },
+        "FAN-IN": {
+          "detected_transactions": 26,
+          "rings": 40,
+          "rings_with_all_transactions_candidate": 1,
+          "rings_with_any_candidate": 9,
+          "transaction_recall": 0.08176100628930817,
+          "transactions": 318
+        },
+        "FAN-OUT": {
+          "detected_transactions": 99,
+          "rings": 48,
+          "rings_with_all_transactions_candidate": 3,
+          "rings_with_any_candidate": 25,
+          "transaction_recall": 0.2894736842105263,
+          "transactions": 342
+        },
+        "GATHER-SCATTER": {
+          "detected_transactions": 148,
+          "rings": 51,
+          "rings_with_all_transactions_candidate": 3,
+          "rings_with_any_candidate": 34,
+          "transaction_recall": 0.20670391061452514,
+          "transactions": 716
+        },
+        "RANDOM": {
+          "detected_transactions": 18,
+          "rings": 41,
+          "rings_with_all_transactions_candidate": 3,
+          "rings_with_any_candidate": 12,
+          "transaction_recall": 0.09424083769633508,
+          "transactions": 191
+        },
+        "SCATTER-GATHER": {
+          "detected_transactions": 60,
+          "rings": 44,
+          "rings_with_all_transactions_candidate": 3,
+          "rings_with_any_candidate": 24,
+          "transaction_recall": 0.09584664536741214,
+          "transactions": 626
+        },
+        "STACK": {
+          "detected_transactions": 45,
+          "rings": 43,
+          "rings_with_all_transactions_candidate": 4,
+          "rings_with_any_candidate": 20,
+          "transaction_recall": 0.09656652360515021,
+          "transactions": 466
+        }
+      },
+      "candidate_records": 591590,
+      "distinct_flagged_source_rows": 557188,
+      "pattern_transaction_hits": 454,
+      "pattern_transaction_recall": 0.14147709566843253,
+      "pattern_transactions": 3209,
+      "rings_with_all_transactions_candidate": 21,
+      "rings_with_all_transactions_candidate_fraction": 0.05675675675675676,
+      "rings_with_any_candidate": 159,
+      "rings_with_any_candidate_fraction": 0.4297297297297297
+    }
+  },
+  "pattern_ring_count": 370,
+  "pattern_types": [
+    "BIPARTITE",
+    "CYCLE",
+    "FAN-IN",
+    "FAN-OUT",
+    "GATHER-SCATTER",
+    "RANDOM",
+    "SCATTER-GATHER",
+    "STACK"
+  ]
+}

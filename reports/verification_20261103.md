@@ -69,13 +69,13 @@ endpoint had an available flag strictly before that transaction.
 | Within-seconds flagging outcome | Not achieved | Worked example time-to-flag is 90 minutes; final-detector M6 medians are 22,260/64,140/312,660 s |
 | Streaming/daily/weekly final-detector M6 comparison and reproducibility | Achieved | `event_time/m6_final_20261103/weekly_batch_metrics.json`; second run has byte-identical flags and identical semantic metrics |
 | Distinct time-to-flag, availability delay, and escaped-money definitions | Achieved | `event_time/m6_final_20261103/weekly_batch_metrics.json`; `event_time/m6_final_20261103/README.md` |
-| Pattern-level transaction recall | Unavailable | `event_time/observability_audit/report.json` records that `ml/ground_truth_rings.json` cannot be joined reliably to numeric source rows |
+| Pattern-level transaction recall | Measured on listed pattern rows | Exact 11-column join maps 3,209/3,209 rows uniquely; final detector candidate overlap is 454/3,209 (14.15%); not all labelled transactions |
 | Manual-review-only release and no automated action path | Achieved | three `release_status.json` files; API safety tests |
 | Redis health, TTL refresh/expiry, lookup, and SSE live path | Achieved for a local short-TTL run | Real SSE frame captured; 5 s Redis key expired and `/risk` returned unflagged; 24 h natural expiry was not observed |
 | Redis live health, TTL refresh, and 10,000-request latency | Achieved in local runs | Redis 8.10.2; latest 10,000/10,000 succeeded, 0 errors; p50/p95/p99 0.136/0.170/0.275 ms |
 | Charts/reports/deck reconciled to machine-readable evidence | Achieved | `reports/charts/generate_charts.py`, final M6/replay JSON, rendered DOCX QA, rendered eight-slide PPTX QA |
 | Docker Compose exercised | Partial | `docker-compose.yml` matches Redis/API services; Docker is unavailable in this environment |
-| GitHub delivery | Achieved | Private `prasadjh-074/upisheild`, branch `main`, commit `5b6b43c` |
+| GitHub delivery | Achieved | Private `prasadjh-074/upisheild`, branch `main`; verified updates pushed |
 
 ## Exact verification commands
 
@@ -151,7 +151,7 @@ artifact was rewritten.
 
 ## Repository delivery
 
-The repository is now published privately at `https://github.com/prasadjh-074/upisheild`. Commit `5b6b43c` on `main` contains the 187-file reviewable snapshot; large source CSVs, trained model artifacts, review workbooks, local secrets, and virtual environments are excluded.
+The repository is published privately at `https://github.com/prasadjh-074/upisheild`. The initial 187-file reviewable snapshot and later verified project updates are recorded on `main`; large source CSVs, trained model artifacts, review workbooks, local secrets, and virtual environments are excluded.
 
 ## Follow-up measurements on 2026-11-04
 
@@ -170,3 +170,13 @@ A subsequent full replay in the user's regular macOS Terminal processed 5,078,34
 A fresh local verification started temporary Redis 8.10.2 with persistence disabled and the review API on localhost with a 5-second test TTL. Health reported Redis; a synthetic candidate POST returned 202 and `/risk` returned it as manual-review-only. A live `/events` connection received the exact matching `event: flag` frame. The API's candidate key had PTTL 4,983 ms after creation; after expiry Redis returned `PTTL=-2`, and `/risk` returned `flagged:false`. The full configured 24-hour expiration interval was not waited out.
 
 `cmd/deliverybench` measured 1,000 POST-to-SSE deliveries after 20 warmups: 1,000 successful, 0 errors; p50/p95/p99 0.356/0.530/0.864 ms. This includes API validation, Redis persistence, and delivery to one active SSE client; it excludes detector/feature processing and browser rendering. A fresh 10,000-request risk lookup benchmark completed with 10,000 successes, 0 errors; p50/p95/p99 0.136/0.170/0.275 ms. `go test -count=1 ./cmd/api ./internal/flags` passed against the temporary Redis instance. Evidence and reproduction steps are in `event_time/benchmarks/live_post_sse_delivery_20261104.md` and its JSON file. Both temporary services started for this check were stopped afterward.
+
+## Pattern transaction join follow-up — 2026-11-04
+
+The 3,209 rows listed in `HI-Small_Patterns.txt` were joined to the raw transaction file by exact equality across all 11 original columns. All 3,209 matched one-to-one with no missing or ambiguous records and mapped to positive source rows in the 5,078,345-row event-time mapping. On the final-detector M6 candidate outputs, 454/3,209 listed pattern transactions had a candidate (14.15%); 159/370 rings had at least one candidate and 21/370 had candidates for every listed transaction. Streaming, daily, and weekly candidate sets agree on these source-row hits. This is retrospective overlap limited to the enumerated pattern rows and does not establish prospective performance. Reproducible script and hashed JSON/Markdown report: `ml/evaluate_pattern_recall.py`, `event_time/pattern_evaluation/pattern_recall.json`, and `event_time/pattern_evaluation/pattern_recall.md`.
+
+## Remaining local verification limits — 2026-11-04
+
+The project now includes Redis integration tests for the configured 24-hour default PTTL and short-TTL expiration clearing `/risk`; `go test ./...` compiles and passes in this managed run, but Redis-specific tests skip because local TCP connections are denied. A native-shell run must execute them against Redis before claiming this new coverage was live-verified. The earlier user-run default-TTL refresh check and the recorded 5-second live expiration test remain valid evidence; the full 24-hour elapsed period has not been observed.
+
+Docker is not installed, so `docker compose up` was not exercised. The current Codex Work settings disable browser access and native Terminal control, so no fresh browser DOM/render timing could be collected. Existing POST-to-SSE timing stops at an active SSE client and excludes detector processing and browser rendering. The synopsis goal of flagging within seconds remains unmet; no threshold or model change was made to mask that result.

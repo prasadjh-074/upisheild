@@ -127,8 +127,8 @@ table(doc, ["Scope item", "Verified status"], [
     ("Models / thresholds / features", "Preserved; no retraining or tuning performed"),
     ("Release status", "manual_review_only"),
     ("M6 outputs", "Final-detector official run in event_time/m6_final_20261103; prior baseline preserved"),
-    ("Pattern-level transaction recall", "Unavailable because the mapping is not reliably joinable"),
-    ("GitHub delivery", "Private repository published at prasadjh-074/upisheild; commit 5b6b43c on main"),
+    ("Pattern-level transaction recall", "Measured for the 3,209 transactions listed in HI-Small_Patterns.txt"),
+    ("GitHub delivery", "Private repository published at prasadjh-074/upisheild; verified project history on main"),
 ])
 
 heading(doc, "1. Introduction")
@@ -203,7 +203,7 @@ doc.add_paragraph("The API compatibility surface is GET /health, GET /risk/{acco
 doc.add_paragraph("The latest 10,000-request riskbench run completed with 10,000 successes, zero errors, and p50/p95/p99 of 0.136/0.170/0.275 ms on darwin/arm64 with 8 CPUs. The live POST-to-SSE benchmark completed 1,000 deliveries with zero errors and p50/p95/p99 of 0.356/0.530/0.864 ms. A real `event: flag` frame was captured; a 5-second Redis account key expired and `/risk/{account}` then returned `flagged:false`. The full 24-hour expiration interval was not waited out, and browser rendering was not included in the latency measurement. Docker Compose was not exercised because Docker is not installed.")
 
 heading(doc, "7. Pattern-level evaluation")
-doc.add_paragraph("A transaction-level join was not attempted beyond the existing audit because it would not be reliable: HI-Small_Patterns.txt contains human-readable account/timestamp text, while ml/ground_truth_rings.json uses account-name/timestamp records that do not map deterministically to numeric event-time rows. Pattern-level recall is therefore unavailable, not estimated. Evidence: event_time/observability_audit/report.json and event_time/diagnostics/model_failure_analysis.md.")
+doc.add_paragraph("Every transaction listed in HI-Small_Patterns.txt was matched exactly and uniquely to HI-Small_Trans.csv using all 11 original columns, then linked by its zero-based source-row position to the event-time mapping and detector outputs. The final detector flagged 454/3,209 listed pattern transactions (14.15%); 159/370 rings had at least one candidate, while 21/370 had every listed transaction flagged. This is retrospective overlap conditional on the transactions enumerated in the pattern file; it does not measure recall across all 5,177 labelled transactions or establish prospective performance. The rule-candidate result is distinct from LightGBM model performance. Full counts and hashes are in event_time/pattern_evaluation/pattern_recall.md and pattern_recall.json.")
 
 doc.add_page_break()
 heading(doc, "8. Verification checklist and limitations")
@@ -214,13 +214,13 @@ table(doc, ["Requirement", "Status", "Evidence"], [
     ("Full core performance report", "Achieved", "event_time/benchmarks/replay_full_no_pacing_rules_final_20261103.json; native-terminal RSS follow-up also recorded"),
     ("API delivery sample", "Achieved for the measured API/SSE path", "1,000 POST-to-SSE deliveries; p99 0.864 ms; detector and browser rendering excluded"),
     ("Real Redis integration / lookup benchmark", "Achieved in local runs", "latest 10,000/10,000 lookups succeeded; p99 0.275 ms; refresh and short-TTL expiration verified"),
-    ("Pattern-level transaction recall", "Unavailable", "identity mapping is not reliably joinable"),
+    ("Pattern-level transaction recall", "Measured on listed patterns", "454/3,209 (14.15%); exact one-to-one join; not all labelled transactions"),
     ("Institute/team/guide details", "Achieved", "Exact supplied UPIShield_Synopsis.pdf"),
-    ("GitHub delivery", "Achieved", "private repository published at prasadjh-074/upisheild; commit 5b6b43c on main"),
+    ("GitHub delivery", "Achieved", "private repository published at prasadjh-074/upisheild; verified project history on main"),
 ])
 
 heading(doc, "Conclusion")
-doc.add_paragraph("The demonstrated UPIShield milestone is a reproducible, causal, manual-review-only event-time pipeline with an exact synopsis worked-example test, an official final-detector three-mode M6 evaluation, and full core replay measurements. The prior-detector M6 output remains available as a clearly labelled historical baseline. The exact worked example and final dataset results do not support a within-seconds claim. A local Redis-backed lookup benchmark met the 10 ms target, a full replay measured maximum RSS below 2 GB, and the API candidate POST-to-SSE p99 was below 1 second in one local run. The complete transaction-to-browser path and natural 24-hour expiry remain unverified; pattern-level recall is unavailable because labels cannot be joined reliably. The model release remains manual-review-only.")
+doc.add_paragraph("The demonstrated UPIShield milestone is a reproducible, causal, manual-review-only event-time pipeline with an exact synopsis worked-example test, an official final-detector three-mode M6 evaluation, and full core replay measurements. The prior-detector M6 output remains available as a clearly labelled historical baseline. The exact worked example and final dataset results do not support a within-seconds claim. A local Redis-backed lookup benchmark met the 10 ms target, a full replay measured maximum RSS below 2 GB, and the API candidate POST-to-SSE p99 was below 1 second in one local run. Pattern recall is now measured on the 3,209 listed ground-truth rows, but this is not all labelled activity or prospective evidence. The complete transaction-to-browser path and natural 24-hour expiry remain unverified; the release remains manual-review-only.")
 
 heading(doc, "Evidence index")
 for path in [
@@ -229,6 +229,7 @@ for path in [
     "event_time/benchmarks/replay_full_no_pacing_rules_osrss_native_20261104.json",
     "event_time/benchmarks/live_post_sse_delivery_20261104.md",
     "event_time/benchmarks/live_post_sse_delivery_20261104.json",
+    "event_time/pattern_evaluation/pattern_recall.json",
     "cmd/deliverybench/main.go",
 ]:
     bullet(doc, path)

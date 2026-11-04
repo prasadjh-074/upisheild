@@ -91,8 +91,8 @@
   "ordering": "event_time ordered mapping: Timestamp ascending, then original zero-based SourceRowPosition ascending",
   "same_timestamp_policy": "derive every row in a timestamp group from graph/history state before the group, then apply all group transactions",
   "pattern_analysis": {
-    "available": false,
-    "reason": "ml/ground_truth_rings.json contains account-name/timestamp text records that do not map reliably to numeric event-time source rows; no transaction-level pattern join was performed."
+    "available": true,
+    "reason": "HI-Small_Patterns.txt transaction rows were joined one-to-one to raw source rows by exact equality on all 11 source columns; see event_time/pattern_evaluation/pattern_recall.json. Recall is conditional on the 3,209 listed pattern transactions, not all labelled transactions."
   },
   "interpretation": {
     "coverage_limit_definition": "fraction of first labelled sender-account events with prior observable history for a history-dependent detector",

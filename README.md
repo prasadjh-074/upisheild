@@ -56,10 +56,20 @@ time-to-flag is 90 minutes from the first labelled transfer. The pass-through
 ratio is 57,500/60,000 and rounds to `PASSTHRU_96`.
 
 M6 candidates are deterministic binary rule candidates, so AUPRC does not
-apply to that comparison. Pattern-level transaction recall is unavailable:
-`ml/ground_truth_rings.json` uses account-name/timestamp records that do not
-map reliably to numeric event-time source rows. The existing audit records this
-limitation in `event_time/observability_audit/report.json`.
+apply to that comparison. Pattern transactions now join exactly and uniquely
+to the raw source rows using all 11 transaction fields. The final detector
+candidate stream covered 454/3,209 listed pattern transactions (14.15%); 159
+of 370 rings had at least one candidate and 21 had every listed transaction
+flagged. This is retrospective overlap on the transactions enumerated in
+`HI-Small_Patterns.txt`, not recall across every labelled transaction or a
+prospective performance guarantee. See
+`event_time/pattern_evaluation/pattern_recall.md`.
+
+Reproduce the exact join and recall report with:
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 venv/bin/python ml/evaluate_pattern_recall.py
+```
 
 ## Build and tests
 
@@ -76,7 +86,8 @@ PYTHONPATH=ml venv/bin/python -m unittest \
   ml.test_event_time_v2 \
   ml.test_feedback_workflow \
   ml.test_analyze_event_time_failure \
-  ml.test_train_event_time_lgbm
+  ml.test_train_event_time_lgbm \
+  ml.test_pattern_recall
 ```
 
 ## Event-time replay
@@ -234,4 +245,4 @@ The project is published as a private GitHub repository at
 verified source and report updates are pushed with the project history.
 Large transaction/feature CSVs, model artifacts, review workbooks, local agent
 tooling, virtual environments, and generated QA/build outputs are excluded by
-`.gitignore`. The private repository `https://github.com/prasadjh-074/upisheild` is published on `main`; the staged project snapshot was committed as `5b6b43c` and pushed on 2026-11-04.
+`.gitignore`. The private repository `https://github.com/prasadjh-074/upisheild` is published on `main`; the latest verified commit is recorded in the repository history.

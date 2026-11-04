@@ -72,3 +72,38 @@ func TestRedisCandidateStorageAndTTLRefresh(t *testing.T) {
 		t.Fatalf("refreshed PTTL=%s is not close to configured TTL=%s", refreshedTTL, configuredTTL)
 	}
 }
+
+func TestRedisDefaultCandidateTTLIs24Hours(t *testing.T) {
+	store := newIntegrationRedisStore(t, DefaultCandidateTTL)
+	candidate := testCandidate(t, "9002")
+	if _, err := store.Put(candidate); err != nil {
+		t.Fatal(err)
+	}
+	pttl, err := store.client.PTTL(context.Background(), store.accountKey("9002")).Result()
+	if err != nil {
+		t.Fatal(err)
+	}
+	if pttl <= 23*time.Hour+59*time.Minute || pttl > 24*time.Hour {
+		t.Fatalf("default 24-hour TTL produced PTTL=%s", pttl)
+	}
+}
+
+func TestRedisCandidateExpiresAndLookupClears(t *testing.T) {
+	store := newIntegrationRedisStore(t, 100*time.Millisecond)
+	candidate := testCandidate(t, "9003")
+	if _, err := store.Put(candidate); err != nil {
+		t.Fatal(err)
+	}
+	deadline := time.Now().Add(2 * time.Second)
+	for time.Now().Before(deadline) {
+		_, ok, err := store.CandidateForAccount("9003")
+		if err != nil {
+			t.Fatal(err)
+		}
+		if !ok {
+			return
+		}
+		time.Sleep(20 * time.Millisecond)
+	}
+	t.Fatal("candidate remained visible after its Redis TTL elapsed")
+}

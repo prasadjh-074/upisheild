@@ -2952,8 +2952,8 @@
     ]
   },
   "pattern_analysis": {
-    "available": false,
-    "statement": "Pattern precision/recall unavailable: ml/ground_truth_rings.json is account/ring-level and does not map every transaction to a pattern type."
+    "available": true,
+    "statement": "Exact transaction-to-source-row pattern joins are verified. Retrospective final-detector rule-candidate overlap is documented in event_time/pattern_evaluation/pattern_recall.json; it is not LightGBM model performance."
   },
   "pipeline_comparison": {
     "caveat": "These are distinct pipelines with different split rules and feature timing. cmd/streamer ingests each transaction before ExtractFeatures; event_time derives features before applying the equal-timestamp group. The source-order baseline therefore includes the current transaction in rolling state, while strict event-time features do not. This semantic difference is a plausible contributor to the apparent source-order advantage; comparisons are not controlled evidence isolating a single cause.",
