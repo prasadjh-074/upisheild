@@ -119,7 +119,7 @@ doc.add_page_break()
 
 heading(doc, "Abstract")
 doc.add_paragraph("UPIShield is a deterministic event-time graph-risk pipeline for manual review of suspicious payment activity. This report documents the verified current project state: causal timestamp-group processing, a continuous rolling graph, streaming/daily/weekly M6 availability policies, a Redis-backed review API with an in-memory fallback, and full-dataset processing evidence. No model was retrained and no threshold or feature was tuned. The implementation does not authorize automated blocking.")
-doc.add_paragraph("The full ordered dataset contains 5,078,345 rows and 15,018 timestamp groups. The final no-pacing core replay processed the dataset in 78.152845541 seconds at 64,979.66 rows/s, with processing-latency p50 0.002292 ms, p95 0.004542 ms, and p99 0.006250 ms. A separate 10,000-request Redis-backed lookup run from regular macOS Terminal completed with 0 errors and p50/p95/p99 of 0.078/0.093/0.117 ms. This local result meets the 10 ms lookup target for that run; it is not an end-to-end replay latency measurement. A user-run regular macOS Terminal replay measured maximum RSS 975,699,968 bytes (about 930 MiB) and peak memory footprint 947,422,504 bytes with `/usr/bin/time -l`; this was below 2 GB for that run. The managed-shell sampling attempt had been blocked, and the result is a single-machine measurement.")
+doc.add_paragraph("The full ordered dataset contains 5,078,345 rows and 15,018 timestamp groups. The final no-pacing core replay processed the dataset in 78.152845541 seconds at 64,979.66 rows/s, with processing-latency p50 0.002292 ms, p95 0.004542 ms, and p99 0.006250 ms. A separate 10,000-request Redis-backed lookup run from regular macOS Terminal completed with 0 errors and p50/p95/p99 of 0.078/0.093/0.117 ms. This local result meets the 10 ms lookup target for that run; it is not an end-to-end replay latency measurement. A later 10,000-request lookup run measured p50/p95/p99 0.136/0.170/0.275 ms. The live candidate POST-to-SSE path measured 1,000 deliveries at p50/p95/p99 0.356/0.530/0.864 ms with zero errors. It excludes detector processing and browser rendering. A user-run regular macOS Terminal replay measured maximum RSS 975,699,968 bytes (about 930 MiB) and peak memory footprint 947,422,504 bytes with `/usr/bin/time -l`; this was below 2 GB for that run. The managed-shell sampling attempt had been blocked, and the result is a single-machine measurement.")
 
 heading(doc, "Project information and scope")
 doc.add_paragraph("The UPIShield synopsis supplied for this project was used as the source of truth for this report's scope, worked example, and targets. The report uses the institute, course, team, and guide details exactly as printed in that synopsis and uses a standard engineering-project structure because no department report template was supplied.")
@@ -128,7 +128,7 @@ table(doc, ["Scope item", "Verified status"], [
     ("Release status", "manual_review_only"),
     ("M6 outputs", "Final-detector official run in event_time/m6_final_20261103; prior baseline preserved"),
     ("Pattern-level transaction recall", "Unavailable because the mapping is not reliably joinable"),
-    ("GitHub delivery", "Local repository prepared; remote publication awaits authentication and visibility approval"),
+    ("GitHub delivery", "Private repository published at prasadjh-074/upisheild; commit 5b6b43c on main"),
 ])
 
 heading(doc, "1. Introduction")
@@ -187,12 +187,12 @@ table(doc, ["Measure", "Verified result"], [
 doc.add_paragraph("The native-terminal follow-up measured macOS maximum RSS of 975,699,968 bytes and peak memory footprint of 947,422,504 bytes for a full replay, below 2 GB in that run. The replayer JSON records Go heap 735,166,648 bytes and Go runtime Sys 966,610,408 bytes; these are distinct memory measures. The earlier managed-shell attempt was blocked. Full evidence is in event_time/benchmarks/replay_full_no_pacing_rules_osrss_20261104.md and event_time/benchmarks/replay_full_no_pacing_rules_osrss_native_20261104.json.")
 figure(doc, CHARTS / "replay_latency.png", "Figure 5. Core processing latency percentiles.")
 figure(doc, CHARTS / "replay_throughput.png", "Figure 6. Full replay throughput.")
-doc.add_paragraph("The core measurement disabled API delivery and used no intentional pacing. A separate local Redis/API check verified POST and account lookup, but the full-replayer HTTP delivery sample and end-to-end replay p99 were not measured. No API latency target is inferred from the core replay measurement.")
+doc.add_paragraph("The core measurement disabled API delivery and used no intentional pacing. A separate local benchmark measured candidate POST through Redis persistence to delivery at an active SSE subscriber; it excludes detector/feature processing and browser rendering. The full-replayer HTTP delivery sample and complete transaction-to-browser p99 were not measured. No complete end-to-end target claim is inferred from the API-only path.")
 
 heading(doc, "5.1 Synopsis performance targets")
 table(doc, ["Target", "Status", "Evidence"], [
     ("Throughput at least 5,000 events/s", "Achieved", "Final core replay: 64,979.6558 rows/s; API delivery disabled"),
-    ("End-to-end p99 at most 1 second", "Unavailable", "Core processing p99 is not end-to-end; API delivery was blocked"),
+    ("End-to-end p99 at most 1 second", "Partial", "POST-to-SSE p99 0.864 ms in one local run; excludes detection and browser rendering"),
     ("Redis lookup p99 at most 10 ms", "Achieved in one local run", "10,000 lookups; p99 0.117 ms on darwin/arm64 with Redis 8.10.2"),
     ("Peak memory at most 2 GB", "Achieved in one local run", "macOS /usr/bin/time -l max RSS 975,699,968 B; full replay on darwin/arm64"),
     ("Flags within seconds", "Not achieved", "The exact worked example reaches availability after 90 minutes from the first labelled event; final-detector M6 medians are 22,260/64,140/312,660 s"),
@@ -200,39 +200,36 @@ table(doc, ["Target", "Status", "Evidence"], [
 
 heading(doc, "6. API, Redis, and dashboard")
 doc.add_paragraph("The API compatibility surface is GET /health, GET /risk/{account}, GET /api/flags, GET /events, POST /api/flags, and the embedded dashboard at /. In a user-run local session, /health reported Redis, POST returned HTTP 202, and /risk/{account} retrieved a manual-review-only candidate. The account TTL refreshed toward the configured 24 hours; the corrected Redis TTL-refresh integration test and both Redis-aware Go packages passed against Redis 8.10.2.")
-doc.add_paragraph("The 10,000-request riskbench run completed with 10,000 successes, zero errors, and p50/p95/p99 of 0.078/0.093/0.117 ms on darwin/arm64 with 8 CPUs. This single-machine lookup result is below the 10 ms target. The captured transcript showed two SSE subscribers but did not include the candidate event frame, so live SSE payload delivery is not claimed here. The full 24-hour expiration interval was not waited out. Docker Compose was not exercised because Docker is not installed.")
+doc.add_paragraph("The latest 10,000-request riskbench run completed with 10,000 successes, zero errors, and p50/p95/p99 of 0.136/0.170/0.275 ms on darwin/arm64 with 8 CPUs. The live POST-to-SSE benchmark completed 1,000 deliveries with zero errors and p50/p95/p99 of 0.356/0.530/0.864 ms. A real `event: flag` frame was captured; a 5-second Redis account key expired and `/risk/{account}` then returned `flagged:false`. The full 24-hour expiration interval was not waited out, and browser rendering was not included in the latency measurement. Docker Compose was not exercised because Docker is not installed.")
 
 heading(doc, "7. Pattern-level evaluation")
 doc.add_paragraph("A transaction-level join was not attempted beyond the existing audit because it would not be reliable: HI-Small_Patterns.txt contains human-readable account/timestamp text, while ml/ground_truth_rings.json uses account-name/timestamp records that do not map deterministically to numeric event-time rows. Pattern-level recall is therefore unavailable, not estimated. Evidence: event_time/observability_audit/report.json and event_time/diagnostics/model_failure_analysis.md.")
 
+doc.add_page_break()
 heading(doc, "8. Verification checklist and limitations")
 table(doc, ["Requirement", "Status", "Evidence"], [
     ("Exact synopsis pass-through dry run", "Achieved", "internal/batchsim/simulator_test.go and internal/detectors/rules_test.go; exact six transfers, amounts, FANIN_3, FANOUT_3, PASSTHRU_96, HOLD_45M, and timing"),
     ("Full ordered replayer without source mutation", "Achieved", "event_time/benchmarks/replay_full_no_pacing_rules_final_20261103.json; source hash"),
     ("Three-mode final-detector M6 reproducibility", "Achieved", "event_time/m6_final_20261103; second run has byte-identical flags and identical semantic metrics"),
     ("Full core performance report", "Achieved", "event_time/benchmarks/replay_full_no_pacing_rules_final_20261103.json; native-terminal RSS follow-up also recorded"),
-    ("API delivery sample", "Unavailable", "full-replayer HTTP delivery throughput was not measured; local API POST and risk lookup succeeded"),
-    ("Real Redis integration / lookup benchmark", "Achieved in one local run", "10,000/10,000 successful lookups; p99 0.117 ms; Redis TTL-refresh tests passed"),
+    ("API delivery sample", "Achieved for the measured API/SSE path", "1,000 POST-to-SSE deliveries; p99 0.864 ms; detector and browser rendering excluded"),
+    ("Real Redis integration / lookup benchmark", "Achieved in local runs", "latest 10,000/10,000 lookups succeeded; p99 0.275 ms; refresh and short-TTL expiration verified"),
     ("Pattern-level transaction recall", "Unavailable", "identity mapping is not reliably joinable"),
     ("Institute/team/guide details", "Achieved", "Exact supplied UPIShield_Synopsis.pdf"),
-    ("GitHub readiness", "Partial", "local Git repository prepared; valid GitHub authentication and approved visibility are still required for publishing"),
+    ("GitHub delivery", "Achieved", "private repository published at prasadjh-074/upisheild; commit 5b6b43c on main"),
 ])
 
 heading(doc, "Conclusion")
-doc.add_paragraph("The demonstrated UPIShield milestone is a reproducible, causal, manual-review-only event-time pipeline with an exact synopsis worked-example test, an official final-detector three-mode M6 evaluation, and full core replay measurements. The prior-detector M6 output remains available as a clearly labelled historical baseline. The exact worked example and final dataset results do not support a within-seconds claim. A local Redis-backed lookup benchmark met the 10 ms target on one machine, and a full replay measured maximum RSS below 2 GB on that machine; live SSE event delivery remains unverified. The model release remains manual-review-only.")
+doc.add_paragraph("The demonstrated UPIShield milestone is a reproducible, causal, manual-review-only event-time pipeline with an exact synopsis worked-example test, an official final-detector three-mode M6 evaluation, and full core replay measurements. The prior-detector M6 output remains available as a clearly labelled historical baseline. The exact worked example and final dataset results do not support a within-seconds claim. A local Redis-backed lookup benchmark met the 10 ms target, a full replay measured maximum RSS below 2 GB, and the API candidate POST-to-SSE p99 was below 1 second in one local run. The complete transaction-to-browser path and natural 24-hour expiry remain unverified; pattern-level recall is unavailable because labels cannot be joined reliably. The model release remains manual-review-only.")
 
 heading(doc, "Evidence index")
 for path in [
-    "README.md", "event_time/m6_final_20261103/weekly_batch_metrics.json", "event_time/m6_final_20261103/streaming_flags.csv",
-    "event_time/m6_final_20261103/daily_batch_flags.csv", "event_time/m6_final_20261103/weekly_batch_flags.csv",
+    "event_time/m6_final_20261103/weekly_batch_metrics.json",
     "event_time/benchmarks/replay_full_no_pacing_rules_final_20261103.json",
-    "event_time/benchmarks/replay_full_no_pacing_rules_osrss_20261104.md",
-    "event_time/benchmarks/replay_full_no_pacing_rules_osrss_20261104.json",
     "event_time/benchmarks/replay_full_no_pacing_rules_osrss_native_20261104.json",
-    "event_time/benchmarks/live_redis_api_verification_20261104.md",
-    "internal/batchsim/simulator_test.go",
-    "internal/replayer/replayer.go", "cmd/api/README.md", "reports/charts/generate_charts.py",
-    "reports/diagrams/system_architecture.mmd", "reports/diagrams/uml_sequence.mmd",
+    "event_time/benchmarks/live_post_sse_delivery_20261104.md",
+    "event_time/benchmarks/live_post_sse_delivery_20261104.json",
+    "cmd/deliverybench/main.go",
 ]:
     bullet(doc, path)
 

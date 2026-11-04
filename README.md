@@ -176,10 +176,7 @@ and the API on port 18080. `/health` reported `store: redis`; a POST returned
 successes, zero errors, p50 0.078 ms, p95 0.093 ms, and p99 0.117 ms on
 darwin/arm64 with 8 CPUs. This local run met the synopsis's 10 ms lookup p99
 target. The account TTL refreshed toward 24 hours after a new candidate, and
-the corrected live Redis TTL-refresh test passed. The user-run transcript
-showed Redis subscribers connected; it did not include an SSE event frame, so
-live SSE payload delivery remains unconfirmed here. The live evidence is in
-`event_time/benchmarks/live_redis_api_verification_20261104.md`.
+the corrected live Redis TTL-refresh test passed. A fresh local verification captured a real `event: flag` SSE frame, measured a 5-second Redis key expiring (`PTTL=-2`), and measured 1,000 POST-to-SSE deliveries at p99 0.864 ms (0 errors). That latency includes API validation, Redis persistence, and delivery to an active SSE client, but excludes transaction detection and browser rendering. The full 24-hour expiry interval remains unobserved. See `event_time/benchmarks/live_post_sse_delivery_20261104.md` and its JSON evidence.
 
 The real HTTP lookup benchmark is:
 
@@ -191,8 +188,18 @@ go run ./cmd/riskbench \
 ```
 
 It reports sample count, errors, p50, p95, p99, Redis version, and machine
-details. The verified local p99 was 0.117 ms; this is a single-machine
-measurement, not a production-wide latency guarantee.
+details. A fresh local run measured p99 0.275 ms; the earlier run measured 0.117 ms. Both are single-machine measurements, not a production-wide latency guarantee.
+
+To measure candidate API delivery through Redis and an active SSE subscriber:
+
+```sh
+go run ./cmd/deliverybench \
+  -api-url http://127.0.0.1:8080 \
+  -samples 1000 -warmup 20 -timeout 5s
+```
+
+The latest local POST-to-SSE p99 was 0.864 ms. It excludes detector processing
+and browser rendering; the full transaction-to-browser p99 is still not measured.
 
 ## Dashboard demo
 
@@ -222,9 +229,9 @@ The release status remains `manual_review_only`. No model was retrained and no
 threshold or feature was tuned. Protected source data and prior M6/review
 outputs remain unchanged; the verification record identifies their hashes.
 
-The project is being prepared for GitHub delivery as `prasadjh-074/upisheild`.
+The project is published as a private GitHub repository at
+`https://github.com/prasadjh-074/upisheild` on the `main` branch. The latest
+verified source and report updates are pushed with the project history.
 Large transaction/feature CSVs, model artifacts, review workbooks, local agent
 tooling, virtual environments, and generated QA/build outputs are excluded by
-`.gitignore`. GitHub delivery is not complete until the owner reauthenticates
-the GitHub CLI and approves repository visibility and the final push. The
-saved GitHub CLI credential was invalid during the 2026-11-04 check.
+`.gitignore`. The private repository `https://github.com/prasadjh-074/upisheild` is published on `main`; the staged project snapshot was committed as `5b6b43c` and pushed on 2026-11-04.

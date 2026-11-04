@@ -63,7 +63,7 @@ endpoint had an available flag strictly before that transaction.
 | Synopsis pass-through worked example with exact synopsis reason codes | Achieved | `internal/batchsim/simulator_test.go` and `internal/detectors/rules_test.go` verify the six transfers, ₹19,500 amount, `FANIN_3,FANOUT_3,HOLD_45M,PASSTHRU_96`, 11:30 detection, 57,500/60,000 ratio, and 90-minute streaming time-to-flag |
 | Full ordered-dataset processing and benchmark | Achieved | `event_time/benchmarks/replay_full_no_pacing_rules_final_20261103.json` |
 | Throughput target >= 5,000 events/s | Achieved | Final no-pacing core replay measured 64,979.6558 rows/s; API delivery disabled |
-| End-to-end p99 <= 1 s | Unavailable | API binding was blocked; core processing p99 is not end-to-end |
+| End-to-end p99 <= 1 s | Partial | Candidate POST-to-SSE p99 was 0.864 ms in one local run; detector and browser rendering are excluded |
 | Lookup p99 <= 10 ms | Achieved in one local run | 10,000 successful lookups, 0 errors; p99 0.117 ms on darwin/arm64 with Redis 8.10.2 |
 | Peak memory <= 2 GB | Achieved in one local run | `/usr/bin/time -l` maximum RSS 975,699,968 B; see native-terminal replay evidence |
 | Within-seconds flagging outcome | Not achieved | Worked example time-to-flag is 90 minutes; final-detector M6 medians are 22,260/64,140/312,660 s |
@@ -71,11 +71,11 @@ endpoint had an available flag strictly before that transaction.
 | Distinct time-to-flag, availability delay, and escaped-money definitions | Achieved | `event_time/m6_final_20261103/weekly_batch_metrics.json`; `event_time/m6_final_20261103/README.md` |
 | Pattern-level transaction recall | Unavailable | `event_time/observability_audit/report.json` records that `ml/ground_truth_rings.json` cannot be joined reliably to numeric source rows |
 | Manual-review-only release and no automated action path | Achieved | three `release_status.json` files; API safety tests |
-| Redis health, TTL refresh, lookup, and SSE live path | Partial | Health, POST, risk lookup, TTL refresh, and benchmark passed on the user's Mac; live SSE event frame was not captured; full 24 h expiry was not waited out |
-| Redis live health, TTL refresh, and 10,000-request latency | Achieved in one local run | Redis 8.10.2; 10,000/10,000 requests succeeded, 0 errors; p50/p95/p99 0.078/0.093/0.117 ms |
+| Redis health, TTL refresh/expiry, lookup, and SSE live path | Achieved for a local short-TTL run | Real SSE frame captured; 5 s Redis key expired and `/risk` returned unflagged; 24 h natural expiry was not observed |
+| Redis live health, TTL refresh, and 10,000-request latency | Achieved in local runs | Redis 8.10.2; latest 10,000/10,000 succeeded, 0 errors; p50/p95/p99 0.136/0.170/0.275 ms |
 | Charts/reports/deck reconciled to machine-readable evidence | Achieved | `reports/charts/generate_charts.py`, final M6/replay JSON, rendered DOCX QA, rendered eight-slide PPTX QA |
 | Docker Compose exercised | Partial | `docker-compose.yml` matches Redis/API services; Docker is unavailable in this environment |
-| GitHub delivery readiness | Partial | local `main` snapshot staged; credential invalid, no commit or remote; visibility and final publish approval pending |
+| GitHub delivery | Achieved | Private `prasadjh-074/upisheild`, branch `main`, commit `5b6b43c` |
 
 ## Exact verification commands
 
@@ -151,7 +151,7 @@ artifact was rewritten.
 
 ## Repository delivery
 
-The workspace was not a Git checkout at the start of this verification. It is now initialized on local branch `main`, with the reviewable project snapshot staged and no commit created. No Git remote is configured. The GitHub CLI reports an invalid cached credential for `prasadjh-074`; authentication, approved repository visibility, a safe Git commit identity, and final publish authorization are still required before pushing to `prasadjh-074/upisheild`.
+The repository is now published privately at `https://github.com/prasadjh-074/upisheild`. Commit `5b6b43c` on `main` contains the 187-file reviewable snapshot; large source CSVs, trained model artifacts, review workbooks, local secrets, and virtual environments are excluded.
 
 ## Follow-up measurements on 2026-11-04
 
@@ -163,3 +163,10 @@ ms after a new candidate. The 10,000-request risk benchmark completed with
 10,000 successes and 0 errors; p50/p95/p99 were 0.078/0.093/0.117 ms.
 
 A subsequent full replay in the user's regular macOS Terminal processed 5,078,345 rows in 76.104 s (66,728.82 rows/s). `/usr/bin/time -l` measured maximum RSS 975,699,968 bytes and peak memory footprint 947,422,504 bytes, below the 2 GB target for this run. Go heap was 735,166,648 bytes and runtime `Sys` 966,610,408 bytes. The JSON metrics and measurement details are in `event_time/benchmarks/replay_full_no_pacing_rules_osrss_native_20261104.json` and `event_time/benchmarks/replay_full_no_pacing_rules_osrss_20261104.md`.
+
+
+## Live API-to-SSE delivery follow-up — 2026-11-04
+
+A fresh local verification started temporary Redis 8.10.2 with persistence disabled and the review API on localhost with a 5-second test TTL. Health reported Redis; a synthetic candidate POST returned 202 and `/risk` returned it as manual-review-only. A live `/events` connection received the exact matching `event: flag` frame. The API's candidate key had PTTL 4,983 ms after creation; after expiry Redis returned `PTTL=-2`, and `/risk` returned `flagged:false`. The full configured 24-hour expiration interval was not waited out.
+
+`cmd/deliverybench` measured 1,000 POST-to-SSE deliveries after 20 warmups: 1,000 successful, 0 errors; p50/p95/p99 0.356/0.530/0.864 ms. This includes API validation, Redis persistence, and delivery to one active SSE client; it excludes detector/feature processing and browser rendering. A fresh 10,000-request risk lookup benchmark completed with 10,000 successes, 0 errors; p50/p95/p99 0.136/0.170/0.275 ms. `go test -count=1 ./cmd/api ./internal/flags` passed against the temporary Redis instance. Evidence and reproduction steps are in `event_time/benchmarks/live_post_sse_delivery_20261104.md` and its JSON file. Both temporary services started for this check were stopped afterward.

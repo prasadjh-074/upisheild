@@ -1,0 +1,56 @@
+{
+  "measured_on": "2026-11-04",
+  "environment": {
+    "os": "darwin",
+    "architecture": "arm64",
+    "cpus": 8,
+    "go_version": "go1.27.3",
+    "redis_version": "8.10.2",
+    "redis_address": "127.0.0.1:16379",
+    "api_address": "127.0.0.1:18080",
+    "redis_mode": "temporary local instance with persistence disabled"
+  },
+  "live_flow": {
+    "health_store": "redis",
+    "post_http_status": 202,
+    "risk_lookup_before_expiry_http_status": 200,
+    "risk_lookup_before_expiry_flagged": true,
+    "sse_event_frame_received": true,
+    "sse_event_type": "flag",
+    "release_status": "manual_review_only"
+  },
+  "short_ttl_expiration": {
+    "configured_ttl_ms": 5000,
+    "initial_pttl_ms": 4983,
+    "pttl_after_expiry_ms": -2,
+    "risk_lookup_after_expiry_http_status": 200,
+    "risk_lookup_after_expiry_flagged": false,
+    "natural_24_hour_expiry_observed": false
+  },
+  "post_to_sse_benchmark": {
+    "warmup": 20,
+    "samples": 1000,
+    "successful": 1000,
+    "errors": 0,
+    "p50_ms": 0.356,
+    "p95_ms": 0.530,
+    "p99_ms": 0.864,
+    "scope": "HTTP POST, API validation, Redis persistence, and delivery to one active SSE subscriber; excludes detector and browser rendering"
+  },
+  "risk_lookup_benchmark": {
+    "warmup": 100,
+    "samples": 10000,
+    "successful": 10000,
+    "errors": 0,
+    "p50_ms": 0.136,
+    "p95_ms": 0.170,
+    "p99_ms": 0.275
+  },
+  "redis_integration_tests": "UPISHIELD_REDIS_TEST_ADDR=127.0.0.1:16379 go test -count=1 ./cmd/api ./internal/flags passed",
+  "notes": [
+    "The SSE event frame was captured from a real HTTP EventSource endpoint.",
+    "The benchmark starts timing before candidate POST and stops when the matching SSE event reaches the client.",
+    "The full transaction-to-browser path was not measured.",
+    "The API and temporary Redis processes started for this verification were stopped afterward."
+  ]
+}
