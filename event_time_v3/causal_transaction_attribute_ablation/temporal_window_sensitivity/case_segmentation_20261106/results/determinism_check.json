@@ -1,0 +1,12 @@
+{
+  "budget_csv_identical": true,
+  "first_budget_csv_sha256": "514fa6f04a4f4443b91d4a02f09c39463353ee010fdd42ba989a92cb2c81232f",
+  "first_report_sha256": "f11fc1129f9a0676ae9a2b05198499d1066e1b5ee229760b76109754ed3613a4",
+  "markdown_identical": true,
+  "passed": true,
+  "protected_hashes_after_identical": true,
+  "protected_hashes_before_identical": true,
+  "reports_semantically_identical": true,
+  "second_budget_csv_sha256": "514fa6f04a4f4443b91d4a02f09c39463353ee010fdd42ba989a92cb2c81232f",
+  "second_report_sha256": "f863371f223356039c3c61c1d25e0cb4bc0c6b30cde31b6cadaf98e22e8da457"
+}

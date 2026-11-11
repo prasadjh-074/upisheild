@@ -27,6 +27,9 @@ const (
 	modelFeatureCount      = 12
 	manualReviewOnly       = "manual_review_only"
 	defaultGraphWindowSecs = int64(7 * 24 * 60 * 60)
+	correctedV3GraphWindow = int64(24 * 60 * 60)
+	legacyFeatureSchema    = "legacy-v1"
+	correctedFeatureSchema = "event-time-v3"
 	defaultMaxAccounts     = 520000
 	defaultLatenessSeconds = int64(300)
 	defaultBufferEvents    = 250000
@@ -47,6 +50,7 @@ type replaySummary struct {
 	OrderedMappingPath   string                `json:"ordered_mapping_path"`
 	OrderedMappingSHA256 string                `json:"ordered_mapping_sha256"`
 	FeaturePath          string                `json:"feature_path"`
+	FeatureSchema        string                `json:"feature_schema,omitempty"`
 	FeatureSHA256        string                `json:"feature_sha256"`
 	LateEventsPath       string                `json:"late_events_path"`
 	LateEventsSHA256     string                `json:"late_events_sha256"`
@@ -134,6 +138,7 @@ func run() error {
 	inputPath := flag.String("input", "HI-Small_Clean.csv", "source transaction CSV")
 	outDir := flag.String("out-dir", "event_time", "directory for all event-time artifacts")
 	graphWindow := flag.Int64("graph-window-seconds", defaultGraphWindowSecs, "rolling graph feature window")
+	featureSchema := flag.String("feature-schema", legacyFeatureSchema, "legacy-v1 or corrected event-time-v3")
 	allowedLateness := flag.Int64("allowed-lateness-seconds", defaultLatenessSeconds, "live-mode maximum tolerated event-time disorder")
 	maxBufferEvents := flag.Int("max-buffer-events", defaultBufferEvents, "live-mode maximum pending events before backpressure error")
 	maxAccounts := flag.Int("max-accounts", defaultMaxAccounts, "live-mode graph account ID capacity")
@@ -154,10 +159,19 @@ func run() error {
 	}
 	switch *mode {
 	case "batch":
-		return buildBatch(*inputPath, *outDir, *graphWindow, *allowedLateness, *maxBufferEvents)
+		if *featureSchema == correctedFeatureSchema && *graphWindow != correctedV3GraphWindow {
+			return fmt.Errorf("%s requires -graph-window-seconds=%d for its 24-hour features", correctedFeatureSchema, correctedV3GraphWindow)
+		}
+		return buildBatchWithSchema(*inputPath, *outDir, *graphWindow, *allowedLateness, *maxBufferEvents, *featureSchema)
 	case "watermark":
+		if *featureSchema != legacyFeatureSchema {
+			return fmt.Errorf("watermark mode currently supports only %s", legacyFeatureSchema)
+		}
 		return buildWatermark(*inputPath, *outDir, *graphWindow, *allowedLateness, *maxBufferEvents, *maxAccounts)
 	case "score":
+		if *featureSchema != legacyFeatureSchema {
+			return fmt.Errorf("score mode selects its feature schema from the run summary; omit -feature-schema")
+		}
 		return scoreArtifacts(*outDir, resolvePath(*modelPath, filepath.Join(*outDir, "lgbm_model.txt")), resolvePath(*thresholdPath, filepath.Join(*outDir, "lgbm_threshold.txt")), resolvePath(*featuresPath, filepath.Join(*outDir, "ml_features.csv")), resolvePath(*mappingPath, filepath.Join(*outDir, "ordered_transactions.csv")), resolvePath(*alertsPath, filepath.Join(*outDir, "ml_alerts.csv")))
 	default:
 		return fmt.Errorf("unknown mode %q; choose batch, watermark, or score", *mode)
@@ -179,7 +193,22 @@ func createExclusive(path string) (*os.File, error) {
 	return file, nil
 }
 
+func featureHeaders(schema string) ([]string, error) {
+	switch schema {
+	case legacyFeatureSchema, "":
+		return detectors.GetFeatureHeaders(), nil
+	case correctedFeatureSchema:
+		return detectors.GetEventTimeV3FeatureHeaders(), nil
+	default:
+		return nil, fmt.Errorf("unknown feature schema %q", schema)
+	}
+}
+
 func createCSVOutputs(outDir string) (*csvOutputs, error) {
+	return createCSVOutputsForSchema(outDir, legacyFeatureSchema)
+}
+
+func createCSVOutputsForSchema(outDir, schema string) (*csvOutputs, error) {
 	paths := []string{
 		filepath.Join(outDir, "ordered_transactions.csv"),
 		filepath.Join(outDir, "ml_features.csv"),
@@ -210,7 +239,11 @@ func createCSVOutputs(outDir string) (*csvOutputs, error) {
 	if err := out.mappingWriter.Write(mappingHeader); err != nil {
 		return nil, err
 	}
-	if err := out.featureWriter.Write(detectors.GetFeatureHeaders()); err != nil {
+	headers, err := featureHeaders(schema)
+	if err != nil {
+		return nil, err
+	}
+	if err := out.featureWriter.Write(headers); err != nil {
 		return nil, err
 	}
 	if err := out.lateWriter.Write(mappingHeader); err != nil {
@@ -245,6 +278,16 @@ func (out *csvOutputs) close() error {
 }
 
 func buildBatch(inputPath, outDir string, graphWindow, allowedLateness int64, maxBufferEvents int) error {
+	return buildBatchWithSchema(inputPath, outDir, graphWindow, allowedLateness, maxBufferEvents, legacyFeatureSchema)
+}
+
+func buildBatchWithSchema(inputPath, outDir string, graphWindow, allowedLateness int64, maxBufferEvents int, featureSchema string) error {
+	if _, err := featureHeaders(featureSchema); err != nil {
+		return err
+	}
+	if featureSchema == correctedFeatureSchema && graphWindow != correctedV3GraphWindow {
+		return fmt.Errorf("%s requires a 24-hour graph window (%d seconds)", correctedFeatureSchema, correctedV3GraphWindow)
+	}
 	sourceHashBefore, err := sha256File(inputPath)
 	if err != nil {
 		return fmt.Errorf("hash source transactions: %w", err)
@@ -257,13 +300,13 @@ func buildBatch(inputPath, outDir string, graphWindow, allowedLateness int64, ma
 	if !eventtime.IsSorted(transactions) {
 		return fmt.Errorf("internal event-time sort verification failed")
 	}
-	outputs, err := createCSVOutputs(outDir)
+	outputs, err := createCSVOutputsForSchema(outDir, featureSchema)
 	if err != nil {
 		return err
 	}
 	g := graph.NewSlidingGraph(int(maxAccount)+1, graphWindow)
 	var processed int64
-	if err := emitFeatureBatches(transactions, g, 0, outputs, &processed); err != nil {
+	if err := emitFeatureBatchesWithSchema(transactions, g, 0, outputs, &processed, featureSchema); err != nil {
 		_ = outputs.close()
 		return err
 	}
@@ -300,6 +343,7 @@ func buildBatch(inputPath, outDir string, graphWindow, allowedLateness int64, ma
 		OrderedMappingPath:   filepath.Join(outDir, "ordered_transactions.csv"),
 		OrderedMappingSHA256: mappingHash,
 		FeaturePath:          filepath.Join(outDir, "ml_features.csv"),
+		FeatureSchema:        featureSchema,
 		FeatureSHA256:        featureHash,
 		LateEventsPath:       filepath.Join(outDir, "late_events.csv"),
 		LateEventsSHA256:     lateHash,
@@ -513,7 +557,11 @@ func parseTransaction(record []string, sourceRow int64) (eventtime.Transaction, 
 }
 
 func emitFeatureBatches(transactions []eventtime.Transaction, g *graph.SlidingGraph, basePosition int64, outputs *csvOutputs, processed *int64) error {
-	err := eventtime.WalkFeatures(transactions, g, func(localPosition int64, tx eventtime.Transaction, features []string) error {
+	return emitFeatureBatchesWithSchema(transactions, g, basePosition, outputs, processed, legacyFeatureSchema)
+}
+
+func emitFeatureBatchesWithSchema(transactions []eventtime.Transaction, g *graph.SlidingGraph, basePosition int64, outputs *csvOutputs, processed *int64, schema string) error {
+	emit := func(localPosition int64, tx eventtime.Transaction, features []string) error {
 		if err := writeMapping(outputs.mappingWriter, basePosition+localPosition, tx); err != nil {
 			return err
 		}
@@ -521,7 +569,13 @@ func emitFeatureBatches(transactions []eventtime.Transaction, g *graph.SlidingGr
 			return fmt.Errorf("write feature row for source row %d: %w", tx.SourceRowPosition, err)
 		}
 		return nil
-	})
+	}
+	var err error
+	if schema == correctedFeatureSchema {
+		err = eventtime.WalkEventTimeV3Features(transactions, g, emit)
+	} else {
+		err = eventtime.WalkFeatures(transactions, g, emit)
+	}
 	if err != nil {
 		return err
 	}
@@ -627,7 +681,11 @@ func scoreArtifacts(outDir, modelPath, thresholdPath, featurePath, mappingPath, 
 	if graphAccountCount <= 0 {
 		graphAccountCount = defaultMaxAccounts
 	}
-	rowsScored, alertCount, searchStats, maxWork, err := scoreAlignedFiles(featurePath, mappingPath, alertWriter, model, threshold, graphWindow, graphAccountCount, releaseStatus)
+	featureSchema := summary.FeatureSchema
+	if featureSchema == "" {
+		featureSchema = legacyFeatureSchema
+	}
+	rowsScored, alertCount, searchStats, maxWork, err := scoreAlignedFiles(featurePath, mappingPath, alertWriter, model, threshold, graphWindow, graphAccountCount, releaseStatus, featureSchema)
 	alertWriter.Flush()
 	if flushErr := alertWriter.Error(); err == nil && flushErr != nil {
 		err = flushErr
@@ -687,7 +745,7 @@ func scoreArtifacts(outDir, modelPath, thresholdPath, featurePath, mappingPath, 
 	return nil
 }
 
-func scoreAlignedFiles(featurePath, mappingPath string, alertWriter *csv.Writer, model *leaves.Ensemble, threshold float64, graphWindow int64, graphAccountCount int, releaseStatus string) (int64, int64, detectors.TemporalSearchStats, uint64, error) {
+func scoreAlignedFiles(featurePath, mappingPath string, alertWriter *csv.Writer, model *leaves.Ensemble, threshold float64, graphWindow int64, graphAccountCount int, releaseStatus, featureSchema string) (int64, int64, detectors.TemporalSearchStats, uint64, error) {
 	featureFile, err := os.Open(featurePath)
 	if err != nil {
 		return 0, 0, detectors.TemporalSearchStats{}, 0, err
@@ -701,7 +759,11 @@ func scoreAlignedFiles(featurePath, mappingPath string, alertWriter *csv.Writer,
 	featureReader := csv.NewReader(bufio.NewReaderSize(featureFile, 4*1024*1024))
 	mappingReader := csv.NewReader(bufio.NewReaderSize(mappingFile, 4*1024*1024))
 	featureColumns, err := featureReader.Read()
-	if err != nil || !sameStrings(featureColumns, detectors.GetFeatureHeaders()) {
+	wantFeatureColumns, schemaErr := featureHeaders(featureSchema)
+	if schemaErr != nil {
+		return 0, 0, detectors.TemporalSearchStats{}, 0, schemaErr
+	}
+	if err != nil || !sameStrings(featureColumns, wantFeatureColumns) {
 		return 0, 0, detectors.TemporalSearchStats{}, 0, fmt.Errorf("unexpected event-time feature header: %v", featureColumns)
 	}
 	mappingColumns, err := mappingReader.Read()
@@ -721,6 +783,9 @@ func scoreAlignedFiles(featurePath, mappingPath string, alertWriter *csv.Writer,
 	processGroup := func() error {
 		if len(group) == 0 {
 			return nil
+		}
+		if featureSchema == correctedFeatureSchema {
+			graphState.AdvanceTime(group[0].tx.Timestamp)
 		}
 		for i := range group {
 			item := &group[i]

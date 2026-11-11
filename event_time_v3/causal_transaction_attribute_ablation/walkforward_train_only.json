@@ -1,0 +1,634 @@
+{
+  "feature_configurations_fixed_before_walk_forward": true,
+  "fixed_model_definitions": {
+    "graph_only": [
+      "existing_shape",
+      175
+    ],
+    "graph_plus_causal_currency_and_payment_categories": [
+      "regularized_attribute_shape",
+      547
+    ],
+    "graph_plus_causal_numeric_transaction_attributes": [
+      "existing_shape",
+      327
+    ],
+    "graph_plus_causal_transaction_categories": [
+      "regularized_attribute_shape",
+      112
+    ]
+  },
+  "folds": [
+    {
+      "evaluation_range": [
+        1523438,
+        1980411
+      ],
+      "evaluation_timestamp_start": 1662122760,
+      "fit_range": [
+        0,
+        1523438
+      ],
+      "fit_timestamp_end": 1662122700,
+      "models": [
+        {
+          "auprc": 0.005669804414270549,
+          "feature_set": "graph_only",
+          "fixed_configuration": "existing_shape",
+          "fixed_n_estimators": 175,
+          "positive_count": 403,
+          "positive_prevalence": 0.0008818901773190101,
+          "review_capacity_metrics": {
+            "daily_transaction_capacities": {
+              "1000": {
+                "false_positives": 1976,
+                "precision": 0.012,
+                "recall": 0.05955334987593052,
+                "selected_transactions": 2000,
+                "transaction_budget_per_day": 1000,
+                "true_positives": 24
+              },
+              "250": {
+                "false_positives": 490,
+                "precision": 0.02,
+                "recall": 0.02481389578163772,
+                "selected_transactions": 500,
+                "transaction_budget_per_day": 250,
+                "true_positives": 10
+              },
+              "50": {
+                "false_positives": 94,
+                "precision": 0.06,
+                "recall": 0.01488833746898263,
+                "selected_transactions": 100,
+                "transaction_budget_per_day": 50,
+                "true_positives": 6
+              },
+              "5000": {
+                "false_positives": 9945,
+                "precision": 0.0055,
+                "recall": 0.13647642679900746,
+                "selected_transactions": 10000,
+                "transaction_budget_per_day": 5000,
+                "true_positives": 55
+              }
+            },
+            "utc_days": 2
+          },
+          "roc_auc": 0.8041422444877168
+        },
+        {
+          "auprc": 0.007335224094967808,
+          "feature_set": "graph_plus_causal_numeric_transaction_attributes",
+          "fixed_configuration": "existing_shape",
+          "fixed_n_estimators": 327,
+          "positive_count": 403,
+          "positive_prevalence": 0.0008818901773190101,
+          "review_capacity_metrics": {
+            "daily_transaction_capacities": {
+              "1000": {
+                "false_positives": 1957,
+                "precision": 0.0215,
+                "recall": 0.10669975186104218,
+                "selected_transactions": 2000,
+                "transaction_budget_per_day": 1000,
+                "true_positives": 43
+              },
+              "250": {
+                "false_positives": 483,
+                "precision": 0.034,
+                "recall": 0.04218362282878412,
+                "selected_transactions": 500,
+                "transaction_budget_per_day": 250,
+                "true_positives": 17
+              },
+              "50": {
+                "false_positives": 96,
+                "precision": 0.04,
+                "recall": 0.009925558312655087,
+                "selected_transactions": 100,
+                "transaction_budget_per_day": 50,
+                "true_positives": 4
+              },
+              "5000": {
+                "false_positives": 9900,
+                "precision": 0.01,
+                "recall": 0.24813895781637718,
+                "selected_transactions": 10000,
+                "transaction_budget_per_day": 5000,
+                "true_positives": 100
+              }
+            },
+            "utc_days": 2
+          },
+          "roc_auc": 0.8483595692576826
+        },
+        {
+          "auprc": 0.05610042711550172,
+          "feature_set": "graph_plus_causal_currency_and_payment_categories",
+          "fixed_configuration": "regularized_attribute_shape",
+          "fixed_n_estimators": 547,
+          "positive_count": 403,
+          "positive_prevalence": 0.0008818901773190101,
+          "review_capacity_metrics": {
+            "daily_transaction_capacities": {
+              "1000": {
+                "false_positives": 1879,
+                "precision": 0.0605,
+                "recall": 0.3002481389578164,
+                "selected_transactions": 2000,
+                "transaction_budget_per_day": 1000,
+                "true_positives": 121
+              },
+              "250": {
+                "false_positives": 437,
+                "precision": 0.126,
+                "recall": 0.15632754342431762,
+                "selected_transactions": 500,
+                "transaction_budget_per_day": 250,
+                "true_positives": 63
+              },
+              "50": {
+                "false_positives": 75,
+                "precision": 0.25,
+                "recall": 0.062034739454094295,
+                "selected_transactions": 100,
+                "transaction_budget_per_day": 50,
+                "true_positives": 25
+              },
+              "5000": {
+                "false_positives": 9747,
+                "precision": 0.0253,
+                "recall": 0.6277915632754343,
+                "selected_transactions": 10000,
+                "transaction_budget_per_day": 5000,
+                "true_positives": 253
+              }
+            },
+            "utc_days": 2
+          },
+          "roc_auc": 0.960391710853358
+        },
+        {
+          "auprc": 0.06506649531904421,
+          "feature_set": "graph_plus_causal_transaction_categories",
+          "fixed_configuration": "regularized_attribute_shape",
+          "fixed_n_estimators": 112,
+          "positive_count": 403,
+          "positive_prevalence": 0.0008818901773190101,
+          "review_capacity_metrics": {
+            "daily_transaction_capacities": {
+              "1000": {
+                "false_positives": 1901,
+                "precision": 0.0495,
+                "recall": 0.2456575682382134,
+                "selected_transactions": 2000,
+                "transaction_budget_per_day": 1000,
+                "true_positives": 99
+              },
+              "250": {
+                "false_positives": 449,
+                "precision": 0.102,
+                "recall": 0.12655086848635236,
+                "selected_transactions": 500,
+                "transaction_budget_per_day": 250,
+                "true_positives": 51
+              },
+              "50": {
+                "false_positives": 69,
+                "precision": 0.31,
+                "recall": 0.07692307692307693,
+                "selected_transactions": 100,
+                "transaction_budget_per_day": 50,
+                "true_positives": 31
+              },
+              "5000": {
+                "false_positives": 9782,
+                "precision": 0.0218,
+                "recall": 0.5409429280397022,
+                "selected_transactions": 10000,
+                "transaction_budget_per_day": 5000,
+                "true_positives": 218
+              }
+            },
+            "utc_days": 2
+          },
+          "roc_auc": 0.9543725190927647
+        }
+      ],
+      "name": "fold_1"
+    },
+    {
+      "evaluation_range": [
+        1980411,
+        2437463
+      ],
+      "evaluation_timestamp_start": 1662206640,
+      "fit_range": [
+        0,
+        1980411
+      ],
+      "fit_timestamp_end": 1662206580,
+      "models": [
+        {
+          "auprc": 0.009798530137071408,
+          "feature_set": "graph_only",
+          "fixed_configuration": "existing_shape",
+          "fixed_n_estimators": 175,
+          "positive_count": 717,
+          "positive_prevalence": 0.0015687492889211732,
+          "review_capacity_metrics": {
+            "daily_transaction_capacities": {
+              "1000": {
+                "false_positives": 2947,
+                "precision": 0.017666666666666667,
+                "recall": 0.07391910739191074,
+                "selected_transactions": 3000,
+                "transaction_budget_per_day": 1000,
+                "true_positives": 53
+              },
+              "250": {
+                "false_positives": 725,
+                "precision": 0.03333333333333333,
+                "recall": 0.03486750348675035,
+                "selected_transactions": 750,
+                "transaction_budget_per_day": 250,
+                "true_positives": 25
+              },
+              "50": {
+                "false_positives": 142,
+                "precision": 0.05333333333333334,
+                "recall": 0.011157601115760111,
+                "selected_transactions": 150,
+                "transaction_budget_per_day": 50,
+                "true_positives": 8
+              },
+              "5000": {
+                "false_positives": 14838,
+                "precision": 0.0108,
+                "recall": 0.22594142259414227,
+                "selected_transactions": 15000,
+                "transaction_budget_per_day": 5000,
+                "true_positives": 162
+              }
+            },
+            "utc_days": 3
+          },
+          "roc_auc": 0.7917772931594532
+        },
+        {
+          "auprc": 0.027024520750164586,
+          "feature_set": "graph_plus_causal_numeric_transaction_attributes",
+          "fixed_configuration": "existing_shape",
+          "fixed_n_estimators": 327,
+          "positive_count": 717,
+          "positive_prevalence": 0.0015687492889211732,
+          "review_capacity_metrics": {
+            "daily_transaction_capacities": {
+              "1000": {
+                "false_positives": 2875,
+                "precision": 0.041666666666666664,
+                "recall": 0.17433751743375175,
+                "selected_transactions": 3000,
+                "transaction_budget_per_day": 1000,
+                "true_positives": 125
+              },
+              "250": {
+                "false_positives": 691,
+                "precision": 0.07866666666666666,
+                "recall": 0.08228730822873083,
+                "selected_transactions": 750,
+                "transaction_budget_per_day": 250,
+                "true_positives": 59
+              },
+              "50": {
+                "false_positives": 132,
+                "precision": 0.12,
+                "recall": 0.02510460251046025,
+                "selected_transactions": 150,
+                "transaction_budget_per_day": 50,
+                "true_positives": 18
+              },
+              "5000": {
+                "false_positives": 14732,
+                "precision": 0.017866666666666666,
+                "recall": 0.3737796373779637,
+                "selected_transactions": 15000,
+                "transaction_budget_per_day": 5000,
+                "true_positives": 268
+              }
+            },
+            "utc_days": 3
+          },
+          "roc_auc": 0.8780080450879948
+        },
+        {
+          "auprc": 0.16168406015907666,
+          "feature_set": "graph_plus_causal_currency_and_payment_categories",
+          "fixed_configuration": "regularized_attribute_shape",
+          "fixed_n_estimators": 547,
+          "positive_count": 717,
+          "positive_prevalence": 0.0015687492889211732,
+          "review_capacity_metrics": {
+            "daily_transaction_capacities": {
+              "1000": {
+                "false_positives": 2700,
+                "precision": 0.1,
+                "recall": 0.41841004184100417,
+                "selected_transactions": 3000,
+                "transaction_budget_per_day": 1000,
+                "true_positives": 300
+              },
+              "250": {
+                "false_positives": 571,
+                "precision": 0.23866666666666667,
+                "recall": 0.2496513249651325,
+                "selected_transactions": 750,
+                "transaction_budget_per_day": 250,
+                "true_positives": 179
+              },
+              "50": {
+                "false_positives": 81,
+                "precision": 0.46,
+                "recall": 0.09623430962343096,
+                "selected_transactions": 150,
+                "transaction_budget_per_day": 50,
+                "true_positives": 69
+              },
+              "5000": {
+                "false_positives": 14520,
+                "precision": 0.032,
+                "recall": 0.6694560669456067,
+                "selected_transactions": 15000,
+                "transaction_budget_per_day": 5000,
+                "true_positives": 480
+              }
+            },
+            "utc_days": 3
+          },
+          "roc_auc": 0.9671109514088502
+        },
+        {
+          "auprc": 0.13402775696182087,
+          "feature_set": "graph_plus_causal_transaction_categories",
+          "fixed_configuration": "regularized_attribute_shape",
+          "fixed_n_estimators": 112,
+          "positive_count": 717,
+          "positive_prevalence": 0.0015687492889211732,
+          "review_capacity_metrics": {
+            "daily_transaction_capacities": {
+              "1000": {
+                "false_positives": 2767,
+                "precision": 0.07766666666666666,
+                "recall": 0.32496513249651326,
+                "selected_transactions": 3000,
+                "transaction_budget_per_day": 1000,
+                "true_positives": 233
+              },
+              "250": {
+                "false_positives": 621,
+                "precision": 0.172,
+                "recall": 0.1799163179916318,
+                "selected_transactions": 750,
+                "transaction_budget_per_day": 250,
+                "true_positives": 129
+              },
+              "50": {
+                "false_positives": 90,
+                "precision": 0.4,
+                "recall": 0.08368200836820083,
+                "selected_transactions": 150,
+                "transaction_budget_per_day": 50,
+                "true_positives": 60
+              },
+              "5000": {
+                "false_positives": 14534,
+                "precision": 0.031066666666666666,
+                "recall": 0.6499302649930265,
+                "selected_transactions": 15000,
+                "transaction_budget_per_day": 5000,
+                "true_positives": 466
+              }
+            },
+            "utc_days": 3
+          },
+          "roc_auc": 0.9621265308605542
+        }
+      ],
+      "name": "fold_2"
+    },
+    {
+      "evaluation_range": [
+        2437463,
+        3046861
+      ],
+      "evaluation_timestamp_start": 1662361500,
+      "fit_range": [
+        0,
+        2437463
+      ],
+      "fit_timestamp_end": 1662361440,
+      "models": [
+        {
+          "auprc": 0.018680364025002203,
+          "feature_set": "graph_only",
+          "fixed_configuration": "existing_shape",
+          "fixed_n_estimators": 175,
+          "positive_count": 653,
+          "positive_prevalence": 0.0010715492994725943,
+          "review_capacity_metrics": {
+            "daily_transaction_capacities": {
+              "1000": {
+                "false_positives": 1921,
+                "precision": 0.0395,
+                "recall": 0.12098009188361408,
+                "selected_transactions": 2000,
+                "transaction_budget_per_day": 1000,
+                "true_positives": 79
+              },
+              "250": {
+                "false_positives": 461,
+                "precision": 0.078,
+                "recall": 0.05972434915773354,
+                "selected_transactions": 500,
+                "transaction_budget_per_day": 250,
+                "true_positives": 39
+              },
+              "50": {
+                "false_positives": 89,
+                "precision": 0.11,
+                "recall": 0.016845329249617153,
+                "selected_transactions": 100,
+                "transaction_budget_per_day": 50,
+                "true_positives": 11
+              },
+              "5000": {
+                "false_positives": 9812,
+                "precision": 0.0188,
+                "recall": 0.2879019908116386,
+                "selected_transactions": 10000,
+                "transaction_budget_per_day": 5000,
+                "true_positives": 188
+              }
+            },
+            "utc_days": 2
+          },
+          "roc_auc": 0.8723426062585493
+        },
+        {
+          "auprc": 0.05667324164927214,
+          "feature_set": "graph_plus_causal_numeric_transaction_attributes",
+          "fixed_configuration": "existing_shape",
+          "fixed_n_estimators": 327,
+          "positive_count": 653,
+          "positive_prevalence": 0.0010715492994725943,
+          "review_capacity_metrics": {
+            "daily_transaction_capacities": {
+              "1000": {
+                "false_positives": 1868,
+                "precision": 0.066,
+                "recall": 0.20214395099540583,
+                "selected_transactions": 2000,
+                "transaction_budget_per_day": 1000,
+                "true_positives": 132
+              },
+              "250": {
+                "false_positives": 421,
+                "precision": 0.158,
+                "recall": 0.12098009188361408,
+                "selected_transactions": 500,
+                "transaction_budget_per_day": 250,
+                "true_positives": 79
+              },
+              "50": {
+                "false_positives": 60,
+                "precision": 0.4,
+                "recall": 0.06125574272588055,
+                "selected_transactions": 100,
+                "transaction_budget_per_day": 50,
+                "true_positives": 40
+              },
+              "5000": {
+                "false_positives": 9733,
+                "precision": 0.0267,
+                "recall": 0.40888208269525267,
+                "selected_transactions": 10000,
+                "transaction_budget_per_day": 5000,
+                "true_positives": 267
+              }
+            },
+            "utc_days": 2
+          },
+          "roc_auc": 0.8902750275882659
+        },
+        {
+          "auprc": 0.15861594491396624,
+          "feature_set": "graph_plus_causal_currency_and_payment_categories",
+          "fixed_configuration": "regularized_attribute_shape",
+          "fixed_n_estimators": 547,
+          "positive_count": 653,
+          "positive_prevalence": 0.0010715492994725943,
+          "review_capacity_metrics": {
+            "daily_transaction_capacities": {
+              "1000": {
+                "false_positives": 1714,
+                "precision": 0.143,
+                "recall": 0.43797856049004597,
+                "selected_transactions": 2000,
+                "transaction_budget_per_day": 1000,
+                "true_positives": 286
+              },
+              "250": {
+                "false_positives": 338,
+                "precision": 0.324,
+                "recall": 0.24808575803981622,
+                "selected_transactions": 500,
+                "transaction_budget_per_day": 250,
+                "true_positives": 162
+              },
+              "50": {
+                "false_positives": 33,
+                "precision": 0.67,
+                "recall": 0.10260336906584992,
+                "selected_transactions": 100,
+                "transaction_budget_per_day": 50,
+                "true_positives": 67
+              },
+              "5000": {
+                "false_positives": 9546,
+                "precision": 0.0454,
+                "recall": 0.6952526799387443,
+                "selected_transactions": 10000,
+                "transaction_budget_per_day": 5000,
+                "true_positives": 454
+              }
+            },
+            "utc_days": 2
+          },
+          "roc_auc": 0.9729380647657634
+        },
+        {
+          "auprc": 0.15869926267061807,
+          "feature_set": "graph_plus_causal_transaction_categories",
+          "fixed_configuration": "regularized_attribute_shape",
+          "fixed_n_estimators": 112,
+          "positive_count": 653,
+          "positive_prevalence": 0.0010715492994725943,
+          "review_capacity_metrics": {
+            "daily_transaction_capacities": {
+              "1000": {
+                "false_positives": 1765,
+                "precision": 0.1175,
+                "recall": 0.35987748851454826,
+                "selected_transactions": 2000,
+                "transaction_budget_per_day": 1000,
+                "true_positives": 235
+              },
+              "250": {
+                "false_positives": 376,
+                "precision": 0.248,
+                "recall": 0.18989280245022971,
+                "selected_transactions": 500,
+                "transaction_budget_per_day": 250,
+                "true_positives": 124
+              },
+              "50": {
+                "false_positives": 46,
+                "precision": 0.54,
+                "recall": 0.08269525267993874,
+                "selected_transactions": 100,
+                "transaction_budget_per_day": 50,
+                "true_positives": 54
+              },
+              "5000": {
+                "false_positives": 9589,
+                "precision": 0.0411,
+                "recall": 0.6294027565084227,
+                "selected_transactions": 10000,
+                "transaction_budget_per_day": 5000,
+                "true_positives": 411
+              }
+            },
+            "utc_days": 2
+          },
+          "roc_auc": 0.9680700510327419
+        }
+      ],
+      "name": "fold_3"
+    }
+  ],
+  "input_hashes": {
+    "features": "93254b29311de9fb7f2120ad6c347cdf455b6ce0fe3c17056e06f360e36d774f",
+    "mapping": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+    "raw_transactions": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040"
+  },
+  "interpretation": "This checks temporal stability inside historical training data. It is not independent confirmation because feature/configuration exploration used this training history. A later labelled window or independent compatible dataset remains necessary before threshold selection or any release decision.",
+  "release_artifacts_modified": false,
+  "same_timestamp_policy": "features read graph state before the timestamp group; apply group graph updates only after every group row is emitted",
+  "source_label_column_read": false,
+  "study": "train-only walk-forward robustness check for transaction-attribute model candidate",
+  "test_labels_used": false,
+  "test_rows_loaded": false,
+  "validation_labels_used": false,
+  "validation_rows_loaded": false
+}

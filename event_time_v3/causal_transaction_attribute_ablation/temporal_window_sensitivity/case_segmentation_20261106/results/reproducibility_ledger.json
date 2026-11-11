@@ -1,0 +1,35 @@
+{
+  "all_releases_manual_review_only": true,
+  "automated_actions_enabled": false,
+  "checks": {
+    "budget_csv_identical": true,
+    "markdown_identical": true,
+    "protected_hashes_after_identical": true,
+    "protected_hashes_before_identical": true,
+    "reports_semantically_identical": true
+  },
+  "determinism_check": "determinism_check.json",
+  "determinism_passed": true,
+  "experiment": "review-case segmentation sensitivity, validation-only",
+  "files_sha256": {
+    "results/determinism_check.json": "ff31c16d0f363c8b5c9732e689b81f5122c60efe36bcdb86c6d2674ebd0d3bd3",
+    "results/run_01/budget_summary.csv": "514fa6f04a4f4443b91d4a02f09c39463353ee010fdd42ba989a92cb2c81232f",
+    "results/run_01/hash_ledger.json": "8c9842da2fffbb988c749153f0f58cfade4ffc3722bd1411c3b1fa4af1af0d0d",
+    "results/run_01/protected_hashes_after.json": "7de09bdca007c982f131f858dc58c39709875b6e01e9f91b0ebc60b9c2d3dea5",
+    "results/run_01/protected_hashes_before.json": "7de09bdca007c982f131f858dc58c39709875b6e01e9f91b0ebc60b9c2d3dea5",
+    "results/run_01/report.json": "f11fc1129f9a0676ae9a2b05198499d1066e1b5ee229760b76109754ed3613a4",
+    "results/run_01/report.md": "dbfdf6921616acee0da154d6762ab8bf011e8da3035e8d667aa879a628ea7904",
+    "results/run_02/budget_summary.csv": "514fa6f04a4f4443b91d4a02f09c39463353ee010fdd42ba989a92cb2c81232f",
+    "results/run_02/hash_ledger.json": "bd1b4917df39d142c0c538e3eb109f85284d7b6489a907d5a9461b00bb3552ef",
+    "results/run_02/protected_hashes_after.json": "7de09bdca007c982f131f858dc58c39709875b6e01e9f91b0ebc60b9c2d3dea5",
+    "results/run_02/protected_hashes_before.json": "7de09bdca007c982f131f858dc58c39709875b6e01e9f91b0ebc60b9c2d3dea5",
+    "results/run_02/report.json": "f863371f223356039c3c61c1d25e0cb4bc0c6b30cde31b6cadaf98e22e8da457",
+    "results/run_02/report.md": "dbfdf6921616acee0da154d6762ab8bf011e8da3035e8d667aa879a628ea7904"
+  },
+  "note": "The README was expanded with final findings after both analysis runs. The computation does not read README content; the per-run source hash ledgers preserve the exact documentation hash present at each run.",
+  "protected_artifacts_unchanged_in_both_runs": true,
+  "run_directories": [
+    "run_01",
+    "run_02"
+  ]
+}

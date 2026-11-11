@@ -1,0 +1,4767 @@
+{
+  "analysis": "offline connected-case ranking comparison; labels are used after selection only for metrics",
+  "budgets_cases_per_utc_day": [
+    50,
+    100,
+    250,
+    500
+  ],
+  "candidate_pool_policy": {
+    "ml_v1_score": "all transaction rows ranked by existing v1 LightGBM scores",
+    "ml_v3_score": "all transaction rows ranked by existing v3 LightGBM scores",
+    "motif_focused": "union of one-signal account-rule candidates and existing production M6 streaming candidates, ranked with label-free motif priorities",
+    "one_signal_rules": "offline corrected-24h one-signal account-rule candidates",
+    "two_signal_rules": "offline corrected-24h two-signal account-rule candidates"
+  },
+  "daily_case_definition": "candidate transactions linked transitively by shared sender IDs or shared receiver IDs within a UTC day and chronological split; sender and receiver roles do not cross-link",
+  "development_comparison": {
+    "baseline": "two_signal_rules",
+    "criterion": "higher pattern-transaction recall or any/full ring coverage at the same daily case budget, with labeled transaction precision no lower than the two-signal baseline",
+    "methods": {
+      "ml_v1_score": {
+        "budgets": {
+          "100": {
+            "full_ring_coverage_delta": 0.25,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.468975468975469,
+            "precision_delta": -0.007125581363004056,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.5535714285714286
+          },
+          "250": {
+            "full_ring_coverage_delta": 0.4375,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.5266955266955267,
+            "precision_delta": -0.005922527572318858,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.5833333333333334
+          },
+          "50": {
+            "full_ring_coverage_delta": 0.25,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.43722943722943725,
+            "precision_delta": -0.007964295379934058,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.5535714285714286
+          },
+          "500": {
+            "full_ring_coverage_delta": 0.5,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.6060606060606061,
+            "precision_delta": -0.003510156816721868,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.6071428571428572
+          }
+        },
+        "qualifies_at_any_budget": false
+      },
+      "ml_v3_score": {
+        "budgets": {
+          "100": {
+            "full_ring_coverage_delta": 0.25,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.38672438672438675,
+            "precision_delta": -0.00736278139522012,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.4642857142857143
+          },
+          "250": {
+            "full_ring_coverage_delta": 0.25,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.39826839826839827,
+            "precision_delta": -0.006316430187041685,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.4642857142857143
+          },
+          "50": {
+            "full_ring_coverage_delta": 0.25,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.3852813852813853,
+            "precision_delta": -0.008098244805001998,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.4642857142857143
+          },
+          "500": {
+            "full_ring_coverage_delta": 0.4375,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.44300144300144306,
+            "precision_delta": -0.004036739961648215,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.5297619047619047
+          }
+        },
+        "qualifies_at_any_budget": false
+      },
+      "motif_focused": {
+        "budgets": {
+          "100": {
+            "full_ring_coverage_delta": 0.25,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.2453102453102453,
+            "precision_delta": -0.007443653520895199,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.3214285714285714
+          },
+          "250": {
+            "full_ring_coverage_delta": 0.375,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.26262626262626265,
+            "precision_delta": -0.006395585069357792,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.35714285714285715
+          },
+          "50": {
+            "full_ring_coverage_delta": 0.25,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.2222222222222222,
+            "precision_delta": -0.00819122352001351,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.30952380952380953
+          },
+          "500": {
+            "full_ring_coverage_delta": 0.5625,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.2842712842712843,
+            "precision_delta": -0.004233770465929787,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.39285714285714285
+          }
+        },
+        "qualifies_at_any_budget": false
+      },
+      "one_signal_rules": {
+        "budgets": {
+          "100": {
+            "full_ring_coverage_delta": 0.3125,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.2510822510822511,
+            "precision_delta": -0.007449223568048289,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.3273809523809524
+          },
+          "250": {
+            "full_ring_coverage_delta": 0.3125,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.24963924963924966,
+            "precision_delta": -0.006485882518139679,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.30952380952380953
+          },
+          "50": {
+            "full_ring_coverage_delta": 0.3125,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.2352092352092352,
+            "precision_delta": -0.00819957288392161,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.34523809523809523
+          },
+          "500": {
+            "full_ring_coverage_delta": 0.4375,
+            "improved_pattern_or_ring_coverage": true,
+            "labeled_precision_maintained": false,
+            "pattern_transaction_recall_delta": 0.2698412698412699,
+            "precision_delta": -0.004334088598109147,
+            "qualifies": false,
+            "rings_any_coverage_delta": 0.34523809523809523
+          }
+        },
+        "qualifies_at_any_budget": false
+      }
+    },
+    "selection_split": "validation",
+    "validation_methods_meeting_condition": []
+  },
+  "feature_provenance": {
+    "feature_rows_verified_against_ordered_mapping": true,
+    "future_features_added_in_this_study": false,
+    "v1_timestamp_group_policy": "derive every row from pre-group graph state; apply all group transactions after feature emission",
+    "v3_timestamp_group_policy": "features read graph state before the timestamp group; apply group graph updates only after every group row is emitted"
+  },
+  "generated_utc": null,
+  "hashes": {
+    "HI-Small_Patterns.txt": "2c546b5ce6009e73851f0139af053cf845f08bf92f3bc82fe1eb937dec2ef39b",
+    "HI-Small_Trans.csv": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+    "event_time/lgbm_model.txt": "23cbb6e6a6bed72585716d14674baa529c625cc235261d954fa0b686f362f7e5",
+    "event_time/m6_final_20261103/streaming_flags.csv": "325d3ca061fb75af3d18c1626a63d9cd94cf07db79cb0b0ecd842b1e8e8b672d",
+    "event_time/ml_features.csv": "a12733c1ec86d8cc7adb20e843e1ecc88ab9970fb3f8272e1b54b7739d73bc36",
+    "event_time/run_summary.json": "1c678d560b8e7cb6c14c3a827d55c0d1eac2d9bacd04abf3ff0d15bd8ff5d19b",
+    "event_time_v3/lgbm_model.txt": "0db12d00a455c26785c2df439a8cea6babea0b2ca64a19b9942f34f141b2f9bc",
+    "event_time_v3/ml_features.csv": "93254b29311de9fb7f2120ad6c347cdf455b6ce0fe3c17056e06f360e36d774f",
+    "event_time_v3/ordered_transactions.csv": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+    "event_time_v3/pattern_ablation/one_signal_candidates.csv": "0a987bee7756cfefd26ca0eb1bef7ee0dff3c79127a20b651fc7486fc7a105a3",
+    "event_time_v3/pattern_ablation/two_signal_candidates.csv": "2f6dcf814ccd151d99c944e96a9fa4ca729f9ce1af2514a4d5bf34f563e18df6",
+    "event_time_v3/split_manifest.json": "2d592268ccd9fd936f6be75ed61e61b4fa7f661e655aad86d7538ba2584ede9e"
+  },
+  "motif_scope_note": "motif_focused is a label-free ranking of existing event-time one-signal and M6 motif/rule codes; this study adds no new detector and does not claim a dedicated detector for every supplied pattern class",
+  "pattern_join": {
+    "method": "exact equality across all 11 raw transaction columns",
+    "pattern_transactions": 3209,
+    "rings": 370,
+    "unique_event_positions": 3209
+  },
+  "rankers": {
+    "ml_v1_score": {
+      "case_score": "maximum member transaction score",
+      "case_unit": "same UTC day and split; transitive shared sender IDs or shared receiver IDs; sender and receiver roles are kept separate",
+      "description": "ml_v1_score",
+      "selection_uses_labels": false,
+      "splits": {
+        "test": {
+          "budgets": {
+            "100": {
+              "available_cases": 195917,
+              "case_hit_rate": 0.5601374570446735,
+              "cases_with_at_least_one_labeled_positive": 326,
+              "daily_case_budget": 100,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.22105263157894736,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 21,
+              "mean_transactions_per_selected_case": 690.671821305842,
+              "pattern_transaction_recall": 0.6915608663181478,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 926,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.5405405405405406,
+                  "selected": 40,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.5504587155963303,
+                  "selected": 60,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.6861313868613139,
+                  "selected": 94,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.6428571428571429,
+                  "selected": 90,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.7955112219451371,
+                  "selected": 319,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.6511627906976745,
+                  "selected": 56,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.7857142857142857,
+                  "selected": 198,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.4928571428571429,
+                  "selected": 69,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 1082,
+              "repeat_case_rate": 0.49312714776632305,
+              "repeat_cases": 287,
+              "rings_any_coverage": 0.78125,
+              "rings_with_any_selected_pattern_transaction": 150,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 401971,
+              "selected_case_size_max_transactions": 376616,
+              "selected_case_size_p50_transactions": 3.0,
+              "selected_case_size_p90_transactions": 13.0,
+              "selected_cases": 582,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.002691736468551214,
+              "transaction_recall": 0.6021146355036171
+            },
+            "250": {
+              "available_cases": 195917,
+              "case_hit_rate": 0.38045540796963945,
+              "cases_with_at_least_one_labeled_positive": 401,
+              "daily_case_budget": 250,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.30526315789473685,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 29,
+              "mean_transactions_per_selected_case": 385.23434535104366,
+              "pattern_transaction_recall": 0.7699775952203136,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 1031,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.6216216216216216,
+                  "selected": 46,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.6788990825688074,
+                  "selected": 74,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.7226277372262774,
+                  "selected": 99,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.7142857142857143,
+                  "selected": 100,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.8753117206982544,
+                  "selected": 351,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.7209302325581395,
+                  "selected": 62,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.8492063492063492,
+                  "selected": 214,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.6071428571428571,
+                  "selected": 85,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 1199,
+              "repeat_case_rate": 0.3538899430740038,
+              "repeat_cases": 373,
+              "rings_any_coverage": 0.828125,
+              "rings_with_any_selected_pattern_transaction": 159,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 406037,
+              "selected_case_size_max_transactions": 376616,
+              "selected_case_size_p50_transactions": 4.0,
+              "selected_case_size_p90_transactions": 14.0,
+              "selected_cases": 1054,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.0029529328607984,
+              "transaction_recall": 0.6672231496939344
+            },
+            "50": {
+              "available_cases": 195917,
+              "case_hit_rate": 0.6457142857142857,
+              "cases_with_at_least_one_labeled_positive": 226,
+              "daily_case_budget": 50,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.09473684210526316,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 9,
+              "mean_transactions_per_selected_case": 1109.3057142857142,
+              "pattern_transaction_recall": 0.5817774458551157,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 779,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.33783783783783783,
+                  "selected": 25,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.42201834862385323,
+                  "selected": 46,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.5766423357664233,
+                  "selected": 79,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.6,
+                  "selected": 84,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.7107231920199502,
+                  "selected": 285,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.5581395348837209,
+                  "selected": 48,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.6428571428571429,
+                  "selected": 162,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.35714285714285715,
+                  "selected": 50,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 916,
+              "repeat_case_rate": 0.5628571428571428,
+              "repeat_cases": 197,
+              "rings_any_coverage": 0.7395833333333334,
+              "rings_with_any_selected_pattern_transaction": 142,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 388257,
+              "selected_case_size_max_transactions": 376616,
+              "selected_case_size_p50_transactions": 4.0,
+              "selected_case_size_p90_transactions": 13.100000000000023,
+              "selected_cases": 350,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.002359262035198335,
+              "transaction_recall": 0.5097384529771842
+            },
+            "500": {
+              "available_cases": 195917,
+              "case_hit_rate": 0.24611973392461198,
+              "cases_with_at_least_one_labeled_positive": 444,
+              "daily_case_budget": 500,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.3368421052631579,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 32,
+              "mean_transactions_per_selected_case": 228.029933481153,
+              "pattern_transaction_recall": 0.7983569828230023,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 1069,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.6486486486486487,
+                  "selected": 48,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.7431192660550459,
+                  "selected": 81,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.8029197080291971,
+                  "selected": 110,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.7571428571428571,
+                  "selected": 106,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.8802992518703242,
+                  "selected": 353,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.7209302325581395,
+                  "selected": 62,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.8650793650793651,
+                  "selected": 218,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.65,
+                  "selected": 91,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 1258,
+              "repeat_case_rate": 0.2660753880266075,
+              "repeat_cases": 480,
+              "rings_any_coverage": 0.8333333333333334,
+              "rings_with_any_selected_pattern_transaction": 160,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 411366,
+              "selected_case_size_max_transactions": 376616,
+              "selected_case_size_p50_transactions": 4.0,
+              "selected_case_size_p90_transactions": 14.0,
+              "selected_cases": 1804,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.0030581039755351682,
+              "transaction_recall": 0.7000556483027268
+            }
+          },
+          "days": 11,
+          "eligible_cases": 195917,
+          "eligible_transactions": 1015564,
+          "event_time_positions": [
+            4062781,
+            5078345
+          ],
+          "pattern_transactions": 1339,
+          "positive_transactions": 1797,
+          "rows": 1015564
+        },
+        "train": {
+          "budgets": {
+            "100": {
+              "available_cases": 517645,
+              "case_hit_rate": 0.2816666666666667,
+              "cases_with_at_least_one_labeled_positive": 169,
+              "daily_case_budget": 100,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.33653846153846156,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 35,
+              "mean_transactions_per_selected_case": 2616.975,
+              "pattern_transaction_recall": 0.5870858113848768,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 691,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.5323741007194245,
+                  "selected": 74,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.48672566371681414,
+                  "selected": 55,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.6068376068376068,
+                  "selected": 71,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.5474452554744526,
+                  "selected": 75,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.6976744186046512,
+                  "selected": 150,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.4666666666666667,
+                  "selected": 28,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.7180616740088106,
+                  "selected": 163,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.4437869822485207,
+                  "selected": 75,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 1271,
+              "repeat_case_rate": 0.755,
+              "repeat_cases": 453,
+              "rings_any_coverage": 0.7788944723618091,
+              "rings_with_any_selected_pattern_transaction": 155,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1570185,
+              "selected_case_size_max_transactions": 792098,
+              "selected_case_size_p50_transactions": 6.0,
+              "selected_case_size_p90_transactions": 28.0,
+              "selected_cases": 600,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0008094587580444343,
+              "transaction_recall": 0.5533304309969526
+            },
+            "250": {
+              "available_cases": 517645,
+              "case_hit_rate": 0.18533333333333332,
+              "cases_with_at_least_one_labeled_positive": 278,
+              "daily_case_budget": 250,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.3557692307692308,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 37,
+              "mean_transactions_per_selected_case": 1065.128,
+              "pattern_transaction_recall": 0.659303313508921,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 776,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.6546762589928058,
+                  "selected": 91,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.584070796460177,
+                  "selected": 66,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.6495726495726496,
+                  "selected": 76,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.5912408759124088,
+                  "selected": 81,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.7674418604651163,
+                  "selected": 165,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.5,
+                  "selected": 30,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.788546255506608,
+                  "selected": 179,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.5207100591715976,
+                  "selected": 88,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 1429,
+              "repeat_case_rate": 0.738,
+              "repeat_cases": 1107,
+              "rings_any_coverage": 0.8341708542713567,
+              "rings_with_any_selected_pattern_transaction": 166,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1597692,
+              "selected_case_size_max_transactions": 792098,
+              "selected_case_size_p50_transactions": 6.0,
+              "selected_case_size_p90_transactions": 25.0,
+              "selected_cases": 1500,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0008944151939172256,
+              "transaction_recall": 0.6221158032215934
+            },
+            "50": {
+              "available_cases": 517645,
+              "case_hit_rate": 0.38333333333333336,
+              "cases_with_at_least_one_labeled_positive": 115,
+              "daily_case_budget": 50,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.3173076923076923,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 33,
+              "mean_transactions_per_selected_case": 5220.98,
+              "pattern_transaction_recall": 0.5454545454545454,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 642,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.5107913669064749,
+                  "selected": 71,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.45132743362831856,
+                  "selected": 51,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.48717948717948717,
+                  "selected": 57,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.48175182481751827,
+                  "selected": 66,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.6511627906976745,
+                  "selected": 140,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.43333333333333335,
+                  "selected": 26,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.6960352422907489,
+                  "selected": 158,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.4319526627218935,
+                  "selected": 73,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 1192,
+              "repeat_case_rate": 0.7566666666666667,
+              "repeat_cases": 227,
+              "rings_any_coverage": 0.7437185929648241,
+              "rings_with_any_selected_pattern_transaction": 148,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1566294,
+              "selected_case_size_max_transactions": 792098,
+              "selected_case_size_p50_transactions": 6.0,
+              "selected_case_size_p90_transactions": 38.0,
+              "selected_cases": 300,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0007610320923147251,
+              "transaction_recall": 0.5189377448846322
+            },
+            "500": {
+              "available_cases": 517645,
+              "case_hit_rate": 0.14,
+              "cases_with_at_least_one_labeled_positive": 420,
+              "daily_case_budget": 500,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.4423076923076923,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 46,
+              "mean_transactions_per_selected_case": 538.3063333333333,
+              "pattern_transaction_recall": 0.7408666100254885,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 872,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.7194244604316546,
+                  "selected": 100,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.6637168141592921,
+                  "selected": 75,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.7606837606837606,
+                  "selected": 89,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.6934306569343066,
+                  "selected": 95,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.8558139534883721,
+                  "selected": 184,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.6166666666666667,
+                  "selected": 37,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.8061674008810573,
+                  "selected": 183,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.6449704142011834,
+                  "selected": 109,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 1612,
+              "repeat_case_rate": 0.741,
+              "repeat_cases": 2223,
+              "rings_any_coverage": 0.8793969849246231,
+              "rings_with_any_selected_pattern_transaction": 175,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1614919,
+              "selected_case_size_max_transactions": 792098,
+              "selected_case_size_p50_transactions": 5.0,
+              "selected_case_size_p90_transactions": 22.0,
+              "selected_cases": 3000,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0009981924790035909,
+              "transaction_recall": 0.7017849368741838
+            }
+          },
+          "days": 6,
+          "eligible_cases": 517645,
+          "eligible_transactions": 3046861,
+          "event_time_positions": [
+            0,
+            3046861
+          ],
+          "pattern_transactions": 1177,
+          "positive_transactions": 2297,
+          "rows": 3046861
+        },
+        "validation": {
+          "budgets": {
+            "100": {
+              "available_cases": 181996,
+              "case_hit_rate": 0.25666666666666665,
+              "cases_with_at_least_one_labeled_positive": 77,
+              "daily_case_budget": 100,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.25,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 4,
+              "mean_transactions_per_selected_case": 834.9033333333333,
+              "pattern_transaction_recall": 0.5223665223665224,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 362,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.38,
+                  "selected": 19,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.5230769230769231,
+                  "selected": 34,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.28125,
+                  "selected": 18,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.5692307692307692,
+                  "selected": 37,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.56,
+                  "selected": 56,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.5777777777777777,
+                  "selected": 26,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.7551020408163265,
+                  "selected": 111,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.3885350318471338,
+                  "selected": 61,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 516,
+              "repeat_case_rate": 0.11666666666666667,
+              "repeat_cases": 35,
+              "rings_any_coverage": 0.6428571428571429,
+              "rings_with_any_selected_pattern_transaction": 108,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 250471,
+              "selected_case_size_max_transactions": 175585,
+              "selected_case_size_p50_transactions": 5.0,
+              "selected_case_size_p90_transactions": 26.0,
+              "selected_cases": 300,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.0020601187363008095,
+              "transaction_recall": 0.47645429362880887
+            },
+            "250": {
+              "available_cases": 181996,
+              "case_hit_rate": 0.17733333333333334,
+              "cases_with_at_least_one_labeled_positive": 133,
+              "daily_case_budget": 250,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.4375,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 7,
+              "mean_transactions_per_selected_case": 346.90933333333334,
+              "pattern_transaction_recall": 0.6060606060606061,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 420,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.52,
+                  "selected": 26,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.5846153846153846,
+                  "selected": 38,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.359375,
+                  "selected": 23,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.7384615384615385,
+                  "selected": 48,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.66,
+                  "selected": 66,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.6444444444444445,
+                  "selected": 29,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.8027210884353742,
+                  "selected": 118,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.4585987261146497,
+                  "selected": 72,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 600,
+              "repeat_case_rate": 0.11733333333333333,
+              "repeat_cases": 88,
+              "rings_any_coverage": 0.7083333333333334,
+              "rings_with_any_selected_pattern_transaction": 119,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 260182,
+              "selected_case_size_max_transactions": 175585,
+              "selected_case_size_p50_transactions": 4.0,
+              "selected_case_size_p90_transactions": 24.100000000000023,
+              "selected_cases": 750,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.0023060780530551692,
+              "transaction_recall": 0.554016620498615
+            },
+            "50": {
+              "available_cases": 181996,
+              "case_hit_rate": 0.35333333333333333,
+              "cases_with_at_least_one_labeled_positive": 53,
+              "daily_case_budget": 50,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.25,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 4,
+              "mean_transactions_per_selected_case": 1662.2333333333333,
+              "pattern_transaction_recall": 0.4790764790764791,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 332,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.38,
+                  "selected": 19,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.49230769230769234,
+                  "selected": 32,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.28125,
+                  "selected": 18,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.5384615384615384,
+                  "selected": 35,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.49,
+                  "selected": 49,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.5111111111111111,
+                  "selected": 23,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.673469387755102,
+                  "selected": 99,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.3630573248407643,
+                  "selected": 57,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 477,
+              "repeat_case_rate": 0.14666666666666667,
+              "repeat_cases": 22,
+              "rings_any_coverage": 0.6190476190476191,
+              "rings_with_any_selected_pattern_transaction": 104,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 249335,
+              "selected_case_size_max_transactions": 175585,
+              "selected_case_size_p50_transactions": 5.0,
+              "selected_case_size_p90_transactions": 44.39999999999998,
+              "selected_cases": 150,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.0019130888162512284,
+              "transaction_recall": 0.4404432132963989
+            },
+            "500": {
+              "available_cases": 181996,
+              "case_hit_rate": 0.136,
+              "cases_with_at_least_one_labeled_positive": 204,
+              "daily_case_budget": 500,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.5,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 8,
+              "mean_transactions_per_selected_case": 181.898,
+              "pattern_transaction_recall": 0.6940836940836941,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 481,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.62,
+                  "selected": 31,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.6153846153846154,
+                  "selected": 40,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.5625,
+                  "selected": 36,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.7692307692307693,
+                  "selected": 50,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.79,
+                  "selected": 79,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.7111111111111111,
+                  "selected": 32,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.8571428571428571,
+                  "selected": 126,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.554140127388535,
+                  "selected": 87,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 700,
+              "repeat_case_rate": 0.12066666666666667,
+              "repeat_cases": 181,
+              "rings_any_coverage": 0.7440476190476191,
+              "rings_with_any_selected_pattern_transaction": 125,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 272847,
+              "selected_case_size_max_transactions": 175585,
+              "selected_case_size_p50_transactions": 4.0,
+              "selected_case_size_p90_transactions": 22.0,
+              "selected_cases": 1500,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.0025655403944335104,
+              "transaction_recall": 0.6463527239150508
+            }
+          },
+          "days": 3,
+          "eligible_cases": 181996,
+          "eligible_transactions": 1015920,
+          "event_time_positions": [
+            3046861,
+            4062781
+          ],
+          "pattern_transactions": 693,
+          "positive_transactions": 1083,
+          "rows": 1015920
+        }
+      },
+      "tie_break": [
+        "score descending",
+        "earliest timestamp ascending",
+        "source-row position ascending",
+        "stable event-position ascending"
+      ]
+    },
+    "ml_v3_score": {
+      "case_score": "maximum member transaction score",
+      "case_unit": "same UTC day and split; transitive shared sender IDs or shared receiver IDs; sender and receiver roles are kept separate",
+      "description": "ml_v3_score",
+      "selection_uses_labels": false,
+      "splits": {
+        "test": {
+          "budgets": {
+            "100": {
+              "available_cases": 195917,
+              "case_hit_rate": 0.5412371134020618,
+              "cases_with_at_least_one_labeled_positive": 315,
+              "daily_case_budget": 100,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.16842105263157894,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 16,
+              "mean_transactions_per_selected_case": 679.8384879725086,
+              "pattern_transaction_recall": 0.6699029126213593,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 897,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.40540540540540543,
+                  "selected": 30,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.5779816513761468,
+                  "selected": 63,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.7664233576642335,
+                  "selected": 105,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.6214285714285714,
+                  "selected": 87,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.7805486284289277,
+                  "selected": 313,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.6162790697674418,
+                  "selected": 53,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.7380952380952381,
+                  "selected": 186,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.42857142857142855,
+                  "selected": 60,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 1050,
+              "repeat_case_rate": 0.48281786941580757,
+              "repeat_cases": 281,
+              "rings_any_coverage": 0.7760416666666666,
+              "rings_with_any_selected_pattern_transaction": 149,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 395666,
+              "selected_case_size_max_transactions": 376616,
+              "selected_case_size_p50_transactions": 6.0,
+              "selected_case_size_p90_transactions": 23.899999999999977,
+              "selected_cases": 582,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.002653753418287141,
+              "transaction_recall": 0.5843071786310517
+            },
+            "250": {
+              "available_cases": 195917,
+              "case_hit_rate": 0.349146110056926,
+              "cases_with_at_least_one_labeled_positive": 368,
+              "daily_case_budget": 250,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.21052631578947367,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 20,
+              "mean_transactions_per_selected_case": 382.17362428842506,
+              "pattern_transaction_recall": 0.7236743838685586,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 969,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.5135135135135135,
+                  "selected": 38,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.5963302752293578,
+                  "selected": 65,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.8321167883211679,
+                  "selected": 114,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.6928571428571428,
+                  "selected": 97,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.8104738154613467,
+                  "selected": 325,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.627906976744186,
+                  "selected": 54,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.8333333333333334,
+                  "selected": 210,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.4714285714285714,
+                  "selected": 66,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 1141,
+              "repeat_case_rate": 0.34724857685009486,
+              "repeat_cases": 366,
+              "rings_any_coverage": 0.7916666666666666,
+              "rings_with_any_selected_pattern_transaction": 152,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 402811,
+              "selected_case_size_max_transactions": 376616,
+              "selected_case_size_p50_transactions": 7.0,
+              "selected_case_size_p90_transactions": 24.0,
+              "selected_cases": 1054,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.0028325939460441744,
+              "transaction_recall": 0.6349471341124096
+            },
+            "50": {
+              "available_cases": 195917,
+              "case_hit_rate": 0.6342857142857142,
+              "cases_with_at_least_one_labeled_positive": 222,
+              "daily_case_budget": 50,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.08421052631578947,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 8,
+              "mean_transactions_per_selected_case": 1123.7057142857143,
+              "pattern_transaction_recall": 0.5862584017923824,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 785,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.24324324324324326,
+                  "selected": 18,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.4036697247706422,
+                  "selected": 44,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.7153284671532847,
+                  "selected": 98,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.55,
+                  "selected": 77,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.7381546134663342,
+                  "selected": 296,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.4069767441860465,
+                  "selected": 35,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.6904761904761905,
+                  "selected": 174,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.30714285714285716,
+                  "selected": 43,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 928,
+              "repeat_case_rate": 0.5657142857142857,
+              "repeat_cases": 198,
+              "rings_any_coverage": 0.7239583333333334,
+              "rings_with_any_selected_pattern_transaction": 139,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 393297,
+              "selected_case_size_max_transactions": 376616,
+              "selected_case_size_p50_transactions": 6.0,
+              "selected_case_size_p90_transactions": 22.100000000000023,
+              "selected_cases": 350,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.002359539991405986,
+              "transaction_recall": 0.5164162493043962
+            },
+            "500": {
+              "available_cases": 195917,
+              "case_hit_rate": 0.23558758314855877,
+              "cases_with_at_least_one_labeled_positive": 425,
+              "daily_case_budget": 500,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.2736842105263158,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 26,
+              "mean_transactions_per_selected_case": 232.8348115299335,
+              "pattern_transaction_recall": 0.760268857356236,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 1018,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.527027027027027,
+                  "selected": 39,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.6238532110091743,
+                  "selected": 68,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.8394160583941606,
+                  "selected": 115,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.7,
+                  "selected": 98,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.8528678304239401,
+                  "selected": 342,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.7093023255813954,
+                  "selected": 61,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.8968253968253969,
+                  "selected": 226,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.4928571428571429,
+                  "selected": 69,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 1240,
+              "repeat_case_rate": 0.2710643015521064,
+              "repeat_cases": 489,
+              "rings_any_coverage": 0.8177083333333334,
+              "rings_with_any_selected_pattern_transaction": 157,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 420034,
+              "selected_case_size_max_transactions": 376616,
+              "selected_case_size_p50_transactions": 7.0,
+              "selected_case_size_p90_transactions": 24.0,
+              "selected_cases": 1804,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.002952141969459615,
+              "transaction_recall": 0.6900389538119087
+            }
+          },
+          "days": 11,
+          "eligible_cases": 195917,
+          "eligible_transactions": 1015564,
+          "event_time_positions": [
+            4062781,
+            5078345
+          ],
+          "pattern_transactions": 1339,
+          "positive_transactions": 1797,
+          "rows": 1015564
+        },
+        "train": {
+          "budgets": {
+            "100": {
+              "available_cases": 517645,
+              "case_hit_rate": 0.11333333333333333,
+              "cases_with_at_least_one_labeled_positive": 68,
+              "daily_case_budget": 100,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.16346153846153846,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 17,
+              "mean_transactions_per_selected_case": 2632.693333333333,
+              "pattern_transaction_recall": 0.47323704333050126,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 557,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.39568345323741005,
+                  "selected": 55,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.3274336283185841,
+                  "selected": 37,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.6752136752136753,
+                  "selected": 79,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.35036496350364965,
+                  "selected": 48,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.6,
+                  "selected": 129,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.4,
+                  "selected": 24,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.5594713656387665,
+                  "selected": 127,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.3431952662721893,
+                  "selected": 58,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 1115,
+              "repeat_case_rate": 0.7316666666666667,
+              "repeat_cases": 439,
+              "rings_any_coverage": 0.6633165829145728,
+              "rings_with_any_selected_pattern_transaction": 132,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1579616,
+              "selected_case_size_max_transactions": 792098,
+              "selected_case_size_p50_transactions": 11.0,
+              "selected_case_size_p90_transactions": 39.0,
+              "selected_cases": 600,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0007058677552012642,
+              "transaction_recall": 0.48541575968654765
+            },
+            "250": {
+              "available_cases": 517645,
+              "case_hit_rate": 0.1,
+              "cases_with_at_least_one_labeled_positive": 150,
+              "daily_case_budget": 250,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.22115384615384615,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 23,
+              "mean_transactions_per_selected_case": 1072.916,
+              "pattern_transaction_recall": 0.5607476635514018,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 660,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.4316546762589928,
+                  "selected": 60,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.34513274336283184,
+                  "selected": 39,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.7350427350427351,
+                  "selected": 86,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.5036496350364964,
+                  "selected": 69,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.7534883720930232,
+                  "selected": 162,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.43333333333333335,
+                  "selected": 26,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.6916299559471366,
+                  "selected": 157,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.3609467455621302,
+                  "selected": 61,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 1285,
+              "repeat_case_rate": 0.7593333333333333,
+              "repeat_cases": 1139,
+              "rings_any_coverage": 0.6984924623115578,
+              "rings_with_any_selected_pattern_transaction": 139,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1609374,
+              "selected_case_size_max_transactions": 792098,
+              "selected_case_size_p50_transactions": 10.0,
+              "selected_case_size_p90_transactions": 33.0,
+              "selected_cases": 1500,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0007984470980642162,
+              "transaction_recall": 0.5594253373966043
+            },
+            "50": {
+              "available_cases": 517645,
+              "case_hit_rate": 0.14,
+              "cases_with_at_least_one_labeled_positive": 42,
+              "daily_case_budget": 50,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.16346153846153846,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 17,
+              "mean_transactions_per_selected_case": 5217.433333333333,
+              "pattern_transaction_recall": 0.44010195412064573,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 518,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.38848920863309355,
+                  "selected": 54,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.3274336283185841,
+                  "selected": 37,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.5641025641025641,
+                  "selected": 66,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.34306569343065696,
+                  "selected": 47,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.5302325581395348,
+                  "selected": 114,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.38333333333333336,
+                  "selected": 23,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.5242290748898678,
+                  "selected": 119,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.3431952662721893,
+                  "selected": 58,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 1043,
+              "repeat_case_rate": 0.7666666666666667,
+              "repeat_cases": 230,
+              "rings_any_coverage": 0.6381909547738693,
+              "rings_with_any_selected_pattern_transaction": 127,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1565230,
+              "selected_case_size_max_transactions": 792098,
+              "selected_case_size_p50_transactions": 11.5,
+              "selected_case_size_p90_transactions": 46.200000000000045,
+              "selected_cases": 300,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0006663557432454016,
+              "transaction_recall": 0.45407052677405313
+            },
+            "500": {
+              "available_cases": 517645,
+              "case_hit_rate": 0.08,
+              "cases_with_at_least_one_labeled_positive": 240,
+              "daily_case_budget": 500,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.27884615384615385,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 29,
+              "mean_transactions_per_selected_case": 543.1466666666666,
+              "pattern_transaction_recall": 0.6023789294817332,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 709,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.45323741007194246,
+                  "selected": 63,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.3893805309734513,
+                  "selected": 44,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.7521367521367521,
+                  "selected": 88,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.5985401459854015,
+                  "selected": 82,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.8046511627906977,
+                  "selected": 173,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.45,
+                  "selected": 27,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.7224669603524229,
+                  "selected": 164,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.40236686390532544,
+                  "selected": 68,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 1402,
+              "repeat_case_rate": 0.763,
+              "repeat_cases": 2289,
+              "rings_any_coverage": 0.7587939698492462,
+              "rings_with_any_selected_pattern_transaction": 151,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1629440,
+              "selected_case_size_max_transactions": 792098,
+              "selected_case_size_p50_transactions": 8.0,
+              "selected_case_size_p90_transactions": 30.0,
+              "selected_cases": 3000,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0008604183032207384,
+              "transaction_recall": 0.610361340879408
+            }
+          },
+          "days": 6,
+          "eligible_cases": 517645,
+          "eligible_transactions": 3046861,
+          "event_time_positions": [
+            0,
+            3046861
+          ],
+          "pattern_transactions": 1177,
+          "positive_transactions": 2297,
+          "rows": 3046861
+        },
+        "validation": {
+          "budgets": {
+            "100": {
+              "available_cases": 181996,
+              "case_hit_rate": 0.13666666666666666,
+              "cases_with_at_least_one_labeled_positive": 41,
+              "daily_case_budget": 100,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.25,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 4,
+              "mean_transactions_per_selected_case": 852.1133333333333,
+              "pattern_transaction_recall": 0.4401154401154401,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 305,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.32,
+                  "selected": 16,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.38461538461538464,
+                  "selected": 25,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.4375,
+                  "selected": 28,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.5076923076923077,
+                  "selected": 33,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.38,
+                  "selected": 38,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.4,
+                  "selected": 18,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.673469387755102,
+                  "selected": 99,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.3057324840764331,
+                  "selected": 48,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 466,
+              "repeat_case_rate": 0.11666666666666667,
+              "repeat_cases": 35,
+              "rings_any_coverage": 0.5535714285714286,
+              "rings_with_any_selected_pattern_transaction": 93,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 255634,
+              "selected_case_size_max_transactions": 175585,
+              "selected_case_size_p50_transactions": 10.0,
+              "selected_case_size_p90_transactions": 37.0,
+              "selected_cases": 300,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.0018229187040847462,
+              "transaction_recall": 0.43028624192059095
+            },
+            "250": {
+              "available_cases": 181996,
+              "case_hit_rate": 0.09066666666666667,
+              "cases_with_at_least_one_labeled_positive": 68,
+              "daily_case_budget": 250,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.25,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 4,
+              "mean_transactions_per_selected_case": 354.22133333333335,
+              "pattern_transaction_recall": 0.47763347763347763,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 331,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.32,
+                  "selected": 16,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.38461538461538464,
+                  "selected": 25,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.59375,
+                  "selected": 38,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.5384615384615384,
+                  "selected": 35,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.41,
+                  "selected": 41,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.4444444444444444,
+                  "selected": 20,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.7278911564625851,
+                  "selected": 107,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.31210191082802546,
+                  "selected": 49,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 508,
+              "repeat_case_rate": 0.12266666666666666,
+              "repeat_cases": 92,
+              "rings_any_coverage": 0.5892857142857143,
+              "rings_with_any_selected_pattern_transaction": 99,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 265666,
+              "selected_case_size_max_transactions": 175585,
+              "selected_case_size_p50_transactions": 9.5,
+              "selected_case_size_p90_transactions": 34.0,
+              "selected_cases": 750,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.0019121754383323421,
+              "transaction_recall": 0.469067405355494
+            },
+            "50": {
+              "available_cases": 181996,
+              "case_hit_rate": 0.17333333333333334,
+              "cases_with_at_least_one_labeled_positive": 26,
+              "daily_case_budget": 50,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.25,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 4,
+              "mean_transactions_per_selected_case": 1671.22,
+              "pattern_transaction_recall": 0.42712842712842713,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 296,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.3,
+                  "selected": 15,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.35384615384615387,
+                  "selected": 23,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.4375,
+                  "selected": 28,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.5076923076923077,
+                  "selected": 33,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.35,
+                  "selected": 35,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.4,
+                  "selected": 18,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.6598639455782312,
+                  "selected": 97,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.29936305732484075,
+                  "selected": 47,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 446,
+              "repeat_case_rate": 0.12666666666666668,
+              "repeat_cases": 19,
+              "rings_any_coverage": 0.5297619047619048,
+              "rings_with_any_selected_pattern_transaction": 89,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 250683,
+              "selected_case_size_max_transactions": 175585,
+              "selected_case_size_p50_transactions": 11.0,
+              "selected_case_size_p90_transactions": 39.89999999999995,
+              "selected_cases": 150,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.0017791393911832873,
+              "transaction_recall": 0.4118190212373038
+            },
+            "500": {
+              "available_cases": 181996,
+              "case_hit_rate": 0.07533333333333334,
+              "cases_with_at_least_one_labeled_positive": 113,
+              "daily_case_budget": 500,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.4375,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 7,
+              "mean_transactions_per_selected_case": 187.35066666666665,
+              "pattern_transaction_recall": 0.5310245310245311,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 368,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.36,
+                  "selected": 18,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.46153846153846156,
+                  "selected": 30,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.625,
+                  "selected": 40,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.7076923076923077,
+                  "selected": 46,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.46,
+                  "selected": 46,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.5111111111111111,
+                  "selected": 23,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.7891156462585034,
+                  "selected": 116,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.31210191082802546,
+                  "selected": 49,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 573,
+              "repeat_case_rate": 0.112,
+              "repeat_cases": 168,
+              "rings_any_coverage": 0.6666666666666666,
+              "rings_with_any_selected_pattern_transaction": 112,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 281026,
+              "selected_case_size_max_transactions": 175585,
+              "selected_case_size_p50_transactions": 9.0,
+              "selected_case_size_p90_transactions": 30.100000000000136,
+              "selected_cases": 1500,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.002038957249507163,
+              "transaction_recall": 0.5290858725761773
+            }
+          },
+          "days": 3,
+          "eligible_cases": 181996,
+          "eligible_transactions": 1015920,
+          "event_time_positions": [
+            3046861,
+            4062781
+          ],
+          "pattern_transactions": 693,
+          "positive_transactions": 1083,
+          "rows": 1015920
+        }
+      },
+      "tie_break": [
+        "score descending",
+        "earliest timestamp ascending",
+        "source-row position ascending",
+        "stable event-position ascending"
+      ]
+    },
+    "motif_focused": {
+      "case_score": "maximum member transaction score",
+      "case_unit": "same UTC day and split; transitive shared sender IDs or shared receiver IDs; sender and receiver roles are kept separate",
+      "description": "motif_focused",
+      "selection_uses_labels": false,
+      "splits": {
+        "test": {
+          "budgets": {
+            "100": {
+              "available_cases": 64698,
+              "case_hit_rate": 0.3500931098696462,
+              "cases_with_at_least_one_labeled_positive": 188,
+              "daily_case_budget": 100,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.07368421052631578,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 7,
+              "mean_transactions_per_selected_case": 515.2942271880819,
+              "pattern_transaction_recall": 0.46676624346527257,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 625,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.16216216216216217,
+                  "selected": 12,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.3119266055045872,
+                  "selected": 34,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.48175182481751827,
+                  "selected": 66,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.6,
+                  "selected": 84,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.5910224438902744,
+                  "selected": 237,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.16279069767441862,
+                  "selected": 14,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.5952380952380952,
+                  "selected": 150,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.2,
+                  "selected": 28,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 762,
+              "repeat_case_rate": 0.478584729981378,
+              "repeat_cases": 257,
+              "rings_any_coverage": 0.6041666666666666,
+              "rings_with_any_selected_pattern_transaction": 116,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 276713,
+              "selected_case_size_max_transactions": 234654,
+              "selected_case_size_p50_transactions": 5.0,
+              "selected_case_size_p90_transactions": 28.0,
+              "selected_cases": 537,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.002753755696335192,
+              "transaction_recall": 0.4240400667779633
+            },
+            "250": {
+              "available_cases": 64698,
+              "case_hit_rate": 0.19959473150962512,
+              "cases_with_at_least_one_labeled_positive": 197,
+              "daily_case_budget": 250,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.07368421052631578,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 7,
+              "mean_transactions_per_selected_case": 284.5045592705167,
+              "pattern_transaction_recall": 0.4764749813293503,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 638,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.17567567567567569,
+                  "selected": 13,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.3394495412844037,
+                  "selected": 37,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.48175182481751827,
+                  "selected": 66,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.6071428571428571,
+                  "selected": 85,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.6084788029925187,
+                  "selected": 244,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.16279069767441862,
+                  "selected": 14,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.5952380952380952,
+                  "selected": 150,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.20714285714285716,
+                  "selected": 29,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 776,
+              "repeat_case_rate": 0.41033434650455924,
+              "repeat_cases": 405,
+              "rings_any_coverage": 0.6145833333333334,
+              "rings_with_any_selected_pattern_transaction": 118,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 280806,
+              "selected_case_size_max_transactions": 234654,
+              "selected_case_size_p50_transactions": 6.0,
+              "selected_case_size_p90_transactions": 24.0,
+              "selected_cases": 987,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.0027634737149491106,
+              "transaction_recall": 0.4318308291597106
+            },
+            "50": {
+              "available_cases": 64698,
+              "case_hit_rate": 0.40718562874251496,
+              "cases_with_at_least_one_labeled_positive": 136,
+              "daily_case_budget": 50,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.07368421052631578,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 7,
+              "mean_transactions_per_selected_case": 818.3203592814372,
+              "pattern_transaction_recall": 0.3861090365944735,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 517,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.14864864864864866,
+                  "selected": 11,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.22018348623853212,
+                  "selected": 24,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.43795620437956206,
+                  "selected": 60,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.37857142857142856,
+                  "selected": 53,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.5411471321695761,
+                  "selected": 217,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.13953488372093023,
+                  "selected": 12,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.4603174603174603,
+                  "selected": 116,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.17142857142857143,
+                  "selected": 24,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 651,
+              "repeat_case_rate": 0.5149700598802395,
+              "repeat_cases": 172,
+              "rings_any_coverage": 0.5625,
+              "rings_with_any_selected_pattern_transaction": 108,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 273319,
+              "selected_case_size_max_transactions": 234654,
+              "selected_case_size_p50_transactions": 4.0,
+              "selected_case_size_p90_transactions": 29.69999999999999,
+              "selected_cases": 334,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.0023818322180309457,
+              "transaction_recall": 0.3622704507512521
+            },
+            "500": {
+              "available_cases": 64698,
+              "case_hit_rate": 0.12607944732297063,
+              "cases_with_at_least_one_labeled_positive": 219,
+              "daily_case_budget": 500,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.08421052631578947,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 8,
+              "mean_transactions_per_selected_case": 166.32987910189982,
+              "pattern_transaction_recall": 0.5130694548170276,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 687,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.20270270270270271,
+                  "selected": 15,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.3577981651376147,
+                  "selected": 39,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.48905109489051096,
+                  "selected": 67,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.6571428571428571,
+                  "selected": 92,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.6508728179551122,
+                  "selected": 261,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.1744186046511628,
+                  "selected": 15,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.6547619047619048,
+                  "selected": 165,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.2357142857142857,
+                  "selected": 33,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 827,
+              "repeat_case_rate": 0.3696027633851468,
+              "repeat_cases": 642,
+              "rings_any_coverage": 0.6302083333333334,
+              "rings_with_any_selected_pattern_transaction": 121,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 288915,
+              "selected_case_size_max_transactions": 234654,
+              "selected_case_size_p50_transactions": 6.0,
+              "selected_case_size_p90_transactions": 21.40000000000009,
+              "selected_cases": 1737,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.0028624335877334164,
+              "transaction_recall": 0.4602114635503617
+            }
+          },
+          "days": 11,
+          "eligible_cases": 64698,
+          "eligible_transactions": 527252,
+          "event_time_positions": [
+            4062781,
+            5078345
+          ],
+          "pattern_transactions": 1339,
+          "positive_transactions": 1797,
+          "rows": 1015564
+        },
+        "train": {
+          "budgets": {
+            "100": {
+              "available_cases": 229141,
+              "case_hit_rate": 0.07,
+              "cases_with_at_least_one_labeled_positive": 42,
+              "daily_case_budget": 100,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.16346153846153846,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 17,
+              "mean_transactions_per_selected_case": 1716.6383333333333,
+              "pattern_transaction_recall": 0.3092608326253186,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 364,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.2014388489208633,
+                  "selected": 28,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.26548672566371684,
+                  "selected": 30,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.41025641025641024,
+                  "selected": 48,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.35766423357664234,
+                  "selected": 49,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.3813953488372093,
+                  "selected": 82,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.26666666666666666,
+                  "selected": 16,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.32599118942731276,
+                  "selected": 74,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.21893491124260356,
+                  "selected": 37,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 813,
+              "repeat_case_rate": 0.7983333333333333,
+              "repeat_cases": 479,
+              "rings_any_coverage": 0.5226130653266332,
+              "rings_with_any_selected_pattern_transaction": 104,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1029983,
+              "selected_case_size_max_transactions": 436379,
+              "selected_case_size_p50_transactions": 11.0,
+              "selected_case_size_p90_transactions": 46.10000000000002,
+              "selected_cases": 600,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0007893334161825972,
+              "transaction_recall": 0.35393992163691773
+            },
+            "250": {
+              "available_cases": 229141,
+              "case_hit_rate": 0.038,
+              "cases_with_at_least_one_labeled_positive": 57,
+              "daily_case_budget": 250,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.16346153846153846,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 17,
+              "mean_transactions_per_selected_case": 694.272,
+              "pattern_transaction_recall": 0.32795242141036535,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 386,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.2014388489208633,
+                  "selected": 28,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.2831858407079646,
+                  "selected": 32,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.41025641025641024,
+                  "selected": 48,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.35766423357664234,
+                  "selected": 49,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.413953488372093,
+                  "selected": 89,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.2833333333333333,
+                  "selected": 17,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.3656387665198238,
+                  "selected": 83,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.23668639053254437,
+                  "selected": 40,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 840,
+              "repeat_case_rate": 0.804,
+              "repeat_cases": 1206,
+              "rings_any_coverage": 0.5376884422110553,
+              "rings_with_any_selected_pattern_transaction": 107,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1041408,
+              "selected_case_size_max_transactions": 436379,
+              "selected_case_size_p50_transactions": 9.0,
+              "selected_case_size_p90_transactions": 29.0,
+              "selected_cases": 1500,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0008066002949852507,
+              "transaction_recall": 0.3656943839791032
+            },
+            "50": {
+              "available_cases": 229141,
+              "case_hit_rate": 0.11666666666666667,
+              "cases_with_at_least_one_labeled_positive": 35,
+              "daily_case_budget": 50,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.16346153846153846,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 17,
+              "mean_transactions_per_selected_case": 3397.0,
+              "pattern_transaction_recall": 0.2888700084961767,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 340,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.19424460431654678,
+                  "selected": 27,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.26548672566371684,
+                  "selected": 30,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.3504273504273504,
+                  "selected": 41,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.30656934306569344,
+                  "selected": 42,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.34418604651162793,
+                  "selected": 74,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.26666666666666666,
+                  "selected": 16,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.32599118942731276,
+                  "selected": 74,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.21301775147928995,
+                  "selected": 36,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 786,
+              "repeat_case_rate": 0.8033333333333333,
+              "repeat_cases": 241,
+              "rings_any_coverage": 0.507537688442211,
+              "rings_with_any_selected_pattern_transaction": 101,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1019100,
+              "selected_case_size_max_transactions": 436379,
+              "selected_case_size_p50_transactions": 13.0,
+              "selected_case_size_p90_transactions": 455.2000000000005,
+              "selected_cases": 300,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0007712687665587283,
+              "transaction_recall": 0.34218545929473226
+            },
+            "500": {
+              "available_cases": 229141,
+              "case_hit_rate": 0.025666666666666667,
+              "cases_with_at_least_one_labeled_positive": 77,
+              "daily_case_budget": 500,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.18269230769230768,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 19,
+              "mean_transactions_per_selected_case": 354.07466666666664,
+              "pattern_transaction_recall": 0.3542905692438403,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 417,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.2014388489208633,
+                  "selected": 28,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.336283185840708,
+                  "selected": 38,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.4358974358974359,
+                  "selected": 51,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.38686131386861317,
+                  "selected": 53,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.4697674418604651,
+                  "selected": 101,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.31666666666666665,
+                  "selected": 19,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.3832599118942731,
+                  "selected": 87,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.23668639053254437,
+                  "selected": 40,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 879,
+              "repeat_case_rate": 0.791,
+              "repeat_cases": 2373,
+              "rings_any_coverage": 0.5778894472361809,
+              "rings_with_any_selected_pattern_transaction": 115,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1062224,
+              "selected_case_size_max_transactions": 436379,
+              "selected_case_size_p50_transactions": 9.0,
+              "selected_case_size_p90_transactions": 26.0,
+              "selected_cases": 3000,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0008275090752986187,
+              "transaction_recall": 0.3826730518067044
+            }
+          },
+          "days": 6,
+          "eligible_cases": 229141,
+          "eligible_transactions": 1729766,
+          "event_time_positions": [
+            0,
+            3046861
+          ],
+          "pattern_transactions": 1177,
+          "positive_transactions": 2297,
+          "rows": 3046861
+        },
+        "validation": {
+          "budgets": {
+            "100": {
+              "available_cases": 63906,
+              "case_hit_rate": 0.08,
+              "cases_with_at_least_one_labeled_positive": 24,
+              "daily_case_budget": 100,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.25,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 4,
+              "mean_transactions_per_selected_case": 663.97,
+              "pattern_transaction_recall": 0.2987012987012987,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 207,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.22,
+                  "selected": 11,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.13846153846153847,
+                  "selected": 9,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.140625,
+                  "selected": 9,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.5846153846153846,
+                  "selected": 38,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.28,
+                  "selected": 28,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.2,
+                  "selected": 9,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.42857142857142855,
+                  "selected": 63,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.25477707006369427,
+                  "selected": 40,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 347,
+              "repeat_case_rate": 0.25666666666666665,
+              "repeat_cases": 77,
+              "rings_any_coverage": 0.4107142857142857,
+              "rings_with_any_selected_pattern_transaction": 69,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 199191,
+              "selected_case_size_max_transactions": 119119,
+              "selected_case_size_p50_transactions": 15.0,
+              "selected_case_size_p90_transactions": 54.10000000000002,
+              "selected_cases": 300,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.001742046578409667,
+              "transaction_recall": 0.3204062788550323
+            },
+            "250": {
+              "available_cases": 63906,
+              "case_hit_rate": 0.050666666666666665,
+              "cases_with_at_least_one_labeled_positive": 38,
+              "daily_case_budget": 250,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.375,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 6,
+              "mean_transactions_per_selected_case": 274.956,
+              "pattern_transaction_recall": 0.341991341991342,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 237,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.22,
+                  "selected": 11,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.2,
+                  "selected": 13,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.171875,
+                  "selected": 11,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.6307692307692307,
+                  "selected": 41,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.43,
+                  "selected": 43,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.24444444444444444,
+                  "selected": 11,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.42857142857142855,
+                  "selected": 63,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.2802547770700637,
+                  "selected": 44,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 378,
+              "repeat_case_rate": 0.308,
+              "repeat_cases": 231,
+              "rings_any_coverage": 0.48214285714285715,
+              "rings_with_any_selected_pattern_transaction": 81,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 206217,
+              "selected_case_size_max_transactions": 119119,
+              "selected_case_size_p50_transactions": 12.0,
+              "selected_case_size_p90_transactions": 40.0,
+              "selected_cases": 750,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.0018330205560162353,
+              "transaction_recall": 0.3490304709141274
+            },
+            "50": {
+              "available_cases": 63906,
+              "case_hit_rate": 0.08666666666666667,
+              "cases_with_at_least_one_labeled_positive": 13,
+              "daily_case_budget": 50,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.25,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 4,
+              "mean_transactions_per_selected_case": 1249.3866666666668,
+              "pattern_transaction_recall": 0.26406926406926406,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 183,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.2,
+                  "selected": 10,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.12307692307692308,
+                  "selected": 8,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.140625,
+                  "selected": 9,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.4461538461538462,
+                  "selected": 29,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.21,
+                  "selected": 21,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.2,
+                  "selected": 9,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.4013605442176871,
+                  "selected": 59,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.24203821656050956,
+                  "selected": 38,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 316,
+              "repeat_case_rate": 0.21333333333333335,
+              "repeat_cases": 32,
+              "rings_any_coverage": 0.375,
+              "rings_with_any_selected_pattern_transaction": 63,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 187408,
+              "selected_case_size_max_transactions": 119119,
+              "selected_case_size_p50_transactions": 15.0,
+              "selected_case_size_p90_transactions": 80.7999999999999,
+              "selected_cases": 150,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.001686160676171775,
+              "transaction_recall": 0.2917820867959372
+            },
+            "500": {
+              "available_cases": 63906,
+              "case_hit_rate": 0.036,
+              "cases_with_at_least_one_labeled_positive": 54,
+              "daily_case_budget": 500,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.5625,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 9,
+              "mean_transactions_per_selected_case": 148.39533333333333,
+              "pattern_transaction_recall": 0.3722943722943723,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 258,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.22,
+                  "selected": 11,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.26153846153846155,
+                  "selected": 17,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.25,
+                  "selected": 16,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.6461538461538462,
+                  "selected": 42,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.43,
+                  "selected": 43,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.26666666666666666,
+                  "selected": 12,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.4897959183673469,
+                  "selected": 72,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.28662420382165604,
+                  "selected": 45,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 410,
+              "repeat_case_rate": 0.30133333333333334,
+              "repeat_cases": 452,
+              "rings_any_coverage": 0.5297619047619048,
+              "rings_with_any_selected_pattern_transaction": 89,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 222593,
+              "selected_case_size_max_transactions": 119119,
+              "selected_case_size_p50_transactions": 10.0,
+              "selected_case_size_p90_transactions": 38.0,
+              "selected_cases": 1500,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.0018419267452255911,
+              "transaction_recall": 0.3785780240073869
+            }
+          },
+          "days": 3,
+          "eligible_cases": 63906,
+          "eligible_transactions": 530184,
+          "event_time_positions": [
+            3046861,
+            4062781
+          ],
+          "pattern_transactions": 693,
+          "positive_transactions": 1083,
+          "rows": 1015920
+        }
+      },
+      "tie_break": [
+        "score descending",
+        "earliest timestamp ascending",
+        "source-row position ascending",
+        "stable event-position ascending"
+      ]
+    },
+    "one_signal_rules": {
+      "case_score": "maximum member transaction score",
+      "case_unit": "same UTC day and split; transitive shared sender IDs or shared receiver IDs; sender and receiver roles are kept separate",
+      "description": "one_signal_rules",
+      "selection_uses_labels": false,
+      "splits": {
+        "test": {
+          "budgets": {
+            "100": {
+              "available_cases": 64602,
+              "case_hit_rate": 0.36007462686567165,
+              "cases_with_at_least_one_labeled_positive": 193,
+              "daily_case_budget": 100,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.042105263157894736,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 4,
+              "mean_transactions_per_selected_case": 524.2425373134329,
+              "pattern_transaction_recall": 0.4652725914861837,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 623,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.16216216216216217,
+                  "selected": 12,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.30275229357798167,
+                  "selected": 33,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.48175182481751827,
+                  "selected": 66,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.6,
+                  "selected": 84,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.5885286783042394,
+                  "selected": 236,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.13953488372093023,
+                  "selected": 12,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.5952380952380952,
+                  "selected": 150,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.21428571428571427,
+                  "selected": 30,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 765,
+              "repeat_case_rate": 0.47574626865671643,
+              "repeat_cases": 255,
+              "rings_any_coverage": 0.5833333333333334,
+              "rings_with_any_selected_pattern_transaction": 112,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 280994,
+              "selected_case_size_max_transactions": 234620,
+              "selected_case_size_p50_transactions": 6.0,
+              "selected_case_size_p90_transactions": 56.0,
+              "selected_cases": 536,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.0027224780600297515,
+              "transaction_recall": 0.4257095158597663
+            },
+            "250": {
+              "available_cases": 64602,
+              "case_hit_rate": 0.2129817444219067,
+              "cases_with_at_least_one_labeled_positive": 210,
+              "daily_case_budget": 250,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.07368421052631578,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 7,
+              "mean_transactions_per_selected_case": 292.57200811359024,
+              "pattern_transaction_recall": 0.479462285287528,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 642,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.1891891891891892,
+                  "selected": 14,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.30275229357798167,
+                  "selected": 33,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.48175182481751827,
+                  "selected": 66,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.6,
+                  "selected": 84,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.5935162094763092,
+                  "selected": 238,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.16279069767441862,
+                  "selected": 14,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.6468253968253969,
+                  "selected": 163,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.21428571428571427,
+                  "selected": 30,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 793,
+              "repeat_case_rate": 0.40365111561866124,
+              "repeat_cases": 398,
+              "rings_any_coverage": 0.609375,
+              "rings_with_any_selected_pattern_transaction": 117,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 288476,
+              "selected_case_size_max_transactions": 234620,
+              "selected_case_size_p50_transactions": 8.0,
+              "selected_case_size_p90_transactions": 48.5,
+              "selected_cases": 986,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.0027489288537001343,
+              "transaction_recall": 0.44129104062326097
+            },
+            "50": {
+              "available_cases": 64602,
+              "case_hit_rate": 0.46407185628742514,
+              "cases_with_at_least_one_labeled_positive": 155,
+              "daily_case_budget": 50,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.042105263157894736,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 4,
+              "mean_transactions_per_selected_case": 832.6916167664671,
+              "pattern_transaction_recall": 0.4339058999253174,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 581,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.14864864864864866,
+                  "selected": 11,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.1926605504587156,
+                  "selected": 21,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.46715328467153283,
+                  "selected": 64,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.5214285714285715,
+                  "selected": 73,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.5760598503740648,
+                  "selected": 231,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.08139534883720931,
+                  "selected": 7,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.5912698412698413,
+                  "selected": 149,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.17857142857142858,
+                  "selected": 25,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 721,
+              "repeat_case_rate": 0.5419161676646707,
+              "repeat_cases": 181,
+              "rings_any_coverage": 0.5625,
+              "rings_with_any_selected_pattern_transaction": 108,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 278119,
+              "selected_case_size_max_transactions": 234620,
+              "selected_case_size_p50_transactions": 6.0,
+              "selected_case_size_p90_transactions": 119.99999999999932,
+              "selected_cases": 334,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.002592415476828264,
+              "transaction_recall": 0.4012242626599889
+            },
+            "500": {
+              "available_cases": 64602,
+              "case_hit_rate": 0.13421658986175114,
+              "cases_with_at_least_one_labeled_positive": 233,
+              "daily_case_budget": 500,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.08421052631578947,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 8,
+              "mean_transactions_per_selected_case": 171.69930875576037,
+              "pattern_transaction_recall": 0.5026138909634055,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 673,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.20270270270270271,
+                  "selected": 15,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.3302752293577982,
+                  "selected": 36,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.48905109489051096,
+                  "selected": 67,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.6285714285714286,
+                  "selected": 88,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.6334164588528678,
+                  "selected": 254,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.16279069767441862,
+                  "selected": 14,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.6626984126984127,
+                  "selected": 167,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.22857142857142856,
+                  "selected": 32,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 835,
+              "repeat_case_rate": 0.36578341013824883,
+              "repeat_cases": 635,
+              "rings_any_coverage": 0.625,
+              "rings_with_any_selected_pattern_transaction": 120,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 298070,
+              "selected_case_size_max_transactions": 234620,
+              "selected_case_size_p50_transactions": 9.0,
+              "selected_case_size_p90_transactions": 38.0,
+              "selected_cases": 1736,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.00280135538631865,
+              "transaction_recall": 0.46466332776850305
+            }
+          },
+          "days": 11,
+          "eligible_cases": 64602,
+          "eligible_transactions": 527069,
+          "event_time_positions": [
+            4062781,
+            5078345
+          ],
+          "pattern_transactions": 1339,
+          "positive_transactions": 1797,
+          "rows": 1015564
+        },
+        "train": {
+          "budgets": {
+            "100": {
+              "available_cases": 229039,
+              "case_hit_rate": 0.08833333333333333,
+              "cases_with_at_least_one_labeled_positive": 53,
+              "daily_case_budget": 100,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.14423076923076922,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 15,
+              "mean_transactions_per_selected_case": 1741.6783333333333,
+              "pattern_transaction_recall": 0.2820730671197961,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 332,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.19424460431654678,
+                  "selected": 27,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.23893805309734514,
+                  "selected": 27,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.3418803418803419,
+                  "selected": 40,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.32116788321167883,
+                  "selected": 44,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.32558139534883723,
+                  "selected": 70,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.23333333333333334,
+                  "selected": 14,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.33480176211453744,
+                  "selected": 76,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.20118343195266272,
+                  "selected": 34,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 801,
+              "repeat_case_rate": 0.6966666666666667,
+              "repeat_cases": 418,
+              "rings_any_coverage": 0.49246231155778897,
+              "rings_with_any_selected_pattern_transaction": 98,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1045007,
+              "selected_case_size_max_transactions": 436370,
+              "selected_case_size_p50_transactions": 28.0,
+              "selected_case_size_p90_transactions": 99.70000000000016,
+              "selected_cases": 600,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0007665020425700498,
+              "transaction_recall": 0.348715716151502
+            },
+            "250": {
+              "available_cases": 229039,
+              "case_hit_rate": 0.051333333333333335,
+              "cases_with_at_least_one_labeled_positive": 77,
+              "daily_case_budget": 250,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.14423076923076922,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 15,
+              "mean_transactions_per_selected_case": 708.1613333333333,
+              "pattern_transaction_recall": 0.29566694987255737,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 348,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.19424460431654678,
+                  "selected": 27,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.25663716814159293,
+                  "selected": 29,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.3418803418803419,
+                  "selected": 40,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.35036496350364965,
+                  "selected": 48,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.3581395348837209,
+                  "selected": 77,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.23333333333333334,
+                  "selected": 14,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.3436123348017621,
+                  "selected": 78,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.20710059171597633,
+                  "selected": 35,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 834,
+              "repeat_case_rate": 0.7113333333333334,
+              "repeat_cases": 1067,
+              "rings_any_coverage": 0.5175879396984925,
+              "rings_with_any_selected_pattern_transaction": 103,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1062242,
+              "selected_case_size_max_transactions": 436370,
+              "selected_case_size_p50_transactions": 17.0,
+              "selected_case_size_p90_transactions": 58.0,
+              "selected_cases": 1500,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0007851318249513764,
+              "transaction_recall": 0.3630822812363953
+            },
+            "50": {
+              "available_cases": 229039,
+              "case_hit_rate": 0.14333333333333334,
+              "cases_with_at_least_one_labeled_positive": 43,
+              "daily_case_budget": 50,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.14423076923076922,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 15,
+              "mean_transactions_per_selected_case": 3458.8333333333335,
+              "pattern_transaction_recall": 0.27612574341546303,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 325,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.19424460431654678,
+                  "selected": 27,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.23893805309734514,
+                  "selected": 27,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.3418803418803419,
+                  "selected": 40,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.30656934306569344,
+                  "selected": 42,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.3116279069767442,
+                  "selected": 67,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.23333333333333334,
+                  "selected": 14,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.32599118942731276,
+                  "selected": 74,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.20118343195266272,
+                  "selected": 34,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 787,
+              "repeat_case_rate": 0.6866666666666666,
+              "repeat_cases": 206,
+              "rings_any_coverage": 0.49246231155778897,
+              "rings_with_any_selected_pattern_transaction": 98,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1037650,
+              "selected_case_size_max_transactions": 436370,
+              "selected_case_size_p50_transactions": 43.5,
+              "selected_case_size_p90_transactions": 688.3000000000005,
+              "selected_cases": 300,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0007584445622319664,
+              "transaction_recall": 0.3426208097518502
+            },
+            "500": {
+              "available_cases": 229039,
+              "case_hit_rate": 0.04066666666666666,
+              "cases_with_at_least_one_labeled_positive": 122,
+              "daily_case_budget": 500,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.19230769230769232,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 20,
+              "mean_transactions_per_selected_case": 361.05533333333335,
+              "pattern_transaction_recall": 0.34834324553950724,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 410,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.2158273381294964,
+                  "selected": 30,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.2831858407079646,
+                  "selected": 32,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.4358974358974359,
+                  "selected": 51,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.4233576642335766,
+                  "selected": 58,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.4604651162790698,
+                  "selected": 99,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.25,
+                  "selected": 15,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.3568281938325991,
+                  "selected": 81,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.2603550295857988,
+                  "selected": 44,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 923,
+              "repeat_case_rate": 0.728,
+              "repeat_cases": 2184,
+              "rings_any_coverage": 0.5628140703517588,
+              "rings_with_any_selected_pattern_transaction": 112,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 1083166,
+              "selected_case_size_max_transactions": 436370,
+              "selected_case_size_p50_transactions": 14.0,
+              "selected_case_size_p90_transactions": 44.0,
+              "selected_cases": 3000,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.000852131621561238,
+              "transaction_recall": 0.4018284719198955
+            }
+          },
+          "days": 6,
+          "eligible_cases": 229039,
+          "eligible_transactions": 1729450,
+          "event_time_positions": [
+            0,
+            3046861
+          ],
+          "pattern_transactions": 1177,
+          "positive_transactions": 2297,
+          "rows": 3046861
+        },
+        "validation": {
+          "budgets": {
+            "100": {
+              "available_cases": 63826,
+              "case_hit_rate": 0.10333333333333333,
+              "cases_with_at_least_one_labeled_positive": 31,
+              "daily_case_budget": 100,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.3125,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 5,
+              "mean_transactions_per_selected_case": 696.8133333333334,
+              "pattern_transaction_recall": 0.30447330447330445,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 211,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.22,
+                  "selected": 11,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.15384615384615385,
+                  "selected": 10,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.1875,
+                  "selected": 12,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.5384615384615384,
+                  "selected": 35,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.25,
+                  "selected": 25,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.2,
+                  "selected": 9,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.47619047619047616,
+                  "selected": 70,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.2484076433121019,
+                  "selected": 39,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 363,
+              "repeat_case_rate": 0.30333333333333334,
+              "repeat_cases": 91,
+              "rings_any_coverage": 0.4166666666666667,
+              "rings_with_any_selected_pattern_transaction": 70,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 209044,
+              "selected_case_size_max_transactions": 119118,
+              "selected_case_size_p50_transactions": 27.0,
+              "selected_case_size_p90_transactions": 92.50000000000011,
+              "selected_cases": 300,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.0017364765312565776,
+              "transaction_recall": 0.33518005540166207
+            },
+            "250": {
+              "available_cases": 63826,
+              "case_hit_rate": 0.05733333333333333,
+              "cases_with_at_least_one_labeled_positive": 43,
+              "daily_case_budget": 250,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.3125,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 5,
+              "mean_transactions_per_selected_case": 293.028,
+              "pattern_transaction_recall": 0.329004329004329,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 228,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.22,
+                  "selected": 11,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.15384615384615385,
+                  "selected": 10,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.1875,
+                  "selected": 12,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.6,
+                  "selected": 39,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.28,
+                  "selected": 28,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.2222222222222222,
+                  "selected": 10,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.5170068027210885,
+                  "selected": 76,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.267515923566879,
+                  "selected": 42,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 383,
+              "repeat_case_rate": 0.316,
+              "repeat_cases": 237,
+              "rings_any_coverage": 0.43452380952380953,
+              "rings_with_any_selected_pattern_transaction": 73,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 219771,
+              "selected_case_size_max_transactions": 119118,
+              "selected_case_size_p50_transactions": 20.0,
+              "selected_case_size_p90_transactions": 64.0,
+              "selected_cases": 750,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.0017427231072343484,
+              "transaction_recall": 0.3536472760849492
+            },
+            "50": {
+              "available_cases": 63826,
+              "case_hit_rate": 0.16,
+              "cases_with_at_least_one_labeled_positive": 24,
+              "daily_case_budget": 50,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.3125,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 5,
+              "mean_transactions_per_selected_case": 1362.8866666666668,
+              "pattern_transaction_recall": 0.27705627705627706,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 192,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.22,
+                  "selected": 11,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.15384615384615385,
+                  "selected": 10,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.1875,
+                  "selected": 12,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.5384615384615384,
+                  "selected": 35,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.23,
+                  "selected": 23,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.2,
+                  "selected": 9,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.3741496598639456,
+                  "selected": 55,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.2356687898089172,
+                  "selected": 37,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 343,
+              "repeat_case_rate": 0.32666666666666666,
+              "repeat_cases": 49,
+              "rings_any_coverage": 0.4107142857142857,
+              "rings_with_any_selected_pattern_transaction": 69,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 204433,
+              "selected_case_size_max_transactions": 119118,
+              "selected_case_size_p50_transactions": 34.5,
+              "selected_case_size_p90_transactions": 911.0,
+              "selected_cases": 150,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.0016778113122636756,
+              "transaction_recall": 0.31671283471837486
+            },
+            "500": {
+              "available_cases": 63826,
+              "case_hit_rate": 0.038,
+              "cases_with_at_least_one_labeled_positive": 57,
+              "daily_case_budget": 500,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.4375,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 7,
+              "mean_transactions_per_selected_case": 155.79466666666667,
+              "pattern_transaction_recall": 0.3578643578643579,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 248,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.22,
+                  "selected": 11,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.2153846153846154,
+                  "selected": 14,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.234375,
+                  "selected": 15,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.6461538461538462,
+                  "selected": 42,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.34,
+                  "selected": 34,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.2222222222222222,
+                  "selected": 10,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.5170068027210885,
+                  "selected": 76,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.2929936305732484,
+                  "selected": 46,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 407,
+              "repeat_case_rate": 0.3486666666666667,
+              "repeat_cases": 523,
+              "rings_any_coverage": 0.48214285714285715,
+              "rings_with_any_selected_pattern_transaction": 81,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 233692,
+              "selected_case_size_max_transactions": 119118,
+              "selected_case_size_p50_transactions": 17.0,
+              "selected_case_size_p90_transactions": 51.0,
+              "selected_cases": 1500,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.0017416086130462318,
+              "transaction_recall": 0.37580794090489383
+            }
+          },
+          "days": 3,
+          "eligible_cases": 63826,
+          "eligible_transactions": 530033,
+          "event_time_positions": [
+            3046861,
+            4062781
+          ],
+          "pattern_transactions": 693,
+          "positive_transactions": 1083,
+          "rows": 1015920
+        }
+      },
+      "tie_break": [
+        "score descending",
+        "earliest timestamp ascending",
+        "source-row position ascending",
+        "stable event-position ascending"
+      ]
+    },
+    "two_signal_rules": {
+      "case_score": "maximum member transaction score",
+      "case_unit": "same UTC day and split; transitive shared sender IDs or shared receiver IDs; sender and receiver roles are kept separate",
+      "description": "two_signal_rules",
+      "selection_uses_labels": false,
+      "splits": {
+        "test": {
+          "budgets": {
+            "100": {
+              "available_cases": 9447,
+              "case_hit_rate": 0.14814814814814814,
+              "cases_with_at_least_one_labeled_positive": 48,
+              "daily_case_budget": 100,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.042105263157894736,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 4,
+              "mean_transactions_per_selected_case": 268.5216049382716,
+              "pattern_transaction_recall": 0.07841672890216579,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 105,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.013513513513513514,
+                  "selected": 1,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.027522935779816515,
+                  "selected": 3,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.0364963503649635,
+                  "selected": 5,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.15,
+                  "selected": 21,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.14463840399002495,
+                  "selected": 58,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.023255813953488372,
+                  "selected": 2,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.04365079365079365,
+                  "selected": 11,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.02857142857142857,
+                  "selected": 4,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 213,
+              "repeat_case_rate": 0.30246913580246915,
+              "repeat_cases": 98,
+              "rings_any_coverage": 0.18229166666666666,
+              "rings_with_any_selected_pattern_transaction": 35,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 87001,
+              "selected_case_size_max_transactions": 53205,
+              "selected_case_size_p50_transactions": 6.0,
+              "selected_case_size_p90_transactions": 42.099999999999966,
+              "selected_cases": 324,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.00244824772129056,
+              "transaction_recall": 0.11853088480801335
+            },
+            "250": {
+              "available_cases": 9447,
+              "case_hit_rate": 0.0710594315245478,
+              "cases_with_at_least_one_labeled_positive": 55,
+              "daily_case_budget": 250,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.05263157894736842,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 5,
+              "mean_transactions_per_selected_case": 115.44702842377261,
+              "pattern_transaction_recall": 0.09260642270351008,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 124,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.013513513513513514,
+                  "selected": 1,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.027522935779816515,
+                  "selected": 3,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.043795620437956206,
+                  "selected": 6,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.19285714285714287,
+                  "selected": 27,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.17206982543640897,
+                  "selected": 69,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.023255813953488372,
+                  "selected": 2,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.04365079365079365,
+                  "selected": 11,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.03571428571428571,
+                  "selected": 5,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 232,
+              "repeat_case_rate": 0.29069767441860467,
+              "repeat_cases": 225,
+              "rings_any_coverage": 0.1875,
+              "rings_with_any_selected_pattern_transaction": 36,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 89356,
+              "selected_case_size_max_transactions": 53205,
+              "selected_case_size_p50_transactions": 4.0,
+              "selected_case_size_p90_transactions": 18.700000000000045,
+              "selected_cases": 774,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.002596356148439948,
+              "transaction_recall": 0.12910406232609906
+            },
+            "50": {
+              "available_cases": 9447,
+              "case_hit_rate": 0.25287356321839083,
+              "cases_with_at_least_one_labeled_positive": 44,
+              "daily_case_budget": 50,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.042105263157894736,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 4,
+              "mean_transactions_per_selected_case": 494.2758620689655,
+              "pattern_transaction_recall": 0.07393577296489919,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 99,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.013513513513513514,
+                  "selected": 1,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.027522935779816515,
+                  "selected": 3,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.029197080291970802,
+                  "selected": 4,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.15,
+                  "selected": 21,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.1371571072319202,
+                  "selected": 55,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.023255813953488372,
+                  "selected": 2,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.04365079365079365,
+                  "selected": 11,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.014285714285714285,
+                  "selected": 2,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 207,
+              "repeat_case_rate": 0.2988505747126437,
+              "repeat_cases": 52,
+              "rings_any_coverage": 0.16145833333333334,
+              "rings_with_any_selected_pattern_transaction": 31,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 86004,
+              "selected_case_size_max_transactions": 53205,
+              "selected_case_size_p50_transactions": 7.0,
+              "selected_case_size_p90_transactions": 493.60000000000116,
+              "selected_cases": 174,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.0024068647969861866,
+              "transaction_recall": 0.11519198664440734
+            },
+            "500": {
+              "available_cases": 9447,
+              "case_hit_rate": 0.04265091863517061,
+              "cases_with_at_least_one_labeled_positive": 65,
+              "daily_case_budget": 500,
+              "days_with_data": 11,
+              "full_ring_coverage": 0.05263157894736842,
+              "fully_contained_rings_in_split": 95,
+              "fully_covered_rings": 5,
+              "mean_transactions_per_selected_case": 60.669291338582674,
+              "pattern_transaction_recall": 0.1053024645257655,
+              "pattern_transactions_in_split": 1339,
+              "pattern_transactions_selected": 141,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.013513513513513514,
+                  "selected": 1,
+                  "total_in_split": 74
+                },
+                "CYCLE": {
+                  "recall": 0.03669724770642202,
+                  "selected": 4,
+                  "total_in_split": 109
+                },
+                "FAN-IN": {
+                  "recall": 0.06569343065693431,
+                  "selected": 9,
+                  "total_in_split": 137
+                },
+                "FAN-OUT": {
+                  "recall": 0.2571428571428571,
+                  "selected": 36,
+                  "total_in_split": 140
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.1770573566084788,
+                  "selected": 71,
+                  "total_in_split": 401
+                },
+                "RANDOM": {
+                  "recall": 0.023255813953488372,
+                  "selected": 2,
+                  "total_in_split": 86
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.04365079365079365,
+                  "selected": 11,
+                  "total_in_split": 252
+                },
+                "STACK": {
+                  "recall": 0.05,
+                  "selected": 7,
+                  "total_in_split": 140
+                }
+              },
+              "positive_transactions_selected": 249,
+              "repeat_case_rate": 0.29855643044619423,
+              "repeat_cases": 455,
+              "rings_any_coverage": 0.21354166666666666,
+              "rings_with_any_selected_pattern_transaction": 41,
+              "rings_with_pattern_transactions_in_split": 192,
+              "selected_candidate_transactions": 92460,
+              "selected_case_size_max_transactions": 53205,
+              "selected_case_size_p50_transactions": 3.0,
+              "selected_case_size_p90_transactions": 13.0,
+              "selected_cases": 1524,
+              "split_rows": 1015564,
+              "total_positive_transactions_in_split": 1797,
+              "transaction_precision": 0.0026930564568462038,
+              "transaction_recall": 0.13856427378964942
+            }
+          },
+          "days": 11,
+          "eligible_cases": 9447,
+          "eligible_transactions": 114103,
+          "event_time_positions": [
+            4062781,
+            5078345
+          ],
+          "pattern_transactions": 1339,
+          "positive_transactions": 1797,
+          "rows": 1015564
+        },
+        "train": {
+          "budgets": {
+            "100": {
+              "available_cases": 63175,
+              "case_hit_rate": 0.065,
+              "cases_with_at_least_one_labeled_positive": 39,
+              "daily_case_budget": 100,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.04807692307692308,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 5,
+              "mean_transactions_per_selected_case": 327.69,
+              "pattern_transaction_recall": 0.06542056074766354,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 77,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.02158273381294964,
+                  "selected": 3,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.07964601769911504,
+                  "selected": 9,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.08547008547008547,
+                  "selected": 10,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.10218978102189781,
+                  "selected": 14,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.10232558139534884,
+                  "selected": 22,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.06666666666666667,
+                  "selected": 4,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.03524229074889868,
+                  "selected": 8,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.04142011834319527,
+                  "selected": 7,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 271,
+              "repeat_case_rate": 0.6,
+              "repeat_cases": 360,
+              "rings_any_coverage": 0.18592964824120603,
+              "rings_with_any_selected_pattern_transaction": 37,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 196614,
+              "selected_case_size_max_transactions": 96261,
+              "selected_case_size_p50_transactions": 7.0,
+              "selected_case_size_p90_transactions": 48.10000000000002,
+              "selected_cases": 600,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0013783352151932212,
+              "transaction_recall": 0.11797997387897258
+            },
+            "250": {
+              "available_cases": 63175,
+              "case_hit_rate": 0.034666666666666665,
+              "cases_with_at_least_one_labeled_positive": 52,
+              "daily_case_budget": 250,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.04807692307692308,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 5,
+              "mean_transactions_per_selected_case": 136.73066666666668,
+              "pattern_transaction_recall": 0.08156329651656755,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 96,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.02158273381294964,
+                  "selected": 3,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.11504424778761062,
+                  "selected": 13,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.08547008547008547,
+                  "selected": 10,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.10218978102189781,
+                  "selected": 14,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.11162790697674418,
+                  "selected": 24,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.11666666666666667,
+                  "selected": 7,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.07048458149779736,
+                  "selected": 16,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.05325443786982249,
+                  "selected": 9,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 290,
+              "repeat_case_rate": 0.5826666666666667,
+              "repeat_cases": 874,
+              "rings_any_coverage": 0.24120603015075376,
+              "rings_with_any_selected_pattern_transaction": 48,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 205096,
+              "selected_case_size_max_transactions": 96261,
+              "selected_case_size_p50_transactions": 6.0,
+              "selected_case_size_p90_transactions": 25.0,
+              "selected_cases": 1500,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0014139719936029956,
+              "transaction_recall": 0.1262516325642142
+            },
+            "50": {
+              "available_cases": 63175,
+              "case_hit_rate": 0.11,
+              "cases_with_at_least_one_labeled_positive": 33,
+              "daily_case_budget": 50,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.04807692307692308,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 5,
+              "mean_transactions_per_selected_case": 644.9766666666667,
+              "pattern_transaction_recall": 0.05097706032285471,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 60,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.02158273381294964,
+                  "selected": 3,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.07079646017699115,
+                  "selected": 8,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.06837606837606838,
+                  "selected": 8,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.10218978102189781,
+                  "selected": 14,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.05581395348837209,
+                  "selected": 12,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.05,
+                  "selected": 3,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.03524229074889868,
+                  "selected": 8,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.023668639053254437,
+                  "selected": 4,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 254,
+              "repeat_case_rate": 0.5966666666666667,
+              "repeat_cases": 179,
+              "rings_any_coverage": 0.15577889447236182,
+              "rings_with_any_selected_pattern_transaction": 31,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 193493,
+              "selected_case_size_max_transactions": 96261,
+              "selected_case_size_p50_transactions": 10.0,
+              "selected_case_size_p90_transactions": 223.60000000000105,
+              "selected_cases": 300,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0013127089868884146,
+              "transaction_recall": 0.11057901610796692
+            },
+            "500": {
+              "available_cases": 63175,
+              "case_hit_rate": 0.023154848046309694,
+              "cases_with_at_least_one_labeled_positive": 64,
+              "daily_case_budget": 500,
+              "days_with_data": 6,
+              "full_ring_coverage": 0.04807692307692308,
+              "fully_contained_rings_in_split": 104,
+              "fully_covered_rings": 5,
+              "mean_transactions_per_selected_case": 77.76736613603474,
+              "pattern_transaction_recall": 0.0951571792693288,
+              "pattern_transactions_in_split": 1177,
+              "pattern_transactions_selected": 112,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.02877697841726619,
+                  "selected": 4,
+                  "total_in_split": 139
+                },
+                "CYCLE": {
+                  "recall": 0.13274336283185842,
+                  "selected": 15,
+                  "total_in_split": 113
+                },
+                "FAN-IN": {
+                  "recall": 0.08547008547008547,
+                  "selected": 10,
+                  "total_in_split": 117
+                },
+                "FAN-OUT": {
+                  "recall": 0.10218978102189781,
+                  "selected": 14,
+                  "total_in_split": 137
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.13953488372093023,
+                  "selected": 30,
+                  "total_in_split": 215
+                },
+                "RANDOM": {
+                  "recall": 0.11666666666666667,
+                  "selected": 7,
+                  "total_in_split": 60
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.09251101321585903,
+                  "selected": 21,
+                  "total_in_split": 227
+                },
+                "STACK": {
+                  "recall": 0.0650887573964497,
+                  "selected": 11,
+                  "total_in_split": 169
+                }
+              },
+              "positive_transactions_selected": 306,
+              "repeat_case_rate": 0.5795947901591896,
+              "repeat_cases": 1602,
+              "rings_any_coverage": 0.2814070351758794,
+              "rings_with_any_selected_pattern_transaction": 56,
+              "rings_with_pattern_transactions_in_split": 199,
+              "selected_candidate_transactions": 214949,
+              "selected_case_size_max_transactions": 96261,
+              "selected_case_size_p50_transactions": 5.0,
+              "selected_case_size_p90_transactions": 21.0,
+              "selected_cases": 2764,
+              "split_rows": 3046861,
+              "total_positive_transactions_in_split": 2297,
+              "transaction_precision": 0.0014235935035752667,
+              "transaction_recall": 0.13321723987810188
+            }
+          },
+          "days": 6,
+          "eligible_cases": 63175,
+          "eligible_transactions": 415188,
+          "event_time_positions": [
+            0,
+            3046861
+          ],
+          "pattern_transactions": 1177,
+          "positive_transactions": 2297,
+          "rows": 3046861
+        },
+        "validation": {
+          "budgets": {
+            "100": {
+              "available_cases": 7396,
+              "case_hit_rate": 0.056666666666666664,
+              "cases_with_at_least_one_labeled_positive": 17,
+              "daily_case_budget": 100,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.0,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 0,
+              "mean_transactions_per_selected_case": 13.426666666666666,
+              "pattern_transaction_recall": 0.05339105339105339,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 37,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.04,
+                  "selected": 2,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.0,
+                  "selected": 0,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.0,
+                  "selected": 0,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.24615384615384617,
+                  "selected": 16,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.12,
+                  "selected": 12,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.044444444444444446,
+                  "selected": 2,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.013605442176870748,
+                  "selected": 2,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.01910828025477707,
+                  "selected": 3,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 37,
+              "repeat_case_rate": 0.26666666666666666,
+              "repeat_cases": 80,
+              "rings_any_coverage": 0.08928571428571429,
+              "rings_with_any_selected_pattern_transaction": 15,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 4028,
+              "selected_case_size_max_transactions": 631,
+              "selected_case_size_p50_transactions": 6.0,
+              "selected_case_size_p90_transactions": 19.0,
+              "selected_cases": 300,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.009185700099304866,
+              "transaction_recall": 0.034164358264081256
+            },
+            "250": {
+              "available_cases": 7396,
+              "case_hit_rate": 0.03333333333333333,
+              "cases_with_at_least_one_labeled_positive": 25,
+              "daily_case_budget": 250,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.0,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 0,
+              "mean_transactions_per_selected_case": 8.912,
+              "pattern_transaction_recall": 0.07936507936507936,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 55,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.04,
+                  "selected": 2,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.03076923076923077,
+                  "selected": 2,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.0,
+                  "selected": 0,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.35384615384615387,
+                  "selected": 23,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.19,
+                  "selected": 19,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.044444444444444446,
+                  "selected": 2,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.013605442176870748,
+                  "selected": 2,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.03184713375796178,
+                  "selected": 5,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 55,
+              "repeat_case_rate": 0.308,
+              "repeat_cases": 231,
+              "rings_any_coverage": 0.125,
+              "rings_with_any_selected_pattern_transaction": 21,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 6684,
+              "selected_case_size_max_transactions": 631,
+              "selected_case_size_p50_transactions": 5.0,
+              "selected_case_size_p90_transactions": 15.0,
+              "selected_cases": 750,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.008228605625374027,
+              "transaction_recall": 0.050784856879039705
+            },
+            "50": {
+              "available_cases": 7396,
+              "case_hit_rate": 0.07333333333333333,
+              "cases_with_at_least_one_labeled_positive": 11,
+              "daily_case_budget": 50,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.0,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 0,
+              "mean_transactions_per_selected_case": 19.573333333333334,
+              "pattern_transaction_recall": 0.04184704184704185,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 29,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.02,
+                  "selected": 1,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.0,
+                  "selected": 0,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.0,
+                  "selected": 0,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.23076923076923078,
+                  "selected": 15,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.12,
+                  "selected": 12,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.0,
+                  "selected": 0,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.0,
+                  "selected": 0,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.006369426751592357,
+                  "selected": 1,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 29,
+              "repeat_case_rate": 0.22666666666666666,
+              "repeat_cases": 34,
+              "rings_any_coverage": 0.06547619047619048,
+              "rings_with_any_selected_pattern_transaction": 11,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 2936,
+              "selected_case_size_max_transactions": 631,
+              "selected_case_size_p50_transactions": 7.0,
+              "selected_case_size_p90_transactions": 25.0,
+              "selected_cases": 150,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.009877384196185286,
+              "transaction_recall": 0.02677746999076639
+            },
+            "500": {
+              "available_cases": 7396,
+              "case_hit_rate": 0.02,
+              "cases_with_at_least_one_labeled_positive": 30,
+              "daily_case_budget": 500,
+              "days_with_data": 3,
+              "full_ring_coverage": 0.0,
+              "fully_contained_rings_in_split": 16,
+              "fully_covered_rings": 0,
+              "mean_transactions_per_selected_case": 6.693333333333333,
+              "pattern_transaction_recall": 0.08802308802308802,
+              "pattern_transactions_in_split": 693,
+              "pattern_transactions_selected": 61,
+              "pattern_type": {
+                "BIPARTITE": {
+                  "recall": 0.04,
+                  "selected": 2,
+                  "total_in_split": 50
+                },
+                "CYCLE": {
+                  "recall": 0.06153846153846154,
+                  "selected": 4,
+                  "total_in_split": 65
+                },
+                "FAN-IN": {
+                  "recall": 0.0,
+                  "selected": 0,
+                  "total_in_split": 64
+                },
+                "FAN-OUT": {
+                  "recall": 0.35384615384615387,
+                  "selected": 23,
+                  "total_in_split": 65
+                },
+                "GATHER-SCATTER": {
+                  "recall": 0.21,
+                  "selected": 21,
+                  "total_in_split": 100
+                },
+                "RANDOM": {
+                  "recall": 0.044444444444444446,
+                  "selected": 2,
+                  "total_in_split": 45
+                },
+                "SCATTER-GATHER": {
+                  "recall": 0.02040816326530612,
+                  "selected": 3,
+                  "total_in_split": 147
+                },
+                "STACK": {
+                  "recall": 0.03821656050955414,
+                  "selected": 6,
+                  "total_in_split": 157
+                }
+              },
+              "positive_transactions_selected": 61,
+              "repeat_case_rate": 0.31866666666666665,
+              "repeat_cases": 478,
+              "rings_any_coverage": 0.13690476190476192,
+              "rings_with_any_selected_pattern_transaction": 23,
+              "rings_with_pattern_transactions_in_split": 168,
+              "selected_candidate_transactions": 10040,
+              "selected_case_size_max_transactions": 631,
+              "selected_case_size_p50_transactions": 4.0,
+              "selected_case_size_p90_transactions": 13.0,
+              "selected_cases": 1500,
+              "split_rows": 1015920,
+              "total_positive_transactions_in_split": 1083,
+              "transaction_precision": 0.0060756972111553785,
+              "transaction_recall": 0.05632502308402586
+            }
+          },
+          "days": 3,
+          "eligible_cases": 7396,
+          "eligible_transactions": 26442,
+          "event_time_positions": [
+            3046861,
+            4062781
+          ],
+          "pattern_transactions": 693,
+          "positive_transactions": 1083,
+          "rows": 1015920
+        }
+      },
+      "tie_break": [
+        "score descending",
+        "earliest timestamp ascending",
+        "source-row position ascending",
+        "stable event-position ascending"
+      ]
+    }
+  },
+  "review_case_score": "maximum transaction score in the case",
+  "selection_tie_break": [
+    "score descending",
+    "earliest timestamp ascending",
+    "source-row position ascending",
+    "stable event position ascending"
+  ],
+  "test_use": "retrospective context only; existing temporal test labels have already been examined"
+}

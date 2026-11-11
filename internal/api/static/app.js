@@ -8,6 +8,7 @@
   const queueNote = document.getElementById("queue-note");
   const statusText = document.getElementById("connection-status");
   const statusDot = document.getElementById("status-dot");
+  const backendStatus = document.getElementById("backend-status");
   const candidates = [];
   let received = 0;
   let source;
@@ -70,6 +71,22 @@
     (payload.flags || []).slice().reverse().forEach(add);
   }
 
+  async function loadBackendStatus() {
+    try {
+      const response = await fetch("/health", { headers: { Accept: "application/json" }, cache: "no-store" });
+      if (!response.ok) throw new Error("backend health unavailable");
+      const health = await response.json();
+      const stores = { redis: "Redis-backed candidate store", memory: "In-memory fallback store" };
+      const storeLabel = stores[health.store] || "Candidate store status unknown";
+      const safetyLabel = health.automated_actions_allowed === false
+        ? "automated actions disabled"
+        : "safety status unavailable";
+      backendStatus.textContent = storeLabel + " • " + safetyLabel;
+    } catch (_) {
+      backendStatus.textContent = "Candidate store status unavailable";
+    }
+  }
+
   function connect() {
     setStatus("Connecting", "connecting");
     source = new EventSource("/events");
@@ -84,5 +101,6 @@
     };
   }
 
+  loadBackendStatus();
   loadRecent().catch(function () { queueNote.textContent = "Waiting for the API…"; }).finally(connect);
 }());

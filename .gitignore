@@ -15,6 +15,8 @@ lgbm_threshold.txt
 # Python Virtual Env
 venv/
 .venv/
+.venv-labelstudio/
+.venv-ml-tools/
 __pycache__/
 *.py[cod]
 
@@ -33,6 +35,19 @@ node_modules/
 /reports/final/build_deck.mjs
 /reports/final/qa*/
 /reports/final/deck_qa*/
+
+# Public AMLSim archive is fetched by the isolated cross-generator study.
+/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/input/*.zip
+/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/input/*.tgz
+/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/results/*/work/
+!event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/results/*/capacity_summary.csv
+!event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/results/*/capacity_by_day.csv
+!event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/results/*/coverage_by_pattern.csv
+!event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/results/*/fixed_threshold_metrics.csv
+/event_time_v3/**/*.f32
+/event_time_v3/**/*.model.txt
+/event_time_v3/**/*.threshold.txt
+/event_time_v3/causal_transaction_attribute_ablation/temporal_window_sensitivity/parent_child_review_20261106/
 
 # Local secrets and logs
 .env

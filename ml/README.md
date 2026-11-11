@@ -23,3 +23,40 @@ The exhaustive threshold JSON reports are generated local artifacts and are
 excluded from GitHub because they are hundreds of megabytes each. The
 selection summaries above remain in this README; regenerate the detailed
 reports locally when the required source features and models are available.
+
+## Improving ML performance
+
+The current model results do not meet the promotion gate. The next work is
+label quality and fresh evaluation data before further model tuning. See
+`performance_recovery_plan.md` for the staged plan and
+`reviewer_outcome.schema.json` for a blinded reviewer-outcome contract. Reviewer
+dispositions stay separate from historical dataset labels; ambiguous cases
+remain unlabeled. The examined test partitions are retrospective only.
+
+A small development-only comparison of three LightGBM settings on the existing
+v3 feature schema did not beat the saved model on validation. See
+`../event_time_v3/dev_model_comparison/README.md`; test rows were not read and
+no release artifact changed.
+
+## Causal transaction-attribute experiment
+
+The full Kaggle transaction CSV includes payment format, currency, paid and
+received amount, and bank context that the cleaned event-time input omits. A
+separate development-only ablation combines safe transaction-time attributes
+with existing event-time-v3 graph features, using train-fitted transformations
+and no test rows. It materially improves ranking on the already examined
+validation interval, but currency and payment-format fields may encode
+synthetic-data generator behavior. The experiment does not replace any model,
+threshold, alert, or release artifact. See
+`../event_time_v3/causal_transaction_attribute_ablation/README.md` and run it
+with:
+
+```sh
+venv/bin/python ml/run_causal_transaction_attribute_ablation.py
+```
+
+A train-only walk-forward check confirms that currency/payment context beats
+the graph-only schema in each of three earlier chronological windows, while
+also showing large variation across time. The frozen confirmation candidates
+and their promotion rules are in
+`../event_time_v3/causal_transaction_attribute_ablation/confirmation_candidate_spec.json`.

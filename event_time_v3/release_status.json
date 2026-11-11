@@ -1,0 +1,32 @@
+{
+  "release_status": "manual_review_only",
+  "model_path": "event_time_v3/lgbm_model.txt",
+  "model_sha256": "0db12d00a455c26785c2df439a8cea6babea0b2ca64a19b9942f34f141b2f9bc",
+  "model_format": "v4",
+  "lightgbm_version": "4.7.0",
+  "threshold_path": "event_time_v3/lgbm_threshold.txt",
+  "threshold": 1.0,
+  "threshold_file_sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+  "automated_actions_allowed": false,
+  "latest_evaluation": {
+    "passed": false,
+    "evaluation_start": 4062781,
+    "threshold_selection_end_exclusive": 4062781,
+    "alert_count": 0,
+    "precision": 0.0,
+    "wilson_95_lower": 0.0,
+    "recall": 0.0
+  },
+  "promotion_gate": {
+    "evaluation_window": "test",
+    "threshold_selection_row_end_exclusive": 4062781,
+    "evaluation_row_start_inclusive": 4062781,
+    "chronology_valid": true,
+    "validation_target_met": false,
+    "minimum_candidate_count": 25,
+    "minimum_precision": 0.9,
+    "minimum_wilson_95_lower_bound": 0.9,
+    "passed": false,
+    "exploratory_only": true
+  }
+}

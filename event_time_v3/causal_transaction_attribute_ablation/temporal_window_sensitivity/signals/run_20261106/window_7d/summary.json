@@ -1,0 +1,25 @@
+{
+  "study": "label-free signal generation for train/validation-only graph-window sensitivity study",
+  "input": "event_time_v3/ordered_transactions.csv",
+  "graph_window_seconds": 604800,
+  "temporal_window_seconds": 604800,
+  "train_end_exclusive": 3046861,
+  "validation_end_exclusive": 4062781,
+  "rows_read_through_validation_end": 4062781,
+  "validation_rows": 1015920,
+  "test_rows_read": 0,
+  "one_signal_candidates": 977237,
+  "two_signal_candidates": 672843,
+  "temporal_candidates": 1159,
+  "motif_union_candidates": 977316,
+  "validation_temporal_search": {
+    "searches_performed": 2031840,
+    "edges_examined": 24753812,
+    "branching_limit_hits": 914691,
+    "work_budget_exhaustions": 17,
+    "paths_rejected_by_timestamp": 675737,
+    "paths_rejected_by_amount_conservation": 23665003
+  },
+  "input_label_policy": "label column is present in the source header but is never parsed; read stops exactly at validation-end-exclusive",
+  "timestamp_policy": "ascending timestamp and source-row order; derive each validation timestamp group from pre-group state, then apply the group"
+}

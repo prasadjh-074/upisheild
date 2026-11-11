@@ -1,0 +1,31 @@
+{
+  "clean_path": "event_time_v3/causal_transaction_attribute_ablation/confirmation_20261105/graph/LI-Small_Clean.csv",
+  "clean_rows": 6924049,
+  "clean_sha256": "3e38f5612c1317e210af121d5aa653109b1df3b90e5266230abb511424938a94",
+  "label_counts": {
+    "0": 6920484,
+    "1": 3565
+  },
+  "max_timestamp": 1663428480,
+  "min_timestamp": 1661990400,
+  "raw_header": [
+    "Timestamp",
+    "From Bank",
+    "Account",
+    "To Bank",
+    "Account",
+    "Amount Received",
+    "Receiving Currency",
+    "Amount Paid",
+    "Payment Currency",
+    "Payment Format",
+    "Is Laundering"
+  ],
+  "raw_path": "/Users/prasadhemadri99/Downloads/LI-Small_Trans.csv",
+  "raw_rows": 6924049,
+  "raw_sha256": "f7a9940339c78b5d1476071505b5867c0f5319640b9c4279d13f531bf965319d",
+  "source_adjacent_out_of_order_rows": 3298340,
+  "source_order_is_not_event_order": true,
+  "timestamp_cache_entries": 14533,
+  "unique_account_ids": 705907
+}

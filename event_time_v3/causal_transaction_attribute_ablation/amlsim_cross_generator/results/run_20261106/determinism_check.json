@@ -1,0 +1,105 @@
+{
+  "all_identical": true,
+  "artifacts": [
+    {
+      "artifact": "dataset_manifest.json",
+      "identical": true,
+      "primary_sha256": "8c77dbd10012a2fb992c69439d298e637b07945bc64f4c3cde9aaa56844a8740",
+      "reproduction_sha256": "8c77dbd10012a2fb992c69439d298e637b07945bc64f4c3cde9aaa56844a8740"
+    },
+    {
+      "artifact": "candidate_spec.json",
+      "identical": true,
+      "primary_sha256": "71cd9cc8a8fff5f2755c8387706b25a861b24c9a0f9c418a10f1693065829b70",
+      "reproduction_sha256": "71cd9cc8a8fff5f2755c8387706b25a861b24c9a0f9c418a10f1693065829b70"
+    },
+    {
+      "artifact": "report.json",
+      "identical": true,
+      "primary_sha256": "0ecb04828f5bd2cb1301e8f9fd36fd84933184a3cd3f8251cb3b08049b5a68c4",
+      "reproduction_sha256": "0ecb04828f5bd2cb1301e8f9fd36fd84933184a3cd3f8251cb3b08049b5a68c4"
+    },
+    {
+      "artifact": "report.md",
+      "identical": true,
+      "primary_sha256": "c79f8d085e4c2d2f137ef134e09cf1d383a2ddc56a80732929062bac50841f51",
+      "reproduction_sha256": "c79f8d085e4c2d2f137ef134e09cf1d383a2ddc56a80732929062bac50841f51"
+    },
+    {
+      "artifact": "capacity_summary.csv",
+      "identical": true,
+      "primary_sha256": "a26a82012a5bb018848fcc1e7ceb89176d5268c9e6c9ecdf3789a34a40f5be96",
+      "reproduction_sha256": "a26a82012a5bb018848fcc1e7ceb89176d5268c9e6c9ecdf3789a34a40f5be96"
+    },
+    {
+      "artifact": "capacity_by_day.csv",
+      "identical": true,
+      "primary_sha256": "f828e69e72f38e3f5c807b534242751284102606b97b23c0ff0e3f50d53cdbe1",
+      "reproduction_sha256": "f828e69e72f38e3f5c807b534242751284102606b97b23c0ff0e3f50d53cdbe1"
+    },
+    {
+      "artifact": "coverage_by_pattern.csv",
+      "identical": true,
+      "primary_sha256": "601c895baaa63595a15353144ea1df137a0b22d00fc0cbae520aaee47f5ec0cc",
+      "reproduction_sha256": "601c895baaa63595a15353144ea1df137a0b22d00fc0cbae520aaee47f5ec0cc"
+    },
+    {
+      "artifact": "fixed_threshold_metrics.csv",
+      "identical": true,
+      "primary_sha256": "99afa669bfc905f81020c4e5cc1beb9654602461ee4ced386d96d988846bc9d2",
+      "reproduction_sha256": "99afa669bfc905f81020c4e5cc1beb9654602461ee4ced386d96d988846bc9d2"
+    },
+    {
+      "artifact": "frozen_transaction_scores.csv",
+      "identical": true,
+      "primary_sha256": "66f8ae2e34eddae0b0950374271c4333c07116c165ac1295405f83955f24a4ef",
+      "reproduction_sha256": "66f8ae2e34eddae0b0950374271c4333c07116c165ac1295405f83955f24a4ef"
+    },
+    {
+      "artifact": "rankings.svg",
+      "identical": true,
+      "primary_sha256": "b022f845fffb54d360bcef8b8ff85ff2f9ed7f53de2be4a5e7023b04a9e00fa7",
+      "reproduction_sha256": "b022f845fffb54d360bcef8b8ff85ff2f9ed7f53de2be4a5e7023b04a9e00fa7"
+    },
+    {
+      "artifact": "precision.svg",
+      "identical": true,
+      "primary_sha256": "b4c0b135a5136ce8a9783e436ea5c3b5b49747b624c025125d0029cfd7ea551e",
+      "reproduction_sha256": "b4c0b135a5136ce8a9783e436ea5c3b5b49747b624c025125d0029cfd7ea551e"
+    },
+    {
+      "artifact": "work/event_time_v1/ml_features.csv",
+      "identical": true,
+      "primary_sha256": "0d3ff81f06994978aab5d001c9eda7d16c5c92243522869766b66964fa24bb75",
+      "reproduction_sha256": "0d3ff81f06994978aab5d001c9eda7d16c5c92243522869766b66964fa24bb75"
+    },
+    {
+      "artifact": "work/event_time_v1/ordered_transactions.csv",
+      "identical": true,
+      "primary_sha256": "65100589498adb494bb39379134501cabd958ea9c4e8cca358344f3030bb97c8",
+      "reproduction_sha256": "65100589498adb494bb39379134501cabd958ea9c4e8cca358344f3030bb97c8"
+    },
+    {
+      "artifact": "work/event_time_v3/ml_features.csv",
+      "identical": true,
+      "primary_sha256": "4e6b492b9017436ca19a0b5efec6662ef2fd15239ffed4ce04cac59a2028f3c6",
+      "reproduction_sha256": "4e6b492b9017436ca19a0b5efec6662ef2fd15239ffed4ce04cac59a2028f3c6"
+    },
+    {
+      "artifact": "work/event_time_v3/ordered_transactions.csv",
+      "identical": true,
+      "primary_sha256": "65100589498adb494bb39379134501cabd958ea9c4e8cca358344f3030bb97c8",
+      "reproduction_sha256": "65100589498adb494bb39379134501cabd958ea9c4e8cca358344f3030bb97c8"
+    },
+    {
+      "artifact": "work/event_time_v3_signals.csv",
+      "identical": true,
+      "primary_sha256": "de848862ad2c1da442b3a9aa583e8ba16606deef6268a72155527237375135cc",
+      "reproduction_sha256": "de848862ad2c1da442b3a9aa583e8ba16606deef6268a72155527237375135cc"
+    }
+  ],
+  "artifacts_compared": 16,
+  "identical_count": 16,
+  "primary_run": "results/run_20261106",
+  "reproduction_run": "results/reproduction_20261106"
+}

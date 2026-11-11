@@ -1,0 +1,28 @@
+{
+  "analysis_reports_semantically_identical": true,
+  "budget_csv_identical": true,
+  "passed": true,
+  "protected_hashes_after_identical": true,
+  "protected_hashes_before_identical": true,
+  "report_markdown_identical": true,
+  "signals": {
+    "24h": {
+      "first_signals_sha256": "12ea1381f2feb75b4e51f633fa676a42e9a9d12f68efe53dfb020e2db97533ec",
+      "second_signals_sha256": "12ea1381f2feb75b4e51f633fa676a42e9a9d12f68efe53dfb020e2db97533ec",
+      "signals_identical": true,
+      "summary_identical": true
+    },
+    "30d": {
+      "first_signals_sha256": "a1a69d980a1955308bd1d262e9360860edafeb14c8175cac3629176307a4f438",
+      "second_signals_sha256": "a1a69d980a1955308bd1d262e9360860edafeb14c8175cac3629176307a4f438",
+      "signals_identical": true,
+      "summary_identical": true
+    },
+    "7d": {
+      "first_signals_sha256": "ba58204075b8d764f7148e4362fe0673f3017babf49329f954db9e9905bcca6f",
+      "second_signals_sha256": "ba58204075b8d764f7148e4362fe0673f3017babf49329f954db9e9905bcca6f",
+      "signals_identical": true,
+      "summary_identical": true
+    }
+  }
+}

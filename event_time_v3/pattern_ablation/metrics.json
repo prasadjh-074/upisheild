@@ -1,0 +1,22 @@
+{
+  "analysis": "offline counterfactual; production remains unchanged",
+  "input": "event_time_v3/ordered_transactions.csv",
+  "window_seconds": 86400,
+  "candidate_scope": "account-rule signals only; a transaction qualifies when either endpoint has the required number of signals; temporal cycle/chain codes are excluded",
+  "one_signal": {
+    "rows": 5078345,
+    "positive_rows": 5177,
+    "candidate_rows": 2786552,
+    "candidate_positive_rows": 3409,
+    "precision": 0.0012233756987129615,
+    "recall": 0.6584894726675681
+  },
+  "two_signal": {
+    "rows": 5078345,
+    "positive_rows": 5177,
+    "candidate_rows": 555733,
+    "candidate_positive_rows": 786,
+    "precision": 0.001414348257166661,
+    "recall": 0.15182538149507438
+  }
+}

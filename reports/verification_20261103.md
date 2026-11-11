@@ -64,7 +64,7 @@ endpoint had an available flag strictly before that transaction.
 | Full ordered-dataset processing and benchmark | Achieved | `event_time/benchmarks/replay_full_no_pacing_rules_final_20261103.json` |
 | Throughput target >= 5,000 events/s | Achieved | Final no-pacing core replay measured 64,979.6558 rows/s; API delivery disabled |
 | End-to-end p99 <= 1 s | Partial | Candidate POST-to-SSE p99 was 0.864 ms in one local run; detector and browser rendering are excluded |
-| Lookup p99 <= 10 ms | Achieved in one local run | 10,000 successful lookups, 0 errors; p99 0.117 ms on darwin/arm64 with Redis 8.10.2 |
+| Lookup p99 <= 10 ms | Achieved in local runs | Earlier 10,000-request user run: p99 0.117 ms; fresh 11 Nov repeat: p99 0.183 ms, both with 10,000 successes and 0 errors on darwin/arm64 with Redis 8.10.2 |
 | Peak memory <= 2 GB | Achieved in one local run | `/usr/bin/time -l` maximum RSS 975,699,968 B; see native-terminal replay evidence |
 | Within-seconds flagging outcome | Not achieved | Worked example time-to-flag is 90 minutes; final-detector M6 medians are 22,260/64,140/312,660 s |
 | Streaming/daily/weekly final-detector M6 comparison and reproducibility | Achieved | `event_time/m6_final_20261103/weekly_batch_metrics.json`; second run has byte-identical flags and identical semantic metrics |
@@ -163,6 +163,40 @@ ms after a new candidate. The 10,000-request risk benchmark completed with
 10,000 successes and 0 errors; p50/p95/p99 were 0.078/0.093/0.117 ms.
 
 A subsequent full replay in the user's regular macOS Terminal processed 5,078,345 rows in 76.104 s (66,728.82 rows/s). `/usr/bin/time -l` measured maximum RSS 975,699,968 bytes and peak memory footprint 947,422,504 bytes, below the 2 GB target for this run. Go heap was 735,166,648 bytes and runtime `Sys` 966,610,408 bytes. The JSON metrics and measurement details are in `event_time/benchmarks/replay_full_no_pacing_rules_osrss_native_20261104.json` and `event_time/benchmarks/replay_full_no_pacing_rules_osrss_20261104.md`.
+
+## Fresh live dashboard verification on 2026-11-11
+
+This local retest supersedes the earlier statement that the live browser path was not verified. Port 8080 was serving Label Studio, so the review API used `127.0.0.1:18080`. A temporary Redis 8.10.2 instance used `127.0.0.1:16379` with persistence disabled. The API health response reported `status=ok`, `store=redis`, `automated_actions_allowed=false`, and `dropped_events=0`.
+
+### Live event flow
+
+- Submitted synthetic candidate **id 2** for account `981234569002`, amount `151.25` source units, reason `LIVE_SSE_VERIFY`. The API returned HTTP **202 Accepted**, `decision=manual_review_candidate`, and `release_status=manual_review_only`.
+- Opened `GET /events` before the POST. The captured `event: flag` frame contained candidate id 2 and the same account, amount, reason, decision, and release status. The capture contains exactly one frame for id 2.
+- The Chrome dashboard showed **Live**, `Redis-backed candidate store`, **automated actions disabled**, and the id 2 candidate with **Manual review only**. `/risk/981234569001` and `/risk/981234569002` both returned `manual_review_only=true`.
+- The browser queue contained three unique candidate IDs. `riskbench` intentionally inserts a `BENCHMARK_RULE` seed candidate before sampling; that created id 3 for the same account as id 2. It is a separate event with a distinct ID, not a duplicate delivery of id 2. The browser showed id 2 once and no event drops were reported.
+- An initial post-benchmark assertion expected only one candidate for the account and failed because `riskbench` had inserted its seed. The follow-up check inspected candidate IDs and confirmed ids 1, 2, and 3 were unique; id 2 appeared once in both the API history and captured SSE frame. The failed assertion was an incorrect test assumption, not an API error.
+- The verification found and fixed a stale dashboard footer that always said “in-memory event store.” It now reads `/health` and correctly showed the active Redis backend and disabled automated actions.
+- The SSE capture command used `curl --max-time 15`; curl reported its configured timeout after the frame arrived and the stream remained idle. The API stayed healthy. This is a client-side close of the long-lived stream, not an SSE delivery failure.
+
+Terminal evidence is in `reports/live_sse_stream_20261111.txt`; structured checks and hashes are in `reports/evidence/live_dashboard_verification_20261111.json`.
+
+### TTL and lookup measurements
+
+- Fresh `UPISHIELD_REDIS_TEST_ADDR=127.0.0.1:16379 go test -count=1 -v ./internal/flags -run '^TestRedisCandidateStorageAndTTLRefresh$'` passed. The test verifies a 5-second TTL counts down and rises back to the configured TTL after a new candidate. Fresh Redis-backed API and flags package tests also passed.
+- The active sample keys had positive Redis PTTL values close to the configured 24-hour TTL. The full 24-hour natural expiry was not observed. A prior user-run refresh measurement remains: PTTL rose from 86,361,672 ms to 86,391,242 ms after a new candidate.
+- Fresh 10,000-request lookup run on 11 Nov: **10,000 successful, 0 errors**, p50/p95/p99 **0.075/0.111/0.183 ms**, Redis 8.10.2, darwin/arm64.
+- Earlier user-run 10,000-request result on 4 Nov: **10,000 successful, 0 errors**, p50/p95/p99 **0.078/0.093/0.117 ms**. The fresh result differs; both p99 values are below the synopsis 10 ms target. These are single-machine local measurements, not a cross-machine guarantee.
+
+### Safety and limits
+
+The live sample, API response, lookup route, SSE event, and dashboard all preserved `manual_review_only`; health reported `automated_actions_allowed=false`. No model, threshold, training data, or release status was changed. No AI review output was used as a label. This was a localhost demonstration, not a production deployment. Full 24-hour expiry and Docker Compose remain unverified.
+
+### Final checks
+
+- `UPISHIELD_REDIS_TEST_ADDR=127.0.0.1:16379 go test ./...` passed, including the Redis-backed packages.
+- `node --check internal/api/static/app.js` and `git diff --check` passed.
+- The refreshed eight-slide deck passed package and layout validation with zero findings, imported successfully, and all eight rendered slides were visually inspected.
+- Structured live evidence: `reports/evidence/live_dashboard_verification_20261111.json`; captured terminal SSE frame: `reports/live_sse_stream_20261111.txt`.
 
 
 ## Live API-to-SSE delivery follow-up — 2026-11-04

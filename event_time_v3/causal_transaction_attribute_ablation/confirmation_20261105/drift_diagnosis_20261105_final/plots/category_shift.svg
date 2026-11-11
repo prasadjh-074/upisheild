@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550">
+<rect width="100%" height="100%" fill="#101216"/>
+<text x="180" y="36" fill="#f4f4f5" font-size="22" font-family="Arial">HI development vs LI confirmation: category distribution shift</text>
+<text x="500.0" y="532" fill="#d4d4d8" font-size="15" text-anchor="middle" font-family="Arial">Categorical PSI</text>
+<text x="170" y="75.0" fill="#d4d4d8" font-size="13" text-anchor="end" font-family="Arial">To Bank</text>
+<rect x="180" y="60.0" width="740.0" height="52.0" fill="#60a5fa"/>
+<text x="926.0" y="75.0" fill="#f4f4f5" font-size="12" font-family="Arial">28.9207</text>
+<text x="170" y="137.0" fill="#d4d4d8" font-size="13" text-anchor="end" font-family="Arial">From Bank</text>
+<rect x="180" y="122.0" width="620.9" height="52.0" fill="#60a5fa"/>
+<text x="806.9" y="137.0" fill="#f4f4f5" font-size="12" font-family="Arial">24.2676</text>
+<text x="170" y="199.0" fill="#d4d4d8" font-size="13" text-anchor="end" font-family="Arial">Receiving Currency</text>
+<rect x="180" y="184.0" width="3.1" height="52.0" fill="#60a5fa"/>
+<text x="189.1" y="199.0" fill="#f4f4f5" font-size="12" font-family="Arial">0.1197</text>
+<text x="170" y="261.0" fill="#d4d4d8" font-size="13" text-anchor="end" font-family="Arial">Payment Currency</text>
+<rect x="180" y="246.0" width="3.0" height="52.0" fill="#60a5fa"/>
+<text x="189.0" y="261.0" fill="#f4f4f5" font-size="12" font-family="Arial">0.1163</text>
+<text x="170" y="323.0" fill="#d4d4d8" font-size="13" text-anchor="end" font-family="Arial">Payment Format</text>
+<rect x="180" y="308.0" width="0.2" height="52.0" fill="#60a5fa"/>
+<text x="186.2" y="323.0" fill="#f4f4f5" font-size="12" font-family="Arial">0.0078</text>
+</svg>

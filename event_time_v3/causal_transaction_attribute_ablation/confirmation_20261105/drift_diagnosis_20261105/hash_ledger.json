@@ -1,0 +1,33 @@
+{
+  "protected_artifact_sha256": {
+    "event_time/lgbm_model.txt": "23cbb6e6a6bed72585716d14674baa529c625cc235261d954fa0b686f362f7e5",
+    "event_time/lgbm_threshold.txt": "f79554f6af3494f8eac241a18cf82609e57aa9dabbe112ef7bfd39d5ec23e3b5",
+    "event_time/ml_alerts.csv": "19618204bfac9a09ca2952bd198488c5e4e3ff6f771221efcc6305fd9ff25319",
+    "event_time/ml_features.csv": "a12733c1ec86d8cc7adb20e843e1ecc88ab9970fb3f8272e1b54b7739d73bc36",
+    "event_time/ordered_transactions.csv": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+    "event_time/release_status.json": "bbe59a67fd7252a9bab0b3cec0441411ae9431eea4e92131be026b9cd750f428",
+    "event_time_v2/release_status.json": "b2cbeaa2c40ad5c049dcafb154cb5e7679b54aa01df51f66bfb5c1a6084b4ead",
+    "event_time_v3/lgbm_model.txt": "0db12d00a455c26785c2df439a8cea6babea0b2ca64a19b9942f34f141b2f9bc",
+    "event_time_v3/lgbm_threshold.txt": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "event_time_v3/ml_alerts.csv": "21b1ba24292aed7b0cb24635c086890f826bc04b2822de5e161ca6942b3a174d",
+    "event_time_v3/ml_features.csv": "93254b29311de9fb7f2120ad6c347cdf455b6ce0fe3c17056e06f360e36d774f",
+    "event_time_v3/ordered_transactions.csv": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+    "event_time_v3/release_status.json": "a561434ec6555a7b09dcfb65b55da6128e76d00602b61dc8c8e2d97f536796db",
+    "ml/release_status.json": "b25ddad7eb9202cd00c65cfe76f858a9f0ce6086c92e4cdf57faa2132c527a13",
+    "outputs/high_priority_review_pack_20261102/ml_high_priority_review_pack.xlsx": "310b228705f77244eaeee59026bd7c17c52c68983e6f6b3b6eb6edf0ecc1ce9e",
+    "outputs/manual_review_queue_20261102/ml_manual_review_queue.xlsx": "d74842be09b20d43809a8d4ebe428a468c119416375c4de29aeafd46aaf5c0ea",
+    "outputs/manual_review_queue_annotated_20261102/ml_manual_review_queue_annotated.xlsx": "982e94ef49285993b57fa374a9edd3629d47c5aed1565f46d98cc95c83ef2112"
+  },
+  "protected_artifacts_modified": false,
+  "source_hashes": {
+    "confirmation_report": "44aae9209567179ba1f0187fa0f947eebca1f74f5a7aaa1fac8709880a501b9e",
+    "hi_feature_file": "93254b29311de9fb7f2120ad6c347cdf455b6ce0fe3c17056e06f360e36d774f",
+    "hi_raw": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+    "li_feature_file": "efc2302fe2fad7e9df4568ba8462a0b59585f7e07d0d548186b351a78e574735",
+    "li_raw": "f7a9940339c78b5d1476071505b5867c0f5319640b9c4279d13f531bf965319d"
+  },
+  "status": "complete",
+  "writes": [
+    "confirmation drift diagnosis files under this directory only"
+  ]
+}

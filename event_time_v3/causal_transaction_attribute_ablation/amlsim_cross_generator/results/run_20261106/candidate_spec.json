@@ -1,0 +1,47 @@
+{
+  "budgets_cases_per_utc_day": [
+    50,
+    100,
+    250,
+    500,
+    1000,
+    5000
+  ],
+  "case_definition": "within each UTC day, transitive components of candidate transactions sharing a sender ID with sender or receiver ID with receiver; separate role namespaces",
+  "case_rank_order": [
+    "highest label-free transaction risk score descending",
+    "earliest detection timestamp ascending",
+    "source row position ascending",
+    "stable event-time position ascending"
+  ],
+  "feature_or_threshold_training_on_amlsim": false,
+  "models": {
+    "event_time_v1": {
+      "feature_schema": "legacy-v1",
+      "model": "event_time/lgbm_model.txt",
+      "model_sha256": "23cbb6e6a6bed72585716d14674baa529c625cc235261d954fa0b686f362f7e5",
+      "threshold": 0.7762833593347094,
+      "threshold_file": "event_time/lgbm_threshold.txt",
+      "threshold_sha256": "f79554f6af3494f8eac241a18cf82609e57aa9dabbe112ef7bfd39d5ec23e3b5",
+      "window_seconds": 604800
+    },
+    "event_time_v3": {
+      "feature_schema": "event-time-v3",
+      "model": "event_time_v3/lgbm_model.txt",
+      "model_sha256": "0db12d00a455c26785c2df439a8cea6babea0b2ca64a19b9942f34f141b2f9bc",
+      "threshold": 1.0,
+      "threshold_file": "event_time_v3/lgbm_threshold.txt",
+      "threshold_sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "window_seconds": 86400
+    }
+  },
+  "rankers": {
+    "event_time_v1_model_rank": "frozen UPIShield event_time model score; all transactions enter threshold-free capacity ranking",
+    "event_time_v3_model_rank": "frozen UPIShield event_time_v3 model score; all transactions enter threshold-free capacity ranking",
+    "motif_focused_signals": "one-signal plus bounded temporal CYCLE/CHAIN codes; score prioritizes temporal cycle, chain, pass-through, then fan degree; no AMLSim labels or pattern names are used",
+    "one_signal_counterfactual": "one or more existing pre-group account rule signals; rank by deterministic signal severity; offline counterfactual only",
+    "two_signal_rules": "existing two-signal per-endpoint fan-in/fan-out/pass-through account rule; rank by deterministic signal severity; only rule candidates enter case set"
+  },
+  "saved_thresholds_are_separate_from_capacity_ranking": true,
+  "selection_frozen_before_label_evaluation": true
+}

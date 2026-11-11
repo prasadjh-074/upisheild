@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="620" viewBox="0 0 1120 620">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="95" y="38" font-family="Arial" font-size="24" font-weight="700">AMLSim pattern alerts with any selected transaction</text>
+<line x1="95" y1="506.0" x2="895" y2="506.0" stroke="#d1d5db"/>
+<text x="83" y="510.0" text-anchor="end" font-family="Arial" font-size="12">0%</text>
+<line x1="95" y1="422.0" x2="895" y2="422.0" stroke="#d1d5db"/>
+<text x="83" y="426.0" text-anchor="end" font-family="Arial" font-size="12">20%</text>
+<line x1="95" y1="338.0" x2="895" y2="338.0" stroke="#d1d5db"/>
+<text x="83" y="342.0" text-anchor="end" font-family="Arial" font-size="12">40%</text>
+<line x1="95" y1="254.0" x2="895" y2="254.0" stroke="#d1d5db"/>
+<text x="83" y="258.0" text-anchor="end" font-family="Arial" font-size="12">60%</text>
+<line x1="95" y1="170.0" x2="895" y2="170.0" stroke="#d1d5db"/>
+<text x="83" y="174.0" text-anchor="end" font-family="Arial" font-size="12">80%</text>
+<line x1="95" y1="86.0" x2="895" y2="86.0" stroke="#d1d5db"/>
+<text x="83" y="90.0" text-anchor="end" font-family="Arial" font-size="12">100%</text>
+<text x="95.0" y="532" text-anchor="middle" font-family="Arial" font-size="12">50</text>
+<text x="255.0" y="532" text-anchor="middle" font-family="Arial" font-size="12">100</text>
+<text x="415.0" y="532" text-anchor="middle" font-family="Arial" font-size="12">250</text>
+<text x="575.0" y="532" text-anchor="middle" font-family="Arial" font-size="12">500</text>
+<text x="735.0" y="532" text-anchor="middle" font-family="Arial" font-size="12">1,000</text>
+<text x="895.0" y="532" text-anchor="middle" font-family="Arial" font-size="12">5,000</text>
+<text x="495.0" y="564" text-anchor="middle" font-family="Arial" font-size="15">Review-case budget per UTC day</text>
+<text transform="translate(24 296.0) rotate(-90)" text-anchor="middle" font-family="Arial" font-size="15">Alert coverage</text>
+<polyline fill="none" stroke="#2563eb" stroke-width="3" points="95.0,506.0 255.0,506.0 415.0,506.0 575.0,506.0 735.0,506.0 895.0,506.0"/>
+<circle cx="95.0" cy="506.0" r="4" fill="#2563eb"/>
+<circle cx="255.0" cy="506.0" r="4" fill="#2563eb"/>
+<circle cx="415.0" cy="506.0" r="4" fill="#2563eb"/>
+<circle cx="575.0" cy="506.0" r="4" fill="#2563eb"/>
+<circle cx="735.0" cy="506.0" r="4" fill="#2563eb"/>
+<circle cx="895.0" cy="506.0" r="4" fill="#2563eb"/>
+<line x1="930" y1="86" x2="960" y2="86" stroke="#2563eb" stroke-width="3"/>
+<text x="968" y="91" font-family="Arial" font-size="12">two_signal_rules</text>
+<polyline fill="none" stroke="#ea580c" stroke-width="3" points="95.0,392.6 255.0,392.6 415.0,392.6 575.0,392.6 735.0,392.6 895.0,392.6"/>
+<circle cx="95.0" cy="392.6" r="4" fill="#ea580c"/>
+<circle cx="255.0" cy="392.6" r="4" fill="#ea580c"/>
+<circle cx="415.0" cy="392.6" r="4" fill="#ea580c"/>
+<circle cx="575.0" cy="392.6" r="4" fill="#ea580c"/>
+<circle cx="735.0" cy="392.6" r="4" fill="#ea580c"/>
+<circle cx="895.0" cy="392.6" r="4" fill="#ea580c"/>
+<line x1="930" y1="114" x2="960" y2="114" stroke="#ea580c" stroke-width="3"/>
+<text x="968" y="119" font-family="Arial" font-size="12">one_signal_counterfactual</text>
+<polyline fill="none" stroke="#16a34a" stroke-width="3" points="95.0,392.6 255.0,392.6 415.0,392.6 575.0,392.6 735.0,392.6 895.0,392.6"/>
+<circle cx="95.0" cy="392.6" r="4" fill="#16a34a"/>
+<circle cx="255.0" cy="392.6" r="4" fill="#16a34a"/>
+<circle cx="415.0" cy="392.6" r="4" fill="#16a34a"/>
+<circle cx="575.0" cy="392.6" r="4" fill="#16a34a"/>
+<circle cx="735.0" cy="392.6" r="4" fill="#16a34a"/>
+<circle cx="895.0" cy="392.6" r="4" fill="#16a34a"/>
+<line x1="930" y1="142" x2="960" y2="142" stroke="#16a34a" stroke-width="3"/>
+<text x="968" y="147" font-family="Arial" font-size="12">motif_focused_signals</text>
+<polyline fill="none" stroke="#9333ea" stroke-width="3" points="95.0,102.8 255.0,94.4 415.0,86.0 575.0,86.0 735.0,86.0 895.0,86.0"/>
+<circle cx="95.0" cy="102.8" r="4" fill="#9333ea"/>
+<circle cx="255.0" cy="94.4" r="4" fill="#9333ea"/>
+<circle cx="415.0" cy="86.0" r="4" fill="#9333ea"/>
+<circle cx="575.0" cy="86.0" r="4" fill="#9333ea"/>
+<circle cx="735.0" cy="86.0" r="4" fill="#9333ea"/>
+<circle cx="895.0" cy="86.0" r="4" fill="#9333ea"/>
+<line x1="930" y1="170" x2="960" y2="170" stroke="#9333ea" stroke-width="3"/>
+<text x="968" y="175" font-family="Arial" font-size="12">event_time_v1_model_rank</text>
+<polyline fill="none" stroke="#0891b2" stroke-width="3" points="95.0,86.0 255.0,86.0 415.0,86.0 575.0,86.0 735.0,86.0 895.0,86.0"/>
+<circle cx="95.0" cy="86.0" r="4" fill="#0891b2"/>
+<circle cx="255.0" cy="86.0" r="4" fill="#0891b2"/>
+<circle cx="415.0" cy="86.0" r="4" fill="#0891b2"/>
+<circle cx="575.0" cy="86.0" r="4" fill="#0891b2"/>
+<circle cx="735.0" cy="86.0" r="4" fill="#0891b2"/>
+<circle cx="895.0" cy="86.0" r="4" fill="#0891b2"/>
+<line x1="930" y1="198" x2="960" y2="198" stroke="#0891b2" stroke-width="3"/>
+<text x="968" y="203" font-family="Arial" font-size="12">event_time_v3_model_rank</text>
+</svg>

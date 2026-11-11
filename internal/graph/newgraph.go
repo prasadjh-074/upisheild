@@ -92,7 +92,19 @@ func NewSlidingGraph(maxAccounts int, windowSecs int64) *SlidingGraph {
 // touch a constant number of nodes/links; periodic queue compaction is
 // amortized O(1) per transaction.
 func (g *SlidingGraph) Ingest(tx CompactTx) {
-	cutoff := tx.Timestamp - g.WindowSecs
+	g.AdvanceTime(tx.Timestamp)
+
+	edge := &ActiveEdge{Transaction: tx}
+	g.add(edge)
+	g.TxWindow = append(g.TxWindow, edge)
+	g.compactQueue()
+}
+
+// AdvanceTime expires edges outside the rolling window without inserting a
+// transaction. Event-time feature extraction calls this before deriving a
+// timestamp group's features so stale state is not visible to that group.
+func (g *SlidingGraph) AdvanceTime(timestamp int64) {
+	cutoff := timestamp - g.WindowSecs
 	for g.HeadIndex < len(g.TxWindow) && g.TxWindow[g.HeadIndex].Transaction.Timestamp < cutoff {
 		edge := g.TxWindow[g.HeadIndex]
 		g.evict(edge)
@@ -100,10 +112,6 @@ func (g *SlidingGraph) Ingest(tx CompactTx) {
 		g.HeadIndex++
 		g.Evicted++
 	}
-
-	edge := &ActiveEdge{Transaction: tx}
-	g.add(edge)
-	g.TxWindow = append(g.TxWindow, edge)
 	g.compactQueue()
 }
 

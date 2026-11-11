@@ -1,0 +1,4380 @@
+{
+  "categorical_feature_drift": {
+    "From Bank": {
+      "categorical_psi": 24.267585869248965,
+      "confirmation_category_novelty_rate": 0.7789751552795031,
+      "confirmation_unique_categories": 22241,
+      "jensen_shannon_divergence": 0.5378797600044096,
+      "label_rate_shift": [
+        {
+          "category": "0018324",
+          "confirmation_count": 368,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.007246376811594203,
+          "reference_count": 276,
+          "reference_positive_rate": 0.007246376811594203
+        },
+        {
+          "category": "0024869",
+          "confirmation_count": 346,
+          "confirmation_positive_rate": 0.002890173410404624,
+          "positive_rate_delta": 0.002890173410404624,
+          "reference_count": 198,
+          "reference_positive_rate": 0.0
+        },
+        {
+          "category": "027",
+          "confirmation_count": 5315,
+          "confirmation_positive_rate": 0.003198494825964252,
+          "positive_rate_delta": 0.00271493583176696,
+          "reference_count": 2068,
+          "reference_positive_rate": 0.00048355899419729207
+        },
+        {
+          "category": "0013917",
+          "confirmation_count": 116,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.0024752475247524753,
+          "reference_count": 404,
+          "reference_positive_rate": 0.0024752475247524753
+        },
+        {
+          "category": "0111425",
+          "confirmation_count": 374,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.0023923444976076554,
+          "reference_count": 418,
+          "reference_positive_rate": 0.0023923444976076554
+        },
+        {
+          "category": "005394",
+          "confirmation_count": 1365,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.0019083969465648854,
+          "reference_count": 1048,
+          "reference_positive_rate": 0.0019083969465648854
+        },
+        {
+          "category": "0211",
+          "confirmation_count": 2139,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.0013570566948130278,
+          "reference_count": 6632,
+          "reference_positive_rate": 0.0013570566948130278
+        },
+        {
+          "category": "005",
+          "confirmation_count": 2913,
+          "confirmation_positive_rate": 0.00034328870580157915,
+          "positive_rate_delta": -0.0011509212306944987,
+          "reference_count": 2677,
+          "reference_positive_rate": 0.0014942099364960778
+        },
+        {
+          "category": "015",
+          "confirmation_count": 3976,
+          "confirmation_positive_rate": 0.001006036217303823,
+          "positive_rate_delta": 0.001006036217303823,
+          "reference_count": 6380,
+          "reference_positive_rate": 0.0
+        },
+        {
+          "category": "0213",
+          "confirmation_count": 1908,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.0009546539379474941,
+          "reference_count": 4190,
+          "reference_positive_rate": 0.0009546539379474941
+        },
+        {
+          "category": "023",
+          "confirmation_count": 4128,
+          "confirmation_positive_rate": 0.0024224806201550387,
+          "positive_rate_delta": 0.0009014395520461997,
+          "reference_count": 5917,
+          "reference_positive_rate": 0.001521041068108839
+        },
+        {
+          "category": "012",
+          "confirmation_count": 13235,
+          "confirmation_positive_rate": 0.0019644880997355496,
+          "positive_rate_delta": 0.0008951039392021156,
+          "reference_count": 15897,
+          "reference_positive_rate": 0.001069384160533434
+        },
+        {
+          "category": "007",
+          "confirmation_count": 1951,
+          "confirmation_positive_rate": 0.0010251153254741158,
+          "positive_rate_delta": 0.0008771425524643496,
+          "reference_count": 6758,
+          "reference_positive_rate": 0.0001479727730097662
+        },
+        {
+          "category": "003",
+          "confirmation_count": 6558,
+          "confirmation_positive_rate": 0.0010673985971332723,
+          "positive_rate_delta": 0.0008311316154439634,
+          "reference_count": 8465,
+          "reference_positive_rate": 0.00023626698168930892
+        },
+        {
+          "category": "020",
+          "confirmation_count": 21307,
+          "confirmation_positive_rate": 0.0008447927911015159,
+          "positive_rate_delta": -0.000816888830699747,
+          "reference_count": 9027,
+          "reference_positive_rate": 0.001661681621801263
+        },
+        {
+          "category": "029",
+          "confirmation_count": 1800,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.000774593338497289,
+          "reference_count": 1291,
+          "reference_positive_rate": 0.000774593338497289
+        },
+        {
+          "category": "004",
+          "confirmation_count": 2433,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.0006183017312448475,
+          "reference_count": 4852,
+          "reference_positive_rate": 0.0006183017312448475
+        },
+        {
+          "category": "001",
+          "confirmation_count": 6754,
+          "confirmation_positive_rate": 0.0013325436778205508,
+          "positive_rate_delta": 0.0006071174899351682,
+          "reference_count": 13785,
+          "reference_positive_rate": 0.0007254261878853826
+        },
+        {
+          "category": "011",
+          "confirmation_count": 17808,
+          "confirmation_positive_rate": 0.0017969451931716084,
+          "positive_rate_delta": 0.0005822473492602812,
+          "reference_count": 6586,
+          "reference_positive_rate": 0.0012146978439113271
+        },
+        {
+          "category": "026",
+          "confirmation_count": 6479,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.0004601932811780948,
+          "reference_count": 2173,
+          "reference_positive_rate": 0.0004601932811780948
+        },
+        {
+          "category": "0214",
+          "confirmation_count": 5622,
+          "confirmation_positive_rate": 0.00017787264318747776,
+          "positive_rate_delta": -0.0004473878820313634,
+          "reference_count": 4798,
+          "reference_positive_rate": 0.0006252605252188412
+        },
+        {
+          "category": "0118",
+          "confirmation_count": 2800,
+          "confirmation_positive_rate": 0.00035714285714285714,
+          "positive_rate_delta": -0.00038483451254736726,
+          "reference_count": 5391,
+          "reference_positive_rate": 0.0007419773696902244
+        },
+        {
+          "category": "0112",
+          "confirmation_count": 3527,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.00030395136778115504,
+          "reference_count": 3290,
+          "reference_positive_rate": 0.00030395136778115504
+        },
+        {
+          "category": "0116",
+          "confirmation_count": 2606,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.00030395136778115504,
+          "reference_count": 6580,
+          "reference_positive_rate": 0.00030395136778115504
+        },
+        {
+          "category": "014",
+          "confirmation_count": 9693,
+          "confirmation_positive_rate": 0.0009285051067780873,
+          "positive_rate_delta": 0.00023861204020340638,
+          "reference_count": 2899,
+          "reference_positive_rate": 0.0006898930665746809
+        }
+      ],
+      "reference_unique_categories": 1694,
+      "top_share_changes": [
+        {
+          "category": "010",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.014130049610205527,
+          "share_delta": -0.014130049610205527
+        },
+        {
+          "category": "001",
+          "confirmation_share": 0.004877943088256536,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.013568981809591306,
+          "share_delta": -0.008691038721334771
+        },
+        {
+          "category": "070",
+          "confirmation_share": 0.09440271558572873,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.10308981022127726,
+          "share_delta": -0.008687094635548537
+        },
+        {
+          "category": "020",
+          "confirmation_share": 0.015388559872887477,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.008885542168674699,
+          "share_delta": 0.006503017704212778
+        },
+        {
+          "category": "011",
+          "confirmation_share": 0.012861476238624873,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.006482793920781164,
+          "share_delta": 0.00637868231784371
+        },
+        {
+          "category": "022",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.006243601858414049,
+          "share_delta": -0.006243601858414049
+        },
+        {
+          "category": "028",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.006220962280494527,
+          "share_delta": -0.006220962280494527
+        },
+        {
+          "category": "00220",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.006125482321442634,
+          "share_delta": -0.006125482321442634
+        },
+        {
+          "category": "012",
+          "confirmation_share": 0.009558717319081323,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.015647885660288213,
+          "share_delta": -0.00608916834120689
+        },
+        {
+          "category": "01292",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.005957161981258367,
+          "share_delta": -0.005957161981258367
+        },
+        {
+          "category": "0216",
+          "confirmation_share": 0.005338725985844287,
+          "is_novel_in_confirmation": true,
+          "reference_share": 0.0,
+          "share_delta": 0.005338725985844287
+        },
+        {
+          "category": "0011",
+          "confirmation_share": 0.005329336992633251,
+          "is_novel_in_confirmation": true,
+          "reference_share": 0.0,
+          "share_delta": 0.005329336992633251
+        },
+        {
+          "category": "0220",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.005299629892117489,
+          "share_delta": -0.005299629892117489
+        },
+        {
+          "category": "007",
+          "confirmation_share": 0.0014090712119023544,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.006652098590440192,
+          "share_delta": -0.005243027378537837
+        },
+        {
+          "category": "01362",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.005189384990944169,
+          "share_delta": -0.005189384990944169
+        },
+        {
+          "category": "0224",
+          "confirmation_share": 0.005028166979633107,
+          "is_novel_in_confirmation": true,
+          "reference_share": 0.0,
+          "share_delta": 0.005028166979633107
+        },
+        {
+          "category": "0211",
+          "confirmation_share": 0.0015448504983388703,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.006528073076620206,
+          "share_delta": -0.004983222578281336
+        },
+        {
+          "category": "006",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.004932474998031341,
+          "share_delta": -0.004932474998031341
+        },
+        {
+          "category": "01217",
+          "confirmation_share": 0.0049248880543117145,
+          "is_novel_in_confirmation": true,
+          "reference_share": 0.0,
+          "share_delta": 0.0049248880543117145
+        },
+        {
+          "category": "00410",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.004746436727301362,
+          "share_delta": -0.004746436727301362
+        },
+        {
+          "category": "000",
+          "confirmation_share": 0.004723385815397949,
+          "is_novel_in_confirmation": true,
+          "reference_share": 0.0,
+          "share_delta": 0.004723385815397949
+        },
+        {
+          "category": "0015",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.004716906843058508,
+          "share_delta": -0.004716906843058508
+        },
+        {
+          "category": "01420",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.004694267265138987,
+          "share_delta": -0.004694267265138987
+        },
+        {
+          "category": "0116",
+          "confirmation_share": 0.001882132023689152,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.006476887943932593,
+          "share_delta": -0.004594755920243441
+        },
+        {
+          "category": "01231",
+          "confirmation_share": 0.004528383648707208,
+          "is_novel_in_confirmation": true,
+          "reference_share": 0.0,
+          "share_delta": 0.004528383648707208
+        }
+      ]
+    },
+    "Payment Currency": {
+      "categorical_psi": 0.11628491426456447,
+      "confirmation_category_novelty_rate": 0.0,
+      "confirmation_unique_categories": 15,
+      "jensen_shannon_divergence": 0.014213357884168696,
+      "label_rate_shift": [
+        {
+          "category": "Saudi Riyal",
+          "confirmation_count": 51675,
+          "confirmation_positive_rate": 0.0005031446540880503,
+          "positive_rate_delta": -0.003739513343597773,
+          "reference_count": 18149,
+          "reference_positive_rate": 0.004242657997685823
+        },
+        {
+          "category": "Australian Dollar",
+          "confirmation_count": 42458,
+          "confirmation_positive_rate": 0.00040039568514767536,
+          "positive_rate_delta": -0.0007225079262552297,
+          "reference_count": 27607,
+          "reference_positive_rate": 0.001122903611402905
+        },
+        {
+          "category": "Yen",
+          "confirmation_count": 41666,
+          "confirmation_positive_rate": 0.00024000384006144098,
+          "positive_rate_delta": -0.0006300657655070044,
+          "reference_count": 31032,
+          "reference_positive_rate": 0.0008700696055684454
+        },
+        {
+          "category": "Euro",
+          "confirmation_count": 318020,
+          "confirmation_positive_rate": 0.0008490032073454499,
+          "positive_rate_delta": -0.0006055860648434917,
+          "reference_count": 232368,
+          "reference_positive_rate": 0.0014545892721889416
+        },
+        {
+          "category": "Rupee",
+          "confirmation_count": 68849,
+          "confirmation_positive_rate": 0.00045026071547880144,
+          "positive_rate_delta": -0.0004180689340317764,
+          "reference_count": 38004,
+          "reference_positive_rate": 0.0008683296495105778
+        },
+        {
+          "category": "Mexican Peso",
+          "confirmation_count": 17073,
+          "confirmation_positive_rate": 0.0005271481286241434,
+          "positive_rate_delta": -0.00037934690831552937,
+          "reference_count": 22063,
+          "reference_positive_rate": 0.0009064950369396728
+        },
+        {
+          "category": "Swiss Franc",
+          "confirmation_count": 27733,
+          "confirmation_positive_rate": 0.0004326975083835142,
+          "positive_rate_delta": -0.0003513004574596015,
+          "reference_count": 47194,
+          "reference_positive_rate": 0.0007839979658431157
+        },
+        {
+          "category": "Ruble",
+          "confirmation_count": 17670,
+          "confirmation_positive_rate": 0.0005093378607809847,
+          "positive_rate_delta": -0.000296230225833696,
+          "reference_count": 31034,
+          "reference_positive_rate": 0.0008055680866146807
+        },
+        {
+          "category": "Brazil Real",
+          "confirmation_count": 40045,
+          "confirmation_positive_rate": 0.00042452241228617806,
+          "positive_rate_delta": -0.00028189182902492677,
+          "reference_count": 14156,
+          "reference_positive_rate": 0.0007064142413111048
+        },
+        {
+          "category": "Yuan",
+          "confirmation_count": 96546,
+          "confirmation_positive_rate": 0.0004868145754355437,
+          "positive_rate_delta": -0.00023493811949588977,
+          "reference_count": 42951,
+          "reference_positive_rate": 0.0007217526949314335
+        },
+        {
+          "category": "Canadian Dollar",
+          "confirmation_count": 35350,
+          "confirmation_positive_rate": 0.0005657708628005657,
+          "positive_rate_delta": -0.00022013990060457123,
+          "reference_count": 27993,
+          "reference_positive_rate": 0.000785910763405137
+        },
+        {
+          "category": "UK Pound",
+          "confirmation_count": 20075,
+          "confirmation_positive_rate": 0.00049813200498132,
+          "positive_rate_delta": -0.00021889179469326153,
+          "reference_count": 36261,
+          "reference_positive_rate": 0.0007170237996745816
+        },
+        {
+          "category": "US Dollar",
+          "confirmation_count": 511033,
+          "confirmation_positive_rate": 0.0008062101664667448,
+          "positive_rate_delta": -0.0001744048456653925,
+          "reference_count": 378334,
+          "reference_positive_rate": 0.0009806150121321373
+        },
+        {
+          "category": "Bitcoin",
+          "confirmation_count": 61277,
+          "confirmation_positive_rate": 0.0003427060724252166,
+          "positive_rate_delta": -0.00015530189570227341,
+          "reference_count": 30120,
+          "reference_positive_rate": 0.00049800796812749
+        },
+        {
+          "category": "Shekel",
+          "confirmation_count": 35130,
+          "confirmation_positive_rate": 0.00039851978366068887,
+          "positive_rate_delta": -0.00011889109231592415,
+          "reference_count": 38654,
+          "reference_positive_rate": 0.000517410875976613
+        }
+      ],
+      "reference_unique_categories": 15,
+      "top_share_changes": [
+        {
+          "category": "Yuan",
+          "confirmation_share": 0.06972844142712697,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.04227793527049374,
+          "share_delta": 0.027450506156633234
+        },
+        {
+          "category": "Swiss Franc",
+          "confirmation_share": 0.02002961144012711,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.046454445231908024,
+          "share_delta": -0.026424833791780913
+        },
+        {
+          "category": "UK Pound",
+          "confirmation_share": 0.014498772208580096,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.03569277108433735,
+          "share_delta": -0.02119399887575725
+        },
+        {
+          "category": "Saudi Riyal",
+          "confirmation_share": 0.03732124801386682,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.01786459563745177,
+          "share_delta": 0.01945665237641505
+        },
+        {
+          "category": "Ruble",
+          "confirmation_share": 0.012761808464538496,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.030547680919757462,
+          "share_delta": -0.017785872455218968
+        },
+        {
+          "category": "Brazil Real",
+          "confirmation_share": 0.0289217102412249,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.013934168044727932,
+          "share_delta": 0.01498754219649697
+        },
+        {
+          "category": "Bitcoin",
+          "confirmation_share": 0.044256102845587175,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.029648003779825183,
+          "share_delta": 0.014608099065761992
+        },
+        {
+          "category": "Shekel",
+          "confirmation_share": 0.025371948577206413,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.03804827151744232,
+          "share_delta": -0.012676322940235907
+        },
+        {
+          "category": "Rupee",
+          "confirmation_share": 0.04972483027589195,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.03740845735884715,
+          "share_delta": 0.0123163729170448
+        },
+        {
+          "category": "Mexican Peso",
+          "confirmation_share": 0.012330637007077856,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.021717261201669422,
+          "share_delta": -0.009386624194591566
+        },
+        {
+          "category": "Australian Dollar",
+          "confirmation_share": 0.030664451827242523,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.0271743838097488,
+          "share_delta": 0.003490068017493724
+        },
+        {
+          "category": "US Dollar",
+          "confirmation_share": 0.36908348981655353,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.37240530750452794,
+          "share_delta": -0.0033218176879744044
+        },
+        {
+          "category": "Canadian Dollar",
+          "confirmation_share": 0.025530839231547017,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.02755433498700685,
+          "share_delta": -0.0020234957554598337
+        },
+        {
+          "category": "Euro",
+          "confirmation_share": 0.2296836631518128,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.22872667139144814,
+          "share_delta": 0.0009569917603646505
+        },
+        {
+          "category": "Yen",
+          "confirmation_share": 0.030092445471616353,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.030545712260807937,
+          "share_delta": -0.0004532667891915844
+        }
+      ]
+    },
+    "Payment Format": {
+      "categorical_psi": 0.007840391177325726,
+      "confirmation_category_novelty_rate": 0.0,
+      "confirmation_unique_categories": 6,
+      "jensen_shannon_divergence": 0.0009751506805977125,
+      "label_rate_shift": [
+        {
+          "category": "ACH",
+          "confirmation_count": 183479,
+          "confirmation_positive_rate": 0.003924154807907172,
+          "positive_rate_delta": -0.0036002078582388908,
+          "reference_count": 122934,
+          "reference_positive_rate": 0.0075243626661460625
+        },
+        {
+          "category": "Bitcoin",
+          "confirmation_count": 61271,
+          "confirmation_positive_rate": 0.0003427396321261282,
+          "positive_rate_delta": -0.0001551691509848059,
+          "reference_count": 30126,
+          "reference_positive_rate": 0.0004979087831109341
+        },
+        {
+          "category": "Cash",
+          "confirmation_count": 145260,
+          "confirmation_positive_rate": 0.00015145256780944513,
+          "positive_rate_delta": -9.659520435408264e-05,
+          "reference_count": 108850,
+          "reference_positive_rate": 0.00024804777216352777
+        },
+        {
+          "category": "Cheque",
+          "confirmation_count": 553629,
+          "confirmation_positive_rate": 0.0001932702224775075,
+          "positive_rate_delta": 5.2383784110548467e-05,
+          "reference_count": 418777,
+          "reference_positive_rate": 0.00014088643836695903
+        },
+        {
+          "category": "Credit Card",
+          "confirmation_count": 392781,
+          "confirmation_positive_rate": 0.00014002713980564233,
+          "positive_rate_delta": -5.216902166610822e-05,
+          "reference_count": 296572,
+          "reference_positive_rate": 0.00019219616147175055
+        },
+        {
+          "category": "Wire",
+          "confirmation_count": 48180,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": 0.0,
+          "reference_count": 38661,
+          "reference_positive_rate": 0.0
+        }
+      ],
+      "reference_unique_categories": 6,
+      "top_share_changes": [
+        {
+          "category": "Bitcoin",
+          "confirmation_share": 0.04425176946410515,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.029653909756673754,
+          "share_delta": 0.0145978597074314
+        },
+        {
+          "category": "Cheque",
+          "confirmation_share": 0.39984760941788244,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.4122145444523191,
+          "share_delta": -0.012366935034436644
+        },
+        {
+          "category": "ACH",
+          "confirmation_share": 0.13251408348981655,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.12100755965036616,
+          "share_delta": 0.011506523839450389
+        },
+        {
+          "category": "Credit Card",
+          "confirmation_share": 0.283678318647985,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.2919245609890543,
+          "share_delta": -0.008246242341069299
+        },
+        {
+          "category": "Wire",
+          "confirmation_share": 0.034797053300592226,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.03805516182376565,
+          "share_delta": -0.003258108523173424
+        },
+        {
+          "category": "Cash",
+          "confirmation_share": 0.10491116567961867,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.1071442633278211,
+          "share_delta": -0.0022330976482024256
+        }
+      ]
+    },
+    "Receiving Currency": {
+      "categorical_psi": 0.11969636831186795,
+      "confirmation_category_novelty_rate": 0.0,
+      "confirmation_unique_categories": 15,
+      "jensen_shannon_divergence": 0.014621901362505688,
+      "label_rate_shift": [
+        {
+          "category": "Saudi Riyal",
+          "confirmation_count": 52528,
+          "confirmation_positive_rate": 0.0004949741090466037,
+          "positive_rate_delta": -0.0036961863525253533,
+          "reference_count": 18372,
+          "reference_positive_rate": 0.004191160461571957
+        },
+        {
+          "category": "Australian Dollar",
+          "confirmation_count": 43018,
+          "confirmation_positive_rate": 0.0003951834115951462,
+          "positive_rate_delta": -0.0007112481681036189,
+          "reference_count": 28018,
+          "reference_positive_rate": 0.001106431579698765
+        },
+        {
+          "category": "Yen",
+          "confirmation_count": 41942,
+          "confirmation_positive_rate": 0.0002384244909637118,
+          "positive_rate_delta": -0.0006234243343682597,
+          "reference_count": 31328,
+          "reference_positive_rate": 0.0008618488253319714
+        },
+        {
+          "category": "Euro",
+          "confirmation_count": 318179,
+          "confirmation_positive_rate": 0.0008485789445563661,
+          "positive_rate_delta": -0.0006015233777524713,
+          "reference_count": 233087,
+          "reference_positive_rate": 0.0014501023223088374
+        },
+        {
+          "category": "Rupee",
+          "confirmation_count": 69570,
+          "confirmation_positive_rate": 0.00044559436538737964,
+          "positive_rate_delta": -0.0004123953387361709,
+          "reference_count": 38462,
+          "reference_positive_rate": 0.0008579897041235506
+        },
+        {
+          "category": "Mexican Peso",
+          "confirmation_count": 17191,
+          "confirmation_positive_rate": 0.0005235297539410156,
+          "positive_rate_delta": -0.0003727283683982181,
+          "reference_count": 22315,
+          "reference_positive_rate": 0.0008962581223392337
+        },
+        {
+          "category": "Swiss Franc",
+          "confirmation_count": 28135,
+          "confirmation_positive_rate": 0.00042651501688288607,
+          "positive_rate_delta": -0.000346557004178103,
+          "reference_count": 47861,
+          "reference_positive_rate": 0.0007730720210609891
+        },
+        {
+          "category": "Ruble",
+          "confirmation_count": 17746,
+          "confirmation_positive_rate": 0.0005071565423193959,
+          "positive_rate_delta": -0.0002847344934740789,
+          "reference_count": 31570,
+          "reference_positive_rate": 0.0007918910357934748
+        },
+        {
+          "category": "Brazil Real",
+          "confirmation_count": 40699,
+          "confirmation_positive_rate": 0.0004177006806064031,
+          "positive_rate_delta": -0.00027824197371888046,
+          "reference_count": 14369,
+          "reference_positive_rate": 0.0006959426543252836
+        },
+        {
+          "category": "Yuan",
+          "confirmation_count": 94652,
+          "confirmation_positive_rate": 0.0004965558044204032,
+          "positive_rate_delta": -0.0002552691901228025,
+          "reference_count": 41233,
+          "reference_positive_rate": 0.0007518249945432057
+        },
+        {
+          "category": "Canadian Dollar",
+          "confirmation_count": 35721,
+          "confirmation_positive_rate": 0.0005598947397889197,
+          "positive_rate_delta": -0.0002157910369546104,
+          "reference_count": 28362,
+          "reference_positive_rate": 0.0007756857767435301
+        },
+        {
+          "category": "UK Pound",
+          "confirmation_count": 19708,
+          "confirmation_positive_rate": 0.0005074081591231987,
+          "positive_rate_delta": -0.00020648530600585137,
+          "reference_count": 36420,
+          "reference_positive_rate": 0.00071389346512905
+        },
+        {
+          "category": "US Dollar",
+          "confirmation_count": 507588,
+          "confirmation_positive_rate": 0.0008116819152541037,
+          "positive_rate_delta": -0.00017854922764879485,
+          "reference_count": 374660,
+          "reference_positive_rate": 0.0009902311429028986
+        },
+        {
+          "category": "Bitcoin",
+          "confirmation_count": 62169,
+          "confirmation_positive_rate": 0.0003377889301742026,
+          "positive_rate_delta": -0.00015293636180734618,
+          "reference_count": 30567,
+          "reference_positive_rate": 0.0004907252919815488
+        },
+        {
+          "category": "Shekel",
+          "confirmation_count": 35754,
+          "confirmation_positive_rate": 0.00039156458018683223,
+          "positive_rate_delta": -0.00011739307453629481,
+          "reference_count": 39296,
+          "reference_positive_rate": 0.000508957654723127
+        }
+      ],
+      "reference_unique_categories": 15,
+      "top_share_changes": [
+        {
+          "category": "Yuan",
+          "confirmation_share": 0.06836053733930376,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.040586857232852984,
+          "share_delta": 0.02777368010645078
+        },
+        {
+          "category": "Swiss Franc",
+          "confirmation_share": 0.020319947999422217,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.04711099299157414,
+          "share_delta": -0.026791044992151923
+        },
+        {
+          "category": "UK Pound",
+          "confirmation_share": 0.014233713707930088,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.035849279470824474,
+          "share_delta": -0.021615565762894386
+        },
+        {
+          "category": "Saudi Riyal",
+          "confirmation_share": 0.03793731041456016,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.018084101110323648,
+          "share_delta": 0.01985320930423651
+        },
+        {
+          "category": "Ruble",
+          "confirmation_share": 0.012816697963310704,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.031075281518229782,
+          "share_delta": -0.018258583554919078
+        },
+        {
+          "category": "Brazil Real",
+          "confirmation_share": 0.029394048822764696,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.014143830222852193,
+          "share_delta": 0.015250218599912503
+        },
+        {
+          "category": "Bitcoin",
+          "confirmation_share": 0.04490033222591362,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.030087999055043703,
+          "share_delta": 0.01481233317086992
+        },
+        {
+          "category": "Shekel",
+          "confirmation_share": 0.025822620251336127,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.03868021104023939,
+          "share_delta": -0.01285759078890326
+        },
+        {
+          "category": "Rupee",
+          "confirmation_share": 0.05024555828398093,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.03785928025828805,
+          "share_delta": 0.012386278025692879
+        },
+        {
+          "category": "Mexican Peso",
+          "confirmation_share": 0.01241586017622418,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.021965312229309395,
+          "share_delta": -0.009549452053085215
+        },
+        {
+          "category": "Australian Dollar",
+          "confirmation_share": 0.031068900765564064,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.027578943223875895,
+          "share_delta": 0.0034899575416881684
+        },
+        {
+          "category": "US Dollar",
+          "confirmation_share": 0.36659540661562906,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.3687888810142531,
+          "share_delta": -0.0021934743986240512
+        },
+        {
+          "category": "Canadian Dollar",
+          "confirmation_share": 0.025798786653185034,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.02791755256319395,
+          "share_delta": -0.002118765910008917
+        },
+        {
+          "category": "Yen",
+          "confirmation_share": 0.030291781019789108,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.030837073785337427,
+          "share_delta": -0.0005452927655483185
+        },
+        {
+          "category": "Euro",
+          "confirmation_share": 0.22979849776108624,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.22943440428380188,
+          "share_delta": 0.0003640934772843607
+        }
+      ]
+    },
+    "To Bank": {
+      "categorical_psi": 28.920654342062427,
+      "confirmation_category_novelty_rate": 0.9228528094756608,
+      "confirmation_unique_categories": 3159,
+      "jensen_shannon_divergence": 0.640203173938571,
+      "label_rate_shift": [
+        {
+          "category": "0041215",
+          "confirmation_count": 296,
+          "confirmation_positive_rate": 0.006756756756756757,
+          "positive_rate_delta": 0.006756756756756757,
+          "reference_count": 202,
+          "reference_positive_rate": 0.0
+        },
+        {
+          "category": "0256229",
+          "confirmation_count": 199,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.005813953488372093,
+          "reference_count": 172,
+          "reference_positive_rate": 0.005813953488372093
+        },
+        {
+          "category": "011",
+          "confirmation_count": 8541,
+          "confirmation_positive_rate": 0.0026928931038520077,
+          "positive_rate_delta": -0.003871658318467467,
+          "reference_count": 2742,
+          "reference_positive_rate": 0.006564551422319475
+        },
+        {
+          "category": "0024869",
+          "confirmation_count": 570,
+          "confirmation_positive_rate": 0.0035087719298245615,
+          "positive_rate_delta": 0.0035087719298245615,
+          "reference_count": 427,
+          "reference_positive_rate": 0.0
+        },
+        {
+          "category": "023",
+          "confirmation_count": 3022,
+          "confirmation_positive_rate": 0.0013236267372600927,
+          "positive_rate_delta": -0.003279365207504004,
+          "reference_count": 2607,
+          "reference_positive_rate": 0.004602991944764097
+        },
+        {
+          "category": "020",
+          "confirmation_count": 9749,
+          "confirmation_positive_rate": 0.0044107087906451944,
+          "positive_rate_delta": 0.0026257913430771445,
+          "reference_count": 4482,
+          "reference_positive_rate": 0.00178491744756805
+        },
+        {
+          "category": "001",
+          "confirmation_count": 3182,
+          "confirmation_positive_rate": 0.00502828409805154,
+          "positive_rate_delta": 0.00257087911771078,
+          "reference_count": 6104,
+          "reference_positive_rate": 0.0024574049803407602
+        },
+        {
+          "category": "003",
+          "confirmation_count": 2938,
+          "confirmation_positive_rate": 0.002722940776038121,
+          "positive_rate_delta": 0.002533367316322481,
+          "reference_count": 5275,
+          "reference_positive_rate": 0.0001895734597156398
+        },
+        {
+          "category": "0118",
+          "confirmation_count": 1614,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.0017600469345849222,
+          "reference_count": 3409,
+          "reference_positive_rate": 0.0017600469345849222
+        },
+        {
+          "category": "014",
+          "confirmation_count": 4872,
+          "confirmation_positive_rate": 0.002257799671592775,
+          "positive_rate_delta": 0.0017157942515385743,
+          "reference_count": 1845,
+          "reference_positive_rate": 0.0005420054200542005
+        },
+        {
+          "category": "0013917",
+          "confirmation_count": 275,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.0016778523489932886,
+          "reference_count": 596,
+          "reference_positive_rate": 0.0016778523489932886
+        },
+        {
+          "category": "004",
+          "confirmation_count": 1546,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.0015903307888040711,
+          "reference_count": 3144,
+          "reference_positive_rate": 0.0015903307888040711
+        },
+        {
+          "category": "027",
+          "confirmation_count": 3506,
+          "confirmation_positive_rate": 0.0022818026240730175,
+          "positive_rate_delta": 0.0015735873266225927,
+          "reference_count": 1412,
+          "reference_positive_rate": 0.000708215297450425
+        },
+        {
+          "category": "0018324",
+          "confirmation_count": 814,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.001445086705202312,
+          "reference_count": 692,
+          "reference_positive_rate": 0.001445086705202312
+        },
+        {
+          "category": "029",
+          "confirmation_count": 1484,
+          "confirmation_positive_rate": 0.0013477088948787063,
+          "positive_rate_delta": 0.0013477088948787063,
+          "reference_count": 974,
+          "reference_positive_rate": 0.0
+        },
+        {
+          "category": "0010",
+          "confirmation_count": 3168,
+          "confirmation_positive_rate": 0.0006313131313131314,
+          "positive_rate_delta": -0.0013426308086789728,
+          "reference_count": 2533,
+          "reference_positive_rate": 0.0019739439399921043
+        },
+        {
+          "category": "007",
+          "confirmation_count": 1271,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.0008479966080135679,
+          "reference_count": 4717,
+          "reference_positive_rate": 0.0008479966080135679
+        },
+        {
+          "category": "0014",
+          "confirmation_count": 2524,
+          "confirmation_positive_rate": 0.000792393026941363,
+          "positive_rate_delta": 0.000792393026941363,
+          "reference_count": 1436,
+          "reference_positive_rate": 0.0
+        },
+        {
+          "category": "0214",
+          "confirmation_count": 3508,
+          "confirmation_positive_rate": 0.00028506271379703536,
+          "positive_rate_delta": -0.000766830694337607,
+          "reference_count": 2852,
+          "reference_positive_rate": 0.0010518934081346423
+        },
+        {
+          "category": "008",
+          "confirmation_count": 2703,
+          "confirmation_positive_rate": 0.0007399186089530152,
+          "positive_rate_delta": 0.0007399186089530152,
+          "reference_count": 1413,
+          "reference_positive_rate": 0.0
+        },
+        {
+          "category": "012",
+          "confirmation_count": 7050,
+          "confirmation_positive_rate": 0.0011347517730496454,
+          "positive_rate_delta": -0.000702963805123948,
+          "reference_count": 7074,
+          "reference_positive_rate": 0.0018377155781735934
+        },
+        {
+          "category": "024",
+          "confirmation_count": 1191,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.000657030223390276,
+          "reference_count": 1522,
+          "reference_positive_rate": 0.000657030223390276
+        },
+        {
+          "category": "0213",
+          "confirmation_count": 1281,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.0006367398917542184,
+          "reference_count": 3141,
+          "reference_positive_rate": 0.0006367398917542184
+        },
+        {
+          "category": "0212",
+          "confirmation_count": 2991,
+          "confirmation_positive_rate": 0.0,
+          "positive_rate_delta": -0.0006277463904582549,
+          "reference_count": 1593,
+          "reference_positive_rate": 0.0006277463904582549
+        },
+        {
+          "category": "005",
+          "confirmation_count": 1622,
+          "confirmation_positive_rate": 0.0006165228113440197,
+          "positive_rate_delta": -0.000521781115804529,
+          "reference_count": 1757,
+          "reference_positive_rate": 0.0011383039271485487
+        }
+      ],
+      "reference_unique_categories": 1753,
+      "top_share_changes": [
+        {
+          "category": "010",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.005967989605480746,
+          "share_delta": -0.005967989605480746
+        },
+        {
+          "category": "028",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.004364516891093787,
+          "share_delta": -0.004364516891093787
+        },
+        {
+          "category": "007",
+          "confirmation_share": 0.0009179546439404882,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.004643082132451374,
+          "share_delta": -0.003725127488510886
+        },
+        {
+          "category": "001",
+          "confirmation_share": 0.002298136645962733,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.00600834711394598,
+          "share_delta": -0.003710210467983247
+        },
+        {
+          "category": "011",
+          "confirmation_share": 0.006168568539650441,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.002699031419796834,
+          "share_delta": 0.0034695371198536066
+        },
+        {
+          "category": "0011",
+          "confirmation_share": 0.003385815397948866,
+          "is_novel_in_confirmation": true,
+          "reference_share": 0.0,
+          "share_delta": 0.003385815397948866
+        },
+        {
+          "category": "0220",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.0033713284510591386,
+          "share_delta": -0.0033713284510591386
+        },
+        {
+          "category": "006",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.003266005197259627,
+          "share_delta": -0.003266005197259627
+        },
+        {
+          "category": "0216",
+          "confirmation_share": 0.0032211469016322405,
+          "is_novel_in_confirmation": true,
+          "reference_share": 0.0,
+          "share_delta": 0.0032211469016322405
+        },
+        {
+          "category": "0015",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.0032187573824710605,
+          "share_delta": -0.0032187573824710605
+        },
+        {
+          "category": "0211",
+          "confirmation_share": 0.0009771775241947133,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.004164698007717143,
+          "share_delta": -0.00318752048352243
+        },
+        {
+          "category": "003",
+          "confirmation_share": 0.0021219124656940633,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.005192337979368454,
+          "share_delta": -0.003070425513674391
+        },
+        {
+          "category": "015",
+          "confirmation_share": 0.0015217391304347826,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.00454169619655091,
+          "share_delta": -0.003019957066116127
+        },
+        {
+          "category": "01292",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.002967753366406804,
+          "share_delta": -0.002967753366406804
+        },
+        {
+          "category": "022",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.0028151822978187257,
+          "share_delta": -0.0028151822978187257
+        },
+        {
+          "category": "0119",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.002743326246161115,
+          "share_delta": -0.002743326246161115
+        },
+        {
+          "category": "0116",
+          "confirmation_share": 0.0014213491261014012,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.004119418851878101,
+          "share_delta": -0.0026980697257766996
+        },
+        {
+          "category": "01362",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.0026921411134735018,
+          "share_delta": -0.0026921411134735018
+        },
+        {
+          "category": "00220",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.0026803291597763605,
+          "share_delta": -0.0026803291597763605
+        },
+        {
+          "category": "0018",
+          "confirmation_share": 0.002643362704030045,
+          "is_novel_in_confirmation": true,
+          "reference_share": 0.0,
+          "share_delta": 0.002643362704030045
+        },
+        {
+          "category": "020",
+          "confirmation_share": 0.007041022678029756,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.004411764705882353,
+          "share_delta": 0.002629257972147403
+        },
+        {
+          "category": "00410",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.0024431057563587683,
+          "share_delta": -0.0024431057563587683
+        },
+        {
+          "category": "01588",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.0024381841089849594,
+          "share_delta": -0.0024381841089849594
+        },
+        {
+          "category": "01217",
+          "confirmation_share": 0.0024064711830131444,
+          "is_novel_in_confirmation": true,
+          "reference_share": 0.0,
+          "share_delta": 0.0024064711830131444
+        },
+        {
+          "category": "01420",
+          "confirmation_share": 0.0,
+          "is_novel_in_confirmation": false,
+          "reference_share": 0.0023604220804787778,
+          "share_delta": -0.0023604220804787778
+        }
+      ]
+    }
+  },
+  "confirmation_score_diagnostics": {
+    "currency_payment_benchmark": {
+      "calibration": {
+        "brier_score": 0.0006440700935247455,
+        "expected_calibration_error_10_quantile_bins": 0.000226298478233918,
+        "highest_score_decile": {
+          "count": 138460,
+          "mean_score": 0.003872648102029577,
+          "observed_positive_rate": 0.005756175068611874,
+          "observed_to_predicted_rate_ratio": 1.4863666713211505
+        },
+        "quantile_bins": [
+          {
+            "count": 138460,
+            "mean_score": 3.051867455361622e-06,
+            "observed_positive_rate": 0.0
+          },
+          {
+            "count": 138460,
+            "mean_score": 4.621959728417523e-06,
+            "observed_positive_rate": 0.0
+          },
+          {
+            "count": 138460,
+            "mean_score": 5.965461546960501e-06,
+            "observed_positive_rate": 0.0
+          },
+          {
+            "count": 138460,
+            "mean_score": 7.432188801322263e-06,
+            "observed_positive_rate": 0.0
+          },
+          {
+            "count": 138460,
+            "mean_score": 9.25329371326086e-06,
+            "observed_positive_rate": 0.0
+          },
+          {
+            "count": 138460,
+            "mean_score": 1.1923679845313706e-05,
+            "observed_positive_rate": 7.222302470027445e-06
+          },
+          {
+            "count": 138460,
+            "mean_score": 1.7445778394010397e-05,
+            "observed_positive_rate": 0.0
+          },
+          {
+            "count": 138460,
+            "mean_score": 6.725799419645347e-05,
+            "observed_positive_rate": 5.0556117290192114e-05
+          },
+          {
+            "count": 138460,
+            "mean_score": 0.000556392284567291,
+            "observed_positive_rate": 0.0008666762964032933
+          },
+          {
+            "count": 138460,
+            "mean_score": 0.003872648102029577,
+            "observed_positive_rate": 0.005756175068611874
+          }
+        ]
+      },
+      "confirmation_auprc_recomputed": 0.08787623813339777,
+      "feature_importance_gain": [
+        {
+          "feature": "Payment Format",
+          "gain": 40467.96554202214,
+          "gain_share": 0.3103434697487691
+        },
+        {
+          "feature": "Sender_OutPeerDegree24h",
+          "gain": 21204.959332542494,
+          "gain_share": 0.16261802556664784
+        },
+        {
+          "feature": "payment_currency_log_amount_minus_train_median",
+          "gain": 11207.394213933498,
+          "gain_share": 0.08594802235814598
+        },
+        {
+          "feature": "received_currency_log_amount_minus_train_median",
+          "gain": 7750.922105601057,
+          "gain_share": 0.0594407953991865
+        },
+        {
+          "feature": "Sender_OutAmt24h",
+          "gain": 7339.922634575516,
+          "gain_share": 0.05628889487257056
+        },
+        {
+          "feature": "Receiver_InAmt24h",
+          "gain": 5239.653337799013,
+          "gain_share": 0.040182207713029765
+        },
+        {
+          "feature": "hour_cos",
+          "gain": 4206.762800844386,
+          "gain_share": 0.03226110694070885
+        },
+        {
+          "feature": "weekday_cos",
+          "gain": 2919.219397112727,
+          "gain_share": 0.022387107049330647
+        },
+        {
+          "feature": "Receiver_InPeerDegree24h",
+          "gain": 2809.3833983317018,
+          "gain_share": 0.02154478931705846
+        },
+        {
+          "feature": "same_currency",
+          "gain": 2510.876702785492,
+          "gain_share": 0.019255580991454527
+        },
+        {
+          "feature": "hour_sin",
+          "gain": 2339.715517230332,
+          "gain_share": 0.017942968521318305
+        },
+        {
+          "feature": "Sender_InAmt24h",
+          "gain": 2299.1156773380935,
+          "gain_share": 0.017631613724638003
+        },
+        {
+          "feature": "Receiver_OutAmt24h",
+          "gain": 2265.899713959545,
+          "gain_share": 0.01737688489930967
+        },
+        {
+          "feature": "Sender_PassRatio24h",
+          "gain": 2050.619132073596,
+          "gain_share": 0.015725926620158162
+        },
+        {
+          "feature": "self_transfer",
+          "gain": 1996.5259564593434,
+          "gain_share": 0.015311093218354839
+        }
+      ],
+      "precision_recall_curve": [
+        {
+          "precision": 0.0006680629784775387,
+          "recall": 1.0,
+          "threshold": 7.867400890723679e-07
+        },
+        {
+          "precision": 0.0006707350676245972,
+          "recall": 1.0,
+          "threshold": 1.8486013747176737e-06
+        },
+        {
+          "precision": 0.0006734291082997772,
+          "recall": 1.0,
+          "threshold": 2.077121320699734e-06
+        },
+        {
+          "precision": 0.0006761448777456964,
+          "recall": 1.0,
+          "threshold": 2.2430961473177816e-06
+        },
+        {
+          "precision": 0.0006788821416566486,
+          "recall": 1.0,
+          "threshold": 2.3777078955061734e-06
+        },
+        {
+          "precision": 0.0006816421607098511,
+          "recall": 1.0,
+          "threshold": 2.4942587189059716e-06
+        },
+        {
+          "precision": 0.0006844252197004955,
+          "recall": 1.0,
+          "threshold": 2.6024626572867986e-06
+        },
+        {
+          "precision": 0.0006872305870360822,
+          "recall": 1.0,
+          "threshold": 2.696999075553402e-06
+        },
+        {
+          "precision": 0.0006900595614652837,
+          "recall": 1.0,
+          "threshold": 2.7873877243979803e-06
+        },
+        {
+          "precision": 0.0006929119230290963,
+          "recall": 1.0,
+          "threshold": 2.872644591669347e-06
+        },
+        {
+          "precision": 0.000695789009692905,
+          "recall": 1.0,
+          "threshold": 2.9523859205735278e-06
+        },
+        {
+          "precision": 0.00069868903277267,
+          "recall": 1.0,
+          "threshold": 3.03053251852422e-06
+        },
+        {
+          "precision": 0.0007016127992378588,
+          "recall": 1.0,
+          "threshold": 3.104058272250147e-06
+        },
+        {
+          "precision": 0.0007045616750439685,
+          "recall": 1.0,
+          "threshold": 3.1770133123257268e-06
+        },
+        {
+          "precision": 0.00070753598489774,
+          "recall": 1.0,
+          "threshold": 3.2478591260204296e-06
+        },
+        {
+          "precision": 0.0007105349675381538,
+          "recall": 1.0,
+          "threshold": 3.3160114164881248e-06
+        },
+        {
+          "precision": 0.000713560031998346,
+          "recall": 1.0,
+          "threshold": 3.3829246217684826e-06
+        },
+        {
+          "precision": 0.0007166137405455406,
+          "recall": 1.0,
+          "threshold": 3.4486283273172094e-06
+        },
+        {
+          "precision": 0.000719692018498808,
+          "recall": 1.0,
+          "threshold": 3.5135740558799827e-06
+        },
+        {
+          "precision": 0.0007227968565760058,
+          "recall": 1.0,
+          "threshold": 3.5758903394751666e-06
+        },
+        {
+          "precision": 0.0007259303091207453,
+          "recall": 1.0,
+          "threshold": 3.637697138433045e-06
+        },
+        {
+          "precision": 0.000729096220207552,
+          "recall": 1.0,
+          "threshold": 3.6986628112727333e-06
+        },
+        {
+          "precision": 0.0007322887069998092,
+          "recall": 1.0,
+          "threshold": 3.758881685366427e-06
+        },
+        {
+          "precision": 0.0007355104442483084,
+          "recall": 1.0,
+          "threshold": 3.818312839483627e-06
+        },
+        {
+          "precision": 0.000738758295057667,
+          "recall": 1.0,
+          "threshold": 3.8762055829474084e-06
+        },
+        {
+          "precision": 0.0007420415045874209,
+          "recall": 1.0,
+          "threshold": 3.933985763549181e-06
+        },
+        {
+          "precision": 0.0007453618348955043,
+          "recall": 1.0,
+          "threshold": 3.99089149737628e-06
+        },
+        {
+          "precision": 0.000748713225027581,
+          "recall": 1.0,
+          "threshold": 4.0484416545625575e-06
+        },
+        {
+          "precision": 0.0007520918316322507,
+          "recall": 1.0,
+          "threshold": 4.105476840182702e-06
+        },
+        {
+          "precision": 0.0007554905788282953,
+          "recall": 1.0,
+          "threshold": 4.160685329807721e-06
+        },
+        {
+          "precision": 0.0007589208064087375,
+          "recall": 1.0,
+          "threshold": 4.215298771751659e-06
+        },
+        {
+          "precision": 0.0007623923790433583,
+          "recall": 1.0,
+          "threshold": 4.271702472467702e-06
+        },
+        {
+          "precision": 0.0007658939555649027,
+          "recall": 1.0,
+          "threshold": 4.325676899883533e-06
+        },
+        {
+          "precision": 0.0007694240050307852,
+          "recall": 1.0,
+          "threshold": 4.381096644182614e-06
+        },
+        {
+          "precision": 0.0007730003108714764,
+          "recall": 1.0,
+          "threshold": 4.435381104084515e-06
+        },
+        {
+          "precision": 0.0007766015412811995,
+          "recall": 1.0,
+          "threshold": 4.489587562269439e-06
+        },
+        {
+          "precision": 0.0007802299021212131,
+          "recall": 1.0,
+          "threshold": 4.543527541537244e-06
+        },
+        {
+          "precision": 0.0007838903333186443,
+          "recall": 1.0,
+          "threshold": 4.596178051371009e-06
+        },
+        {
+          "precision": 0.0007875792368570054,
+          "recall": 1.0,
+          "threshold": 4.650219372050338e-06
+        },
+        {
+          "precision": 0.000791306408384255,
+          "recall": 1.0,
+          "threshold": 4.7032856333728286e-06
+        },
+        {
+          "precision": 0.000795070391664568,
+          "recall": 1.0,
+          "threshold": 4.754897863031005e-06
+        },
+        {
+          "precision": 0.00079886552459124,
+          "recall": 1.0,
+          "threshold": 4.808274824943571e-06
+        },
+        {
+          "precision": 0.0008027033312622142,
+          "recall": 1.0,
+          "threshold": 4.862650623762982e-06
+        },
+        {
+          "precision": 0.0008065831133759383,
+          "recall": 1.0,
+          "threshold": 4.915525857874009e-06
+        },
+        {
+          "precision": 0.0008104970318284375,
+          "recall": 1.0,
+          "threshold": 4.9675985399360345e-06
+        },
+        {
+          "precision": 0.0008144591594957573,
+          "recall": 1.0,
+          "threshold": 5.018946878186522e-06
+        },
+        {
+          "precision": 0.000818461663698084,
+          "recall": 1.0,
+          "threshold": 5.072122389493555e-06
+        },
+        {
+          "precision": 0.0008225029699026156,
+          "recall": 1.0,
+          "threshold": 5.1249777934385296e-06
+        },
+        {
+          "precision": 0.0008265865994674101,
+          "recall": 1.0,
+          "threshold": 5.178564124024438e-06
+        },
+        {
+          "precision": 0.000830712472900812,
+          "recall": 1.0,
+          "threshold": 5.230277510476069e-06
+        },
+        {
+          "precision": 0.0008348684382725353,
+          "recall": 1.0,
+          "threshold": 5.28376475325242e-06
+        },
+        {
+          "precision": 0.0008390684797802638,
+          "recall": 1.0,
+          "threshold": 5.337424360758107e-06
+        },
+        {
+          "precision": 0.0008433086874470084,
+          "recall": 1.0,
+          "threshold": 5.391285779947048e-06
+        },
+        {
+          "precision": 0.000847595074968639,
+          "recall": 1.0,
+          "threshold": 5.445972555584218e-06
+        },
+        {
+          "precision": 0.0008519252589852788,
+          "recall": 1.0,
+          "threshold": 5.499791134372451e-06
+        },
+        {
+          "precision": 0.0008563062558494974,
+          "recall": 1.0,
+          "threshold": 5.5523124947274336e-06
+        },
+        {
+          "precision": 0.0008607349466763069,
+          "recall": 1.0,
+          "threshold": 5.606325018603129e-06
+        },
+        {
+          "precision": 0.0008652137311757553,
+          "recall": 1.0,
+          "threshold": 5.659090274475825e-06
+        },
+        {
+          "precision": 0.0008697385518900124,
+          "recall": 1.0,
+          "threshold": 5.713745192071985e-06
+        },
+        {
+          "precision": 0.0008743283031886989,
+          "recall": 1.0,
+          "threshold": 5.767504445321147e-06
+        },
+        {
+          "precision": 0.0008789483786490611,
+          "recall": 1.0,
+          "threshold": 5.82243518372424e-06
+        },
+        {
+          "precision": 0.0008836175397604011,
+          "recall": 1.0,
+          "threshold": 5.877304494289061e-06
+        },
+        {
+          "precision": 0.0008883527826570488,
+          "recall": 1.0,
+          "threshold": 5.932713738601734e-06
+        },
+        {
+          "precision": 0.0008931373258985686,
+          "recall": 1.0,
+          "threshold": 5.988227567321186e-06
+        },
+        {
+          "precision": 0.0008979466629389746,
+          "recall": 1.0,
+          "threshold": 6.044044118778359e-06
+        },
+        {
+          "precision": 0.0009028212921373537,
+          "recall": 1.0,
+          "threshold": 6.098880819735035e-06
+        },
+        {
+          "precision": 0.0009077767516901822,
+          "recall": 1.0,
+          "threshold": 6.15490052470671e-06
+        },
+        {
+          "precision": 0.0009127734003029421,
+          "recall": 1.0,
+          "threshold": 6.211265816602695e-06
+        },
+        {
+          "precision": 0.0009178226270564188,
+          "recall": 1.0,
+          "threshold": 6.2674187597492255e-06
+        },
+        {
+          "precision": 0.0009229390770409675,
+          "recall": 1.0,
+          "threshold": 6.323492562628155e-06
+        },
+        {
+          "precision": 0.0009281138218723818,
+          "recall": 1.0,
+          "threshold": 6.3806184825873575e-06
+        },
+        {
+          "precision": 0.0009333365621733322,
+          "recall": 1.0,
+          "threshold": 6.437640651789196e-06
+        },
+        {
+          "precision": 0.0009386260341375752,
+          "recall": 1.0,
+          "threshold": 6.4928037126770155e-06
+        },
+        {
+          "precision": 0.0009439440123845455,
+          "recall": 1.0,
+          "threshold": 6.550432847454303e-06
+        },
+        {
+          "precision": 0.0009493479262649163,
+          "recall": 1.0,
+          "threshold": 6.610070344622262e-06
+        },
+        {
+          "precision": 0.0009548120981402325,
+          "recall": 1.0,
+          "threshold": 6.6683704066792814e-06
+        },
+        {
+          "precision": 0.000960353493143076,
+          "recall": 1.0,
+          "threshold": 6.727450466107491e-06
+        },
+        {
+          "precision": 0.0009659333579080702,
+          "recall": 1.0,
+          "threshold": 6.7858569222529544e-06
+        },
+        {
+          "precision": 0.0009715876267002784,
+          "recall": 1.0,
+          "threshold": 6.844532854321394e-06
+        },
+        {
+          "precision": 0.0009773126121928465,
+          "recall": 1.0,
+          "threshold": 6.9048693721037285e-06
+        },
+        {
+          "precision": 0.0009831054654286977,
+          "recall": 1.0,
+          "threshold": 6.963417966432024e-06
+        },
+        {
+          "precision": 0.0009889832610573675,
+          "recall": 1.0,
+          "threshold": 7.024041001611498e-06
+        },
+        {
+          "precision": 0.0009949199922987815,
+          "recall": 1.0,
+          "threshold": 7.085528768202964e-06
+        },
+        {
+          "precision": 0.0010009457584788221,
+          "recall": 1.0,
+          "threshold": 7.146542101438049e-06
+        },
+        {
+          "precision": 0.001007047152669437,
+          "recall": 1.0,
+          "threshold": 7.207458687688261e-06
+        },
+        {
+          "precision": 0.001013223386729293,
+          "recall": 1.0,
+          "threshold": 7.271904613003443e-06
+        },
+        {
+          "precision": 0.0010194522510607814,
+          "recall": 1.0,
+          "threshold": 7.334106858342481e-06
+        },
+        {
+          "precision": 0.0010257786491659588,
+          "recall": 1.0,
+          "threshold": 7.39699864747538e-06
+        },
+        {
+          "precision": 0.0010321725390774945,
+          "recall": 1.0,
+          "threshold": 7.46089168827961e-06
+        },
+        {
+          "precision": 0.0010386361416183185,
+          "recall": 1.0,
+          "threshold": 7.526958677292201e-06
+        },
+        {
+          "precision": 0.0010451812061730097,
+          "recall": 1.0,
+          "threshold": 7.5925261840819e-06
+        },
+        {
+          "precision": 0.0010518176546171953,
+          "recall": 1.0,
+          "threshold": 7.658367661458478e-06
+        },
+        {
+          "precision": 0.0010585401301146085,
+          "recall": 1.0,
+          "threshold": 7.724038545395307e-06
+        },
+        {
+          "precision": 0.0010653687212350445,
+          "recall": 1.0,
+          "threshold": 7.78998768335623e-06
+        },
+        {
+          "precision": 0.0010722922013637237,
+          "recall": 1.0,
+          "threshold": 7.85796965047061e-06
+        },
+        {
+          "precision": 0.001079302478895261,
+          "recall": 1.0,
+          "threshold": 7.92637148715442e-06
+        },
+        {
+          "precision": 0.0010863922615985586,
+          "recall": 1.0,
+          "threshold": 7.995500200188009e-06
+        },
+        {
+          "precision": 0.0010936068335648628,
+          "recall": 1.0,
+          "threshold": 8.064917279073727e-06
+        },
+        {
+          "precision": 0.0011008929729703996,
+          "recall": 1.0,
+          "threshold": 8.135886035144266e-06
+        },
+        {
+          "precision": 0.0011082795068934985,
+          "recall": 1.0,
+          "threshold": 8.206853202032637e-06
+        },
+        {
+          "precision": 0.0011157631397695376,
+          "recall": 1.0,
+          "threshold": 8.280713883756781e-06
+        },
+        {
+          "precision": 0.0011233430689732643,
+          "recall": 1.0,
+          "threshold": 8.352577928336691e-06
+        },
+        {
+          "precision": 0.0011310225421963113,
+          "recall": 1.0,
+          "threshold": 8.425276658962664e-06
+        },
+        {
+          "precision": 0.0011388399837484455,
+          "recall": 1.0,
+          "threshold": 8.500048987806465e-06
+        },
+        {
+          "precision": 0.0011467136426691526,
+          "recall": 1.0,
+          "threshold": 8.574730530210202e-06
+        },
+        {
+          "precision": 0.001154747384965314,
+          "recall": 1.0,
+          "threshold": 8.650736514033015e-06
+        },
+        {
+          "precision": 0.0011628857166204654,
+          "recall": 1.0,
+          "threshold": 8.727144321508213e-06
+        },
+        {
+          "precision": 0.0011711025075520287,
+          "recall": 1.0,
+          "threshold": 8.805098335117336e-06
+        },
+        {
+          "precision": 0.001179446769335914,
+          "recall": 1.0,
+          "threshold": 8.885607113979295e-06
+        },
+        {
+          "precision": 0.0011879153690564099,
+          "recall": 1.0,
+          "threshold": 8.966431965028776e-06
+        },
+        {
+          "precision": 0.0011965312236439745,
+          "recall": 1.0,
+          "threshold": 9.048991207533714e-06
+        },
+        {
+          "precision": 0.001205249414965419,
+          "recall": 1.0,
+          "threshold": 9.133483080595437e-06
+        },
+        {
+          "precision": 0.0012140605271516434,
+          "recall": 1.0,
+          "threshold": 9.219130536200907e-06
+        },
+        {
+          "precision": 0.0012230418438975502,
+          "recall": 1.0,
+          "threshold": 9.304867695635736e-06
+        },
+        {
+          "precision": 0.001232140621212,
+          "recall": 1.0,
+          "threshold": 9.389772280408568e-06
+        },
+        {
+          "precision": 0.001241399117197471,
+          "recall": 1.0,
+          "threshold": 9.476516598958698e-06
+        },
+        {
+          "precision": 0.0012507724364911844,
+          "recall": 1.0,
+          "threshold": 9.565960554184992e-06
+        },
+        {
+          "precision": 0.0012603072697248306,
+          "recall": 1.0,
+          "threshold": 9.655964234171176e-06
+        },
+        {
+          "precision": 0.001269978128917196,
+          "recall": 1.0,
+          "threshold": 9.747658481984087e-06
+        },
+        {
+          "precision": 0.0012797773049135147,
+          "recall": 1.0,
+          "threshold": 9.840205744124703e-06
+        },
+        {
+          "precision": 0.0012897306763487097,
+          "recall": 1.0,
+          "threshold": 9.934019336671011e-06
+        },
+        {
+          "precision": 0.0012998419111189179,
+          "recall": 1.0,
+          "threshold": 1.0030532521870117e-05
+        },
+        {
+          "precision": 0.0013101259278878363,
+          "recall": 1.0,
+          "threshold": 1.0127428401070489e-05
+        },
+        {
+          "precision": 0.0013205419218524704,
+          "recall": 1.0,
+          "threshold": 1.0226346304202037e-05
+        },
+        {
+          "precision": 0.0013311478523908135,
+          "recall": 1.0,
+          "threshold": 1.0328411726358695e-05
+        },
+        {
+          "precision": 0.0013419313656509093,
+          "recall": 1.0,
+          "threshold": 1.0432400638898834e-05
+        },
+        {
+          "precision": 0.0013528929971333295,
+          "recall": 1.0,
+          "threshold": 1.053844485951202e-05
+        },
+        {
+          "precision": 0.0013640231161366147,
+          "recall": 1.0,
+          "threshold": 1.0646696288182594e-05
+        },
+        {
+          "precision": 0.001375321527870705,
+          "recall": 1.0,
+          "threshold": 1.0756209352276712e-05
+        },
+        {
+          "precision": 0.0013868045175344564,
+          "recall": 1.0,
+          "threshold": 1.0869935912153421e-05
+        },
+        {
+          "precision": 0.0013984533861469963,
+          "recall": 1.0,
+          "threshold": 1.098604857570612e-05
+        },
+        {
+          "precision": 0.001410340463811426,
+          "recall": 1.0,
+          "threshold": 1.1101830108439402e-05
+        },
+        {
+          "precision": 0.0014208761146726988,
+          "recall": 0.9989189189189189,
+          "threshold": 1.1220352822178318e-05
+        },
+        {
+          "precision": 0.0014331380605175118,
+          "recall": 0.9989189189189189,
+          "threshold": 1.1341517188036111e-05
+        },
+        {
+          "precision": 0.001445615747824536,
+          "recall": 0.9989189189189189,
+          "threshold": 1.1463069350385464e-05
+        },
+        {
+          "precision": 0.001458317221874127,
+          "recall": 0.9989189189189189,
+          "threshold": 1.1589861654882235e-05
+        },
+        {
+          "precision": 0.0014712063892391761,
+          "recall": 0.9989189189189189,
+          "threshold": 1.1716661088474825e-05
+        },
+        {
+          "precision": 0.0014843516564015074,
+          "recall": 0.9989189189189189,
+          "threshold": 1.1850121641228201e-05
+        },
+        {
+          "precision": 0.0014976756851380001,
+          "recall": 0.9989189189189189,
+          "threshold": 1.198333198415825e-05
+        },
+        {
+          "precision": 0.001511290517796918,
+          "recall": 0.9989189189189189,
+          "threshold": 1.2125575491854148e-05
+        },
+        {
+          "precision": 0.0015251476042473049,
+          "recall": 0.9989189189189189,
+          "threshold": 1.226778103127506e-05
+        },
+        {
+          "precision": 0.0015392483337303617,
+          "recall": 0.9989189189189189,
+          "threshold": 1.2414587402573476e-05
+        },
+        {
+          "precision": 0.0015536148447562136,
+          "recall": 0.9989189189189189,
+          "threshold": 1.2565127241635262e-05
+        },
+        {
+          "precision": 0.001568246737486698,
+          "recall": 0.9989189189189189,
+          "threshold": 1.2718297890873094e-05
+        },
+        {
+          "precision": 0.001583170418700601,
+          "recall": 0.9989189189189189,
+          "threshold": 1.287705908126219e-05
+        },
+        {
+          "precision": 0.0015984002158878213,
+          "recall": 0.9989189189189189,
+          "threshold": 1.304258491567148e-05
+        },
+        {
+          "precision": 0.0016138582215072807,
+          "recall": 0.9989189189189189,
+          "threshold": 1.3211698805650516e-05
+        },
+        {
+          "precision": 0.0016296238813972438,
+          "recall": 0.9989189189189189,
+          "threshold": 1.3388457717664243e-05
+        },
+        {
+          "precision": 0.0016457123316217213,
+          "recall": 0.9989189189189189,
+          "threshold": 1.3567967556352969e-05
+        },
+        {
+          "precision": 0.0016621305851814941,
+          "recall": 0.9989189189189189,
+          "threshold": 1.3753635549816649e-05
+        },
+        {
+          "precision": 0.0016788583763041132,
+          "recall": 0.9989189189189189,
+          "threshold": 1.3941931785782637e-05
+        },
+        {
+          "precision": 0.0016959169514608012,
+          "recall": 0.9989189189189189,
+          "threshold": 1.4136836342815095e-05
+        },
+        {
+          "precision": 0.001713313035642103,
+          "recall": 0.9989189189189189,
+          "threshold": 1.4339028845685451e-05
+        },
+        {
+          "precision": 0.0017310470024223417,
+          "recall": 0.9989189189189189,
+          "threshold": 1.4557487004885285e-05
+        },
+        {
+          "precision": 0.0017491618599421112,
+          "recall": 0.9989189189189189,
+          "threshold": 1.4778267747593065e-05
+        },
+        {
+          "precision": 0.0017676564777722938,
+          "recall": 0.9989189189189189,
+          "threshold": 1.500525614647071e-05
+        },
+        {
+          "precision": 0.0017865636492302695,
+          "recall": 0.9989189189189189,
+          "threshold": 1.5244572978480045e-05
+        },
+        {
+          "precision": 0.001805872603896307,
+          "recall": 0.9989189189189189,
+          "threshold": 1.5495800816089538e-05
+        },
+        {
+          "precision": 0.0018256179242487109,
+          "recall": 0.9989189189189189,
+          "threshold": 1.575370031995267e-05
+        },
+        {
+          "precision": 0.0018457629353223893,
+          "recall": 0.9989189189189189,
+          "threshold": 1.603307496771979e-05
+        },
+        {
+          "precision": 0.001866372571594779,
+          "recall": 0.9989189189189189,
+          "threshold": 1.632526611150293e-05
+        },
+        {
+          "precision": 0.0018874206680733806,
+          "recall": 0.9989189189189189,
+          "threshold": 1.662646924009629e-05
+        },
+        {
+          "precision": 0.0019089370897799557,
+          "recall": 0.9989189189189189,
+          "threshold": 1.6942136930095167e-05
+        },
+        {
+          "precision": 0.001930957809407777,
+          "recall": 0.9989189189189189,
+          "threshold": 1.728256108322504e-05
+        },
+        {
+          "precision": 0.0019535048922189615,
+          "recall": 0.9989189189189189,
+          "threshold": 1.763920907579993e-05
+        },
+        {
+          "precision": 0.0019765805157078253,
+          "recall": 0.9989189189189189,
+          "threshold": 1.8019810496834508e-05
+        },
+        {
+          "precision": 0.0020002078137988364,
+          "recall": 0.9989189189189189,
+          "threshold": 1.842467650413222e-05
+        },
+        {
+          "precision": 0.0020244156800196308,
+          "recall": 0.9989189189189189,
+          "threshold": 1.8855374127044278e-05
+        },
+        {
+          "precision": 0.002049225774114996,
+          "recall": 0.9989189189189189,
+          "threshold": 1.931683136239616e-05
+        },
+        {
+          "precision": 0.002074642214029431,
+          "recall": 0.9989189189189189,
+          "threshold": 1.983144612620338e-05
+        },
+        {
+          "precision": 0.002100701825382571,
+          "recall": 0.9989189189189189,
+          "threshold": 2.0373165146186544e-05
+        },
+        {
+          "precision": 0.002127424434989225,
+          "recall": 0.9989189189189189,
+          "threshold": 2.0974194646533845e-05
+        },
+        {
+          "precision": 0.002154845720975464,
+          "recall": 0.9989189189189189,
+          "threshold": 2.163561991900426e-05
+        },
+        {
+          "precision": 0.0021829676547509076,
+          "recall": 0.9989189189189189,
+          "threshold": 2.2350259696440298e-05
+        },
+        {
+          "precision": 0.0022118280136156684,
+          "recall": 0.9989189189189189,
+          "threshold": 2.315498083379466e-05
+        },
+        {
+          "precision": 0.002241456267344602,
+          "recall": 0.9989189189189189,
+          "threshold": 2.40610364617025e-05
+        },
+        {
+          "precision": 0.0022718723030736663,
+          "recall": 0.9989189189189189,
+          "threshold": 2.509038947169783e-05
+        },
+        {
+          "precision": 0.0023031538751062466,
+          "recall": 0.9989189189189189,
+          "threshold": 2.624365616846389e-05
+        },
+        {
+          "precision": 0.002335303008092684,
+          "recall": 0.9989189189189189,
+          "threshold": 2.757570537941537e-05
+        },
+        {
+          "precision": 0.0023658416552176675,
+          "recall": 0.9978378378378379,
+          "threshold": 2.9103919114509144e-05
+        },
+        {
+          "precision": 0.0023998273580318817,
+          "recall": 0.9978378378378379,
+          "threshold": 3.089281249559469e-05
+        },
+        {
+          "precision": 0.0024349064816524654,
+          "recall": 0.9978378378378379,
+          "threshold": 3.294106818074362e-05
+        },
+        {
+          "precision": 0.0024710925013185408,
+          "recall": 0.9978378378378379,
+          "threshold": 3.52742114704057e-05
+        },
+        {
+          "precision": 0.002505809292149642,
+          "recall": 0.9967567567567568,
+          "threshold": 3.797129751624583e-05
+        },
+        {
+          "precision": 0.0025414328051788938,
+          "recall": 0.9956756756756757,
+          "threshold": 4.105409130278234e-05
+        },
+        {
+          "precision": 0.002580938049079858,
+          "recall": 0.9956756756756757,
+          "threshold": 4.4671587844588795e-05
+        },
+        {
+          "precision": 0.002621772956169991,
+          "recall": 0.9956756756756757,
+          "threshold": 4.88679130549069e-05
+        },
+        {
+          "precision": 0.0026639053836341915,
+          "recall": 0.9956756756756757,
+          "threshold": 5.3492407424295814e-05
+        },
+        {
+          "precision": 0.002707493672225701,
+          "recall": 0.9956756756756757,
+          "threshold": 5.8602389992527644e-05
+        },
+        {
+          "precision": 0.0027523593786421695,
+          "recall": 0.9956756756756757,
+          "threshold": 6.418154863538817e-05
+        },
+        {
+          "precision": 0.0027987370736939987,
+          "recall": 0.9956756756756757,
+          "threshold": 7.05067791906532e-05
+        },
+        {
+          "precision": 0.002846625311784287,
+          "recall": 0.9956756756756757,
+          "threshold": 7.75258787618129e-05
+        },
+        {
+          "precision": 0.0028963539275314006,
+          "recall": 0.9956756756756757,
+          "threshold": 8.518225976927999e-05
+        },
+        {
+          "precision": 0.00294170369137399,
+          "recall": 0.9935135135135135,
+          "threshold": 9.340849201081035e-05
+        },
+        {
+          "precision": 0.0029955441687935357,
+          "recall": 0.9935135135135135,
+          "threshold": 0.00010235582980851329
+        },
+        {
+          "precision": 0.0030511693382382237,
+          "recall": 0.9935135135135135,
+          "threshold": 0.000112529691994194
+        },
+        {
+          "precision": 0.003109004611069951,
+          "recall": 0.9935135135135135,
+          "threshold": 0.00012391484431851588
+        },
+        {
+          "precision": 0.0031661723115127267,
+          "recall": 0.9924324324324324,
+          "threshold": 0.00013655388847070166
+        },
+        {
+          "precision": 0.003226339881008926,
+          "recall": 0.9913513513513513,
+          "threshold": 0.00015043883698678893
+        },
+        {
+          "precision": 0.0032934314538865723,
+          "recall": 0.9913513513513513,
+          "threshold": 0.0001657864270736665
+        },
+        {
+          "precision": 0.0033582882995182545,
+          "recall": 0.9902702702702703,
+          "threshold": 0.000183116904743093
+        },
+        {
+          "precision": 0.003418604999475789,
+          "recall": 0.987027027027027,
+          "threshold": 0.00020254193324281217
+        },
+        {
+          "precision": 0.0034929986992118752,
+          "recall": 0.987027027027027,
+          "threshold": 0.00022497812800069373
+        },
+        {
+          "precision": 0.0035706184639692135,
+          "recall": 0.987027027027027,
+          "threshold": 0.00024940694461530425
+        },
+        {
+          "precision": 0.00364797081623347,
+          "recall": 0.985945945945946,
+          "threshold": 0.00027626622272265976
+        },
+        {
+          "precision": 0.003721794814053563,
+          "recall": 0.9827027027027027,
+          "threshold": 0.0003050649227784909
+        },
+        {
+          "precision": 0.0038110491076107783,
+          "recall": 0.9827027027027027,
+          "threshold": 0.00033560352942121777
+        },
+        {
+          "precision": 0.0038862717985494117,
+          "recall": 0.9783783783783784,
+          "threshold": 0.0003687425867455988
+        },
+        {
+          "precision": 0.00396067489900279,
+          "recall": 0.972972972972973,
+          "threshold": 0.00040480541085923037
+        },
+        {
+          "precision": 0.004060803768425897,
+          "recall": 0.972972972972973,
+          "threshold": 0.0004420383898662803
+        },
+        {
+          "precision": 0.00414747610340917,
+          "recall": 0.9686486486486486,
+          "threshold": 0.00048023841553150804
+        },
+        {
+          "precision": 0.004242905130921893,
+          "recall": 0.9654054054054054,
+          "threshold": 0.000520581780667958
+        },
+        {
+          "precision": 0.004343539838556969,
+          "recall": 0.9621621621621622,
+          "threshold": 0.0005607236143209965
+        },
+        {
+          "precision": 0.004409087033070661,
+          "recall": 0.9502702702702702,
+          "threshold": 0.0006001981313578812
+        },
+        {
+          "precision": 0.004504248853299762,
+          "recall": 0.9437837837837838,
+          "threshold": 0.0006394528740162608
+        },
+        {
+          "precision": 0.004578628111289346,
+          "recall": 0.9318918918918919,
+          "threshold": 0.0006784774550721372
+        },
+        {
+          "precision": 0.0046847635726795095,
+          "recall": 0.9254054054054054,
+          "threshold": 0.0007160482470704449
+        },
+        {
+          "precision": 0.0047975165796528855,
+          "recall": 0.918918918918919,
+          "threshold": 0.0007539650778600855
+        },
+        {
+          "precision": 0.004876599314829057,
+          "recall": 0.9048648648648648,
+          "threshold": 0.000791659789476934
+        },
+        {
+          "precision": 0.005009241810311091,
+          "recall": 0.8994594594594595,
+          "threshold": 0.0008299902429757862
+        },
+        {
+          "precision": 0.005151396233936925,
+          "recall": 0.894054054054054,
+          "threshold": 0.0008691310220024942
+        },
+        {
+          "precision": 0.005290356711978787,
+          "recall": 0.8864864864864865,
+          "threshold": 0.0009086614378238082
+        },
+        {
+          "precision": 0.005426382523167509,
+          "recall": 0.8767567567567568,
+          "threshold": 0.0009490392622813569
+        },
+        {
+          "precision": 0.005600333518621456,
+          "recall": 0.8713513513513513,
+          "threshold": 0.0009922495571273527
+        },
+        {
+          "precision": 0.005759253103637651,
+          "recall": 0.8616216216216216,
+          "threshold": 0.0010366195101013883
+        },
+        {
+          "precision": 0.005946735317585776,
+          "recall": 0.8540540540540541,
+          "threshold": 0.0010825276492191847
+        },
+        {
+          "precision": 0.006166099804412885,
+          "recall": 0.8486486486486486,
+          "threshold": 0.0011285972963530264
+        },
+        {
+          "precision": 0.006331608770633161,
+          "recall": 0.8335135135135135,
+          "threshold": 0.0011781940371000295
+        },
+        {
+          "precision": 0.006590040951168313,
+          "recall": 0.8281081081081081,
+          "threshold": 0.0012293463484787798
+        },
+        {
+          "precision": 0.00682914491156438,
+          "recall": 0.8172972972972973,
+          "threshold": 0.0012831190491995352
+        },
+        {
+          "precision": 0.007131379018532077,
+          "recall": 0.8108108108108109,
+          "threshold": 0.001339234190624484
+        },
+        {
+          "precision": 0.007416700120433561,
+          "recall": 0.798918918918919,
+          "threshold": 0.0013993490754300754
+        },
+        {
+          "precision": 0.007810341529764308,
+          "recall": 0.7945945945945946,
+          "threshold": 0.0014632727252465298
+        },
+        {
+          "precision": 0.008252520349066934,
+          "recall": 0.7902702702702703,
+          "threshold": 0.0015326495756755908
+        },
+        {
+          "precision": 0.008706542551269854,
+          "recall": 0.7816216216216216,
+          "threshold": 0.0016071948096414014
+        },
+        {
+          "precision": 0.009161999638681704,
+          "recall": 0.7675675675675676,
+          "threshold": 0.0016869847575143597
+        },
+        {
+          "precision": 0.009770538282998151,
+          "recall": 0.76,
+          "threshold": 0.0017750681118165025
+        },
+        {
+          "precision": 0.010465133788077277,
+          "recall": 0.7513513513513513,
+          "threshold": 0.0018753362510165652
+        },
+        {
+          "precision": 0.011284864811590394,
+          "recall": 0.7427027027027027,
+          "threshold": 0.001991640307417143
+        },
+        {
+          "precision": 0.012086720867208672,
+          "recall": 0.7232432432432433,
+          "threshold": 0.0021306672323797558
+        },
+        {
+          "precision": 0.013148122126984765,
+          "recall": 0.7081081081081081,
+          "threshold": 0.0023044601863375456
+        },
+        {
+          "precision": 0.014383128612716763,
+          "recall": 0.6886486486486486,
+          "threshold": 0.0025288129726634225
+        },
+        {
+          "precision": 0.01597130840880357,
+          "recall": 0.6691891891891892,
+          "threshold": 0.0028538878058780304
+        },
+        {
+          "precision": 0.01791143622625606,
+          "recall": 0.6432432432432432,
+          "threshold": 0.0033536390658756264
+        },
+        {
+          "precision": 0.020192898168551097,
+          "recall": 0.6043243243243244,
+          "threshold": 0.004100711768003133
+        },
+        {
+          "precision": 0.023121387283236993,
+          "recall": 0.5535135135135135,
+          "threshold": 0.005205261469477351
+        },
+        {
+          "precision": 0.027336223506743737,
+          "recall": 0.4908108108108108,
+          "threshold": 0.006922238324789496
+        },
+        {
+          "precision": 0.03450456146689549,
+          "recall": 0.412972972972973,
+          "threshold": 0.009539647512729028
+        },
+        {
+          "precision": 0.05052327679538073,
+          "recall": 0.3027027027027027,
+          "threshold": 0.01541169207159255
+        },
+        {
+          "precision": 1.0,
+          "recall": 0.0,
+          "threshold": 0.4375637824431186
+        }
+      ]
+    },
+    "numeric_transaction_context": {
+      "calibration": {
+        "brier_score": 0.0006640839666911988,
+        "expected_calibration_error_10_quantile_bins": 0.00023290441322729532,
+        "highest_score_decile": {
+          "count": 138460,
+          "mean_score": 0.0028230131007889975,
+          "observed_positive_rate": 0.004167268525205835,
+          "observed_to_predicted_rate_ratio": 1.4761775367040044
+        },
+        "quantile_bins": [
+          {
+            "count": 138460,
+            "mean_score": 1.2701468848835756e-05,
+            "observed_positive_rate": 0.0
+          },
+          {
+            "count": 138460,
+            "mean_score": 2.5151408467529793e-05,
+            "observed_positive_rate": 7.222302470027445e-06
+          },
+          {
+            "count": 138460,
+            "mean_score": 4.040701162830951e-05,
+            "observed_positive_rate": 2.1666907410082335e-05
+          },
+          {
+            "count": 138460,
+            "mean_score": 6.189308435692521e-05,
+            "observed_positive_rate": 4.333381482016467e-05
+          },
+          {
+            "count": 138460,
+            "mean_score": 9.176169486698321e-05,
+            "observed_positive_rate": 7.944532717030189e-05
+          },
+          {
+            "count": 138460,
+            "mean_score": 0.00013765465935459622,
+            "observed_positive_rate": 7.944532717030189e-05
+          },
+          {
+            "count": 138460,
+            "mean_score": 0.00021515500369773534,
+            "observed_positive_rate": 0.0002094467716307959
+          },
+          {
+            "count": 138460,
+            "mean_score": 0.00038420680327448664,
+            "observed_positive_rate": 0.00042611584573161925
+          },
+          {
+            "count": 138460,
+            "mean_score": 0.0008479691783165159,
+            "observed_positive_rate": 0.0016466849631662575
+          },
+          {
+            "count": 138460,
+            "mean_score": 0.0028230131007889975,
+            "observed_positive_rate": 0.004167268525205835
+          }
+        ]
+      },
+      "confirmation_auprc_recomputed": 0.012810551437106455,
+      "feature_importance_gain": [
+        {
+          "feature": "Sender_OutPeerDegree24h",
+          "gain": 11174.950118526816,
+          "gain_share": 0.18273771431137942
+        },
+        {
+          "feature": "Sender_OutAmt24h",
+          "gain": 8690.956798505038,
+          "gain_share": 0.14211835969672507
+        },
+        {
+          "feature": "received_currency_log_amount_minus_train_median",
+          "gain": 6947.780295364559,
+          "gain_share": 0.11361316849259755
+        },
+        {
+          "feature": "weekday_cos",
+          "gain": 5278.827461255714,
+          "gain_share": 0.08632171546920325
+        },
+        {
+          "feature": "self_transfer",
+          "gain": 4468.13805949688,
+          "gain_share": 0.07306496472556784
+        },
+        {
+          "feature": "payment_currency_log_amount_minus_train_median",
+          "gain": 4305.698317676783,
+          "gain_share": 0.07040867840494056
+        },
+        {
+          "feature": "Receiver_InAmt24h",
+          "gain": 3557.9880113601685,
+          "gain_share": 0.05818178961401574
+        },
+        {
+          "feature": "Receiver_InPeerDegree24h",
+          "gain": 3321.758235871792,
+          "gain_share": 0.05431885610942063
+        },
+        {
+          "feature": "hour_cos",
+          "gain": 2202.0946048125625,
+          "gain_share": 0.03600962246030292
+        },
+        {
+          "feature": "Sender_PassRatio24h",
+          "gain": 1910.328598767519,
+          "gain_share": 0.03123853601312153
+        },
+        {
+          "feature": "weekday_sin",
+          "gain": 1559.595174455084,
+          "gain_share": 0.025503188328195415
+        },
+        {
+          "feature": "Sender_InAmt24h",
+          "gain": 1431.1496750302613,
+          "gain_share": 0.023402790856213683
+        },
+        {
+          "feature": "Receiver_OutAmt24h",
+          "gain": 1292.805296689272,
+          "gain_share": 0.021140522549176814
+        },
+        {
+          "feature": "TxAmount",
+          "gain": 1280.4405256994069,
+          "gain_share": 0.020938328359072503
+        },
+        {
+          "feature": "hour_sin",
+          "gain": 850.6994734629989,
+          "gain_share": 0.01391101308710055
+        }
+      ],
+      "precision_recall_curve": [
+        {
+          "precision": 0.0006680629784775387,
+          "recall": 1.0,
+          "threshold": 9.490438032507663e-07
+        },
+        {
+          "precision": 0.0006706708738877739,
+          "recall": 1.0,
+          "threshold": 5.1613863472382525e-06
+        },
+        {
+          "precision": 0.0006733095018164798,
+          "recall": 1.0,
+          "threshold": 6.5747555578539335e-06
+        },
+        {
+          "precision": 0.0006759714440430839,
+          "recall": 1.0,
+          "threshold": 7.524587589816188e-06
+        },
+        {
+          "precision": 0.0006786714474484521,
+          "recall": 1.0,
+          "threshold": 8.283193659377084e-06
+        },
+        {
+          "precision": 0.0006813916005409881,
+          "recall": 1.0,
+          "threshold": 8.974371374609617e-06
+        },
+        {
+          "precision": 0.0006841225148787402,
+          "recall": 1.0,
+          "threshold": 9.628854102289116e-06
+        },
+        {
+          "precision": 0.0006869177443849116,
+          "recall": 1.0,
+          "threshold": 1.0220282249535698e-05
+        },
+        {
+          "precision": 0.0006897184233857047,
+          "recall": 1.0,
+          "threshold": 1.078676825733363e-05
+        },
+        {
+          "precision": 0.0006925161094220373,
+          "recall": 1.0,
+          "threshold": 1.1319687840728632e-05
+        },
+        {
+          "precision": 0.000695329789281247,
+          "recall": 1.0,
+          "threshold": 1.1826309465069801e-05
+        },
+        {
+          "precision": 0.0006981822353757239,
+          "recall": 1.0,
+          "threshold": 1.2313001321143258e-05
+        },
+        {
+          "precision": 0.0007010778408621514,
+          "recall": 1.0,
+          "threshold": 1.2777461644545761e-05
+        },
+        {
+          "precision": 0.0007039830983171379,
+          "recall": 1.0,
+          "threshold": 1.323103796035253e-05
+        },
+        {
+          "precision": 0.0007069200981587215,
+          "recall": 1.0,
+          "threshold": 1.367594313198497e-05
+        },
+        {
+          "precision": 0.0007098637291866036,
+          "recall": 1.0,
+          "threshold": 1.4120053829224671e-05
+        },
+        {
+          "precision": 0.0007128226389387651,
+          "recall": 1.0,
+          "threshold": 1.4562804285227969e-05
+        },
+        {
+          "precision": 0.0007158107504714677,
+          "recall": 1.0,
+          "threshold": 1.5009731133614678e-05
+        },
+        {
+          "precision": 0.0007188106132192769,
+          "recall": 1.0,
+          "threshold": 1.5458488166005567e-05
+        },
+        {
+          "precision": 0.0007218379789785173,
+          "recall": 1.0,
+          "threshold": 1.589474414828196e-05
+        },
+        {
+          "precision": 0.0007249108359671761,
+          "recall": 1.0,
+          "threshold": 1.634183431387312e-05
+        },
+        {
+          "precision": 0.0007280191347040032,
+          "recall": 1.0,
+          "threshold": 1.6792593365049567e-05
+        },
+        {
+          "precision": 0.0007311247306694573,
+          "recall": 1.0,
+          "threshold": 1.725749046856078e-05
+        },
+        {
+          "precision": 0.0007342528560451633,
+          "recall": 1.0,
+          "threshold": 1.7727319299228853e-05
+        },
+        {
+          "precision": 0.0007374449009073362,
+          "recall": 1.0,
+          "threshold": 1.8199547769669897e-05
+        },
+        {
+          "precision": 0.0007406600762599628,
+          "recall": 1.0,
+          "threshold": 1.86726321591604e-05
+        },
+        {
+          "precision": 0.0007438998204185623,
+          "recall": 1.0,
+          "threshold": 1.9131072315394114e-05
+        },
+        {
+          "precision": 0.0007471650136145582,
+          "recall": 1.0,
+          "threshold": 1.9605943014356374e-05
+        },
+        {
+          "precision": 0.0007504669121166736,
+          "recall": 1.0,
+          "threshold": 2.007114139949639e-05
+        },
+        {
+          "precision": 0.0007537895240369219,
+          "recall": 1.0,
+          "threshold": 2.0542187553801934e-05
+        },
+        {
+          "precision": 0.0007571435470497185,
+          "recall": 1.0,
+          "threshold": 2.101723208488675e-05
+        },
+        {
+          "precision": 0.0007605381814833208,
+          "recall": 1.0,
+          "threshold": 2.149745051301678e-05
+        },
+        {
+          "precision": 0.0007640050383034958,
+          "recall": 1.0,
+          "threshold": 2.1972710149485653e-05
+        },
+        {
+          "precision": 0.000767561602004788,
+          "recall": 1.0,
+          "threshold": 2.2450376917748755e-05
+        },
+        {
+          "precision": 0.000771051798009436,
+          "recall": 1.0,
+          "threshold": 2.29249898554177e-05
+        },
+        {
+          "precision": 0.000774559610526307,
+          "recall": 1.0,
+          "threshold": 2.3410910678041052e-05
+        },
+        {
+          "precision": 0.0007781060310367569,
+          "recall": 1.0,
+          "threshold": 2.3895291976081653e-05
+        },
+        {
+          "precision": 0.0007816573332555902,
+          "recall": 1.0,
+          "threshold": 2.4390763314233827e-05
+        },
+        {
+          "precision": 0.0007852631990009754,
+          "recall": 1.0,
+          "threshold": 2.4893060565981877e-05
+        },
+        {
+          "precision": 0.0007888890310310566,
+          "recall": 1.0,
+          "threshold": 2.5396999474404717e-05
+        },
+        {
+          "precision": 0.0007925940016485955,
+          "recall": 1.0,
+          "threshold": 2.589906919561713e-05
+        },
+        {
+          "precision": 0.0007962852646766135,
+          "recall": 1.0,
+          "threshold": 2.6424098609394613e-05
+        },
+        {
+          "precision": 0.0007999993081087065,
+          "recall": 1.0,
+          "threshold": 2.6952858914377324e-05
+        },
+        {
+          "precision": 0.000803802638210605,
+          "recall": 1.0,
+          "threshold": 2.7486503774590953e-05
+        },
+        {
+          "precision": 0.0008076162137904179,
+          "recall": 1.0,
+          "threshold": 2.8029222447394335e-05
+        },
+        {
+          "precision": 0.0008114483519703282,
+          "recall": 1.0,
+          "threshold": 2.8579757517550517e-05
+        },
+        {
+          "precision": 0.0008153357155826962,
+          "recall": 1.0,
+          "threshold": 2.913039251226426e-05
+        },
+        {
+          "precision": 0.0008183827905790323,
+          "recall": 0.9989189189189189,
+          "threshold": 2.97077299057544e-05
+        },
+        {
+          "precision": 0.0008223896471467796,
+          "recall": 0.9989189189189189,
+          "threshold": 3.0296189813581685e-05
+        },
+        {
+          "precision": 0.0008263893671234763,
+          "recall": 0.9989189189189189,
+          "threshold": 3.088576043624443e-05
+        },
+        {
+          "precision": 0.000830535668540765,
+          "recall": 0.9989189189189189,
+          "threshold": 3.1487297651291166e-05
+        },
+        {
+          "precision": 0.0008348188108891453,
+          "recall": 0.9989189189189189,
+          "threshold": 3.20917555573172e-05
+        },
+        {
+          "precision": 0.0008391265455503135,
+          "recall": 0.9989189189189189,
+          "threshold": 3.269876544221201e-05
+        },
+        {
+          "precision": 0.0008435097674596937,
+          "recall": 0.9989189189189189,
+          "threshold": 3.3337584006342136e-05
+        },
+        {
+          "precision": 0.0008478861116438438,
+          "recall": 0.9989189189189189,
+          "threshold": 3.3959265639308704e-05
+        },
+        {
+          "precision": 0.0008523183242905188,
+          "recall": 0.9989189189189189,
+          "threshold": 3.4598449077310606e-05
+        },
+        {
+          "precision": 0.0008568288985019404,
+          "recall": 0.9989189189189189,
+          "threshold": 3.524773457305539e-05
+        },
+        {
+          "precision": 0.0008612838909152259,
+          "recall": 0.9989189189189189,
+          "threshold": 3.591952726716786e-05
+        },
+        {
+          "precision": 0.0008658414310747116,
+          "recall": 0.9989189189189189,
+          "threshold": 3.659315601605791e-05
+        },
+        {
+          "precision": 0.0008704433608910929,
+          "recall": 0.9989189189189189,
+          "threshold": 3.727833739142045e-05
+        },
+        {
+          "precision": 0.0008742235701282636,
+          "recall": 0.9978378378378379,
+          "threshold": 3.79573440440099e-05
+        },
+        {
+          "precision": 0.000878886071417349,
+          "recall": 0.9978378378378379,
+          "threshold": 3.866167573490392e-05
+        },
+        {
+          "precision": 0.0008836890907959425,
+          "recall": 0.9978378378378379,
+          "threshold": 3.937404562192864e-05
+        },
+        {
+          "precision": 0.000888488443393275,
+          "recall": 0.9978378378378379,
+          "threshold": 4.010026410453494e-05
+        },
+        {
+          "precision": 0.0008934638713412026,
+          "recall": 0.9978378378378379,
+          "threshold": 4.0842535624485425e-05
+        },
+        {
+          "precision": 0.0008974616048015169,
+          "recall": 0.9967567567567568,
+          "threshold": 4.160681166457625e-05
+        },
+        {
+          "precision": 0.0009025217750508525,
+          "recall": 0.9967567567567568,
+          "threshold": 4.237421476139903e-05
+        },
+        {
+          "precision": 0.0009075482024245909,
+          "recall": 0.9967567567567568,
+          "threshold": 4.31318880016503e-05
+        },
+        {
+          "precision": 0.0009127059156608258,
+          "recall": 0.9967567567567568,
+          "threshold": 4.389251269740273e-05
+        },
+        {
+          "precision": 0.0009178759832074489,
+          "recall": 0.9967567567567568,
+          "threshold": 4.4686274515118684e-05
+        },
+        {
+          "precision": 0.0009220594463038031,
+          "recall": 0.9956756756756757,
+          "threshold": 4.5498147570002656e-05
+        },
+        {
+          "precision": 0.0009272263247708362,
+          "recall": 0.9956756756756757,
+          "threshold": 4.6299718006673904e-05
+        },
+        {
+          "precision": 0.0009323853576016741,
+          "recall": 0.9956756756756757,
+          "threshold": 4.711103469256855e-05
+        },
+        {
+          "precision": 0.0009377443633520135,
+          "recall": 0.9956756756756757,
+          "threshold": 4.7931246475804866e-05
+        },
+        {
+          "precision": 0.0009431392507726369,
+          "recall": 0.9956756756756757,
+          "threshold": 4.875441270369037e-05
+        },
+        {
+          "precision": 0.0009485203700156336,
+          "recall": 0.9956756756756757,
+          "threshold": 4.958102371350756e-05
+        },
+        {
+          "precision": 0.0009539484246385923,
+          "recall": 0.9956756756756757,
+          "threshold": 5.044987747518139e-05
+        },
+        {
+          "precision": 0.0009594629507704873,
+          "recall": 0.9956756756756757,
+          "threshold": 5.1326227600572025e-05
+        },
+        {
+          "precision": 0.0009650062133407655,
+          "recall": 0.9956756756756757,
+          "threshold": 5.222781692998926e-05
+        },
+        {
+          "precision": 0.0009706087856429993,
+          "recall": 0.9956756756756757,
+          "threshold": 5.3127876080495016e-05
+        },
+        {
+          "precision": 0.0009762778268331179,
+          "recall": 0.9956756756756757,
+          "threshold": 5.406582711215004e-05
+        },
+        {
+          "precision": 0.0009820040559646351,
+          "recall": 0.9956756756756757,
+          "threshold": 5.4997446123419865e-05
+        },
+        {
+          "precision": 0.000987886855312654,
+          "recall": 0.9956756756756757,
+          "threshold": 5.594724074845411e-05
+        },
+        {
+          "precision": 0.000992819326307338,
+          "recall": 0.9945945945945946,
+          "threshold": 5.692423058903294e-05
+        },
+        {
+          "precision": 0.0009988773487189398,
+          "recall": 0.9945945945945946,
+          "threshold": 5.7905031483212266e-05
+        },
+        {
+          "precision": 0.0010029147893878942,
+          "recall": 0.9924324324324324,
+          "threshold": 5.887834484101341e-05
+        },
+        {
+          "precision": 0.0010091726982507673,
+          "recall": 0.9924324324324324,
+          "threshold": 5.988903369219664e-05
+        },
+        {
+          "precision": 0.001015723802790253,
+          "recall": 0.9924324324324324,
+          "threshold": 6.0932068801777276e-05
+        },
+        {
+          "precision": 0.0010223115600273953,
+          "recall": 0.9924324324324324,
+          "threshold": 6.195674425200618e-05
+        },
+        {
+          "precision": 0.0010290118571758444,
+          "recall": 0.9924324324324324,
+          "threshold": 6.302077262844395e-05
+        },
+        {
+          "precision": 0.0010357047361491416,
+          "recall": 0.9924324324324324,
+          "threshold": 6.406617338426153e-05
+        },
+        {
+          "precision": 0.0010425764130147152,
+          "recall": 0.9924324324324324,
+          "threshold": 6.514807945196822e-05
+        },
+        {
+          "precision": 0.0010472425281074864,
+          "recall": 0.9902702702702703,
+          "threshold": 6.620554833375781e-05
+        },
+        {
+          "precision": 0.001054115480882649,
+          "recall": 0.9902702702702703,
+          "threshold": 6.730805138797145e-05
+        },
+        {
+          "precision": 0.001059832465390389,
+          "recall": 0.9891891891891892,
+          "threshold": 6.843873491484385e-05
+        },
+        {
+          "precision": 0.0010668712572057535,
+          "recall": 0.9891891891891892,
+          "threshold": 6.959570387941244e-05
+        },
+        {
+          "precision": 0.0010739335780884686,
+          "recall": 0.9891891891891892,
+          "threshold": 7.076394946398435e-05
+        },
+        {
+          "precision": 0.001081166667454402,
+          "recall": 0.9891891891891892,
+          "threshold": 7.195229978714436e-05
+        },
+        {
+          "precision": 0.0010884965542838584,
+          "recall": 0.9891891891891892,
+          "threshold": 7.316743519552832e-05
+        },
+        {
+          "precision": 0.0010959777019443724,
+          "recall": 0.9891891891891892,
+          "threshold": 7.437360199428825e-05
+        },
+        {
+          "precision": 0.0011035770369137473,
+          "recall": 0.9891891891891892,
+          "threshold": 7.562374103164287e-05
+        },
+        {
+          "precision": 0.0011116348686448503,
+          "recall": 0.9891891891891892,
+          "threshold": 7.688964021321296e-05
+        },
+        {
+          "precision": 0.0011197262728167173,
+          "recall": 0.9891891891891892,
+          "threshold": 7.81580661575899e-05
+        },
+        {
+          "precision": 0.001128125462346501,
+          "recall": 0.9891891891891892,
+          "threshold": 7.947286387529464e-05
+        },
+        {
+          "precision": 0.0011354686106286819,
+          "recall": 0.9881081081081081,
+          "threshold": 8.080182086970615e-05
+        },
+        {
+          "precision": 0.0011443610171040655,
+          "recall": 0.9881081081081081,
+          "threshold": 8.211516150248227e-05
+        },
+        {
+          "precision": 0.0011506550659103297,
+          "recall": 0.985945945945946,
+          "threshold": 8.35029327687443e-05
+        },
+        {
+          "precision": 0.0011592242857487865,
+          "recall": 0.985945945945946,
+          "threshold": 8.486729859793456e-05
+        },
+        {
+          "precision": 0.0011656205969002176,
+          "recall": 0.9837837837837838,
+          "threshold": 8.630795933090603e-05
+        },
+        {
+          "precision": 0.0011730818369764687,
+          "recall": 0.9827027027027027,
+          "threshold": 8.773513956470376e-05
+        },
+        {
+          "precision": 0.0011819608587615286,
+          "recall": 0.9827027027027027,
+          "threshold": 8.918430504631558e-05
+        },
+        {
+          "precision": 0.001190970634516137,
+          "recall": 0.9827027027027027,
+          "threshold": 9.06392328249698e-05
+        },
+        {
+          "precision": 0.0012000792131493829,
+          "recall": 0.9827027027027027,
+          "threshold": 9.211099751588728e-05
+        },
+        {
+          "precision": 0.0012078981640746076,
+          "recall": 0.9816216216216216,
+          "threshold": 9.363372851512464e-05
+        },
+        {
+          "precision": 0.0012171728613347883,
+          "recall": 0.9816216216216216,
+          "threshold": 9.513921247606268e-05
+        },
+        {
+          "precision": 0.0012266043457997582,
+          "recall": 0.9816216216216216,
+          "threshold": 9.670917863528656e-05
+        },
+        {
+          "precision": 0.001236090577668145,
+          "recall": 0.9816216216216216,
+          "threshold": 9.827836221534231e-05
+        },
+        {
+          "precision": 0.0012441786294830554,
+          "recall": 0.9805405405405405,
+          "threshold": 9.989899233791855e-05
+        },
+        {
+          "precision": 0.001252498776532652,
+          "recall": 0.9794594594594594,
+          "threshold": 0.00010150226287022086
+        },
+        {
+          "precision": 0.0012622234358390652,
+          "recall": 0.9794594594594594,
+          "threshold": 0.00010311627891680493
+        },
+        {
+          "precision": 0.001272211035377577,
+          "recall": 0.9794594594594594,
+          "threshold": 0.00010477538844470571
+        },
+        {
+          "precision": 0.001282348878157041,
+          "recall": 0.9794594594594594,
+          "threshold": 0.00010647821038456412
+        },
+        {
+          "precision": 0.0012927491895347244,
+          "recall": 0.9794594594594594,
+          "threshold": 0.00010823134125745826
+        },
+        {
+          "precision": 0.0013003489653307403,
+          "recall": 0.9772972972972973,
+          "threshold": 0.0001099871533002999
+        },
+        {
+          "precision": 0.0013109828165537684,
+          "recall": 0.9772972972972973,
+          "threshold": 0.00011178117188168273
+        },
+        {
+          "precision": 0.0013201792987698794,
+          "recall": 0.9762162162162162,
+          "threshold": 0.00011358597965909684
+        },
+        {
+          "precision": 0.0013311221669430624,
+          "recall": 0.9762162162162162,
+          "threshold": 0.00011540611304687327
+        },
+        {
+          "precision": 0.0013407256566137016,
+          "recall": 0.9751351351351352,
+          "threshold": 0.00011728742769590554
+        },
+        {
+          "precision": 0.001352015732546706,
+          "recall": 0.9751351351351352,
+          "threshold": 0.00011919993611242791
+        },
+        {
+          "precision": 0.0013634769569371046,
+          "recall": 0.9751351351351352,
+          "threshold": 0.00012119267301702585
+        },
+        {
+          "precision": 0.0013749517928487262,
+          "recall": 0.9751351351351352,
+          "threshold": 0.00012320015157086034
+        },
+        {
+          "precision": 0.0013868004883013693,
+          "recall": 0.9751351351351352,
+          "threshold": 0.00012533930770290493
+        },
+        {
+          "precision": 0.001398920256892629,
+          "recall": 0.9751351351351352,
+          "threshold": 0.00012749789361959286
+        },
+        {
+          "precision": 0.0014111411313221705,
+          "recall": 0.9751351351351352,
+          "threshold": 0.0001297015161957795
+        },
+        {
+          "precision": 0.0014234111685700714,
+          "recall": 0.9751351351351352,
+          "threshold": 0.00013194344664987253
+        },
+        {
+          "precision": 0.0014358278853056864,
+          "recall": 0.9751351351351352,
+          "threshold": 0.00013422470916816344
+        },
+        {
+          "precision": 0.0014469618618753654,
+          "recall": 0.9740540540540541,
+          "threshold": 0.00013652860781983962
+        },
+        {
+          "precision": 0.001459820900552334,
+          "recall": 0.9740540540540541,
+          "threshold": 0.0001389113910946079
+        },
+        {
+          "precision": 0.0014730550278425384,
+          "recall": 0.9740540540540541,
+          "threshold": 0.00014132388063354433
+        },
+        {
+          "precision": 0.0014848446852459233,
+          "recall": 0.972972972972973,
+          "threshold": 0.00014375424341634893
+        },
+        {
+          "precision": 0.0014952959786862043,
+          "recall": 0.9708108108108108,
+          "threshold": 0.0001462709037661488
+        },
+        {
+          "precision": 0.0015092259418796753,
+          "recall": 0.9708108108108108,
+          "threshold": 0.00014891144924105923
+        },
+        {
+          "precision": 0.0015217033577563611,
+          "recall": 0.9697297297297297,
+          "threshold": 0.00015155023343835168
+        },
+        {
+          "precision": 0.0015327468364619064,
+          "recall": 0.9675675675675676,
+          "threshold": 0.00015419274000540427
+        },
+        {
+          "precision": 0.0015457473792320022,
+          "recall": 0.9664864864864865,
+          "threshold": 0.00015694664491616063
+        },
+        {
+          "precision": 0.0015607759884914594,
+          "recall": 0.9664864864864865,
+          "threshold": 0.00015976825957989352
+        },
+        {
+          "precision": 0.001576238643235838,
+          "recall": 0.9664864864864865,
+          "threshold": 0.00016260815405112766
+        },
+        {
+          "precision": 0.001591973887354492,
+          "recall": 0.9664864864864865,
+          "threshold": 0.0001655177464435322
+        },
+        {
+          "precision": 0.001606167106129335,
+          "recall": 0.9654054054054054,
+          "threshold": 0.0001685187569956562
+        },
+        {
+          "precision": 0.0016211520357089632,
+          "recall": 0.9643243243243244,
+          "threshold": 0.00017149586464508404
+        },
+        {
+          "precision": 0.0016380407416725278,
+          "recall": 0.9643243243243244,
+          "threshold": 0.00017458492575934059
+        },
+        {
+          "precision": 0.0016520273531180625,
+          "recall": 0.9621621621621622,
+          "threshold": 0.00017780256584750437
+        },
+        {
+          "precision": 0.0016676640135364043,
+          "recall": 0.961081081081081,
+          "threshold": 0.00018099943833751908
+        },
+        {
+          "precision": 0.001685592450669402,
+          "recall": 0.961081081081081,
+          "threshold": 0.0001844247325597134
+        },
+        {
+          "precision": 0.0017022092298845067,
+          "recall": 0.96,
+          "threshold": 0.00018796561227491337
+        },
+        {
+          "precision": 0.0017195321011635436,
+          "recall": 0.9589189189189189,
+          "threshold": 0.00019154456632874077
+        },
+        {
+          "precision": 0.0017373400656894946,
+          "recall": 0.9578378378378378,
+          "threshold": 0.0001951371771697831
+        },
+        {
+          "precision": 0.0017571555499143238,
+          "recall": 0.9578378378378378,
+          "threshold": 0.0001987984232633167
+        },
+        {
+          "precision": 0.001775140807779329,
+          "recall": 0.9567567567567568,
+          "threshold": 0.00020260731505095895
+        },
+        {
+          "precision": 0.0017936637408034152,
+          "recall": 0.9556756756756757,
+          "threshold": 0.00020647387870969055
+        },
+        {
+          "precision": 0.00181068302987627,
+          "recall": 0.9535135135135135,
+          "threshold": 0.00021052801258207942
+        },
+        {
+          "precision": 0.0018240138276036863,
+          "recall": 0.9491891891891892,
+          "threshold": 0.00021454831747745384
+        },
+        {
+          "precision": 0.0018434516477556975,
+          "recall": 0.9481081081081081,
+          "threshold": 0.00021873347519794597
+        },
+        {
+          "precision": 0.0018612229617481456,
+          "recall": 0.9459459459459459,
+          "threshold": 0.00022306438932393984
+        },
+        {
+          "precision": 0.0018838311312244472,
+          "recall": 0.9459459459459459,
+          "threshold": 0.00022738323870420094
+        },
+        {
+          "precision": 0.0019049362696378443,
+          "recall": 0.9448648648648649,
+          "threshold": 0.00023186797108260302
+        },
+        {
+          "precision": 0.0019197966339565685,
+          "recall": 0.9405405405405406,
+          "threshold": 0.0002367217409990048
+        },
+        {
+          "precision": 0.0019415219834356225,
+          "recall": 0.9394594594594594,
+          "threshold": 0.00024147412804271544
+        },
+        {
+          "precision": 0.00196572535039224,
+          "recall": 0.9394594594594594,
+          "threshold": 0.00024643670578207194
+        },
+        {
+          "precision": 0.001985872134572041,
+          "recall": 0.9372972972972973,
+          "threshold": 0.0002514863480164072
+        },
+        {
+          "precision": 0.0020113629245727305,
+          "recall": 0.9372972972972973,
+          "threshold": 0.0002568011236331265
+        },
+        {
+          "precision": 0.0020353196109860255,
+          "recall": 0.9362162162162162,
+          "threshold": 0.0002623705990208152
+        },
+        {
+          "precision": 0.002062027501637002,
+          "recall": 0.9362162162162162,
+          "threshold": 0.00026792275138907756
+        },
+        {
+          "precision": 0.002082177238400849,
+          "recall": 0.932972972972973,
+          "threshold": 0.0002739005007271426
+        },
+        {
+          "precision": 0.0021078989969139576,
+          "recall": 0.9318918918918919,
+          "threshold": 0.0002799370991016076
+        },
+        {
+          "precision": 0.0021345114051332394,
+          "recall": 0.9308108108108109,
+          "threshold": 0.00028625644556389213
+        },
+        {
+          "precision": 0.002159235444641627,
+          "recall": 0.9286486486486486,
+          "threshold": 0.00029283326472863056
+        },
+        {
+          "precision": 0.0021873470386686244,
+          "recall": 0.9275675675675675,
+          "threshold": 0.0002997086223133416
+        },
+        {
+          "precision": 0.002216108028155174,
+          "recall": 0.9264864864864865,
+          "threshold": 0.00030678385390953215
+        },
+        {
+          "precision": 0.002248317041561072,
+          "recall": 0.9264864864864865,
+          "threshold": 0.0003143365580326643
+        },
+        {
+          "precision": 0.002275994250119789,
+          "recall": 0.9243243243243243,
+          "threshold": 0.0003221097279192447
+        },
+        {
+          "precision": 0.0022990182570686033,
+          "recall": 0.92,
+          "threshold": 0.00033026190147693524
+        },
+        {
+          "precision": 0.002330785008390826,
+          "recall": 0.918918918918919,
+          "threshold": 0.00033876794473095955
+        },
+        {
+          "precision": 0.0023606177692162083,
+          "recall": 0.9167567567567567,
+          "threshold": 0.00034767937534096
+        },
+        {
+          "precision": 0.0023942109280040706,
+          "recall": 0.9156756756756756,
+          "threshold": 0.00035688154965531993
+        },
+        {
+          "precision": 0.002425672514116266,
+          "recall": 0.9135135135135135,
+          "threshold": 0.00036661620008627345
+        },
+        {
+          "precision": 0.002458170281508611,
+          "recall": 0.9113513513513514,
+          "threshold": 0.0003768896888924541
+        },
+        {
+          "precision": 0.0024915122679575524,
+          "recall": 0.9091891891891892,
+          "threshold": 0.00038769707737820063
+        },
+        {
+          "precision": 0.0025199154609006668,
+          "recall": 0.9048648648648648,
+          "threshold": 0.00039859450642037867
+        },
+        {
+          "precision": 0.0025523944765449024,
+          "recall": 0.9016216216216216,
+          "threshold": 0.00041028598905594287
+        },
+        {
+          "precision": 0.0025827571399232017,
+          "recall": 0.8972972972972973,
+          "threshold": 0.0004226231267730077
+        },
+        {
+          "precision": 0.002620518533522382,
+          "recall": 0.8951351351351351,
+          "threshold": 0.0004355477030717678
+        },
+        {
+          "precision": 0.0026595915949177975,
+          "recall": 0.892972972972973,
+          "threshold": 0.0004490499744035937
+        },
+        {
+          "precision": 0.002703198621204873,
+          "recall": 0.8918918918918919,
+          "threshold": 0.0004631482789364856
+        },
+        {
+          "precision": 0.0027318121020276785,
+          "recall": 0.8854054054054054,
+          "threshold": 0.0004782387278600559
+        },
+        {
+          "precision": 0.0027750510344452784,
+          "recall": 0.8832432432432432,
+          "threshold": 0.0004938350856787767
+        },
+        {
+          "precision": 0.0028096594153001874,
+          "recall": 0.8778378378378379,
+          "threshold": 0.0005101866123825922
+        },
+        {
+          "precision": 0.0028489626673060377,
+          "recall": 0.8735135135135135,
+          "threshold": 0.0005275405639189981
+        },
+        {
+          "precision": 0.0028971546059725958,
+          "recall": 0.8713513513513513,
+          "threshold": 0.0005457175013768313
+        },
+        {
+          "precision": 0.002932540569865946,
+          "recall": 0.8648648648648649,
+          "threshold": 0.0005650119163970814
+        },
+        {
+          "precision": 0.0029844048019746438,
+          "recall": 0.8627027027027027,
+          "threshold": 0.0005850502293005453
+        },
+        {
+          "precision": 0.0030272143901480014,
+          "recall": 0.8572972972972973,
+          "threshold": 0.0006058389804042806
+        },
+        {
+          "precision": 0.003071741537118176,
+          "recall": 0.8518918918918919,
+          "threshold": 0.0006274287808435045
+        },
+        {
+          "precision": 0.0031025349981082103,
+          "recall": 0.8421621621621621,
+          "threshold": 0.0006494095413271246
+        },
+        {
+          "precision": 0.0031342985887515317,
+          "recall": 0.8324324324324325,
+          "threshold": 0.0006717975536278544
+        },
+        {
+          "precision": 0.0031967233585574787,
+          "recall": 0.8302702702702702,
+          "threshold": 0.0006944895580645396
+        },
+        {
+          "precision": 0.003227976935721525,
+          "recall": 0.8194594594594594,
+          "threshold": 0.000718057875967174
+        },
+        {
+          "precision": 0.003278202568506587,
+          "recall": 0.812972972972973,
+          "threshold": 0.0007419791961557883
+        },
+        {
+          "precision": 0.0033171271803526066,
+          "recall": 0.8032432432432433,
+          "threshold": 0.0007667081684265064
+        },
+        {
+          "precision": 0.0033357127168899625,
+          "recall": 0.7881081081081082,
+          "threshold": 0.0007904679309966
+        },
+        {
+          "precision": 0.003378013821706554,
+          "recall": 0.7783783783783784,
+          "threshold": 0.0008147842393444219
+        },
+        {
+          "precision": 0.0034083195732860917,
+          "recall": 0.7654054054054054,
+          "threshold": 0.0008401116355217318
+        },
+        {
+          "precision": 0.003439975880628883,
+          "recall": 0.7524324324324324,
+          "threshold": 0.0008651925879311575
+        },
+        {
+          "precision": 0.0034586962594276138,
+          "recall": 0.7362162162162162,
+          "threshold": 0.0008898419643970659
+        },
+        {
+          "precision": 0.003530357944872103,
+          "recall": 0.7308108108108108,
+          "threshold": 0.0009157840909255672
+        },
+        {
+          "precision": 0.0035637688871688195,
+          "recall": 0.7167567567567568,
+          "threshold": 0.0009421091322162123
+        },
+        {
+          "precision": 0.003616486303873462,
+          "recall": 0.705945945945946,
+          "threshold": 0.0009682558703265217
+        },
+        {
+          "precision": 0.0036841564138592824,
+          "recall": 0.6972972972972973,
+          "threshold": 0.000994934817471277
+        },
+        {
+          "precision": 0.003751747571097386,
+          "recall": 0.6875675675675675,
+          "threshold": 0.0010223385349328385
+        },
+        {
+          "precision": 0.0038307398573842392,
+          "recall": 0.6789189189189189,
+          "threshold": 0.001049740967523986
+        },
+        {
+          "precision": 0.0038720517452657376,
+          "recall": 0.6627027027027027,
+          "threshold": 0.001077901894324617
+        },
+        {
+          "precision": 0.0039293760150888035,
+          "recall": 0.6486486486486487,
+          "threshold": 0.001106368151242325
+        },
+        {
+          "precision": 0.004016419066777214,
+          "recall": 0.6389189189189189,
+          "threshold": 0.0011359126134081955
+        },
+        {
+          "precision": 0.004087943743116157,
+          "recall": 0.625945945945946,
+          "threshold": 0.001167233619531005
+        },
+        {
+          "precision": 0.0042087171125115685,
+          "recall": 0.6194594594594595,
+          "threshold": 0.0011999295691762888
+        },
+        {
+          "precision": 0.004292830743095889,
+          "recall": 0.6064864864864865,
+          "threshold": 0.0012336012405248812
+        },
+        {
+          "precision": 0.004383058560536506,
+          "recall": 0.5935135135135136,
+          "threshold": 0.001269172519357333
+        },
+        {
+          "precision": 0.004498564465513788,
+          "recall": 0.5827027027027027,
+          "threshold": 0.0013068578104764065
+        },
+        {
+          "precision": 0.004544818906446651,
+          "recall": 0.5621621621621622,
+          "threshold": 0.0013459569304042779
+        },
+        {
+          "precision": 0.0046779549081836696,
+          "recall": 0.5513513513513514,
+          "threshold": 0.0013874457339640954
+        },
+        {
+          "precision": 0.004816788292984285,
+          "recall": 0.5394594594594595,
+          "threshold": 0.001432150051345121
+        },
+        {
+          "precision": 0.004990121596024197,
+          "recall": 0.5297297297297298,
+          "threshold": 0.001480334937791433
+        },
+        {
+          "precision": 0.005098081483078249,
+          "recall": 0.5113513513513513,
+          "threshold": 0.0015315464294799951
+        },
+        {
+          "precision": 0.005322375725388305,
+          "recall": 0.5027027027027027,
+          "threshold": 0.0015845759691057043
+        },
+        {
+          "precision": 0.005503557177199897,
+          "recall": 0.4875675675675676,
+          "threshold": 0.0016441321419196132
+        },
+        {
+          "precision": 0.005698154634324847,
+          "recall": 0.47135135135135137,
+          "threshold": 0.0017083737478703624
+        },
+        {
+          "precision": 0.005810354530106922,
+          "recall": 0.4464864864864865,
+          "threshold": 0.0017803126206186737
+        },
+        {
+          "precision": 0.006137492004507934,
+          "recall": 0.43567567567567567,
+          "threshold": 0.0018597945298744814
+        },
+        {
+          "precision": 0.0065115197421969735,
+          "recall": 0.4237837837837838,
+          "threshold": 0.0019482835483240898
+        },
+        {
+          "precision": 0.006868081686333248,
+          "recall": 0.4064864864864865,
+          "threshold": 0.002050825705013741
+        },
+        {
+          "precision": 0.007309051041539774,
+          "recall": 0.3891891891891892,
+          "threshold": 0.002168895131399633
+        },
+        {
+          "precision": 0.007855316039459262,
+          "recall": 0.37189189189189187,
+          "threshold": 0.002305628393152446
+        },
+        {
+          "precision": 0.008614388639448679,
+          "recall": 0.3567567567567568,
+          "threshold": 0.0024790772063882156
+        },
+        {
+          "precision": 0.00928180158247109,
+          "recall": 0.32972972972972975,
+          "threshold": 0.0027208887533917534
+        },
+        {
+          "precision": 0.01044281919732198,
+          "recall": 0.31027027027027027,
+          "threshold": 0.003089946869426772
+        },
+        {
+          "precision": 0.011361578852073149,
+          "recall": 0.27135135135135136,
+          "threshold": 0.003667562401239753
+        },
+        {
+          "precision": 0.013225436318618274,
+          "recall": 0.23675675675675675,
+          "threshold": 0.004551133202248295
+        },
+        {
+          "precision": 0.01646313885119855,
+          "recall": 0.19675675675675675,
+          "threshold": 0.00630023313260329
+        },
+        {
+          "precision": 0.024023473317439942,
+          "recall": 0.14162162162162162,
+          "threshold": 0.009680841098370203
+        },
+        {
+          "precision": 1.0,
+          "recall": 0.0,
+          "threshold": 0.10848866217132265
+        }
+      ]
+    }
+  },
+  "findings": {
+    "categorical_features_by_psi": [
+      "To Bank",
+      "From Bank",
+      "Receiving Currency",
+      "Payment Currency",
+      "Payment Format"
+    ],
+    "hi_prevalence": 0.001066028821167021,
+    "li_confirmation_prevalence": 0.0006680629784775387,
+    "numeric_features_by_psi": [
+      "weekday_utc",
+      "Sender_InPeerDegree24h",
+      "hour_utc",
+      "Sender_OutAmt24h",
+      "Sender_OutPeerDegree24h",
+      "Sender_PassRatio24h",
+      "Sender_HoldMins24h",
+      "Sender_InAmt24h",
+      "Receiver_InPeerDegree24h",
+      "Receiver_InAmt24h"
+    ],
+    "prevalence_ratio_li_over_hi": 0.626683786791229
+  },
+  "hi_reference": {
+    "positive_count": 1083,
+    "positive_prevalence": 0.001066028821167021,
+    "range": [
+      3046861,
+      4062781
+    ],
+    "rows": 1015920
+  },
+  "li_confirmation": {
+    "positive_count": 925,
+    "positive_prevalence": 0.0006680629784775387,
+    "range": [
+      5539449,
+      6924049
+    ],
+    "rows": 1384600
+  },
+  "listed_pattern_composition": [
+    {
+      "hi_pattern_transactions": 263,
+      "hi_rings": 49,
+      "li_pattern_transactions": 129,
+      "li_rings": 16,
+      "pattern_type": "BIPARTITE"
+    },
+    {
+      "hi_pattern_transactions": 287,
+      "hi_rings": 54,
+      "li_pattern_transactions": 83,
+      "li_rings": 12,
+      "pattern_type": "CYCLE"
+    },
+    {
+      "hi_pattern_transactions": 318,
+      "hi_rings": 40,
+      "li_pattern_transactions": 73,
+      "li_rings": 12,
+      "pattern_type": "FAN-IN"
+    },
+    {
+      "hi_pattern_transactions": 342,
+      "hi_rings": 48,
+      "li_pattern_transactions": 149,
+      "li_rings": 19,
+      "pattern_type": "FAN-OUT"
+    },
+    {
+      "hi_pattern_transactions": 716,
+      "hi_rings": 51,
+      "li_pattern_transactions": 150,
+      "li_rings": 12,
+      "pattern_type": "GATHER-SCATTER"
+    },
+    {
+      "hi_pattern_transactions": 191,
+      "hi_rings": 41,
+      "li_pattern_transactions": 77,
+      "li_rings": 15,
+      "pattern_type": "RANDOM"
+    },
+    {
+      "hi_pattern_transactions": 626,
+      "hi_rings": 44,
+      "li_pattern_transactions": 182,
+      "li_rings": 13,
+      "pattern_type": "SCATTER-GATHER"
+    },
+    {
+      "hi_pattern_transactions": 466,
+      "hi_rings": 43,
+      "li_pattern_transactions": 180,
+      "li_rings": 18,
+      "pattern_type": "STACK"
+    }
+  ],
+  "models_retrained": false,
+  "numeric_feature_drift": {
+    "Receiver_InAmt24h": {
+      "candidate_median": 2411.800048828125,
+      "ks_statistic_sampled": 0.04178500000000002,
+      "median_delta": -235.31005859375,
+      "psi_10_quantile_bins_sampled": 0.012777600342793188,
+      "reference_median": 2647.110107421875
+    },
+    "Receiver_InPeerDegree24h": {
+      "candidate_median": 1.0,
+      "ks_statistic_sampled": 0.03992499999999999,
+      "median_delta": 0.0,
+      "psi_10_quantile_bins_sampled": 0.021938042225857515,
+      "reference_median": 1.0
+    },
+    "Receiver_OutAmt24h": {
+      "candidate_median": 0.0,
+      "ks_statistic_sampled": 0.009765000000000024,
+      "median_delta": 0.0,
+      "psi_10_quantile_bins_sampled": 0.0008374381770331633,
+      "reference_median": 0.0
+    },
+    "Receiver_OutPeerDegree24h": {
+      "candidate_median": 0.0,
+      "ks_statistic_sampled": 0.005659999999999998,
+      "median_delta": 0.0,
+      "psi_10_quantile_bins_sampled": 0.0004206793973034521,
+      "reference_median": 0.0
+    },
+    "Rule_Hit": {
+      "candidate_median": 0.0,
+      "ks_statistic_sampled": 0.08614999999999995,
+      "median_delta": 0.0,
+      "psi_10_quantile_bins_sampled": 0.0,
+      "reference_median": 0.0
+    },
+    "Sender_HoldMins24h": {
+      "candidate_median": 917.0,
+      "ks_statistic_sampled": 0.056045,
+      "median_delta": -122.0,
+      "psi_10_quantile_bins_sampled": 0.0282838107838406,
+      "reference_median": 1039.0
+    },
+    "Sender_InAmt24h": {
+      "candidate_median": 793.6300048828125,
+      "ks_statistic_sampled": 0.06972500000000004,
+      "median_delta": 413.0400085449219,
+      "psi_10_quantile_bins_sampled": 0.0277799565075108,
+      "reference_median": 380.5899963378906
+    },
+    "Sender_InPeerDegree24h": {
+      "candidate_median": 1.0,
+      "ks_statistic_sampled": 0.11038999999999999,
+      "median_delta": 0.0,
+      "psi_10_quantile_bins_sampled": 0.07471281397125874,
+      "reference_median": 1.0
+    },
+    "Sender_OutAmt24h": {
+      "candidate_median": 10979.91015625,
+      "ks_statistic_sampled": 0.08957000000000001,
+      "median_delta": -4199.85546875,
+      "psi_10_quantile_bins_sampled": 0.06198133191015226,
+      "reference_median": 15179.765625
+    },
+    "Sender_OutPeerDegree24h": {
+      "candidate_median": 2.0,
+      "ks_statistic_sampled": 0.083005,
+      "median_delta": 0.0,
+      "psi_10_quantile_bins_sampled": 0.06040071499964156,
+      "reference_median": 2.0
+    },
+    "Sender_PassRatio24h": {
+      "candidate_median": 0.13099999725818634,
+      "ks_statistic_sampled": 0.07674499999999995,
+      "median_delta": 0.0989999920129776,
+      "psi_10_quantile_bins_sampled": 0.041058020572716084,
+      "reference_median": 0.03200000151991844
+    },
+    "TxAmount": {
+      "candidate_median": 1254.9549560546875,
+      "ks_statistic_sampled": 0.011395000000000002,
+      "median_delta": -25.6650390625,
+      "psi_10_quantile_bins_sampled": 0.0008597888187658993,
+      "reference_median": 1280.6199951171875
+    },
+    "hour_utc": {
+      "candidate_median": 13.783333778381348,
+      "ks_statistic_sampled": 0.11714500000000005,
+      "median_delta": 1.516667366027832,
+      "psi_10_quantile_bins_sampled": 0.07112218102394638,
+      "reference_median": 12.266666412353516
+    },
+    "log_amount_paid": {
+      "candidate_median": 7.135651588439941,
+      "ks_statistic_sampled": 0.011395000000000002,
+      "median_delta": -0.02022838592529297,
+      "psi_10_quantile_bins_sampled": 0.0008597888187658993,
+      "reference_median": 7.155879974365234
+    },
+    "log_amount_received": {
+      "candidate_median": 7.132984638214111,
+      "ks_statistic_sampled": 0.011445000000000004,
+      "median_delta": -0.020700454711914062,
+      "psi_10_quantile_bins_sampled": 0.000879830127933307,
+      "reference_median": 7.153685092926025
+    },
+    "log_paid_minus_received": {
+      "candidate_median": 0.0,
+      "ks_statistic_sampled": 0.0007050000000000667,
+      "median_delta": 0.0,
+      "psi_10_quantile_bins_sampled": 2.731297322207384e-05,
+      "reference_median": 0.0
+    },
+    "same_currency": {
+      "candidate_median": 1.0,
+      "ks_statistic_sampled": 0.00045500000000000054,
+      "median_delta": 0.0,
+      "psi_10_quantile_bins_sampled": 0.0,
+      "reference_median": 1.0
+    },
+    "self_transfer": {
+      "candidate_median": 0.0,
+      "ks_statistic_sampled": 0.0011300000000000754,
+      "median_delta": 0.0,
+      "psi_10_quantile_bins_sampled": 0.0,
+      "reference_median": 0.0
+    },
+    "weekday_utc": {
+      "candidate_median": 5.0,
+      "ks_statistic_sampled": 0.847165,
+      "median_delta": 2.0,
+      "psi_10_quantile_bins_sampled": 1.4380994840757282,
+      "reference_median": 3.0
+    }
+  },
+  "recommendation": "Do not tune a replacement threshold on this confirmation partition. Keep manual_review_only. If research continues, treat LI-Small as examined development data and obtain a separate unseen confirmation source; compare the numeric-only and currency/payment candidates there.",
+  "release_artifacts_modified": false,
+  "retrospective_only": true,
+  "study": "read-only HI-Small development versus LI-Small confirmation drift diagnosis",
+  "thresholds_selected": false
+}

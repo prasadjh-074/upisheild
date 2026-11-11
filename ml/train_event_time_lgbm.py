@@ -46,6 +46,20 @@ FEATURE_COLUMNS = [
     "Receiver_OutDeg",
     "Rule_Hit",
 ]
+EVENT_TIME_V3_FEATURE_COLUMNS = [
+    "TxAmount",
+    "Sender_InAmt24h",
+    "Sender_OutAmt24h",
+    "Sender_InPeerDegree24h",
+    "Sender_OutPeerDegree24h",
+    "Sender_PassRatio24h",
+    "Sender_HoldMins24h",
+    "Receiver_InAmt24h",
+    "Receiver_OutAmt24h",
+    "Receiver_InPeerDegree24h",
+    "Receiver_OutPeerDegree24h",
+    "Rule_Hit",
+]
 TIMESTAMP_COLUMN = "Timestamp"
 LABEL_COLUMN = "Is_Laundering"
 MAPPING_COLUMNS = [
@@ -72,6 +86,7 @@ def args_parser() -> argparse.Namespace:
     parser.add_argument("--parity-out", type=Path, default=Path("event_time/prediction_parity.json"))
     parser.add_argument("--release-status-out", type=Path, default=Path("event_time/release_status.json"))
     parser.add_argument("--graph-window-seconds", type=int, default=7 * 24 * 60 * 60)
+    parser.add_argument("--exploratory-only", action="store_true", help="force manual_review_only; do not interpret this run as a promotion evaluation")
     parser.add_argument("--target-precision", type=float, default=TARGET_VALIDATION_PRECISION)
     parser.add_argument(
         "--minimum-validation-candidates",
@@ -217,13 +232,22 @@ def main() -> None:
     if existing:
         raise FileExistsError("refusing to overwrite event-time artifact(s): " + ", ".join(existing))
 
-    required = [TIMESTAMP_COLUMN, *FEATURE_COLUMNS, LABEL_COLUMN]
     frame = pl.read_csv(args.features, infer_schema_length=10_000, try_parse_dates=False)
-    if frame.columns != required:
-        raise ValueError(f"feature columns differ from the expected 12-feature schema: {frame.columns}")
+    legacy_required = [TIMESTAMP_COLUMN, *FEATURE_COLUMNS, LABEL_COLUMN]
+    v3_required = [TIMESTAMP_COLUMN, *EVENT_TIME_V3_FEATURE_COLUMNS, LABEL_COLUMN]
+    if frame.columns == legacy_required:
+        feature_columns = FEATURE_COLUMNS
+        feature_schema = "legacy-v1"
+    elif frame.columns == v3_required:
+        feature_columns = EVENT_TIME_V3_FEATURE_COLUMNS
+        feature_schema = "event-time-v3"
+        if args.graph_window_seconds != 86400:
+            raise ValueError("event-time-v3 features require --graph-window-seconds 86400")
+    else:
+        raise ValueError(f"feature columns differ from the supported legacy-v1 and event-time-v3 schemas: {frame.columns}")
     frame = frame.with_columns(
         pl.col(TIMESTAMP_COLUMN).cast(pl.Int64, strict=True),
-        *[pl.col(name).cast(pl.Float32, strict=True) for name in FEATURE_COLUMNS],
+        *[pl.col(name).cast(pl.Float32, strict=True) for name in feature_columns],
         pl.col(LABEL_COLUMN).cast(pl.Int8, strict=True),
     )
     if any(value != 0 for value in frame.null_count().row(0)):
@@ -239,7 +263,7 @@ def main() -> None:
     if np.any(source_positions[1:][same_timestamp] < source_positions[:-1][same_timestamp]):
         raise ValueError("equal-timestamp rows are not ordered by source-row position")
 
-    x_all = frame.select(FEATURE_COLUMNS).to_numpy()
+    x_all = frame.select(feature_columns).to_numpy()
     y_all = frame.get_column(LABEL_COLUMN).to_numpy()
     if not np.isfinite(x_all).all() or not np.isin(y_all, [0, 1]).all():
         raise ValueError("feature matrix or labels contain invalid values")
@@ -385,6 +409,10 @@ def main() -> None:
         ),
     }
     release_status = "high_precision" if promotion_gate["passed"] else "manual_review_only"
+    if args.exploratory_only:
+        release_status = "manual_review_only"
+        promotion_gate["passed"] = False
+        promotion_gate["exploratory_only"] = True
     release_document = {
         "release_status": release_status,
         "model_path": str(args.model_out),
@@ -411,6 +439,7 @@ def main() -> None:
     manifest = {
         "generated_utc": datetime.now(timezone.utc).isoformat(),
         "pipeline": "strict event-time; timestamp ascending with source-row position ascending as tie-breaker",
+        "feature_schema": feature_schema,
         "same_timestamp_policy": "features read graph state before the timestamp group; apply group graph updates only after every group row is emitted",
         "source_order_position_policy": "retained in ordered mapping for traceability and explicitly excluded from model input",
         "dataset": {
@@ -427,7 +456,7 @@ def main() -> None:
         },
         "split_method": "contiguous chronological event-time positions with timestamp groups kept intact; boundary groups chosen nearest to 60% and 80% targets",
         "split_ranges": split_manifest,
-        "model_features": FEATURE_COLUMNS,
+        "model_features": feature_columns,
         "excluded_from_model_features": [TIMESTAMP_COLUMN, LABEL_COLUMN, "SourceRowPosition", "EventTimePosition", "split_metadata"],
         "configuration": {
             "graph_window_seconds": args.graph_window_seconds,

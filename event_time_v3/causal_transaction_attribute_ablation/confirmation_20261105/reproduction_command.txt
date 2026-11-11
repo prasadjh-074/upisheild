@@ -1,0 +1,28 @@
+# Run from the repository root. This is the exact preflight used for the
+# supplied download; it deliberately does not substitute HI-Small_Trans.csv.
+
+INPUT="/Users/prasadhemadri99/Downloads/LI-Small_accounts.csv"
+shasum -a 256 "$INPUT"
+wc -l "$INPUT"
+head -1 "$INPUT"
+
+python3 - "$INPUT" <<'PY'
+import csv
+import sys
+
+path = sys.argv[1]
+required = {
+    "Amount Received", "Amount Paid", "Receiving Currency",
+    "Payment Currency", "Timestamp", "FromID", "ToID", "Is Laundering",
+}
+with open(path, newline="", encoding="utf-8-sig") as handle:
+    header = next(csv.reader(handle))
+missing = sorted(required.difference(header))
+print({"columns": header, "missing_required_columns": missing})
+if missing:
+    raise SystemExit("incompatible input: labelled transaction columns are missing")
+PY
+
+# After an independent compatible transaction CSV is supplied, rerun the
+# isolated confirmation runner into this directory. Do not point it at the
+# existing HI-Small development source or any protected output directory.

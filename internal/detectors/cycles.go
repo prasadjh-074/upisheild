@@ -44,6 +44,7 @@ type temporalSearchBudget struct {
 	remaining int
 	stats     *TemporalSearchStats
 	exhausted bool
+	window    int64
 }
 
 // DetectTemporalPatterns searches backward from the newly ingested transaction
@@ -58,12 +59,30 @@ func DetectTemporalPatterns(g *graph.SlidingGraph, tx graph.CompactTx) []string 
 // DetectTemporalPatternsWithStats is DetectTemporalPatterns with per-event
 // bounded-search counters for replay summaries.
 func DetectTemporalPatternsWithStats(g *graph.SlidingGraph, tx graph.CompactTx) ([]string, TemporalSearchStats) {
+	return DetectTemporalPatternsWithWindowAndStats(g, tx, TemporalPatternWindowSecs)
+}
+
+// DetectTemporalPatternsWithWindow searches using an explicit time window.
+// It is intended for offline sensitivity studies; production callers should
+// continue to use DetectTemporalPatterns and retain the 24-hour default.
+func DetectTemporalPatternsWithWindow(g *graph.SlidingGraph, tx graph.CompactTx, windowSeconds int64) []string {
+	codes, _ := DetectTemporalPatternsWithWindowAndStats(g, tx, windowSeconds)
+	return codes
+}
+
+// DetectTemporalPatternsWithWindowAndStats is the configurable-window variant
+// of DetectTemporalPatternsWithStats. Search limits, branching cap, and flow
+// tolerances remain unchanged.
+func DetectTemporalPatternsWithWindowAndStats(g *graph.SlidingGraph, tx graph.CompactTx, windowSeconds int64) ([]string, TemporalSearchStats) {
 	if g == nil {
 		return nil, TemporalSearchStats{}
 	}
+	if windowSeconds <= 0 {
+		return nil, TemporalSearchStats{}
+	}
 	stats := TemporalSearchStats{SearchesPerformed: 2}
-	cycleBudget := temporalSearchBudget{remaining: temporalSearchWorkPerKind, stats: &stats}
-	chainBudget := temporalSearchBudget{remaining: temporalSearchWorkPerKind, stats: &stats}
+	cycleBudget := temporalSearchBudget{remaining: temporalSearchWorkPerKind, stats: &stats, window: windowSeconds}
+	chainBudget := temporalSearchBudget{remaining: temporalSearchWorkPerKind, stats: &stats, window: windowSeconds}
 	codes := make(map[string]struct{})
 	for _, code := range detectCycles(g, tx, &cycleBudget) {
 		codes[code] = struct{}{}
@@ -88,7 +107,7 @@ func (budget *temporalSearchBudget) markExhausted() {
 
 func (budget *temporalSearchBudget) fits(previous graph.CompactTx, nextTimestamp int64, nextAmount float64, newestTimestamp int64) bool {
 	budget.stats.EdgesExamined++
-	windowStart := newestTimestamp - TemporalPatternWindowSecs
+	windowStart := newestTimestamp - budget.window
 	if previous.Timestamp >= nextTimestamp || previous.Timestamp < windowStart {
 		budget.stats.PathsRejectedByTimestamp++
 		return false

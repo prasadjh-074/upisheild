@@ -63,3 +63,51 @@ func GetFeatureHeaders() []string {
 		"Rule_Hit", "Is_Laundering",
 	}
 }
+
+// ExtractEventTimeV3Features uses the exact active 24-hour state after the
+// timestamp group's watermark has been advanced. Degree fields are distinct
+// active peers, and Rule_Hit is true when either endpoint would be a rule
+// candidate for this transaction. The legacy ExtractFeatures function remains
+// unchanged for the existing model.
+func ExtractEventTimeV3Features(tx graph.CompactTx, sender, receiver *graph.AccountNode) []string {
+	uPassRatio := "0.0"
+	if sender.InAmountWindow > 0 {
+		uPassRatio = fmt.Sprintf("%.3f", sender.OutAmountWindow/sender.InAmountWindow)
+	}
+	uHoldTime := "999999"
+	if sender.LastInTimestamp > 0 && tx.Timestamp >= sender.LastInTimestamp {
+		uHoldTime = fmt.Sprintf("%d", (tx.Timestamp-sender.LastInTimestamp)/60)
+	}
+	senderFlag, _ := CheckMuleRiskForTransaction(tx.FromID, sender, tx)
+	receiverFlag, _ := CheckMuleRiskForTransaction(tx.ToID, receiver, tx)
+	ruleHit := "0"
+	if senderFlag || receiverFlag {
+		ruleHit = "1"
+	}
+	return []string{
+		fmt.Sprintf("%d", tx.Timestamp),
+		fmt.Sprintf("%.2f", tx.Amount),
+		fmt.Sprintf("%.2f", sender.InAmountWindow),
+		fmt.Sprintf("%.2f", sender.OutAmountWindow),
+		fmt.Sprintf("%d", sender.InDegree),
+		fmt.Sprintf("%d", sender.OutDegree),
+		uPassRatio,
+		uHoldTime,
+		fmt.Sprintf("%.2f", receiver.InAmountWindow),
+		fmt.Sprintf("%.2f", receiver.OutAmountWindow),
+		fmt.Sprintf("%d", receiver.InDegree),
+		fmt.Sprintf("%d", receiver.OutDegree),
+		ruleHit,
+	}
+}
+
+// GetEventTimeV3FeatureHeaders gives the corrected feature columns explicit
+// names so a v3 model cannot silently consume the legacy transfer-count schema.
+func GetEventTimeV3FeatureHeaders() []string {
+	return []string{
+		"Timestamp", "TxAmount",
+		"Sender_InAmt24h", "Sender_OutAmt24h", "Sender_InPeerDegree24h", "Sender_OutPeerDegree24h", "Sender_PassRatio24h", "Sender_HoldMins24h",
+		"Receiver_InAmt24h", "Receiver_OutAmt24h", "Receiver_InPeerDegree24h", "Receiver_OutPeerDegree24h",
+		"Rule_Hit", "Is_Laundering",
+	}
+}

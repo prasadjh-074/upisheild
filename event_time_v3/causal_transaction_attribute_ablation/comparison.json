@@ -1,0 +1,253 @@
+{
+  "candidate_results": [
+    {
+      "best_iteration": 175,
+      "categorical_feature_count": 0,
+      "configuration": "existing_shape",
+      "feature_count": 12,
+      "feature_set": "graph_only",
+      "internal_chronological_selection_auprc": 0.018680364025002203
+    },
+    {
+      "best_iteration": 94,
+      "categorical_feature_count": 0,
+      "configuration": "regularized_attribute_shape",
+      "feature_count": 12,
+      "feature_set": "graph_only",
+      "internal_chronological_selection_auprc": 0.018542088501186896
+    },
+    {
+      "best_iteration": 327,
+      "categorical_feature_count": 0,
+      "configuration": "existing_shape",
+      "feature_count": 23,
+      "feature_set": "graph_plus_causal_numeric_transaction_attributes",
+      "internal_chronological_selection_auprc": 0.05667324164927214
+    },
+    {
+      "best_iteration": 237,
+      "categorical_feature_count": 0,
+      "configuration": "regularized_attribute_shape",
+      "feature_count": 23,
+      "feature_set": "graph_plus_causal_numeric_transaction_attributes",
+      "internal_chronological_selection_auprc": 0.04655406190653622
+    },
+    {
+      "best_iteration": 89,
+      "categorical_feature_count": 5,
+      "configuration": "existing_shape",
+      "feature_count": 28,
+      "feature_set": "graph_plus_causal_transaction_categories",
+      "internal_chronological_selection_auprc": 0.13708742184708259
+    },
+    {
+      "best_iteration": 112,
+      "categorical_feature_count": 5,
+      "configuration": "regularized_attribute_shape",
+      "feature_count": 28,
+      "feature_set": "graph_plus_causal_transaction_categories",
+      "internal_chronological_selection_auprc": 0.15869926267061807
+    }
+  ],
+  "development_only": true,
+  "feature_sets": {
+    "graph_only": [
+      "TxAmount",
+      "Sender_InAmt24h",
+      "Sender_OutAmt24h",
+      "Sender_InPeerDegree24h",
+      "Sender_OutPeerDegree24h",
+      "Sender_PassRatio24h",
+      "Sender_HoldMins24h",
+      "Receiver_InAmt24h",
+      "Receiver_OutAmt24h",
+      "Receiver_InPeerDegree24h",
+      "Receiver_OutPeerDegree24h",
+      "Rule_Hit"
+    ],
+    "graph_plus_causal_numeric_transaction_attributes": [
+      "TxAmount",
+      "Sender_InAmt24h",
+      "Sender_OutAmt24h",
+      "Sender_InPeerDegree24h",
+      "Sender_OutPeerDegree24h",
+      "Sender_PassRatio24h",
+      "Sender_HoldMins24h",
+      "Receiver_InAmt24h",
+      "Receiver_OutAmt24h",
+      "Receiver_InPeerDegree24h",
+      "Receiver_OutPeerDegree24h",
+      "Rule_Hit",
+      "log_amount_received",
+      "log_amount_paid",
+      "received_currency_log_amount_minus_train_median",
+      "payment_currency_log_amount_minus_train_median",
+      "log_paid_minus_log_received",
+      "same_currency",
+      "self_transfer",
+      "hour_sin",
+      "hour_cos",
+      "weekday_sin",
+      "weekday_cos"
+    ],
+    "graph_plus_causal_transaction_categories": [
+      "all numeric attributes",
+      "From Bank",
+      "To Bank",
+      "Receiving Currency",
+      "Payment Currency",
+      "Payment Format"
+    ]
+  },
+  "input_hashes": {
+    "features": "93254b29311de9fb7f2120ad6c347cdf455b6ce0fe3c17056e06f360e36d774f",
+    "mapping": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+    "raw_transactions": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+    "saved_baseline_model": "0db12d00a455c26785c2df439a8cea6babea0b2ca64a19b9942f34f141b2f9bc"
+  },
+  "input_paths": {
+    "event_time_features": "event_time_v3/ml_features.csv",
+    "event_time_mapping": "event_time_v3/ordered_transactions.csv",
+    "transaction_attributes": "HI-Small_Trans.csv"
+  },
+  "interpretation": "The payment format and currency fields may encode synthetic-data generator behavior. This study measures benchmark ranking on the existing historical data only; it does not establish real-world AML performance or authorize a release.",
+  "model_threshold_alert_release_files_modified": false,
+  "preprocessing": {
+    "categorical_vocabulary": "Per-column category codes are fit on the fit partition only; unseen later categories use missing code -1.",
+    "category_counts_observed_in_development_data": {
+      "From Bank": 30528,
+      "Payment Currency": 15,
+      "Payment Format": 7,
+      "Receiving Currency": 15,
+      "To Bank": 15850
+    },
+    "excluded_fields": [
+      "Account",
+      "To Account",
+      "Is Laundering"
+    ],
+    "reason": "Account identifiers risk memorizing entities; labels must never be model inputs.",
+    "static_amount_statistics": "Per-currency median log amounts fit on the fit partition only; later rows use frozen fit medians."
+  },
+  "release_artifacts_modified": false,
+  "same_timestamp_policy": "features read graph state before the timestamp group; apply group graph updates only after every group row is emitted",
+  "selection": {
+    "internal_selection_auprc": 0.15869926267061807,
+    "rule": "highest internal chronological-selection AUPRC",
+    "selected_best_iteration": 112,
+    "selected_configuration": "regularized_attribute_shape",
+    "selected_feature_set": "graph_plus_causal_transaction_categories",
+    "validation_is_previously_examined_development_evidence": true
+  },
+  "source_label_column_read": false,
+  "split_ranges": {
+    "full_train_refit": [
+      0,
+      3046861
+    ],
+    "internal_chronological_selection": [
+      2437463,
+      3046861
+    ],
+    "internal_fit": [
+      0,
+      2437463
+    ],
+    "test": "not loaded",
+    "validation_diagnostic": [
+      3046861,
+      4062781
+    ]
+  },
+  "study": "causal transaction-attribute ablation on event-time-v3 graph features",
+  "test_labels_used": false,
+  "test_rows_loaded": false,
+  "validation_comparison": [
+    {
+      "model": "saved_event_time_v3_baseline",
+      "review_capacity_metrics": {
+        "daily_transaction_capacities": {
+          "1000": {
+            "false_positives": 2887,
+            "precision": 0.03766666666666667,
+            "recall": 0.10433979686057249,
+            "selected_transactions": 3000,
+            "transaction_budget_per_day": 1000,
+            "true_positives": 113
+          },
+          "250": {
+            "false_positives": 700,
+            "precision": 0.06666666666666667,
+            "recall": 0.046168051708217916,
+            "selected_transactions": 750,
+            "transaction_budget_per_day": 250,
+            "true_positives": 50
+          },
+          "50": {
+            "false_positives": 130,
+            "precision": 0.13333333333333333,
+            "recall": 0.018467220683287166,
+            "selected_transactions": 150,
+            "transaction_budget_per_day": 50,
+            "true_positives": 20
+          },
+          "5000": {
+            "false_positives": 14725,
+            "precision": 0.018333333333333333,
+            "recall": 0.25392428439519854,
+            "selected_transactions": 15000,
+            "transaction_budget_per_day": 5000,
+            "true_positives": 275
+          }
+        },
+        "utc_days": 3
+      },
+      "validation_auprc": 0.02228250446640891,
+      "validation_prevalence": 0.001066028821167021,
+      "validation_roc_auc": 0.8803694619859584
+    },
+    {
+      "model": "selected_causal_attribute_candidate",
+      "review_capacity_metrics": {
+        "daily_transaction_capacities": {
+          "1000": {
+            "false_positives": 2662,
+            "precision": 0.11266666666666666,
+            "recall": 0.3120960295475531,
+            "selected_transactions": 3000,
+            "transaction_budget_per_day": 1000,
+            "true_positives": 338
+          },
+          "250": {
+            "false_positives": 549,
+            "precision": 0.268,
+            "recall": 0.18559556786703602,
+            "selected_transactions": 750,
+            "transaction_budget_per_day": 250,
+            "true_positives": 201
+          },
+          "50": {
+            "false_positives": 52,
+            "precision": 0.6533333333333333,
+            "recall": 0.0904893813481071,
+            "selected_transactions": 150,
+            "transaction_budget_per_day": 50,
+            "true_positives": 98
+          },
+          "5000": {
+            "false_positives": 14362,
+            "precision": 0.04253333333333333,
+            "recall": 0.5891043397968606,
+            "selected_transactions": 15000,
+            "transaction_budget_per_day": 5000,
+            "true_positives": 638
+          }
+        },
+        "utc_days": 3
+      },
+      "validation_auprc": 0.14572204452958773,
+      "validation_prevalence": 0.001066028821167021,
+      "validation_roc_auc": 0.9677824922338256
+    }
+  ]
+}

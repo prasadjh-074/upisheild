@@ -1,0 +1,52 @@
+{
+  "status": "research_only",
+  "release_status": "manual_review_only",
+  "purpose": "Pre-register two causal feature candidates for evaluation on a later labelled window or independent compatible dataset.",
+  "base_schema": "event-time-v3 pre-group graph features",
+  "same_timestamp_policy": "Every row in an equal-timestamp group uses graph state before the group is applied.",
+  "candidates": [
+    {
+      "id": "numeric_transaction_context",
+      "raw_transaction_fields": [
+        "Amount Received",
+        "Amount Paid",
+        "Receiving Currency",
+        "Payment Currency",
+        "Timestamp",
+        "FromID",
+        "ToID"
+      ],
+      "derived_features": [
+        "log amounts",
+        "currency-median-normalised log amounts using fit-window medians",
+        "paid-received log difference",
+        "same-currency flag",
+        "self-transfer flag",
+        "hour and weekday cyclic encodings"
+      ],
+      "excluded": ["account identifiers", "bank identifiers", "payment format", "labels"],
+      "model_shape": "LightGBM existing_shape; 327 boosting rounds from prior internal development selection"
+    },
+    {
+      "id": "currency_payment_benchmark",
+      "extends": "numeric_transaction_context",
+      "adds": ["Receiving Currency", "Payment Currency", "Payment Format"],
+      "excluded": ["account identifiers", "bank identifiers", "labels"],
+      "model_shape": "LightGBM regularized_attribute_shape; 547 boosting rounds from prior internal development selection",
+      "risk": "The synthetic IBM AML data may encode generator behavior in payment format and currency. Treat this candidate as a benchmark hypothesis until independently confirmed."
+    }
+  ],
+  "confirmation_requirements": {
+    "data": "Rows must occur after all development rows or come from an independent compatible dataset. Freeze source hash and outcome-maturity cutoff before scoring.",
+    "preprocessing": "Fit category vocabularies and currency medians only on the final training partition. Unknown categories must map to missing.",
+    "threshold_policy": "Select a threshold only from the final validation window. Never select using confirmation labels.",
+    "promotion_gate": "At least 25 alerts, precision at least 0.90, and two-sided 95% Wilson lower bound at least 0.90 on the confirmation window.",
+    "automated_actions": false
+  },
+  "not_authorized": [
+    "replacing the saved event-time-v3 model or threshold",
+    "changing the current release status",
+    "enabling automated actions",
+    "tuning again against any previously examined test labels"
+  ]
+}

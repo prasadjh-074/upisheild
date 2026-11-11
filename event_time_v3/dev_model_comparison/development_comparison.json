@@ -1,0 +1,225 @@
+{
+  "candidate_models": [
+    {
+      "best_iteration": 175,
+      "internal_chronological_selection_auprc": 0.018680364025002203,
+      "model": "lgbm_current_shape",
+      "parameters": {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "min_child_samples": 300,
+        "min_split_gain": 0.01,
+        "n_estimators": 1000,
+        "n_jobs": 6,
+        "num_leaves": 15,
+        "objective": "binary",
+        "random_state": 42,
+        "reg_lambda": 10.0,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "verbosity": -1
+      }
+    },
+    {
+      "best_iteration": 241,
+      "internal_chronological_selection_auprc": 0.01701563432880326,
+      "model": "lgbm_shallow_regularized",
+      "parameters": {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.05,
+        "max_depth": 3,
+        "min_child_samples": 500,
+        "min_split_gain": 0.01,
+        "n_estimators": 1000,
+        "n_jobs": 6,
+        "num_leaves": 7,
+        "objective": "binary",
+        "random_state": 42,
+        "reg_lambda": 20.0,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "verbosity": -1
+      }
+    },
+    {
+      "best_iteration": 135,
+      "internal_chronological_selection_auprc": 0.017719389165995362,
+      "model": "lgbm_mild_positive_weight_2",
+      "parameters": {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "min_child_samples": 300,
+        "min_split_gain": 0.01,
+        "n_estimators": 1000,
+        "n_jobs": 6,
+        "num_leaves": 15,
+        "objective": "binary",
+        "random_state": 42,
+        "reg_lambda": 10.0,
+        "scale_pos_weight": 2.0,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "verbosity": -1
+      }
+    }
+  ],
+  "feature_schema": "existing event-time-v3; no features added",
+  "input_hashes": {
+    "feature_file_manifest_sha256": "93254b29311de9fb7f2120ad6c347cdf455b6ce0fe3c17056e06f360e36d774f",
+    "mapping_file_manifest_sha256": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+    "model": "0db12d00a455c26785c2df439a8cea6babea0b2ca64a19b9942f34f141b2f9bc"
+  },
+  "internal_selection_auprc": 0.018680364025002203,
+  "interpretation": "Development evidence only. Validation has been examined in earlier work; this is not fresh confirmation and must not be used as a release result.",
+  "label_counts": {
+    "internal_fit": 1644,
+    "internal_selection": 653,
+    "train": 2297,
+    "validation": 1083
+  },
+  "release_artifacts_modified": false,
+  "row_counts": {
+    "internal_fit": 2437463,
+    "internal_selection": 609398,
+    "test_rows_loaded": 0,
+    "train": 3046861,
+    "validation": 1015920
+  },
+  "same_timestamp_policy": "features read graph state before the timestamp group; apply group graph updates only after every group row is emitted",
+  "selected_candidate_by_internal_split": "lgbm_current_shape",
+  "selection_rule": "highest internal chronological-selection AUPRC; exact timestamp groups kept intact",
+  "split_ranges": {
+    "full_train_refit": [
+      0,
+      3046861
+    ],
+    "internal_fit": [
+      0,
+      2437463
+    ],
+    "internal_selection": [
+      2437463,
+      3046861
+    ],
+    "test": "not read",
+    "validation_diagnostic": [
+      3046861,
+      4062781
+    ]
+  },
+  "study": "development-only model comparison using existing event-time-v3 feature columns",
+  "test_labels_used": false,
+  "test_rows_loaded": false,
+  "validation_comparison": {
+    "saved_baseline": {
+      "model": "saved_event_time_v3_baseline",
+      "validation_auprc": 0.02228250446640891,
+      "validation_case_budgets": {
+        "budgets": {
+          "100": {
+            "daily_case_budget": 100,
+            "max_transactions_per_case": 175585,
+            "mean_transactions_per_case": 852.1133333333333,
+            "p90_transactions_per_case": 37.0,
+            "positive_transactions": 466,
+            "selected_cases": 300,
+            "selected_transactions": 255634,
+            "transaction_precision": 0.0018229187040847462,
+            "transaction_recall": 0.43028624192059095
+          },
+          "250": {
+            "daily_case_budget": 250,
+            "max_transactions_per_case": 175585,
+            "mean_transactions_per_case": 354.22133333333335,
+            "p90_transactions_per_case": 34.0,
+            "positive_transactions": 508,
+            "selected_cases": 750,
+            "selected_transactions": 265666,
+            "transaction_precision": 0.0019121754383323421,
+            "transaction_recall": 0.469067405355494
+          },
+          "50": {
+            "daily_case_budget": 50,
+            "max_transactions_per_case": 175585,
+            "mean_transactions_per_case": 1671.22,
+            "p90_transactions_per_case": 39.89999999999995,
+            "positive_transactions": 446,
+            "selected_cases": 150,
+            "selected_transactions": 250683,
+            "transaction_precision": 0.0017791393911832873,
+            "transaction_recall": 0.4118190212373038
+          },
+          "500": {
+            "daily_case_budget": 500,
+            "max_transactions_per_case": 175585,
+            "mean_transactions_per_case": 187.35066666666665,
+            "p90_transactions_per_case": 30.100000000000136,
+            "positive_transactions": 573,
+            "selected_cases": 1500,
+            "selected_transactions": 281026,
+            "transaction_precision": 0.002038957249507163,
+            "transaction_recall": 0.5290858725761773
+          }
+        },
+        "days": 3
+      },
+      "validation_positive_prevalence": 0.001066028821167021
+    },
+    "selected_development_candidate": {
+      "model": "lgbm_current_shape",
+      "validation_auprc": 0.021906427453409802,
+      "validation_case_budgets": {
+        "budgets": {
+          "100": {
+            "daily_case_budget": 100,
+            "max_transactions_per_case": 175585,
+            "mean_transactions_per_case": 852.11,
+            "p90_transactions_per_case": 37.0,
+            "positive_transactions": 466,
+            "selected_cases": 300,
+            "selected_transactions": 255633,
+            "transaction_precision": 0.0018229258350838898,
+            "transaction_recall": 0.43028624192059095
+          },
+          "250": {
+            "daily_case_budget": 250,
+            "max_transactions_per_case": 175585,
+            "mean_transactions_per_case": 354.444,
+            "p90_transactions_per_case": 36.0,
+            "positive_transactions": 508,
+            "selected_cases": 750,
+            "selected_transactions": 265833,
+            "transaction_precision": 0.0019109741830397279,
+            "transaction_recall": 0.469067405355494
+          },
+          "50": {
+            "daily_case_budget": 50,
+            "max_transactions_per_case": 175585,
+            "mean_transactions_per_case": 1670.4733333333334,
+            "p90_transactions_per_case": 37.099999999999994,
+            "positive_transactions": 445,
+            "selected_cases": 150,
+            "selected_transactions": 250571,
+            "transaction_precision": 0.0017759437444875904,
+            "transaction_recall": 0.41089566020313945
+          },
+          "500": {
+            "daily_case_budget": 500,
+            "max_transactions_per_case": 175585,
+            "mean_transactions_per_case": 186.694,
+            "p90_transactions_per_case": 30.0,
+            "positive_transactions": 563,
+            "selected_cases": 1500,
+            "selected_transactions": 280041,
+            "transaction_precision": 0.002010419902799947,
+            "transaction_recall": 0.5198522622345337
+          }
+        },
+        "days": 3
+      },
+      "validation_positive_prevalence": 0.001066028821167021
+    }
+  }
+}

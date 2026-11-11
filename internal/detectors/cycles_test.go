@@ -78,6 +78,36 @@ func TestTemporalPatternsRejectPathsOutsideWindow(t *testing.T) {
 	}
 }
 
+func TestConfigurableWindowFindsPathBetweenOneAndSevenDays(t *testing.T) {
+	const day = int64(24 * 60 * 60)
+	g := graph.NewSlidingGraph(16, 7*day)
+	g.Ingest(graph.CompactTx{Timestamp: 100, FromID: 1, ToID: 2, Amount: 100})
+	g.Ingest(graph.CompactTx{Timestamp: 100 + 2*day, FromID: 2, ToID: 3, Amount: 100})
+	current := graph.CompactTx{Timestamp: 100 + 3*day, FromID: 3, ToID: 4, Amount: 100}
+
+	defaultCodes := DetectTemporalPatterns(g, current)
+	dayCodes := DetectTemporalPatternsWithWindow(g, current, day)
+	weekCodes := DetectTemporalPatternsWithWindow(g, current, 7*day)
+	if len(defaultCodes) != 0 || len(dayCodes) != 0 {
+		t.Fatalf("path outside 24h window produced codes: default=%v one_day=%v", defaultCodes, dayCodes)
+	}
+	if !hasCode(weekCodes, "CHAIN_3") {
+		t.Fatalf("seven-day window missed valid three-hop chain: %v", weekCodes)
+	}
+}
+
+func TestDefaultTemporalWindowMatchesExplicit24Hours(t *testing.T) {
+	g := graph.NewSlidingGraph(16, 7*TemporalPatternWindowSecs)
+	g.Ingest(graph.CompactTx{Timestamp: 100, FromID: 1, ToID: 2, Amount: 100})
+	g.Ingest(graph.CompactTx{Timestamp: 110, FromID: 2, ToID: 3, Amount: 100})
+	current := graph.CompactTx{Timestamp: 120, FromID: 3, ToID: 4, Amount: 100}
+	defaultCodes := DetectTemporalPatterns(g, current)
+	explicitCodes := DetectTemporalPatternsWithWindow(g, current, TemporalPatternWindowSecs)
+	if !reflect.DeepEqual(defaultCodes, explicitCodes) {
+		t.Fatalf("default 24h codes=%v differ from explicit 24h codes=%v", defaultCodes, explicitCodes)
+	}
+}
+
 func TestTemporalPatternsRejectBrokenFlowConservation(t *testing.T) {
 	codes := temporalCodes(t, []graph.CompactTx{
 		{Timestamp: 100, FromID: 1, ToID: 2, Amount: 100},

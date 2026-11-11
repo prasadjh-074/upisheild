@@ -1,0 +1,131 @@
+{
+  "category_mapping_policy": "fit on train only; unseen validation/confirmation categories are -1",
+  "category_maps": {
+    "Payment Currency": {
+      "Australian Dollar": 7,
+      "Bitcoin": 2,
+      "Brazil Real": 6,
+      "Canadian Dollar": 10,
+      "Euro": 1,
+      "Mexican Peso": 11,
+      "Ruble": 9,
+      "Rupee": 8,
+      "Saudi Riyal": 14,
+      "Shekel": 13,
+      "Swiss Franc": 12,
+      "UK Pound": 5,
+      "US Dollar": 0,
+      "Yen": 4,
+      "Yuan": 3
+    },
+    "Payment Format": {
+      "ACH": 2,
+      "Bitcoin": 6,
+      "Cash": 5,
+      "Cheque": 1,
+      "Credit Card": 3,
+      "Reinvestment": 0,
+      "Wire": 4
+    },
+    "Receiving Currency": {
+      "Australian Dollar": 7,
+      "Bitcoin": 2,
+      "Brazil Real": 6,
+      "Canadian Dollar": 10,
+      "Euro": 1,
+      "Mexican Peso": 11,
+      "Ruble": 9,
+      "Rupee": 8,
+      "Saudi Riyal": 14,
+      "Shekel": 13,
+      "Swiss Franc": 12,
+      "UK Pound": 5,
+      "US Dollar": 0,
+      "Yen": 4,
+      "Yuan": 3
+    }
+  },
+  "category_vocabularies": {
+    "Payment Currency": {
+      "all_category_count": 15,
+      "fit_category_count": 15,
+      "unknown_confirmation_count": 0,
+      "unknown_validation_count": 0
+    },
+    "Payment Format": {
+      "all_category_count": 7,
+      "fit_category_count": 7,
+      "unknown_confirmation_count": 0,
+      "unknown_validation_count": 0
+    },
+    "Receiving Currency": {
+      "all_category_count": 15,
+      "fit_category_count": 15,
+      "unknown_confirmation_count": 0,
+      "unknown_validation_count": 0
+    }
+  },
+  "confirmation_partition": [
+    5539449,
+    6924049
+  ],
+  "currency_medians_by_global_code": {
+    "Payment Currency": {
+      "0": 6.8857550621032715,
+      "1": 6.7295613288879395,
+      "10": 7.180953025817871,
+      "11": 9.89122200012207,
+      "12": 6.853721618652344,
+      "13": 8.10537052154541,
+      "14": 8.23233413696289,
+      "2": 0.07713602483272552,
+      "3": 8.776037216186523,
+      "4": 11.523186683654785,
+      "5": 6.554004669189453,
+      "6": 8.650641441345215,
+      "7": 7.190404891967773,
+      "8": 11.126120567321777,
+      "9": 11.210360527038574,
+      "__global_training_median__": 7.3224310874938965
+    },
+    "Payment Format": {
+      "not_applicable": true
+    },
+    "Receiving Currency": {
+      "0": 6.862533092498779,
+      "1": 6.718971252441406,
+      "10": 7.182450771331787,
+      "11": 9.922613143920898,
+      "12": 6.858313083648682,
+      "13": 8.118108749389648,
+      "14": 8.248102188110352,
+      "2": 0.07372525334358215,
+      "3": 8.855905532836914,
+      "4": 11.591971397399902,
+      "5": 6.519972801208496,
+      "6": 8.671807289123535,
+      "7": 7.196529388427734,
+      "8": 11.181246757507324,
+      "9": 11.248969078063965,
+      "__global_training_median__": 7.321155548095703
+    }
+  },
+  "currency_normalization_policy": "currency medians fit on train only; unseen currency uses overall train median fallback",
+  "fit_partition": [
+    0,
+    4154408
+  ],
+  "global_training_medians": {
+    "paid_log": 7.3224310874938965,
+    "received_log": 7.321155548095703
+  },
+  "raw_category_names": [
+    "Receiving Currency",
+    "Payment Currency",
+    "Payment Format"
+  ],
+  "validation_partition": [
+    4154408,
+    5539449
+  ]
+}

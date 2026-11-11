@@ -1,0 +1,138 @@
+{
+  "title": "Live dashboard and Redis evidence",
+  "verified_at_utc": "2026-11-11T10:04:41Z",
+  "local_only": true,
+  "api": {
+    "url": "http://127.0.0.1:18080",
+    "health_http_status": 200,
+    "health": {
+      "automated_actions_allowed": false,
+      "dropped_events": 0,
+      "recent_flags": 3,
+      "status": "ok",
+      "store": "redis",
+      "subscribers": 1
+    },
+    "redis_ping": "PONG",
+    "api_store": "redis"
+  },
+  "sample_post": {
+    "http_status": 202,
+    "response_flag": {
+      "id": 2,
+      "event_timestamp": 1794391138,
+      "detection_timestamp": 1794391138,
+      "flag_availability_timestamp": 1794391138,
+      "account_id": "981234569002",
+      "amount": 151.25,
+      "reason_codes": [
+        "LIVE_SSE_VERIFY"
+      ],
+      "detection_time": "2026-11-11T09:58:58.904574Z",
+      "decision": "manual_review_candidate",
+      "release_status": "manual_review_only"
+    }
+  },
+  "sse": {
+    "endpoint": "http://127.0.0.1:18080/events",
+    "captured_frame_count": 1,
+    "matching_sample_frame_count": 1,
+    "sample_frame": {
+      "type": "flag",
+      "flag": {
+        "id": 2,
+        "event_timestamp": 1794391138,
+        "detection_timestamp": 1794391138,
+        "flag_availability_timestamp": 1794391138,
+        "account_id": "981234569002",
+        "amount": 151.25,
+        "reason_codes": [
+          "LIVE_SSE_VERIFY"
+        ],
+        "detection_time": "2026-11-11T09:58:58.904574Z",
+        "decision": "manual_review_candidate",
+        "release_status": "manual_review_only"
+      }
+    },
+    "capture_file": "reports/live_sse_stream_20261111.txt",
+    "capture_sha256": "08bfa359162a4dd97ea635bce70b66e6640f9a9e29ae4eca1cba88a850acde4d",
+    "client_note": "curl was run with --max-time 15 and reported its expected timeout after the frame; the event frame was received before the client closed."
+  },
+  "dashboard_observation": {
+    "connection": "Live",
+    "session_candidates": 3,
+    "visible_queue": 3,
+    "sample_candidate_id": 2,
+    "sample_candidate_occurrences": 1,
+    "release_label": "Manual review only",
+    "footer": "Redis-backed candidate store • automated actions disabled",
+    "candidate_list_note": "Candidate id 3 is a separate BENCHMARK_RULE seed posted by riskbench for the same account as candidate id 2. IDs are unique and candidate id 2 was delivered once."
+  },
+  "duplicate_checks": {
+    "candidate_ids_unique_in_recent_api_list": true,
+    "sample_id_2_appears_once_in_sse_capture": true,
+    "same_account_distinct_benchmark_seed": true,
+    "all_recent_candidates_manual_review_only": true,
+    "initial_assertion_note": "A first check expected one candidate per account and failed after riskbench inserted its BENCHMARK_RULE seed. A corrected check confirmed three unique candidate IDs and exactly one SSE delivery for sample id 2."
+  },
+  "risk_lookup_checks": {
+    "sample_accounts": [
+      "981234569001",
+      "981234569002"
+    ],
+    "manual_review_only_for_both": true,
+    "latest_for_account_981234569002_is_benchmark_seed": true
+  },
+  "redis_ttl": {
+    "integration_test": "UPISHIELD_REDIS_TEST_ADDR=127.0.0.1:16379 go test -count=1 -v ./internal/flags -run ^TestRedisCandidateStorageAndTTLRefresh$",
+    "result": "PASS",
+    "test_ttl_seconds": 5,
+    "current_sample_candidate_pttl_ms": {
+      "981234569001": 85796459,
+      "981234569002": 86114230
+    },
+    "prior_user_measured_refresh_pttl_ms": {
+      "before": 86361672,
+      "after": 86391242
+    },
+    "full_24_hour_expiry_observed": false
+  },
+  "lookup_benchmark": {
+    "fresh_run": {
+      "samples": 10000,
+      "successful": 10000,
+      "errors": 0,
+      "p50_ms": 0.075,
+      "p95_ms": 0.111,
+      "p99_ms": 0.183,
+      "redis_version": "8.10.2",
+      "machine": "darwin/arm64",
+      "source": "fresh riskbench run 2026-11-11"
+    },
+    "previous_user_run": {
+      "samples": 10000,
+      "successful": 10000,
+      "errors": 0,
+      "p50_ms": 0.078,
+      "p95_ms": 0.093,
+      "p99_ms": 0.117,
+      "redis_version": "8.10.2",
+      "machine": "darwin/arm64",
+      "source": "user-provided Terminal output 2026-11-04"
+    }
+  },
+  "manual_review_enforcement": "POST response, GET /risk/{account}, /health, and the dashboard all report manual review only; automated_actions_allowed=false.",
+  "code_change": "Dashboard footer now reads backend status from /health instead of always claiming in-memory storage.",
+  "final_checks": {
+    "go_test_all_with_redis": "PASS",
+    "javascript_syntax_check": "PASS",
+    "git_diff_check": "PASS",
+    "presentation": "8 slides; package/layout validation passed with 0 findings; final PPTX imported and every rendered slide visually inspected"
+  },
+  "limitations": [
+    "This is a local demonstration, not production deployment.",
+    "The UI session counter includes candidates loaded from Redis plus new SSE events.",
+    "The benchmark utility adds a BENCHMARK_RULE seed event; it is a separate candidate, not a duplicate of the live sample.",
+    "The full configured 24-hour expiration interval was not observed."
+  ]
+}

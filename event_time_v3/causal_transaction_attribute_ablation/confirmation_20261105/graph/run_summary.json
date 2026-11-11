@@ -1,0 +1,27 @@
+{
+  "pipeline": "event_time",
+  "mode": "global_batch_sort",
+  "source_path": "event_time_v3/causal_transaction_attribute_ablation/confirmation_20261105/graph/LI-Small_Clean.csv",
+  "source_sha256": "3e38f5612c1317e210af121d5aa653109b1df3b90e5266230abb511424938a94",
+  "source_sha256_after": "3e38f5612c1317e210af121d5aa653109b1df3b90e5266230abb511424938a94",
+  "source_rows": 6924049,
+  "processed_rows": 6924049,
+  "late_rows": 0,
+  "ordered_mapping_path": "event_time_v3/causal_transaction_attribute_ablation/confirmation_20261105/graph/ordered_transactions.csv",
+  "ordered_mapping_sha256": "f4ad3548cee07e06bfbd7988f4eb74b3fb2aa67483993a2ab83a9a9184d1003d",
+  "feature_path": "event_time_v3/causal_transaction_attribute_ablation/confirmation_20261105/graph/ml_features.csv",
+  "feature_schema": "event-time-v3",
+  "feature_sha256": "efc2302fe2fad7e9df4568ba8462a0b59585f7e07d0d548186b351a78e574735",
+  "late_events_path": "event_time_v3/causal_transaction_attribute_ablation/confirmation_20261105/graph/late_events.csv",
+  "late_events_sha256": "bab1e30c6426f416fcfdefda98f19496cc9a31a2389e2c9a953bb0e264a78cdb",
+  "graph_window_seconds": 86400,
+  "graph_account_count": 705907,
+  "lateness_policy": {
+    "allowed_lateness_seconds": 300,
+    "maximum_buffered_events": 250000,
+    "watermark_rule": "live mode uses max_seen_timestamp - allowed_lateness_seconds; batch replay globally sorts the complete source file",
+    "late_event_rule": "timestamps at or behind the current watermark are counted and written to late_events.csv; they are not applied to graph state"
+  },
+  "timestamp_group_policy": "derive every row from pre-group graph state; apply all group transactions after feature emission",
+  "event_ordering": "timestamp ascending, then zero-based original source-row position ascending"
+}

@@ -1,0 +1,17 @@
+{
+  "inputs_identical": true,
+  "outputs": {
+    "case_workload_metrics.json": {
+      "final_sha256": "1c7d92b1726973a0d1a6b32ec3b70219f507e0a2cbdfa71c196981fc71e00a2c",
+      "run_a_sha256": "1c7d92b1726973a0d1a6b32ec3b70219f507e0a2cbdfa71c196981fc71e00a2c",
+      "run_b_sha256": "1c7d92b1726973a0d1a6b32ec3b70219f507e0a2cbdfa71c196981fc71e00a2c"
+    },
+    "case_workload_report.md": {
+      "final_sha256": "117f485d6f25846f0f46ac9875e6f97b5fd0f1640e6932dcb9fa7e31b836b065",
+      "run_a_sha256": "117f485d6f25846f0f46ac9875e6f97b5fd0f1640e6932dcb9fa7e31b836b065",
+      "run_b_sha256": "117f485d6f25846f0f46ac9875e6f97b5fd0f1640e6932dcb9fa7e31b836b065"
+    }
+  },
+  "ranking_and_coverage_outputs_byte_identical": true,
+  "runs": 2
+}

@@ -49,8 +49,12 @@ func TestInMemoryFallbackAndHealth(t *testing.T) {
 func TestDashboardAndStaticAssets(t *testing.T) {
 	server := NewServer(nil, nil)
 	page := request(t, server, http.MethodGet, "/", "")
-	if page.Code != http.StatusOK || !strings.Contains(page.Body.String(), "Manual review only") {
+	if page.Code != http.StatusOK || !strings.Contains(page.Body.String(), "Manual review only") || !strings.Contains(page.Body.String(), `id="backend-status"`) {
 		t.Fatalf("dashboard status/body=%d/%q", page.Code, page.Body.String())
+	}
+	app := request(t, server, http.MethodGet, "/static/app.js", "")
+	if app.Code != http.StatusOK || !strings.Contains(app.Body.String(), `health.automated_actions_allowed === false`) || !strings.Contains(app.Body.String(), `Redis-backed candidate store`) {
+		t.Fatalf("dashboard script status/body=%d/%q", app.Code, app.Body.String())
 	}
 	style := request(t, server, http.MethodGet, "/static/style.css", "")
 	if style.Code != http.StatusOK || !strings.Contains(style.Body.String(), "prefers-reduced-motion") {

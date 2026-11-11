@@ -1,0 +1,16 @@
+{
+  "boundary_policy": "60/20/20 chronological event-time positions; timestamp groups kept intact",
+  "confirmation": [
+    5539449,
+    6924049
+  ],
+  "confirmation_outcome_maturity_cutoff": 1663428480,
+  "train": [
+    0,
+    4154408
+  ],
+  "validation": [
+    4154408,
+    5539449
+  ]
+}

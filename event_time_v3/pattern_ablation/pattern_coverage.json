@@ -1,0 +1,198 @@
+{
+  "analysis": "retrospective exact-row pattern coverage for an offline one-signal vs two-signal account-rule ablation",
+  "candidate_metrics": {
+    "analysis": "offline counterfactual; production remains unchanged",
+    "candidate_scope": "account-rule signals only; a transaction qualifies when either endpoint has the required number of signals; temporal cycle/chain codes are excluded",
+    "input": "event_time_v3/ordered_transactions.csv",
+    "one_signal": {
+      "candidate_positive_rows": 3409,
+      "candidate_rows": 2786552,
+      "positive_rows": 5177,
+      "precision": 0.0012233756987129615,
+      "recall": 0.6584894726675681,
+      "rows": 5078345
+    },
+    "two_signal": {
+      "candidate_positive_rows": 786,
+      "candidate_rows": 555733,
+      "positive_rows": 5177,
+      "precision": 0.001414348257166661,
+      "recall": 0.15182538149507438,
+      "rows": 5078345
+    },
+    "window_seconds": 86400
+  },
+  "hashes": {
+    "mapping_sha256": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+    "one_signal_candidates_sha256": "0a987bee7756cfefd26ca0eb1bef7ee0dff3c79127a20b651fc7486fc7a105a3",
+    "patterns_sha256": "2c546b5ce6009e73851f0139af053cf845f08bf92f3bc82fe1eb937dec2ef39b",
+    "source_transactions_sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+    "two_signal_candidates_sha256": "2f6dcf814ccd151d99c944e96a9fa4ca729f9ce1af2514a4d5bf34f563e18df6"
+  },
+  "limitations": [
+    "The one-signal candidate volume is a counterfactual and is not a recommended production policy.",
+    "This ablation contains account rules only; it excludes temporal cycle/chain detector candidates.",
+    "Pattern coverage is conditional on the 3,209 rows listed in HI-Small_Patterns.txt.",
+    "Results are retrospective and do not establish prospective precision or performance."
+  ],
+  "pattern_join": {
+    "ambiguous": 0,
+    "mapping_rows": 5078345,
+    "method": "exact equality of all 11 original transaction columns",
+    "pattern_rows": 3209,
+    "rings": 370,
+    "unmatched": 0
+  },
+  "variants": {
+    "one_signal": {
+      "by_pattern": {
+        "BIPARTITE": {
+          "hits": 109,
+          "rings": 49,
+          "rings_fully_covered": 9,
+          "rings_with_any_candidate": 34,
+          "transaction_recall": 0.4144486692015209,
+          "transactions": 263
+        },
+        "CYCLE": {
+          "hits": 146,
+          "rings": 54,
+          "rings_fully_covered": 11,
+          "rings_with_any_candidate": 44,
+          "transaction_recall": 0.5087108013937283,
+          "transactions": 287
+        },
+        "FAN-IN": {
+          "hits": 240,
+          "rings": 40,
+          "rings_fully_covered": 8,
+          "rings_with_any_candidate": 35,
+          "transaction_recall": 0.7547169811320755,
+          "transactions": 318
+        },
+        "FAN-OUT": {
+          "hits": 297,
+          "rings": 48,
+          "rings_fully_covered": 18,
+          "rings_with_any_candidate": 44,
+          "transaction_recall": 0.868421052631579,
+          "transactions": 342
+        },
+        "GATHER-SCATTER": {
+          "hits": 580,
+          "rings": 51,
+          "rings_fully_covered": 12,
+          "rings_with_any_candidate": 48,
+          "transaction_recall": 0.8100558659217877,
+          "transactions": 716
+        },
+        "RANDOM": {
+          "hits": 87,
+          "rings": 41,
+          "rings_fully_covered": 11,
+          "rings_with_any_candidate": 30,
+          "transaction_recall": 0.45549738219895286,
+          "transactions": 191
+        },
+        "SCATTER-GATHER": {
+          "hits": 526,
+          "rings": 44,
+          "rings_fully_covered": 6,
+          "rings_with_any_candidate": 40,
+          "transaction_recall": 0.8402555910543131,
+          "transactions": 626
+        },
+        "STACK": {
+          "hits": 214,
+          "rings": 43,
+          "rings_fully_covered": 10,
+          "rings_with_any_candidate": 35,
+          "transaction_recall": 0.4592274678111588,
+          "transactions": 466
+        }
+      },
+      "candidate_rows": 2786552,
+      "pattern_transaction_hits": 2199,
+      "pattern_transaction_recall": 0.6852602056715488,
+      "pattern_transactions": 3209,
+      "rings": 370,
+      "rings_fully_covered": 85,
+      "rings_with_any_candidate": 310
+    },
+    "two_signal": {
+      "by_pattern": {
+        "BIPARTITE": {
+          "hits": 19,
+          "rings": 49,
+          "rings_fully_covered": 2,
+          "rings_with_any_candidate": 13,
+          "transaction_recall": 0.07224334600760456,
+          "transactions": 263
+        },
+        "CYCLE": {
+          "hits": 37,
+          "rings": 54,
+          "rings_fully_covered": 2,
+          "rings_with_any_candidate": 22,
+          "transaction_recall": 0.1289198606271777,
+          "transactions": 287
+        },
+        "FAN-IN": {
+          "hits": 26,
+          "rings": 40,
+          "rings_fully_covered": 1,
+          "rings_with_any_candidate": 9,
+          "transaction_recall": 0.08176100628930817,
+          "transactions": 318
+        },
+        "FAN-OUT": {
+          "hits": 99,
+          "rings": 48,
+          "rings_fully_covered": 3,
+          "rings_with_any_candidate": 25,
+          "transaction_recall": 0.2894736842105263,
+          "transactions": 342
+        },
+        "GATHER-SCATTER": {
+          "hits": 146,
+          "rings": 51,
+          "rings_fully_covered": 3,
+          "rings_with_any_candidate": 34,
+          "transaction_recall": 0.20391061452513967,
+          "transactions": 716
+        },
+        "RANDOM": {
+          "hits": 17,
+          "rings": 41,
+          "rings_fully_covered": 3,
+          "rings_with_any_candidate": 11,
+          "transaction_recall": 0.08900523560209424,
+          "transactions": 191
+        },
+        "SCATTER-GATHER": {
+          "hits": 59,
+          "rings": 44,
+          "rings_fully_covered": 2,
+          "rings_with_any_candidate": 24,
+          "transaction_recall": 0.09424920127795527,
+          "transactions": 626
+        },
+        "STACK": {
+          "hits": 45,
+          "rings": 43,
+          "rings_fully_covered": 4,
+          "rings_with_any_candidate": 20,
+          "transaction_recall": 0.09656652360515021,
+          "transactions": 466
+        }
+      },
+      "candidate_rows": 555733,
+      "pattern_transaction_hits": 448,
+      "pattern_transaction_recall": 0.13960735431598628,
+      "pattern_transactions": 3209,
+      "rings": 370,
+      "rings_fully_covered": 20,
+      "rings_with_any_candidate": 158
+    }
+  }
+}

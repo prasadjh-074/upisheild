@@ -1,0 +1,85 @@
+{
+  "alert_recipe_configured_amount_range": {
+    "max": 3000.0,
+    "min": 2700.0
+  },
+  "alert_recipe_configured_period_range": {
+    "max": 30,
+    "min": 10
+  },
+  "alert_span_days": {
+    "count": 100,
+    "max": 29.0,
+    "median": 20.0,
+    "min": 9.0,
+    "p90": 28.0
+  },
+  "alert_span_days_by_type": {
+    "cycle": {
+      "count": 20,
+      "max": 29.0,
+      "median": 19.5,
+      "min": 9.0,
+      "p90": 28.0
+    },
+    "gather_scatter": {
+      "count": 50,
+      "max": 29.0,
+      "median": 21.0,
+      "min": 9.0,
+      "p90": 28.1
+    },
+    "scatter_gather": {
+      "count": 30,
+      "max": 28.0,
+      "median": 17.5,
+      "min": 9.0,
+      "p90": 24.1
+    }
+  },
+  "alert_transaction_amounts": {
+    "count": 807,
+    "max": 2996.94,
+    "median": 2665.72,
+    "min": 1617.38,
+    "p90": 2926.91
+  },
+  "alert_transaction_field_mismatches": 0,
+  "alert_transaction_join_exact": true,
+  "alert_transaction_member": "data/bank_mixed/alert_transactions.csv.gz",
+  "alert_transaction_rows": 807,
+  "alert_type_counts_transaction_rows": {
+    "cycle": 93,
+    "gather_scatter": 386,
+    "scatter_gather": 328
+  },
+  "alert_type_counts_unique_patterns": {
+    "cycle": 20,
+    "gather_scatter": 50,
+    "scatter_gather": 30
+  },
+  "archive_bytes": 25061861,
+  "archive_sha256": "e36015be8c728dc0acdc437aa7ab494fdc24d3289c0090673b07de31ac12a5fa",
+  "configured_alert_pattern_counts": {
+    "cycle": 20,
+    "gather_scatter": 50,
+    "scatter_gather": 30
+  },
+  "dataset": "AMLSim bank_mixed v2.1 synthetic cross-generator benchmark",
+  "excluded_account_aggregate_feature_file": "features/bank_mixed/features.csv.gz; not used because it contains account-level aggregates and u_sar target-context fields, and is not row-aligned to transaction-time inference",
+  "feature_source_path": "work/amlsim_transactions.csv",
+  "normalized_transactions_sha256": "728886032e1ca5f44f1a9386a46d2273f8bb7bc021c64e895829c52bb0ded844",
+  "pattern_config_sha256": "ad3bbe7a62165bf5b87bb59e29592bfbe8aca101ee1314a99dbaf8c37e3e68e9",
+  "sar_prevalence": 0.0009110984663740314,
+  "sar_transaction_rows": 807,
+  "source_row_map_path": "work/source_transaction_map.csv",
+  "source_row_map_sha256": "2077edda6cd4d1ce44b316df46ddd3cb4e968b8c4b0a46ad09143e8fe7a114c4",
+  "source_url": "https://www.dropbox.com/sh/l3grpumqfgbxqak/AAAj0fIjtJI6n9fdIBy2V7Lia/banks/v2.1?dl=1",
+  "timestamp_end_epoch": 1545350400,
+  "timestamp_groups": 720,
+  "timestamp_start_epoch": 1483228800,
+  "transaction_member": "data/bank_mixed/transactions.csv.gz",
+  "transaction_rows": 885744,
+  "unique_alert_ids": 100,
+  "utc_days": 720
+}

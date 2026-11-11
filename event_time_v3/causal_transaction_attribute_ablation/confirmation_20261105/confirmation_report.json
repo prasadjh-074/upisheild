@@ -1,0 +1,469 @@
+{
+  "automated_actions_allowed": false,
+  "candidates": {
+    "currency_payment_benchmark": {
+      "automated_actions_allowed": false,
+      "confirmation_metrics": {
+        "alert_count": 0,
+        "auprc": 0.08787623813339777,
+        "false_negatives": 925,
+        "false_positives": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "review_capacity_metrics": {
+          "reviews_per_day": {
+            "1000": {
+              "capacity": 1000,
+              "false_positives": 2932,
+              "precision": 0.09028855103940428,
+              "recall": 0.3145945945945946,
+              "selected_transactions": 3223,
+              "true_positives": 291,
+              "wilson_95": {
+                "lower": 0.08087584607130897,
+                "upper": 0.10067675460551516
+              }
+            },
+            "250": {
+              "capacity": 250,
+              "false_positives": 756,
+              "precision": 0.22302158273381295,
+              "recall": 0.23459459459459459,
+              "selected_transactions": 973,
+              "true_positives": 217,
+              "wilson_95": {
+                "lower": 0.19798367879116296,
+                "upper": 0.2502379388183973
+              }
+            },
+            "50": {
+              "capacity": 50,
+              "false_positives": 181,
+              "precision": 0.476878612716763,
+              "recall": 0.1783783783783784,
+              "selected_transactions": 346,
+              "true_positives": 165,
+              "wilson_95": {
+                "lower": 0.42479382375700836,
+                "upper": 0.5294711737251783
+              }
+            },
+            "5000": {
+              "capacity": 5000,
+              "false_positives": 14763,
+              "precision": 0.030217434145700585,
+              "recall": 0.4972972972972973,
+              "selected_transactions": 15223,
+              "true_positives": 460,
+              "wilson_95": {
+                "lower": 0.027614370384449315,
+                "upper": 0.033057533327106425
+              }
+            }
+          },
+          "utc_days": 10
+        },
+        "threshold": 1.0,
+        "true_positives": 0,
+        "wilson_95": {
+          "lower": 0.0,
+          "upper": 0.0
+        }
+      },
+      "confirmation_score_passes": 1,
+      "model_config": {
+        "boosting_rounds": 547,
+        "colsample_bytree": 0.85,
+        "learning_rate": 0.04,
+        "max_depth": 5,
+        "min_child_samples": 600,
+        "min_split_gain": 0.02,
+        "num_leaves": 31,
+        "objective": "binary",
+        "reg_lambda": 25.0,
+        "shape": "regularized_attribute_shape",
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      "model_path": "event_time_v3/causal_transaction_attribute_ablation/confirmation_20261105/currency_payment_benchmark.model.txt",
+      "model_sha256": "b661bf6b5a2989c6fa85f62034b4a7db330174b10636fe4b0be602a009d4b4b8",
+      "promotion_gate": {
+        "minimum_alerts": 25,
+        "minimum_precision": 0.9,
+        "minimum_wilson_lower_bound": 0.9,
+        "passed": false
+      },
+      "release_status": "manual_review_only",
+      "threshold_path": "event_time_v3/causal_transaction_attribute_ablation/confirmation_20261105/currency_payment_benchmark.threshold.txt",
+      "threshold_selection": {
+        "eligible_threshold_count": 0,
+        "policy": {
+          "fallback": 1.0,
+          "minimum_validation_candidates": 50,
+          "minimum_wilson_lower_bound": 0.9,
+          "target_precision": 0.9
+        },
+        "selection_succeeded": false,
+        "threshold": 1.0
+      },
+      "threshold_sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "validation_metrics": {
+        "alert_count": 0,
+        "auprc": 0.049073381046778476,
+        "false_negatives": 827,
+        "false_positives": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "threshold": 1.0,
+        "true_positives": 0,
+        "wilson_95": {
+          "lower": 0.0,
+          "upper": 0.0
+        }
+      }
+    },
+    "numeric_transaction_context": {
+      "automated_actions_allowed": false,
+      "confirmation_metrics": {
+        "alert_count": 0,
+        "auprc": 0.012810551437106455,
+        "false_negatives": 925,
+        "false_positives": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "review_capacity_metrics": {
+          "reviews_per_day": {
+            "1000": {
+              "capacity": 1000,
+              "false_positives": 3044,
+              "precision": 0.05553831833695315,
+              "recall": 0.1935135135135135,
+              "selected_transactions": 3223,
+              "true_positives": 179,
+              "wilson_95": {
+                "lower": 0.04814754585745855,
+                "upper": 0.06398732765223518
+              }
+            },
+            "250": {
+              "capacity": 250,
+              "false_positives": 815,
+              "precision": 0.16238437821171633,
+              "recall": 0.17081081081081081,
+              "selected_transactions": 973,
+              "true_positives": 158,
+              "wilson_95": {
+                "lower": 0.14054638474794615,
+                "upper": 0.1868777391286421
+              }
+            },
+            "50": {
+              "capacity": 50,
+              "false_positives": 204,
+              "precision": 0.41040462427745666,
+              "recall": 0.1535135135135135,
+              "selected_transactions": 346,
+              "true_positives": 142,
+              "wilson_95": {
+                "lower": 0.3598329689085252,
+                "upper": 0.46294389633494754
+              }
+            },
+            "5000": {
+              "capacity": 5000,
+              "false_positives": 14960,
+              "precision": 0.017276489522433162,
+              "recall": 0.2843243243243243,
+              "selected_transactions": 15223,
+              "true_positives": 263,
+              "wilson_95": {
+                "lower": 0.015325091159310477,
+                "upper": 0.019471452841859544
+              }
+            }
+          },
+          "utc_days": 10
+        },
+        "threshold": 1.0,
+        "true_positives": 0,
+        "wilson_95": {
+          "lower": 0.0,
+          "upper": 0.0
+        }
+      },
+      "confirmation_score_passes": 1,
+      "model_config": {
+        "boosting_rounds": 327,
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "min_child_samples": 300,
+        "min_split_gain": 0.01,
+        "num_leaves": 15,
+        "objective": "binary",
+        "reg_lambda": 10.0,
+        "shape": "existing_shape",
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      "model_path": "event_time_v3/causal_transaction_attribute_ablation/confirmation_20261105/numeric_transaction_context.model.txt",
+      "model_sha256": "1434388b6d7fcde7e721ee1c5a150e52e758bc2fc3212e2b53b0a08e25c4ee5c",
+      "promotion_gate": {
+        "minimum_alerts": 25,
+        "minimum_precision": 0.9,
+        "minimum_wilson_lower_bound": 0.9,
+        "passed": false
+      },
+      "release_status": "manual_review_only",
+      "threshold_path": "event_time_v3/causal_transaction_attribute_ablation/confirmation_20261105/numeric_transaction_context.threshold.txt",
+      "threshold_selection": {
+        "eligible_threshold_count": 0,
+        "policy": {
+          "fallback": 1.0,
+          "minimum_validation_candidates": 50,
+          "minimum_wilson_lower_bound": 0.9,
+          "target_precision": 0.9
+        },
+        "selection_succeeded": false,
+        "threshold": 1.0
+      },
+      "threshold_sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "validation_metrics": {
+        "alert_count": 0,
+        "auprc": 0.006101920756986188,
+        "false_negatives": 827,
+        "false_positives": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "threshold": 1.0,
+        "true_positives": 0,
+        "wilson_95": {
+          "lower": 0.0,
+          "upper": 0.0
+        }
+      }
+    }
+  },
+  "development_comparison_path": "/Users/prasadhemadri99/Desktop/upisheild/event_time_v3/causal_transaction_attribute_ablation/comparison_signal_ablation.json",
+  "drift_against_hi_small_development": {
+    "currency_payment_benchmark": {
+      "auprc_delta_confirmation_minus_development": -0.05176611798348761,
+      "confirmation_auprc": 0.08787623813339777,
+      "confirmation_prevalence": 0.0006680629784775387,
+      "development_source": "/Users/prasadhemadri99/Desktop/upisheild/event_time_v3/causal_transaction_attribute_ablation/comparison_signal_ablation.json",
+      "development_validation_auprc": 0.13964235611688539,
+      "development_validation_prevalence": 0.001066028821167021,
+      "prevalence_delta_confirmation_minus_development": -0.00039796584268948234,
+      "review_capacity_drift": {
+        "1000": {
+          "auprc_not_applicable": false,
+          "confirmation_precision": 0.09028855103940428,
+          "confirmation_recall": 0.3145945945945946,
+          "development_validation_precision": 0.157,
+          "development_validation_recall": 0.43490304709141275,
+          "precision_delta_confirmation_minus_development": -0.06671144896059572,
+          "recall_delta_confirmation_minus_development": -0.12030845249681815
+        },
+        "250": {
+          "auprc_not_applicable": false,
+          "confirmation_precision": 0.22302158273381295,
+          "confirmation_recall": 0.23459459459459459,
+          "development_validation_precision": 0.37466666666666665,
+          "development_validation_recall": 0.2594644506001847,
+          "precision_delta_confirmation_minus_development": -0.1516450839328537,
+          "recall_delta_confirmation_minus_development": -0.024869856005590107
+        },
+        "50": {
+          "auprc_not_applicable": false,
+          "confirmation_precision": 0.476878612716763,
+          "confirmation_recall": 0.1783783783783784,
+          "development_validation_precision": 0.64,
+          "development_validation_recall": 0.0886426592797784,
+          "precision_delta_confirmation_minus_development": -0.163121387283237,
+          "recall_delta_confirmation_minus_development": 0.0897357190986
+        },
+        "5000": {
+          "auprc_not_applicable": false,
+          "confirmation_precision": 0.030217434145700585,
+          "confirmation_recall": 0.4972972972972973,
+          "development_validation_precision": 0.04886666666666667,
+          "development_validation_recall": 0.6768236380424746,
+          "precision_delta_confirmation_minus_development": -0.018649232520966084,
+          "recall_delta_confirmation_minus_development": -0.17952634074517726
+        }
+      }
+    },
+    "numeric_transaction_context": {
+      "auprc_delta_confirmation_minus_development": -0.01391672415071249,
+      "confirmation_auprc": 0.012810551437106455,
+      "confirmation_prevalence": 0.0006680629784775387,
+      "development_source": "/Users/prasadhemadri99/Desktop/upisheild/event_time_v3/causal_transaction_attribute_ablation/comparison_signal_ablation.json",
+      "development_validation_auprc": 0.026727275587818945,
+      "development_validation_prevalence": 0.001066028821167021,
+      "prevalence_delta_confirmation_minus_development": -0.00039796584268948234,
+      "review_capacity_drift": {
+        "1000": {
+          "auprc_not_applicable": false,
+          "confirmation_precision": 0.05553831833695315,
+          "confirmation_recall": 0.1935135135135135,
+          "development_validation_precision": 0.06766666666666667,
+          "development_validation_recall": 0.18744228993536471,
+          "precision_delta_confirmation_minus_development": -0.012128348329713518,
+          "recall_delta_confirmation_minus_development": 0.006071223578148793
+        },
+        "250": {
+          "auprc_not_applicable": false,
+          "confirmation_precision": 0.16238437821171633,
+          "confirmation_recall": 0.17081081081081081,
+          "development_validation_precision": 0.156,
+          "development_validation_recall": 0.10803324099722991,
+          "precision_delta_confirmation_minus_development": 0.006384378211716335,
+          "recall_delta_confirmation_minus_development": 0.0627775698135809
+        },
+        "50": {
+          "auprc_not_applicable": false,
+          "confirmation_precision": 0.41040462427745666,
+          "confirmation_recall": 0.1535135135135135,
+          "development_validation_precision": 0.3333333333333333,
+          "development_validation_recall": 0.046168051708217916,
+          "precision_delta_confirmation_minus_development": 0.07707129094412335,
+          "recall_delta_confirmation_minus_development": 0.10734546180529558
+        },
+        "5000": {
+          "auprc_not_applicable": false,
+          "confirmation_precision": 0.017276489522433162,
+          "confirmation_recall": 0.2843243243243243,
+          "development_validation_precision": 0.0252,
+          "development_validation_recall": 0.3490304709141274,
+          "precision_delta_confirmation_minus_development": -0.007923510477566838,
+          "recall_delta_confirmation_minus_development": -0.06470614658980312
+        }
+      }
+    }
+  },
+  "event_time_graph": {
+    "equal_timestamp_isolation": true,
+    "event_order": "Timestamp ascending, SourceRowPosition ascending",
+    "graph_dir": "event_time_v3/causal_transaction_attribute_ablation/confirmation_20261105/graph",
+    "graph_window_seconds": 86400,
+    "same_timestamp_policy": "every equal-timestamp row derives features from graph state before the group; group applied after emission",
+    "summary_path": "event_time_v3/causal_transaction_attribute_ablation/confirmation_20261105/graph/run_summary.json",
+    "summary_sha256": "281107705019a94c794538c95b88fde5ea35b5d061dd77a3205da886f009e022"
+  },
+  "feature_candidates": {
+    "account_identifiers_in_model": false,
+    "auprc_applicability": "applicable to these probabilistic LightGBM candidates; deterministic binary rule AUPRC would be inapplicable",
+    "bank_identifiers_in_model": false,
+    "currency_payment_benchmark": [
+      "numeric_transaction_context",
+      "Receiving Currency",
+      "Payment Currency",
+      "Payment Format"
+    ],
+    "labels_in_model": false,
+    "numeric_transaction_context": [
+      "TxAmount",
+      "Sender_InAmt24h",
+      "Sender_OutAmt24h",
+      "Sender_InPeerDegree24h",
+      "Sender_OutPeerDegree24h",
+      "Sender_PassRatio24h",
+      "Sender_HoldMins24h",
+      "Receiver_InAmt24h",
+      "Receiver_OutAmt24h",
+      "Receiver_InPeerDegree24h",
+      "Receiver_OutPeerDegree24h",
+      "Rule_Hit",
+      "log_amount_received",
+      "log_amount_paid",
+      "received_currency_log_amount_minus_train_median",
+      "payment_currency_log_amount_minus_train_median",
+      "log_paid_minus_log_received",
+      "same_currency",
+      "self_transfer",
+      "hour_sin",
+      "hour_cos",
+      "weekday_sin",
+      "weekday_cos"
+    ]
+  },
+  "frozen_spec_path": "event_time_v3/causal_transaction_attribute_ablation/confirmation_candidate_spec.json",
+  "frozen_spec_sha256": "eb7bbb1a21f4dd8e14cd0627c062a99a479df9c8a87d38b422bcf7d3a7c25ea6",
+  "limitations": [
+    "LI-Small is independent compatible confirmation data but shares the synthetic IBM AML family; results may encode generator behaviour.",
+    "The frozen candidates remain research-only and do not replace the saved event-time-v3 model or threshold.",
+    "A passing confirmation gate would not enable automated actions; release status remains manual_review_only by frozen specification."
+  ],
+  "preprocessing_path": "event_time_v3/causal_transaction_attribute_ablation/confirmation_20261105/preprocessing.json",
+  "release_status": "manual_review_only",
+  "runtime": {
+    "elapsed_seconds": 141.49350690841675,
+    "lightgbm": "4.7.0",
+    "numpy": "2.5.4",
+    "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+    "polars": "2.0.0",
+    "python": "3.14.3"
+  },
+  "source": {
+    "clean_path": "event_time_v3/causal_transaction_attribute_ablation/confirmation_20261105/graph/LI-Small_Clean.csv",
+    "clean_rows": 6924049,
+    "clean_sha256": "3e38f5612c1317e210af121d5aa653109b1df3b90e5266230abb511424938a94",
+    "label_counts": {
+      "0": 6920484,
+      "1": 3565
+    },
+    "max_timestamp": 1663428480,
+    "min_timestamp": 1661990400,
+    "raw_header": [
+      "Timestamp",
+      "From Bank",
+      "Account",
+      "To Bank",
+      "Account",
+      "Amount Received",
+      "Receiving Currency",
+      "Amount Paid",
+      "Payment Currency",
+      "Payment Format",
+      "Is Laundering"
+    ],
+    "raw_path": "/Users/prasadhemadri99/Downloads/LI-Small_Trans.csv",
+    "raw_rows": 6924049,
+    "raw_sha256": "f7a9940339c78b5d1476071505b5867c0f5319640b9c4279d13f531bf965319d",
+    "source_adjacent_out_of_order_rows": 3298340,
+    "source_order_is_not_event_order": true,
+    "timestamp_cache_entries": 14533,
+    "unique_account_ids": 705907
+  },
+  "split": {
+    "confirmation": {
+      "end": 6924049,
+      "outcome_maturity_cutoff": 1663428480,
+      "positive_count": 925,
+      "rows": 1384600,
+      "start": 5539449,
+      "timestamp_end": 1663428480,
+      "timestamp_start": 1662653220
+    },
+    "confirmation_evaluated_once": true,
+    "labels_used_for_selection": "train and validation only",
+    "train": {
+      "end": 4154408,
+      "positive_count": 1813,
+      "rows": 4154408,
+      "start": 0,
+      "timestamp_end": 1662471060,
+      "timestamp_start": 1661990400
+    },
+    "validation": {
+      "end": 5539449,
+      "positive_count": 827,
+      "rows": 1385041,
+      "start": 4154408,
+      "timestamp_end": 1662653160,
+      "timestamp_start": 1662471120
+    }
+  },
+  "status": "complete",
+  "study": "independent LI-Small confirmation of frozen causal transaction-attribute candidates"
+}

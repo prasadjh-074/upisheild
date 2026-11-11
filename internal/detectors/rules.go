@@ -30,6 +30,27 @@ func CheckMuleRiskForTransaction(acctID uint32, node *graph.AccountNode, tx grap
 	return checkMuleRisk(acctID, &projected, tx.Timestamp)
 }
 
+// RuleSignalCodesForTransaction returns individual rule signals before the
+// production two-signal alert gate. It is intended for offline detector
+// ablation analysis, not for creating production alerts.
+func RuleSignalCodesForTransaction(acctID uint32, node *graph.AccountNode, tx graph.CompactTx) []string {
+	projected := graph.ProjectAccountNode(node, acctID, tx)
+	var reasons []string
+	if projected.InAmountWindow >= MinVolumeThreshold {
+		ratio := projected.OutAmountWindow / projected.InAmountWindow
+		if ratio >= PassThruMinRatio && ratio <= PassThruMaxRatio {
+			reasons = append(reasons, fmt.Sprintf("PASSTHRU_%d", int(math.Round(ratio*100))))
+		}
+	}
+	if projected.InDegree >= FanInThreshold {
+		reasons = append(reasons, fmt.Sprintf("FANIN_%d", projected.InDegree))
+	}
+	if projected.OutDegree >= FanOutThreshold {
+		reasons = append(reasons, fmt.Sprintf("FANOUT_%d", projected.OutDegree))
+	}
+	return reasons
+}
+
 func checkMuleRisk(acctID uint32, node *graph.AccountNode, detectionTimestamp int64) (bool, string) {
 	var reasons []string
 
