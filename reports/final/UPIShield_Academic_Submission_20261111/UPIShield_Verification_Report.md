@@ -64,7 +64,7 @@ endpoint had an available flag strictly before that transaction.
 | Full ordered-dataset processing and benchmark | Achieved | `event_time/benchmarks/replay_full_no_pacing_rules_final_20261103.json` |
 | Throughput target >= 5,000 events/s | Achieved | Final no-pacing core replay measured 64,979.6558 rows/s; API delivery disabled |
 | End-to-end p99 <= 1 s | Partial | Candidate POST-to-SSE p99 was 0.864 ms in one local run; detector and browser rendering are excluded |
-| Lookup p99 <= 10 ms | Achieved in local runs | 4 Nov: 0.275 ms; 10 Nov: 0.117 ms; latest, 11 Nov: 0.183 ms. Each run completed 10,000/10,000 requests with 0 errors on darwin/arm64 with Redis 8.10.2 |
+| Lookup p99 <= 10 ms | Achieved in local runs | 4 Nov user run: 0.117 ms; separate 4 Nov riskbench: 0.275 ms; 10 Nov owner-reported run: 0.117 ms; latest, 11 Nov: 0.183 ms. The 10 Nov raw run output is not in the repository |
 | Peak memory <= 2 GB | Achieved in one local run | `/usr/bin/time -l` maximum RSS 975,699,968 B; see native-terminal replay evidence |
 | Within-seconds flagging outcome | Not achieved | Worked example time-to-flag is 90 minutes; final-detector M6 medians are 22,260/64,140/312,660 s |
 | Streaming/daily/weekly final-detector M6 comparison and reproducibility | Achieved | `event_time/m6_final_20261103/weekly_batch_metrics.json`; second run has byte-identical flags and identical semantic metrics |
@@ -73,7 +73,7 @@ endpoint had an available flag strictly before that transaction.
 | Manual-review-only release and no automated action path | Achieved | `ml/`, `event_time/`, `event_time_v2/`, and `event_time_v3/` release-status files; API safety tests |
 | Event-time ML held-out test result | Failed promotion gate | At saved threshold `0.7762833593347094`: 153 candidates, 6.54% precision, 0.56% recall, AUPRC 0.03273; release remains manual review only |
 | Redis health, TTL refresh/expiry, lookup, and SSE live path | Achieved for a local short-TTL run | Real SSE frame captured; a 5 s Redis key expired and `/risk` returned unflagged; natural 24 h expiry remains untested |
-| Redis live health, TTL refresh, and 10,000-request latency | Achieved in local runs | 4 Nov run: 10,000/10,000, 0 errors; p50/p95/p99 0.136/0.170/0.275 ms. This is a historical run, not the latest |
+| Redis live health, TTL refresh, and 10,000-request latency | Achieved in local runs | Nov 11 latest: 10,000/10,000, 0 errors; p50/p95/p99 0.075/0.111/0.183 ms. The separate Nov 4 run measured p99 0.275 ms; the Nov 10 p99 is owner-reported |
 | Charts/reports/deck reconciled to machine-readable evidence | Achieved | `reports/charts/generate_charts.py`, final M6/replay JSON, rendered DOCX QA, rendered eight-slide PPTX QA |
 | Docker Compose exercised | Untested | `docker-compose.yml` matches Redis/API services; Docker is unavailable in this environment |
 | GitHub delivery | Achieved | Private `prasadjh-074/upisheild`, branch `main`; verified updates pushed |
@@ -160,8 +160,8 @@ The corrected Redis TTL-refresh integration test passed on the user's regular
 Terminal against Redis at `127.0.0.1:16379`. Both
 `UPISHIELD_REDIS_TEST_ADDR=127.0.0.1:16379 go test -count=1 ./cmd/api ./internal/flags`
 packages passed. The live account PTTL rose from 86,361,672 ms to 86,391,242
-ms after a new candidate. The 10,000-request lookup runs are summarized in
-the dated chronology under the 11 Nov live verification section.
+ms after a new candidate. The 4 Nov user-run lookup benchmark completed with
+10,000 successes and 0 errors; p50/p95/p99 were 0.078/0.093/0.117 ms.
 
 A subsequent full replay in the user's regular macOS Terminal processed 5,078,345 rows in 76.104 s (66,728.82 rows/s). `/usr/bin/time -l` measured maximum RSS 975,699,968 bytes and peak memory footprint 947,422,504 bytes, below the 2 GB target for this run. Go heap was 735,166,648 bytes and runtime `Sys` 966,610,408 bytes. The JSON metrics and measurement details are in `event_time/benchmarks/replay_full_no_pacing_rules_osrss_native_20261104.json` and `event_time/benchmarks/replay_full_no_pacing_rules_osrss_20261104.md`.
 
@@ -187,15 +187,19 @@ Terminal evidence is in `reports/live_sse_stream_20261111.txt`; structured check
 - The active sample keys had positive Redis PTTL values close to the configured 24-hour TTL. The full 24-hour natural expiry was not observed. A prior user-run refresh measurement remains: PTTL rose from 86,361,672 ms to 86,391,242 ms after a new candidate.
 #### Lookup benchmark chronology
 
-| Run date | Requests | Successful / errors | p50 / p95 / p99 | Evidence note |
-|---|---:|---:|---:|---|
-| 4 Nov | 10,000 | 10,000 / 0 | 0.136 / 0.170 / 0.275 ms | Local Redis 8.10.2 run in `event_time/benchmarks/live_post_sse_delivery_20261104.md` |
-| 10 Nov | 10,000 | 10,000 / 0 | 0.078 / 0.093 / 0.117 ms | User-run Terminal benchmark |
-| 11 Nov (latest) | 10,000 | 10,000 / 0 | 0.075 / 0.111 / 0.183 ms | Fresh `riskbench` run; Redis 8.10.2, darwin/arm64 |
+| Run date | Run | Requests | Successful / errors | p50 / p95 / p99 | Evidence note |
+|---|---|---:|---:|---:|---|
+| 4 Nov | User Terminal | 10,000 | 10,000 / 0 | 0.078 / 0.093 / 0.117 ms | Original user-provided Terminal output |
+| 4 Nov | `riskbench` | 10,000 | 10,000 / 0 | 0.136 / 0.170 / 0.275 ms | `event_time/benchmarks/live_post_sse_delivery_20261104.md` |
+| 10 Nov | User-reported run | Not recorded | Not recorded | Not recorded / not recorded / 0.117 ms | Date and p99 provided for this cleanup; raw output is not in the repository |
+| 11 Nov (latest) | `riskbench` | 10,000 | 10,000 / 0 | 0.075 / 0.111 / 0.183 ms | Fresh run; Redis 8.10.2, darwin/arm64 |
 
-All three are local, single-machine measurements. The latest measured result is
-0.183 ms p99; run-to-run variation is visible, and these values are not a
-cross-machine guarantee. Each recorded p99 is below the 10 ms lookup target.
+The 4 Nov and 11 Nov runs are locally recorded single-machine measurements.
+The 10 Nov p99 is reported by the project owner; its sample count and raw
+output were not available for independent verification. The latest recorded
+10,000-request run completed with 10,000 successes, zero errors, and 0.183 ms
+p99. Run-to-run variation is visible; these local figures are not a
+cross-machine guarantee. The latest p99 is below the 10 ms lookup target.
 
 ### Safety and limits
 
@@ -228,7 +232,7 @@ Docker is not installed, so `docker compose up` was not exercised. The current C
 
 ## Academic submission consistency update — 2026-11-11
 
-The lookup benchmark chronology above preserves the three dated local results: 4 Nov (p99 0.275 ms), 10 Nov (p99 0.117 ms), and 11 Nov (latest, p99 0.183 ms). The latest run had 10,000 successful requests and zero errors.
+The lookup chronology preserves the 4 Nov user-run p99 of 0.117 ms and separate 4 Nov `riskbench` p99 of 0.275 ms, the owner-reported 10 Nov p99 of 0.117 ms, and the latest 11 Nov p99 of 0.183 ms. The 11 Nov run had 10,000 successful requests and zero errors; raw 10 Nov output was not available for independent verification.
 
 The event-time model's held-out test precision was **6.54% at the saved threshold** (0.56% recall; 153 candidates). This result failed the promotion gate. All four model release files remain `manual_review_only`, `automated_actions_allowed` is `false`, and human review remains the final decision mechanism. No automated financial action is available, and AI review outputs are not used as training labels.
 
