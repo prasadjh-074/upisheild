@@ -1,0 +1,454 @@
+{
+  "all_exact_joins": 3209,
+  "rows": [
+    {
+      "method": "A_corrected_context",
+      "pattern": "BIPARTITE",
+      "listed_historical_positive_rows": 74,
+      "flagged_listed_rows": 33,
+      "conditional_recall": 0.44594594594594594,
+      "pattern_precision": null
+    },
+    {
+      "method": "A_corrected_context",
+      "pattern": "CYCLE",
+      "listed_historical_positive_rows": 109,
+      "flagged_listed_rows": 60,
+      "conditional_recall": 0.5504587155963303,
+      "pattern_precision": null
+    },
+    {
+      "method": "A_corrected_context",
+      "pattern": "FAN-IN",
+      "listed_historical_positive_rows": 137,
+      "flagged_listed_rows": 92,
+      "conditional_recall": 0.6715328467153284,
+      "pattern_precision": null
+    },
+    {
+      "method": "A_corrected_context",
+      "pattern": "FAN-OUT",
+      "listed_historical_positive_rows": 140,
+      "flagged_listed_rows": 109,
+      "conditional_recall": 0.7785714285714286,
+      "pattern_precision": null
+    },
+    {
+      "method": "A_corrected_context",
+      "pattern": "GATHER-SCATTER",
+      "listed_historical_positive_rows": 401,
+      "flagged_listed_rows": 302,
+      "conditional_recall": 0.7531172069825436,
+      "pattern_precision": null
+    },
+    {
+      "method": "A_corrected_context",
+      "pattern": "RANDOM",
+      "listed_historical_positive_rows": 86,
+      "flagged_listed_rows": 53,
+      "conditional_recall": 0.6162790697674418,
+      "pattern_precision": null
+    },
+    {
+      "method": "A_corrected_context",
+      "pattern": "SCATTER-GATHER",
+      "listed_historical_positive_rows": 252,
+      "flagged_listed_rows": 194,
+      "conditional_recall": 0.7698412698412699,
+      "pattern_precision": null
+    },
+    {
+      "method": "A_corrected_context",
+      "pattern": "STACK",
+      "listed_historical_positive_rows": 140,
+      "flagged_listed_rows": 62,
+      "conditional_recall": 0.44285714285714284,
+      "pattern_precision": null
+    },
+    {
+      "method": "B_behavior_only",
+      "pattern": "BIPARTITE",
+      "listed_historical_positive_rows": 74,
+      "flagged_listed_rows": 15,
+      "conditional_recall": 0.20270270270270271,
+      "pattern_precision": null
+    },
+    {
+      "method": "B_behavior_only",
+      "pattern": "CYCLE",
+      "listed_historical_positive_rows": 109,
+      "flagged_listed_rows": 26,
+      "conditional_recall": 0.23853211009174313,
+      "pattern_precision": null
+    },
+    {
+      "method": "B_behavior_only",
+      "pattern": "FAN-IN",
+      "listed_historical_positive_rows": 137,
+      "flagged_listed_rows": 62,
+      "conditional_recall": 0.45255474452554745,
+      "pattern_precision": null
+    },
+    {
+      "method": "B_behavior_only",
+      "pattern": "FAN-OUT",
+      "listed_historical_positive_rows": 140,
+      "flagged_listed_rows": 78,
+      "conditional_recall": 0.5571428571428572,
+      "pattern_precision": null
+    },
+    {
+      "method": "B_behavior_only",
+      "pattern": "GATHER-SCATTER",
+      "listed_historical_positive_rows": 401,
+      "flagged_listed_rows": 203,
+      "conditional_recall": 0.5062344139650873,
+      "pattern_precision": null
+    },
+    {
+      "method": "B_behavior_only",
+      "pattern": "RANDOM",
+      "listed_historical_positive_rows": 86,
+      "flagged_listed_rows": 22,
+      "conditional_recall": 0.2558139534883721,
+      "pattern_precision": null
+    },
+    {
+      "method": "B_behavior_only",
+      "pattern": "SCATTER-GATHER",
+      "listed_historical_positive_rows": 252,
+      "flagged_listed_rows": 133,
+      "conditional_recall": 0.5277777777777778,
+      "pattern_precision": null
+    },
+    {
+      "method": "B_behavior_only",
+      "pattern": "STACK",
+      "listed_historical_positive_rows": 140,
+      "flagged_listed_rows": 27,
+      "conditional_recall": 0.19285714285714287,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_regularized",
+      "pattern": "BIPARTITE",
+      "listed_historical_positive_rows": 74,
+      "flagged_listed_rows": 12,
+      "conditional_recall": 0.16216216216216217,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_regularized",
+      "pattern": "CYCLE",
+      "listed_historical_positive_rows": 109,
+      "flagged_listed_rows": 22,
+      "conditional_recall": 0.2018348623853211,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_regularized",
+      "pattern": "FAN-IN",
+      "listed_historical_positive_rows": 137,
+      "flagged_listed_rows": 59,
+      "conditional_recall": 0.4306569343065693,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_regularized",
+      "pattern": "FAN-OUT",
+      "listed_historical_positive_rows": 140,
+      "flagged_listed_rows": 77,
+      "conditional_recall": 0.55,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_regularized",
+      "pattern": "GATHER-SCATTER",
+      "listed_historical_positive_rows": 401,
+      "flagged_listed_rows": 185,
+      "conditional_recall": 0.4613466334164589,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_regularized",
+      "pattern": "RANDOM",
+      "listed_historical_positive_rows": 86,
+      "flagged_listed_rows": 17,
+      "conditional_recall": 0.19767441860465115,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_regularized",
+      "pattern": "SCATTER-GATHER",
+      "listed_historical_positive_rows": 252,
+      "flagged_listed_rows": 131,
+      "conditional_recall": 0.5198412698412699,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_regularized",
+      "pattern": "STACK",
+      "listed_historical_positive_rows": 140,
+      "flagged_listed_rows": 26,
+      "conditional_recall": 0.18571428571428572,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_weight3",
+      "pattern": "BIPARTITE",
+      "listed_historical_positive_rows": 74,
+      "flagged_listed_rows": 17,
+      "conditional_recall": 0.22972972972972974,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_weight3",
+      "pattern": "CYCLE",
+      "listed_historical_positive_rows": 109,
+      "flagged_listed_rows": 26,
+      "conditional_recall": 0.23853211009174313,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_weight3",
+      "pattern": "FAN-IN",
+      "listed_historical_positive_rows": 137,
+      "flagged_listed_rows": 64,
+      "conditional_recall": 0.46715328467153283,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_weight3",
+      "pattern": "FAN-OUT",
+      "listed_historical_positive_rows": 140,
+      "flagged_listed_rows": 80,
+      "conditional_recall": 0.5714285714285714,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_weight3",
+      "pattern": "GATHER-SCATTER",
+      "listed_historical_positive_rows": 401,
+      "flagged_listed_rows": 200,
+      "conditional_recall": 0.49875311720698257,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_weight3",
+      "pattern": "RANDOM",
+      "listed_historical_positive_rows": 86,
+      "flagged_listed_rows": 25,
+      "conditional_recall": 0.29069767441860467,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_weight3",
+      "pattern": "SCATTER-GATHER",
+      "listed_historical_positive_rows": 252,
+      "flagged_listed_rows": 141,
+      "conditional_recall": 0.5595238095238095,
+      "pattern_precision": null
+    },
+    {
+      "method": "C_motif_weight3",
+      "pattern": "STACK",
+      "listed_historical_positive_rows": 140,
+      "flagged_listed_rows": 30,
+      "conditional_recall": 0.21428571428571427,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_Phase4",
+      "pattern": "BIPARTITE",
+      "listed_historical_positive_rows": 74,
+      "flagged_listed_rows": 33,
+      "conditional_recall": 0.44594594594594594,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_Phase4",
+      "pattern": "CYCLE",
+      "listed_historical_positive_rows": 109,
+      "flagged_listed_rows": 60,
+      "conditional_recall": 0.5504587155963303,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_Phase4",
+      "pattern": "FAN-IN",
+      "listed_historical_positive_rows": 137,
+      "flagged_listed_rows": 92,
+      "conditional_recall": 0.6715328467153284,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_Phase4",
+      "pattern": "FAN-OUT",
+      "listed_historical_positive_rows": 140,
+      "flagged_listed_rows": 109,
+      "conditional_recall": 0.7785714285714286,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_Phase4",
+      "pattern": "GATHER-SCATTER",
+      "listed_historical_positive_rows": 401,
+      "flagged_listed_rows": 302,
+      "conditional_recall": 0.7531172069825436,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_Phase4",
+      "pattern": "RANDOM",
+      "listed_historical_positive_rows": 86,
+      "flagged_listed_rows": 53,
+      "conditional_recall": 0.6162790697674418,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_Phase4",
+      "pattern": "SCATTER-GATHER",
+      "listed_historical_positive_rows": 252,
+      "flagged_listed_rows": 194,
+      "conditional_recall": 0.7698412698412699,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_Phase4",
+      "pattern": "STACK",
+      "listed_historical_positive_rows": 140,
+      "flagged_listed_rows": 62,
+      "conditional_recall": 0.44285714285714284,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_NoFormat_Phase6",
+      "pattern": "BIPARTITE",
+      "listed_historical_positive_rows": 74,
+      "flagged_listed_rows": 17,
+      "conditional_recall": 0.22972972972972974,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_NoFormat_Phase6",
+      "pattern": "CYCLE",
+      "listed_historical_positive_rows": 109,
+      "flagged_listed_rows": 30,
+      "conditional_recall": 0.27522935779816515,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_NoFormat_Phase6",
+      "pattern": "FAN-IN",
+      "listed_historical_positive_rows": 137,
+      "flagged_listed_rows": 67,
+      "conditional_recall": 0.48905109489051096,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_NoFormat_Phase6",
+      "pattern": "FAN-OUT",
+      "listed_historical_positive_rows": 140,
+      "flagged_listed_rows": 82,
+      "conditional_recall": 0.5857142857142857,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_NoFormat_Phase6",
+      "pattern": "GATHER-SCATTER",
+      "listed_historical_positive_rows": 401,
+      "flagged_listed_rows": 221,
+      "conditional_recall": 0.5511221945137157,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_NoFormat_Phase6",
+      "pattern": "RANDOM",
+      "listed_historical_positive_rows": 86,
+      "flagged_listed_rows": 24,
+      "conditional_recall": 0.27906976744186046,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_NoFormat_Phase6",
+      "pattern": "SCATTER-GATHER",
+      "listed_historical_positive_rows": 252,
+      "flagged_listed_rows": 146,
+      "conditional_recall": 0.5793650793650794,
+      "pattern_precision": null
+    },
+    {
+      "method": "Frozen_NoFormat_Phase6",
+      "pattern": "STACK",
+      "listed_historical_positive_rows": 140,
+      "flagged_listed_rows": 33,
+      "conditional_recall": 0.2357142857142857,
+      "pattern_precision": null
+    },
+    {
+      "method": "Rules",
+      "pattern": "BIPARTITE",
+      "listed_historical_positive_rows": 74,
+      "flagged_listed_rows": 2,
+      "conditional_recall": 0.02702702702702703,
+      "pattern_precision": null
+    },
+    {
+      "method": "Rules",
+      "pattern": "CYCLE",
+      "listed_historical_positive_rows": 109,
+      "flagged_listed_rows": 6,
+      "conditional_recall": 0.05504587155963303,
+      "pattern_precision": null
+    },
+    {
+      "method": "Rules",
+      "pattern": "FAN-IN",
+      "listed_historical_positive_rows": 137,
+      "flagged_listed_rows": 4,
+      "conditional_recall": 0.029197080291970802,
+      "pattern_precision": null
+    },
+    {
+      "method": "Rules",
+      "pattern": "FAN-OUT",
+      "listed_historical_positive_rows": 140,
+      "flagged_listed_rows": 4,
+      "conditional_recall": 0.02857142857142857,
+      "pattern_precision": null
+    },
+    {
+      "method": "Rules",
+      "pattern": "GATHER-SCATTER",
+      "listed_historical_positive_rows": 401,
+      "flagged_listed_rows": 5,
+      "conditional_recall": 0.012468827930174564,
+      "pattern_precision": null
+    },
+    {
+      "method": "Rules",
+      "pattern": "RANDOM",
+      "listed_historical_positive_rows": 86,
+      "flagged_listed_rows": 0,
+      "conditional_recall": 0.0,
+      "pattern_precision": null
+    },
+    {
+      "method": "Rules",
+      "pattern": "SCATTER-GATHER",
+      "listed_historical_positive_rows": 252,
+      "flagged_listed_rows": 3,
+      "conditional_recall": 0.011904761904761904,
+      "pattern_precision": null
+    },
+    {
+      "method": "Rules",
+      "pattern": "STACK",
+      "listed_historical_positive_rows": 140,
+      "flagged_listed_rows": 5,
+      "conditional_recall": 0.03571428571428571,
+      "pattern_precision": null
+    }
+  ],
+  "limitation": "positive-only supplied records, all ACH; incomplete scenarios and no per-pattern negatives or adjudicated case truth; already examined, not independent pattern holdout"
+}

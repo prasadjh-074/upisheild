@@ -1,0 +1,16 @@
+=== RUN   TestEncodedArtifactGuards
+--- PASS: TestEncodedArtifactGuards (0.00s)
+=== RUN   TestMotifAndConcentration
+--- PASS: TestMotifAndConcentration (0.00s)
+=== RUN   TestEqualTimestampIsolationAndFutureNoninterference
+--- PASS: TestEqualTimestampIsolationAndFutureNoninterference (0.00s)
+=== RUN   TestCurrencySeparationAndExpiration
+--- PASS: TestCurrencySeparationAndExpiration (0.00s)
+=== RUN   TestFeaturesIndependentOfLabelsFormatAndRepeatable
+--- PASS: TestFeaturesIndependentOfLabelsFormatAndRepeatable (0.00s)
+=== RUN   TestWindowBoundary
+--- PASS: TestWindowBoundary (0.00s)
+PASS
+ok  	upishield/experimental/mlprecision	1.145s
+?   	upishield/experimental/mlprecision/cmd	[no test files]
+?   	upishield/experimental/mlprecision/predictcmd	[no test files]

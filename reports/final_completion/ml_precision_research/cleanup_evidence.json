@@ -1,0 +1,18 @@
+{
+  "owned_services": [
+    {
+      "kind": "api",
+      "pid": 5985,
+      "port": 28100,
+      "stopped_owned_process_only": true
+    },
+    {
+      "kind": "redis",
+      "pid": 5971,
+      "port": 26399,
+      "stopped_owned_process_only": true
+    }
+  ],
+  "existing_user_services_untouched": true,
+  "redis_data_flush_performed": false
+}

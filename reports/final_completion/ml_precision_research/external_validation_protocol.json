@@ -1,0 +1,8 @@
+{
+  "status": "protocol only; no independent compatible evaluation data acquired",
+  "permitted_inputs": "new untouched event-time ledger with documented provenance and authorization",
+  "must_document": ["original bank/account keys and disjointness checks", "precise timestamps and sorting semantics", "payment and receiving currencies and amounts", "transaction labels and their observation time", "complete scenario membership or explicit missingness", "sampling and positive prevalence", "license and access terms", "previous analyst/model exposure"],
+  "before_outcomes": ["freeze selected model/hash/schema/preprocessing/threshold", "register target and no-tuning acceptance criteria", "audit schema without labels", "isolate label evaluation until predictions are immutable"],
+  "evaluation": "unchanged threshold; no resampling; transaction/incident-sender/case units kept distinct; ordinary/tail, currency and format strata with confidence caveats; causal case budgets",
+  "prohibited": ["treating another split of known history as independent", "broadcasting alert outcomes onto transactions", "inventing endpoints or FX", "downloading datasets without authorization", "tuning on evaluation labels"]
+}

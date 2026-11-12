@@ -1,0 +1,136 @@
+{
+  "rows": 5078345,
+  "timestamp_groups": 15018,
+  "extension_columns": 15,
+  "deterministic_full_replay_hash": "3ddda6181c402072ca6fce4a7b8d254159b0130a6cb31a658570cd9ac2f92a64",
+  "two_full_replays_byte_identical": true,
+  "full_source_and_timestamp_mapping_independently_verified": true,
+  "base_schema_unchanged": "5108676e6568acb6b4d080990a9181d0e5987a6e347ad635e7a29e90e1118f38",
+  "base_train_preprocessing_unchanged": "e1e48387293a328cf2a41cae7d5b598c349af4c57a35a05bd99a7d97557fa5ce",
+  "extension_statistics_train_only": [
+    {
+      "name": "SenderInboundHHI24h",
+      "training_rows": 3046861,
+      "nonzero_training": 1784032,
+      "min_training": 0.0,
+      "max_training": 1.0,
+      "mean_training": 0.4462240934371948
+    },
+    {
+      "name": "SenderOutboundHHI24h",
+      "training_rows": 3046861,
+      "nonzero_training": 2328510,
+      "min_training": 0.0,
+      "max_training": 1.0,
+      "mean_training": 0.4425549805164337
+    },
+    {
+      "name": "ReceiverInboundHHI24h",
+      "training_rows": 3046861,
+      "nonzero_training": 2286605,
+      "min_training": 0.0,
+      "max_training": 1.0,
+      "mean_training": 0.5902376770973206
+    },
+    {
+      "name": "ReceiverOutboundHHI24h",
+      "training_rows": 3046861,
+      "nonzero_training": 1453720,
+      "min_training": 0.0,
+      "max_training": 1.0,
+      "mean_training": 0.3841726779937744
+    },
+    {
+      "name": "PriorReciprocalPairCount24h",
+      "training_rows": 3046861,
+      "nonzero_training": 150943,
+      "min_training": 0.0,
+      "max_training": 14.0,
+      "mean_training": 0.05787431821227074
+    },
+    {
+      "name": "SenderPairShare24h",
+      "training_rows": 3046861,
+      "nonzero_training": 1672680,
+      "min_training": 0.0,
+      "max_training": 1.0,
+      "mean_training": 0.29457560181617737
+    },
+    {
+      "name": "SenderInboundVelocityLift",
+      "training_rows": 3046861,
+      "nonzero_training": 318579,
+      "min_training": 0.0,
+      "max_training": 24.0,
+      "mean_training": 1.423561692237854
+    },
+    {
+      "name": "SenderOutboundVelocityLift",
+      "training_rows": 3046861,
+      "nonzero_training": 1468208,
+      "min_training": 0.0,
+      "max_training": 24.0,
+      "mean_training": 4.6905517578125
+    },
+    {
+      "name": "ReceiverInboundVelocityLift",
+      "training_rows": 3046861,
+      "nonzero_training": 1355211,
+      "min_training": 0.0,
+      "max_training": 24.0,
+      "mean_training": 6.413211345672607
+    },
+    {
+      "name": "ReceiverOutboundVelocityLift",
+      "training_rows": 3046861,
+      "nonzero_training": 217413,
+      "min_training": 0.0,
+      "max_training": 24.0,
+      "mean_training": 1.1271945238113403
+    },
+    {
+      "name": "CycleMaxHops",
+      "training_rows": 3046861,
+      "nonzero_training": 5533,
+      "min_training": 0.0,
+      "max_training": 2.0,
+      "mean_training": 0.0036319345235824585
+    },
+    {
+      "name": "ChainMaxHops",
+      "training_rows": 3046861,
+      "nonzero_training": 505,
+      "min_training": 0.0,
+      "max_training": 4.0,
+      "mean_training": 0.000505110016092658
+    },
+    {
+      "name": "SenderForwardFractionPriorIn24h",
+      "training_rows": 3046861,
+      "nonzero_training": 1784032,
+      "min_training": 0.0,
+      "max_training": 1.0,
+      "mean_training": 0.24925310909748077
+    },
+    {
+      "name": "SenderPriorFlowBalance24h",
+      "training_rows": 3046861,
+      "nonzero_training": 2325973,
+      "min_training": -1.0,
+      "max_training": 1.0,
+      "mean_training": -0.30394142866134644
+    },
+    {
+      "name": "ReceiverPriorFlowBalance24h",
+      "training_rows": 3046861,
+      "nonzero_training": 2221711,
+      "min_training": -1.0,
+      "max_training": 1.0,
+      "mean_training": 0.2835996150970459
+    }
+  ],
+  "full_finite_and_bounds_checks": true,
+  "control_validation_vs_frozen_max_abs_error": 1.787459069646502e-14,
+  "path_limits": "5hops,16branch,4096work; same-currency only; values can undercount capped paths",
+  "loop_memory_bound": "offline full-input load and lifetime account/currency ID maps; not a verified bounded online server"
+}

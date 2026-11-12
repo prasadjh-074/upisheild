@@ -1,0 +1,14 @@
+{
+  "go_heap_alloc_bytes_after": 1785912,
+  "go_sys_bytes_after": 13830408,
+  "max_absolute_error": 2.168404344971009e-19,
+  "p50_ms": 0.031333,
+  "p95_ms": 0.037042,
+  "p99_ms": 0.039,
+  "parity_rows": 256,
+  "production_integration": false,
+  "samples": 10000,
+  "scope": "preencoded model inference only,including per-call float32 quantization/allocation; excludes raw feature state,preprocessing,Redis,API,SSE,browser",
+  "tolerance": 1e-12,
+  "warmup": 100
+}

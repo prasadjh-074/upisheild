@@ -1,0 +1,346 @@
+{
+  "alerts100": {
+    "unit": "100 transactions/day, causal first eligible arrivals; no cases",
+    "all": {
+      "rows": 1015564,
+      "positives": 1797,
+      "prevalence": 0.0017694601226510588,
+      "alerts": 692,
+      "tp": 536,
+      "fp": 156,
+      "precision": 0.7745664739884393,
+      "recall": 0.29827490261547024,
+      "f1": 0.43069505825632787,
+      "fp_per1000": 0.15360922600643584,
+      "precision_wilson95": [
+        0.7419658748120386,
+        0.8041355326034101
+      ],
+      "recall_wilson95": [
+        0.27757069862574385,
+        0.3198397250132275
+      ]
+    },
+    "ordinary": {
+      "rows": 1014456,
+      "positives": 1142,
+      "prevalence": 0.001125726497748547,
+      "alerts": 300,
+      "tp": 168,
+      "fp": 132,
+      "precision": 0.56,
+      "recall": 0.14711033274956217,
+      "f1": 0.23300970873786409,
+      "fp_per1000": 0.130118999739762,
+      "precision_wilson95": [
+        0.5034220384378797,
+        0.615060805015175
+      ],
+      "recall_wilson95": [
+        0.1277498674704928,
+        0.16883693884951986
+      ]
+    }
+  },
+  "cases100": {
+    "method": "A_corrected_context",
+    "split": "historical",
+    "cases_per_day": 100,
+    "transaction_metrics": {
+      "rows": 1015564,
+      "positives": 1797,
+      "prevalence": 0.0017694601226510588,
+      "alerts": 939,
+      "tp": 744,
+      "fp": 195,
+      "precision": 0.792332268370607,
+      "recall": 0.41402337228714525,
+      "f1": 0.543859649122807,
+      "fp_per1000": 0.19201153250804479,
+      "precision_wilson95": [
+        0.7652217463211898,
+        0.8170606669773187
+      ],
+      "recall_wilson95": [
+        0.39145700148250384,
+        0.4369565445925888
+      ],
+      "workload": {
+        "days_with_candidates": [
+          {
+            "utc_day": 19243,
+            "case_admissions": 92,
+            "end_day_admitted_connected_cases": 92,
+            "admitted_transactions": 116,
+            "max_transactions_per_case": 4,
+            "observed_evidence_rows_in_admitted_cases": 116,
+            "max_observed_evidence_rows_per_case": 4,
+            "oversize_cases_over_100_transactions": 0,
+            "merge_operations": 0,
+            "repeat_account_new_cases": 0,
+            "population_transactions": 151664,
+            "population_positives": 186,
+            "admitted_tp": 61,
+            "admitted_fp": 55
+          },
+          {
+            "utc_day": 19244,
+            "case_admissions": 100,
+            "end_day_admitted_connected_cases": 100,
+            "admitted_transactions": 163,
+            "max_transactions_per_case": 9,
+            "observed_evidence_rows_in_admitted_cases": 164,
+            "max_observed_evidence_rows_per_case": 9,
+            "oversize_cases_over_100_transactions": 0,
+            "merge_operations": 1,
+            "repeat_account_new_cases": 17,
+            "population_transactions": 654467,
+            "population_positives": 514,
+            "admitted_tp": 92,
+            "admitted_fp": 71
+          },
+          {
+            "utc_day": 19245,
+            "case_admissions": 100,
+            "end_day_admitted_connected_cases": 99,
+            "admitted_transactions": 204,
+            "max_transactions_per_case": 9,
+            "observed_evidence_rows_in_admitted_cases": 204,
+            "max_observed_evidence_rows_per_case": 9,
+            "oversize_cases_over_100_transactions": 0,
+            "merge_operations": 1,
+            "repeat_account_new_cases": 22,
+            "population_transactions": 208325,
+            "population_positives": 442,
+            "admitted_tp": 164,
+            "admitted_fp": 40
+          },
+          {
+            "utc_day": 19246,
+            "case_admissions": 63,
+            "end_day_admitted_connected_cases": 61,
+            "admitted_transactions": 148,
+            "max_transactions_per_case": 9,
+            "observed_evidence_rows_in_admitted_cases": 148,
+            "max_observed_evidence_rows_per_case": 9,
+            "oversize_cases_over_100_transactions": 0,
+            "merge_operations": 2,
+            "repeat_account_new_cases": 32,
+            "population_transactions": 396,
+            "population_positives": 232,
+            "admitted_tp": 138,
+            "admitted_fp": 10
+          },
+          {
+            "utc_day": 19247,
+            "case_admissions": 47,
+            "end_day_admitted_connected_cases": 47,
+            "admitted_transactions": 116,
+            "max_transactions_per_case": 8,
+            "observed_evidence_rows_in_admitted_cases": 116,
+            "max_observed_evidence_rows_per_case": 8,
+            "oversize_cases_over_100_transactions": 0,
+            "merge_operations": 0,
+            "repeat_account_new_cases": 36,
+            "population_transactions": 281,
+            "population_positives": 170,
+            "admitted_tp": 110,
+            "admitted_fp": 6
+          },
+          {
+            "utc_day": 19248,
+            "case_admissions": 27,
+            "end_day_admitted_connected_cases": 27,
+            "admitted_transactions": 80,
+            "max_transactions_per_case": 12,
+            "observed_evidence_rows_in_admitted_cases": 80,
+            "max_observed_evidence_rows_per_case": 12,
+            "oversize_cases_over_100_transactions": 0,
+            "merge_operations": 0,
+            "repeat_account_new_cases": 23,
+            "population_transactions": 184,
+            "population_positives": 106,
+            "admitted_tp": 72,
+            "admitted_fp": 8
+          },
+          {
+            "utc_day": 19249,
+            "case_admissions": 16,
+            "end_day_admitted_connected_cases": 16,
+            "admitted_transactions": 50,
+            "max_transactions_per_case": 9,
+            "observed_evidence_rows_in_admitted_cases": 50,
+            "max_observed_evidence_rows_per_case": 9,
+            "oversize_cases_over_100_transactions": 0,
+            "merge_operations": 0,
+            "repeat_account_new_cases": 14,
+            "population_transactions": 121,
+            "population_positives": 70,
+            "admitted_tp": 46,
+            "admitted_fp": 4
+          },
+          {
+            "utc_day": 19250,
+            "case_admissions": 11,
+            "end_day_admitted_connected_cases": 11,
+            "admitted_transactions": 22,
+            "max_transactions_per_case": 4,
+            "observed_evidence_rows_in_admitted_cases": 22,
+            "max_observed_evidence_rows_per_case": 4,
+            "oversize_cases_over_100_transactions": 0,
+            "merge_operations": 0,
+            "repeat_account_new_cases": 11,
+            "population_transactions": 46,
+            "population_positives": 28,
+            "admitted_tp": 21,
+            "admitted_fp": 1
+          },
+          {
+            "utc_day": 19251,
+            "case_admissions": 9,
+            "end_day_admitted_connected_cases": 9,
+            "admitted_transactions": 25,
+            "max_transactions_per_case": 4,
+            "observed_evidence_rows_in_admitted_cases": 25,
+            "max_observed_evidence_rows_per_case": 4,
+            "oversize_cases_over_100_transactions": 0,
+            "merge_operations": 0,
+            "repeat_account_new_cases": 9,
+            "population_transactions": 46,
+            "population_positives": 26,
+            "admitted_tp": 25,
+            "admitted_fp": 0
+          },
+          {
+            "utc_day": 19252,
+            "case_admissions": 3,
+            "end_day_admitted_connected_cases": 3,
+            "admitted_transactions": 7,
+            "max_transactions_per_case": 4,
+            "observed_evidence_rows_in_admitted_cases": 7,
+            "max_observed_evidence_rows_per_case": 4,
+            "oversize_cases_over_100_transactions": 0,
+            "merge_operations": 0,
+            "repeat_account_new_cases": 3,
+            "population_transactions": 23,
+            "population_positives": 15,
+            "admitted_tp": 7,
+            "admitted_fp": 0
+          },
+          {
+            "utc_day": 19253,
+            "case_admissions": 2,
+            "end_day_admitted_connected_cases": 2,
+            "admitted_transactions": 8,
+            "max_transactions_per_case": 5,
+            "observed_evidence_rows_in_admitted_cases": 8,
+            "max_observed_evidence_rows_per_case": 5,
+            "oversize_cases_over_100_transactions": 0,
+            "merge_operations": 0,
+            "repeat_account_new_cases": 2,
+            "population_transactions": 11,
+            "population_positives": 8,
+            "admitted_tp": 8,
+            "admitted_fp": 0
+          }
+        ],
+        "new_case_admission_slots": 470,
+        "selected_transactions": 939,
+        "capacity_definition": "new same-UTC-day connected-case admission slots; merged slots are not refunded; no retrospective credit for previously declined rows",
+        "unreviewable_case_warning": false
+      }
+    },
+    "ordinary": {
+      "rows": 1014456,
+      "positives": 1142,
+      "prevalence": 0.001125726497748547,
+      "alerts": 483,
+      "tp": 317,
+      "fp": 166,
+      "precision": 0.6563146997929606,
+      "recall": 0.2775831873905429,
+      "f1": 0.39015384615384613,
+      "fp_per1000": 0.163634499672731,
+      "precision_wilson95": [
+        0.6128750742797208,
+        0.6972874997249184
+      ],
+      "recall_wilson95": [
+        0.2523896886416961,
+        0.30426800070143833
+      ]
+    },
+    "sparse_tail": {
+      "rows": 1108,
+      "positives": 655,
+      "prevalence": 0.5911552346570397,
+      "alerts": 456,
+      "tp": 427,
+      "fp": 29,
+      "precision": 0.9364035087719298,
+      "recall": 0.6519083969465649,
+      "f1": 0.7686768676867687,
+      "fp_per1000": 26.173285198555956,
+      "precision_wilson95": [
+        0.9101573893226236,
+        0.9553583060666264
+      ],
+      "recall_wilson95": [
+        0.6146373384199691,
+        0.6874080130614083
+      ]
+    },
+    "by_format": {
+      "ACH": {
+        "rows": 139209,
+        "positives": 1653,
+        "prevalence": 0.011874232269465336,
+        "alerts": 939,
+        "tp": 744,
+        "fp": 195,
+        "precision": 0.792332268370607,
+        "recall": 0.4500907441016334,
+        "f1": 0.5740740740740741,
+        "fp_per1000": 1.4007715018425533,
+        "precision_wilson95": [
+          0.7652217463211898,
+          0.8170606669773187
+        ],
+        "recall_wilson95": [
+          0.42625079555723705,
+          0.4741621261972418
+        ]
+      },
+      "nonACH": {
+        "rows": 876355,
+        "positives": 144,
+        "prevalence": 0.0001643169720033548,
+        "alerts": 0,
+        "tp": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fp_per1000": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.02598363714303535
+        ]
+      }
+    },
+    "delay": {
+      "incident_labeled_sender_accounts": 1089,
+      "eligible_flagged_incident_senders": 378,
+      "right_censored_senders": 711,
+      "account_incident_proxy_recall": 0.34710743801652894,
+      "detected_only_median_seconds": 0.0,
+      "detected_only_p90_seconds": 0.0,
+      "definition": "first labeled sender onset to first admitted sender candidate at/after onset; pre-label flags not credited; incident-account proxy, not adjudicated guilt or review-completion delay"
+    }
+  },
+  "not_a_model_improvement": true
+}

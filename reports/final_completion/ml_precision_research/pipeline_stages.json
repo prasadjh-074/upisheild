@@ -1,0 +1,26 @@
+[
+  {
+    "stage": "lock",
+    "exit_code": 0
+  },
+  {
+    "stage": "evaluate",
+    "exit_code": 0
+  },
+  {
+    "stage": "permutation",
+    "exit_code": 0
+  },
+  {
+    "stage": "python_inference",
+    "exit_code": 0
+  },
+  {
+    "stage": "build_go_inference",
+    "exit_code": 0
+  },
+  {
+    "stage": "go_inference",
+    "exit_code": 0
+  }
+]

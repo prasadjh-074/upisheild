@@ -1,0 +1,7 @@
+{
+  "existing_diagnostic_source": "reports/ml/phase5/known_pattern_diagnostics.json",
+  "exact_joined_rows": 3209,
+  "test_types_not_in_training": [],
+  "new_pattern_holdout_run": false,
+  "limitation": "All supplied joined pattern transactions are ACH. Incomplete scenario coverage prevents an independent unseen-pattern claim. Prior diagnostics retained; no pattern membership used as predictors."
+}

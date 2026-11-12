@@ -1,0 +1,27 @@
+{
+  "model": "A_corrected_context",
+  "joblib_sha256": "04ca0fcc596f160d8530e91771ae17e0c3862966ce64017bc5cbbbe1b8cd6bd9",
+  "text_model_sha256": "09589f0120730ca7c4ac4a07a782f340db8e6c9cca7cc4724fe18ec567ab2cfb",
+  "schema_sha256": "77e2c047d69d37281cbd244e9ef58770571f5d1d3179eceb545e411ee7d26326",
+  "threshold": 0.09536953007772973,
+  "input_dataset_sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+  "preprocessing_sha256": "e1e48387293a328cf2a41cae7d5b598c349af4c57a35a05bd99a7d97557fa5ce",
+  "training": [
+    0,
+    3046861
+  ],
+  "validation": [
+    3046861,
+    4062781
+  ],
+  "historical_diagnostic": [
+    4062781,
+    5078345
+  ],
+  "preprocessing_fit": "training only",
+  "plan_sha256": "9c528e1228faadd2821487efd1a6b0c84628c71cf3ff5c16e3028ca0027ee0d8",
+  "selection_lock_sha256": "9fdcba6c0e31c3c58933573f55a69dde187a3d10b2edaf1f7d4ba8b5a3b2041a",
+  "model_weights_location": "private ignored work/; not committed",
+  "no_reviewer_labels": true,
+  "no_deployment": true
+}

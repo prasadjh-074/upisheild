@@ -1,0 +1,99 @@
+{
+  "method": "C_motif_regularized",
+  "sample_rule": "every7th validation event,independent of labels",
+  "strata": "UTCday \u00d7 format \u00d7 paymentcurrency",
+  "labels_used_for_grouping": false,
+  "results": [
+    {
+      "group": "concentration_and_reciprocity",
+      "seed": 42,
+      "sample_rows": 145132,
+      "positives": 150,
+      "baseline_sample_ap": 0.2050777598766188,
+      "permuted_sample_ap": 0.007994531576282512,
+      "ap_drop": 0.19708322830033628
+    },
+    {
+      "group": "concentration_and_reciprocity",
+      "seed": 43,
+      "sample_rows": 145132,
+      "positives": 150,
+      "baseline_sample_ap": 0.2050777598766188,
+      "permuted_sample_ap": 0.03748170788730779,
+      "ap_drop": 0.16759605198931102
+    },
+    {
+      "group": "velocity_lift",
+      "seed": 42,
+      "sample_rows": 145132,
+      "positives": 150,
+      "baseline_sample_ap": 0.2050777598766188,
+      "permuted_sample_ap": 0.19871643608320846,
+      "ap_drop": 0.0063613237934103395
+    },
+    {
+      "group": "velocity_lift",
+      "seed": 43,
+      "sample_rows": 145132,
+      "positives": 150,
+      "baseline_sample_ap": 0.2050777598766188,
+      "permuted_sample_ap": 0.200025235245065,
+      "ap_drop": 0.005052524631553812
+    },
+    {
+      "group": "temporal_motifs",
+      "seed": 42,
+      "sample_rows": 145132,
+      "positives": 150,
+      "baseline_sample_ap": 0.2050777598766188,
+      "permuted_sample_ap": 0.20469794669035846,
+      "ap_drop": 0.0003798131862603471
+    },
+    {
+      "group": "temporal_motifs",
+      "seed": 43,
+      "sample_rows": 145132,
+      "positives": 150,
+      "baseline_sample_ap": 0.2050777598766188,
+      "permuted_sample_ap": 0.20469794614216927,
+      "ap_drop": 0.0003798137344495356
+    },
+    {
+      "group": "currency_flow",
+      "seed": 42,
+      "sample_rows": 145132,
+      "positives": 150,
+      "baseline_sample_ap": 0.2050777598766188,
+      "permuted_sample_ap": 0.1785431623246071,
+      "ap_drop": 0.026534597552011707
+    },
+    {
+      "group": "currency_flow",
+      "seed": 43,
+      "sample_rows": 145132,
+      "positives": 150,
+      "baseline_sample_ap": 0.2050777598766188,
+      "permuted_sample_ap": 0.18036454989012374,
+      "ap_drop": 0.024713209986495066
+    },
+    {
+      "group": "all_extensions",
+      "seed": 42,
+      "sample_rows": 145132,
+      "positives": 150,
+      "baseline_sample_ap": 0.2050777598766188,
+      "permuted_sample_ap": 0.004555261509995199,
+      "ap_drop": 0.2005224983666236
+    },
+    {
+      "group": "all_extensions",
+      "seed": 43,
+      "sample_rows": 145132,
+      "positives": 150,
+      "baseline_sample_ap": 0.2050777598766188,
+      "permuted_sample_ap": 0.022098630166157478,
+      "ap_drop": 0.18297912971046132
+    }
+  ],
+  "limitations": "conditional permutation model-dependence diagnostic; histories can be incoherent; not a causal effect, independent pattern holdout, or feature-selection input; no threshold changed"
+}

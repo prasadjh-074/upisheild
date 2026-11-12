@@ -1,0 +1,15 @@
+{
+  "method": "A_corrected_context",
+  "samples": 1000,
+  "warmup": 100,
+  "p50_ms": 0.321625,
+  "p95_ms": 0.33104825,
+  "p99_ms": 0.35555158000000003,
+  "max_prediction_repeat_difference": 0.0,
+  "feature_count": 148,
+  "peak_process_rss_bytes": 163954688,
+  "scope": "cached preprocessed256-row inputs; model loading/Python imports reflected in processRSS; feature generation,preprocessing and integrated stack excluded",
+  "schema_path": "reports/final_completion/ml_precision_research/results/A_corrected_context.schema.json",
+  "schema_sha256": "77e2c047d69d37281cbd244e9ef58770571f5d1d3179eceb545e411ee7d26326",
+  "model_path": "reports/final_completion/ml_precision_research/work/A_corrected_context.model.txt"
+}

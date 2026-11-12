@@ -1,0 +1,43 @@
+{
+  "decision": "REJECT",
+  "subject": "new model replacement/shadow advancement",
+  "rows": [
+    {
+      "method": "A_corrected_context",
+      "ordinary_validation100case_tp": 356,
+      "delta_validation_ap_vs_frozen": 0.0,
+      "delta_validation100case_f1_vs_frozen": 0.0,
+      "validation100case_precision": 0.716297786720322,
+      "passes_predeclared_improvement_gate": false
+    },
+    {
+      "method": "C_motif_regularized",
+      "ordinary_validation100case_tp": 234,
+      "delta_validation_ap_vs_frozen": -0.22632487628522596,
+      "delta_validation100case_f1_vs_frozen": -0.13925566588342303,
+      "validation100case_precision": 0.5571428571428572,
+      "passes_predeclared_improvement_gate": false
+    },
+    {
+      "method": "B_behavior_only",
+      "ordinary_validation100case_tp": 211,
+      "delta_validation_ap_vs_frozen": -0.24427783979565454,
+      "delta_validation100case_f1_vs_frozen": -0.16816972531476115,
+      "validation100case_precision": 0.51338199513382,
+      "passes_predeclared_improvement_gate": false
+    },
+    {
+      "method": "C_motif_weight3",
+      "ordinary_validation100case_tp": 211,
+      "delta_validation_ap_vs_frozen": -0.2338141346797481,
+      "delta_validation100case_f1_vs_frozen": -0.17004780500942634,
+      "validation100case_precision": 0.501187648456057,
+      "passes_predeclared_improvement_gate": false
+    }
+  ],
+  "independent_validation": false,
+  "shared_raw_live_preprocessing_verified": false,
+  "bounded_online_state_verified": false,
+  "integrated_timeout_verified": false,
+  "application_integration": false
+}
