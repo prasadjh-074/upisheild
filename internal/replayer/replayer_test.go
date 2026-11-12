@@ -190,9 +190,9 @@ func TestAsyncSinkIsBounded(t *testing.T) {
 		a.TrySend(item)
 	}
 	a.Close()
-	_, _, _, _, dropped := a.Counts()
-	if dropped == 0 {
-		t.Fatal("slow sink did not exercise bounded queue drops")
+	queued, accepted, rejected, failed, dropped := a.Counts()
+	if cap(a.queue) != 1 || queued != 100 || accepted != 100 || rejected != 0 || failed != 0 || dropped != 0 {
+		t.Fatalf("bounded backpressure failed: %d %d %d %d %d", queued, accepted, rejected, failed, dropped)
 	}
 }
 
@@ -205,6 +205,25 @@ func TestInvalidReplaySpeed(t *testing.T) {
 	for _, speed := range []float64{0, 1, 1000} {
 		if err := validateSpeed(speed); err != nil {
 			t.Fatalf("speed %v should be accepted: %v", speed, err)
+		}
+	}
+}
+
+// Rules default to the synopsis window and expire before evaluating the next
+// timestamp group. Precomputed model scores retain their historical contract.
+func TestRulesExpireBeforeDetectionAndDefaultTo24Hours(t *testing.T) {
+	p := writeMapping(t, [][]string{row(0, 100, 1, 10, 20000), row(1, 200, 2, 10, 15000), row(2, 300, 3, 10, 25000), row(3, 400, 10, 11, 19000), row(4, 500, 10, 12, 19000), row(5, 90000, 10, 13, 19500)})
+	for _, window := range []int64{0, 86400} {
+		sink := &captureSink{}
+		m, err := Replay(context.Background(), Config{InputPath: p, Policy: "rules", Speed: 0, MaxAccounts: 32, GraphWindowSeconds: window, APIURL: "in-memory", Sink: sink})
+		if err != nil {
+			t.Fatal(err)
+		}
+		if m.BenchmarkConfiguration["graph_window_seconds"] != int64(86400) {
+			t.Fatal(m.BenchmarkConfiguration)
+		}
+		if m.CandidateCount != 0 || len(sink.all()) != 0 {
+			t.Fatalf("stale rules candidate: %+v", sink.all())
 		}
 	}
 }

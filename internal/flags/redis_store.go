@@ -6,6 +6,7 @@ import (
 	"errors"
 	"fmt"
 	"strings"
+	"sync"
 	"time"
 
 	"github.com/redis/go-redis/v9"
@@ -19,6 +20,7 @@ const (
 // RedisStore persists the latest candidate for each account and a bounded
 // recent-candidate list. Account records receive a fresh TTL on every Put.
 type RedisStore struct {
+	mu       sync.Mutex
 	client   *redis.Client
 	ttl      time.Duration
 	capacity int
@@ -65,43 +67,49 @@ func NewRedisStoreWithPrefix(ctx context.Context, addr string, ttl time.Duration
 }
 
 func (s *RedisStore) Put(flag Candidate) (Candidate, error) {
-	if s == nil || s.client == nil {
-		return Candidate{}, errors.New("redis store is not initialized")
+	flag.ID = 0
+	flag.ExpiresAt = time.Now().Add(s.ttl)
+	return s.persist(flag)
+}
+func (s *RedisStore) Mirror(flag Candidate) (Candidate, error) { return s.persist(flag) }
+func (s *RedisStore) persist(flag Candidate) (Candidate, error) {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	if !flag.Active(time.Now()) {
+		return flag, nil
 	}
+	ctx := context.Background()
+	fresh := flag.ID == 0
 	flag = sanitizeCandidate(flag)
-	id, err := s.client.Incr(context.Background(), s.idKey()).Result()
+	// Preserve mirrored IDs and advance the Redis sequence above them. This
+	// store supports one API writer, not independent writers during a partition.
+	id, err := s.client.Eval(ctx, `local n=tonumber(redis.call('GET',KEYS[1]) or '0'); local p=tonumber(ARGV[1]); if p==0 then n=n+1 else n=math.max(n,p) end; redis.call('SET',KEYS[1],n); if p==0 then return n else return p end`, []string{s.idKey()}, flag.ID).Uint64()
 	if err != nil {
 		return Candidate{}, err
 	}
-	flag.ID = uint64(id)
+	flag.ID = id
 	data, err := json.Marshal(flag)
 	if err != nil {
 		return Candidate{}, err
 	}
-	ctx := context.Background()
-	currentLength, err := s.client.LLen(ctx, s.recentKey()).Result()
-	if err != nil {
-		return Candidate{}, err
-	}
-	pipe := s.client.TxPipeline()
-	pipe.Set(ctx, s.accountKey(flag.AccountID), data, s.ttl)
-	pipe.LPush(ctx, s.recentKey(), data)
-	pipe.LTrim(ctx, s.recentKey(), 0, int64(s.capacity-1))
-	pipe.Expire(ctx, s.recentKey(), s.ttl)
-	if currentLength >= int64(s.capacity) {
-		pipe.Incr(ctx, s.droppedKey())
-	}
-	if _, err := pipe.Exec(ctx); err != nil {
-		return Candidate{}, err
-	}
-	return flag, nil
+	// Absolute PXAT avoids extending a candidate on failure recovery. The list
+	// key may live longer, but each entry is independently expiry-filtered.
+	_, err = s.client.Eval(ctx, `
+ local d=cjson.decode(ARGV[1]); local old=redis.call('GET',KEYS[1]);
+ if not old or tonumber(cjson.decode(old).id)<=tonumber(d.id) then redis.call('SET',KEYS[1],ARGV[1],'PXAT',ARGV[2]) end;
+ local present=false; if ARGV[5]=='false' then for _,v in ipairs(redis.call('LRANGE',KEYS[2],0,-1)) do if cjson.decode(v).id==d.id then present=true; break end end end;
+ if not present then
+  if redis.call('LLEN',KEYS[2])>=tonumber(ARGV[3]) then redis.call('INCR',KEYS[3]) end;
+  redis.call('LPUSH',KEYS[2],ARGV[1]); redis.call('LTRIM',KEYS[2],0,tonumber(ARGV[3])-1);
+ end;
+ redis.call('PEXPIRE',KEYS[2],ARGV[4]); return 1`, []string{s.accountKey(flag.AccountID), s.recentKey(), s.droppedKey()}, string(data), flag.ExpiresAt.UnixMilli(), s.capacity, s.ttl.Milliseconds(), fmt.Sprint(fresh)).Result()
+	return flag, err
 }
-
 func (s *RedisStore) RecentCandidates(limit int) ([]Candidate, error) {
 	if limit <= 0 || limit > s.capacity {
 		limit = s.capacity
 	}
-	values, err := s.client.LRange(context.Background(), s.recentKey(), 0, int64(limit-1)).Result()
+	values, err := s.client.LRange(context.Background(), s.recentKey(), 0, int64(s.capacity-1)).Result()
 	if err != nil {
 		return nil, err
 	}
@@ -111,7 +119,9 @@ func (s *RedisStore) RecentCandidates(limit int) ([]Candidate, error) {
 		if err := json.Unmarshal([]byte(value), &flag); err != nil {
 			return nil, fmt.Errorf("decode Redis candidate: %w", err)
 		}
-		result = append(result, flag)
+		if flag.Active(time.Now()) && len(result) < limit {
+			result = append(result, flag)
+		}
 	}
 	return result, nil
 }
@@ -128,12 +138,15 @@ func (s *RedisStore) CandidateForAccount(account string) (Candidate, bool, error
 	if err := json.Unmarshal([]byte(value), &flag); err != nil {
 		return Candidate{}, false, fmt.Errorf("decode Redis account candidate: %w", err)
 	}
+	if !flag.Active(time.Now()) {
+		return Candidate{}, false, nil
+	}
 	return flag, true, nil
 }
 
 func (s *RedisStore) Length() (int, error) {
-	length, err := s.client.LLen(context.Background(), s.recentKey()).Result()
-	return int(length), err
+	items, err := s.RecentCandidates(s.capacity)
+	return len(items), err
 }
 
 func (s *RedisStore) DroppedCount() (uint64, error) {
@@ -142,6 +155,16 @@ func (s *RedisStore) DroppedCount() (uint64, error) {
 		return 0, nil
 	}
 	return dropped, err
+}
+
+// LastID seeds failover after an API restart. Looking up an old account must
+// not lower the identity floor used by newly accepted fallback candidates.
+func (s *RedisStore) LastID() (uint64, error) {
+	v, err := s.client.Get(context.Background(), s.idKey()).Uint64()
+	if errors.Is(err, redis.Nil) {
+		return 0, nil
+	}
+	return v, err
 }
 
 func (s *RedisStore) Backend() string { return "redis" }

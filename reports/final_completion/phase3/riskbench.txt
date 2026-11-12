@@ -1,0 +1,4 @@
+UPIShield /risk/{account} Redis latency
+sample_count=10000 successful=10000 errors=0
+p50_ms=0.104 p95_ms=0.119 p99_ms=0.155
+redis_address=127.0.0.1:26389 redis_version=8.10.2 machine=darwin/arm64 cpus=8

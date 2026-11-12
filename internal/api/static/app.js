@@ -12,6 +12,9 @@
   const candidates = [];
   let received = 0;
   let source;
+  let cursor = "";
+  let needsSnapshot = true;
+  const seen = new Set();
 
   function setStatus(label, state) {
     statusText.textContent = label;
@@ -58,9 +61,12 @@
     queueNote.textContent = list.children.length + " most recent candidate" + (list.children.length === 1 ? "" : "s");
   }
 
-  function add(flag) {
-    if (!flag || !flag.account_id) return;
-    received += 1; sessionCount.textContent = received;
+  function add(flag, live) {
+    if (!flag || !flag.account_id || !flag.expires_at || Date.parse(flag.expires_at) <= Date.now()) return;
+    const key = String(flag.id);
+    if (seen.has(key)) return;
+    seen.add(key); if (seen.size > 2000) seen.delete(seen.values().next().value);
+    if (live) received += 1; sessionCount.textContent = received;
     candidates.unshift(flag); if (candidates.length > maxVisible) candidates.pop(); render(flag);
   }
 
@@ -68,7 +74,12 @@
     const response = await fetch("/api/flags?limit=" + maxVisible, { headers: { Accept: "application/json" } });
     if (!response.ok) throw new Error("recent candidates unavailable");
     const payload = await response.json();
-    (payload.flags || []).slice().reverse().forEach(add);
+    candidates.length = 0; list.replaceChildren(); seen.clear();
+    cursor = payload.cursor || ""; needsSnapshot = false;
+    (payload.flags || []).slice().reverse().forEach(function(flag) { add(flag, false); });
+    empty.hidden = list.children.length > 0;
+    queueCount.textContent = list.children.length;
+    queueNote.textContent = list.children.length + " active recent candidates";
   }
 
   async function loadBackendStatus() {
@@ -87,20 +98,41 @@
     }
   }
 
+  function recoverSnapshot() {
+    loadRecent().then(connect).catch(function () {
+      setStatus("Reconnecting", "reconnecting");
+      window.setTimeout(recoverSnapshot, 2000);
+    });
+  }
+
   function connect() {
     setStatus("Connecting", "connecting");
-    source = new EventSource("/events");
-    source.onopen = function () { setStatus("Live", "live"); };
+    source = new EventSource("/events" + (cursor ? "?after=" + encodeURIComponent(cursor) : ""));
+    source.onopen = function () {
+      if (needsSnapshot) { source.close(); recoverSnapshot(); return; }
+      setStatus("Live", "live");
+    };
     source.addEventListener("flag", function (event) {
-      try { const payload = JSON.parse(event.data); add(payload.flag); } catch (_) { /* keep stream alive */ }
+      try { const payload = JSON.parse(event.data); cursor = event.lastEventId || cursor; add(payload.flag, true); } catch (_) { /* keep stream alive */ }
+    });
+    source.addEventListener("reset", function () {
+      source.close(); setStatus("Recovery window expired — refreshing", "reconnecting");
+      needsSnapshot = true; recoverSnapshot();
     });
     source.onerror = function () {
       setStatus("Reconnecting", "reconnecting");
-      if (source) source.close();
-      window.setTimeout(connect, 2000);
+      // Keep this EventSource: native retry preserves Last-Event-ID.
     };
   }
 
+  window.setInterval(function () {
+    const active = candidates.filter(function(flag) { return Date.parse(flag.expires_at) > Date.now(); });
+    if (active.length === candidates.length) return;
+    candidates.length = 0; list.replaceChildren();
+    active.slice().reverse().forEach(function(flag) { candidates.unshift(flag); render(flag); });
+    empty.hidden = candidates.length > 0; queueCount.textContent = candidates.length;
+    queueNote.textContent = candidates.length + " active recent candidates";
+  }, 1000);
   loadBackendStatus();
   loadRecent().catch(function () { queueNote.textContent = "Waiting for the API…"; }).finally(connect);
 }());

@@ -1,0 +1,179 @@
+{
+  "requirements": [
+    {
+      "requirement": "M1 ordered 1\u20131000x replay",
+      "status": "PASS",
+      "evidence": "Go replayer/event-time tests",
+      "measured_result": "Ordered, timestamp-group isolated replay",
+      "limitation": "Global batch sort loads ledger in memory"
+    },
+    {
+      "requirement": "M2 rolling 24h graph and stale-edge expiry",
+      "status": "PASS",
+      "evidence": "Phase1 two full runs + graph/currency regressions",
+      "measured_result": "5,078,345 rows; 15,018 groups",
+      "limitation": "Active-window state and full input are separate memory costs"
+    },
+    {
+      "requirement": "Currency-separated monetary state",
+      "status": "PARTIAL",
+      "evidence": "Currency live fixture and Phase1 full-data core",
+      "measured_result": "INR positive reaches Redis/SSE; mixed-unit negative has zero flags",
+      "limitation": "Legacy cleaned replayer has no currency fields; no full-data live currency claim"
+    },
+    {
+      "requirement": "M3 fan-in/out, pass-through and holding",
+      "status": "PASS",
+      "evidence": "Deterministic positive/negative/boundary tests",
+      "measured_result": "FANIN_3_6H, FANOUT_3, PASSTHRU_96, HOLD_45M",
+      "limitation": "Heuristic thresholds; 5000 native units are not equal economic value across currencies"
+    },
+    {
+      "requirement": "M3 strictly temporal chains and cycles up to five hops",
+      "status": "PASS",
+      "evidence": "Positive/negative/time/amount/hop/cap regressions",
+      "measured_result": "Bounded chronological search",
+      "limitation": "Branch16/work4096 can miss paths; FX flow paths excluded"
+    },
+    {
+      "requirement": "Worked example timing and reasons",
+      "status": "PASS",
+      "evidence": "Currency live test + dashboard engineering demo",
+      "measured_result": "Last credit10:45; flag11:30; holding45min; first activity TTF90min",
+      "limitation": "Engineering fixture is not laundering precision evidence"
+    },
+    {
+      "requirement": "M4 frozen LightGBM parity",
+      "status": "PASS",
+      "evidence": "Existing Go/Python parity + Phase2 frozen audit",
+      "measured_result": "12-input serving parity; 148-input frozen experiment preserved",
+      "limitation": "No model retrained or promoted"
+    },
+    {
+      "requirement": "M4 corrected experimental training-serving contract",
+      "status": "PARTIAL",
+      "evidence": "Phase2 ML integration audit",
+      "measured_result": "83raw/148encoded vs legacy12-input serving schema",
+      "limitation": "Corrected experimental model not wired to live scorer"
+    },
+    {
+      "requirement": "M4 independent behavioural generalization",
+      "status": "UNVERIFIED",
+      "evidence": "Phase5/6 reports",
+      "measured_result": "Historical frozen P66.89%, R50.47%; non-ACH R0%",
+      "limitation": "Historical test examined; no independent compatible labels"
+    },
+    {
+      "requirement": "Cost-based threshold objective",
+      "status": "PARTIAL",
+      "evidence": "Training/evaluation reports",
+      "measured_result": "Validation-selected frozen thresholds retained",
+      "limitation": "No approved cross-currency loss or false-alert cost"
+    },
+    {
+      "requirement": "M5 Redis expiry, refresh, fallback and recovery",
+      "status": "PASS",
+      "evidence": "Real short-TTL/restart tests + races",
+      "measured_result": "2s expiration consistent; recovery preserves original deadline and IDs",
+      "limitation": "Single API writer; bounded memory fallback; not durable on API crash"
+    },
+    {
+      "requirement": "Natural 24h expiration",
+      "status": "UNVERIFIED",
+      "evidence": "Default PTTL measured near24h; compressed expiry tested",
+      "measured_result": "No24h wait performed",
+      "limitation": "Untested; compressed test is not natural24h observation"
+    },
+    {
+      "requirement": "M5 Redis lookup p99<=10ms",
+      "status": "PASS",
+      "evidence": "Fresh10000-request riskbench",
+      "measured_result": "10000 successes,0errors,p99 .155ms",
+      "limitation": "Local sequential hot account; not cold-key or bank scale"
+    },
+    {
+      "requirement": "Default-queue burst admission and delivery",
+      "status": "PASS",
+      "evidence": "Three1100-candidate native bursts; stress/cancel tests",
+      "measured_result": "3300/3300 accepted,0failed/rejected/dropped",
+      "limitation": "Healthy local API/Redis, graceful/cooperative shutdown; no crash/exactly-once guarantee"
+    },
+    {
+      "requirement": "SSE recovery and dashboard synchronization",
+      "status": "PASS",
+      "evidence": "Real Last-Event-ID reconnect + Chrome screenshot",
+      "measured_result": "Ordered replay, explicit reset, one live card, no browser errors",
+      "limitation": "1000events or24h, process-local epoch; beyond window requires snapshot"
+    },
+    {
+      "requirement": "M6 same-detector streaming/daily/weekly",
+      "status": "PASS",
+      "evidence": "Two deterministic Phase1 runs; Phase2 reproduction",
+      "measured_result": "178749 candidate records each; detector results identical",
+      "limitation": "Batch compute is not shown slower; availability differs"
+    },
+    {
+      "requirement": "TTF, precision/recall and exposure semantics",
+      "status": "PASS",
+      "evidence": "Phase1 semantics audit and exact per-currency exposure",
+      "measured_result": "P .1482%, R5.0995%; stream median41700s",
+      "limitation": "TTF conditional on176detected; exposure proxy is not proven financial loss"
+    },
+    {
+      "requirement": "General within-seconds laundering discovery",
+      "status": "FAIL",
+      "evidence": "Full-data TTF and weak detector precision",
+      "measured_result": "Median first-label TTF41700s, p90 381300s",
+      "limitation": "Processing speed does not establish early accurate detection"
+    },
+    {
+      "requirement": "Throughput>=5000events/s",
+      "status": "PASS",
+      "evidence": "Phase2 three native complete core runs reused",
+      "measured_result": "145595\u2013152686events/s",
+      "limitation": "Offline corrected core; sustained full-data live-stack unverified"
+    },
+    {
+      "requirement": "End-to-end p99<=1second",
+      "status": "PARTIAL",
+      "evidence": "Three repaired default-queue fixture repetitions",
+      "measured_result": "Worst 403.871ms to native SSE client",
+      "limitation": "No browser-render or full-data live-stack p99; finite fixture only"
+    },
+    {
+      "requirement": "Peak memory<=2GB",
+      "status": "PARTIAL",
+      "evidence": "Phase2 native maxRSS reused",
+      "measured_result": "Worst1663942656B corrected core",
+      "limitation": "Combined full-data API/Redis/browser peak unverified"
+    },
+    {
+      "requirement": "Pattern-level recall",
+      "status": "PARTIAL",
+      "evidence": "Phase1 exact pattern joins; Phase6 provenance audit",
+      "measured_result": "3209 supplied records uniquely joined; allACH",
+      "limitation": "No independent unseen-pattern holdout; non-ACH pattern labels missing"
+    },
+    {
+      "requirement": "Docker Compose / optional monitoring",
+      "status": "UNVERIFIED",
+      "evidence": "Compose present; Docker unavailable",
+      "measured_result": "Not executed; no Grafana/Prometheus claim",
+      "limitation": "Not required to demonstrate verified native local prototype"
+    },
+    {
+      "requirement": "Manual review only and no financial actions",
+      "status": "PASS",
+      "evidence": "Four protected release files; rejection/safety tests",
+      "measured_result": "automated_actions_allowed=false",
+      "limitation": "Human review needed; AI review outputs never training labels"
+    },
+    {
+      "requirement": "Academic report, synopsis, slides and demo",
+      "status": "PASS",
+      "evidence": "Submission inventory + rendered visual QA",
+      "measured_result": "Dedicated academic submission package",
+      "limitation": "No production readiness claim; upstream push intentionally not performed"
+    }
+  ]
+}

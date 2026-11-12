@@ -23,6 +23,7 @@ func main() {
 	apiURL := flag.String("api-url", "", "optional local API base URL for asynchronous candidate delivery")
 	metricsOut := flag.String("metrics-out", "event_time/benchmarks/replayer_latest.json", "new JSON metrics path")
 	queueCapacity := flag.Int("queue-capacity", replayer.DefaultQueueCapacity, "bounded API delivery queue capacity")
+	window := flag.Int64("graph-window-seconds", 0, "0 uses 24h for rules or historical 7d for precomputed ML; positive overrides")
 	flag.Parse()
 	if *maxEvents < 0 || *startRow < 0 {
 		fatal("-max-events and -start-row must be non-negative")
@@ -31,7 +32,7 @@ func main() {
 	defer stop()
 	m, err := replayer.Replay(ctx, replayer.Config{
 		InputPath: *input, FeaturePath: *features, Speed: *speed, MaxEvents: *maxEvents,
-		StartRow: *startRow, Policy: *policy, APIURL: *apiURL, QueueCapacity: *queueCapacity,
+		GraphWindowSeconds: *window, StartRow: *startRow, Policy: *policy, APIURL: *apiURL, QueueCapacity: *queueCapacity,
 	})
 	if err != nil {
 		fatal("replay failed: %v", err)

@@ -38,6 +38,7 @@ type TemporalSearchStats struct {
 	WorkBudgetExhaustions    uint64 `json:"work_budget_exhaustions"`
 	PathsRejectedByTimestamp uint64 `json:"paths_rejected_by_timestamp"`
 	PathsRejectedByAmount    uint64 `json:"paths_rejected_by_amount_conservation"`
+	PathsRejectedByCurrency  uint64 `json:"paths_rejected_by_incomplete_currency_side"`
 }
 
 type temporalSearchBudget struct {
@@ -74,7 +75,7 @@ func DetectTemporalPatternsWithWindow(g *graph.SlidingGraph, tx graph.CompactTx,
 // of DetectTemporalPatternsWithStats. Search limits, branching cap, and flow
 // tolerances remain unchanged.
 func DetectTemporalPatternsWithWindowAndStats(g *graph.SlidingGraph, tx graph.CompactTx, windowSeconds int64) ([]string, TemporalSearchStats) {
-	if g == nil {
+	if g == nil || tx.OmitIncoming || tx.OmitOutgoing || tx.Amount <= 0 || tx.IncomingAmount() <= 0 {
 		return nil, TemporalSearchStats{}
 	}
 	if windowSeconds <= 0 {
@@ -108,11 +109,15 @@ func (budget *temporalSearchBudget) markExhausted() {
 func (budget *temporalSearchBudget) fits(previous graph.CompactTx, nextTimestamp int64, nextAmount float64, newestTimestamp int64) bool {
 	budget.stats.EdgesExamined++
 	windowStart := newestTimestamp - budget.window
+	if previous.OmitIncoming || previous.OmitOutgoing {
+		budget.stats.PathsRejectedByCurrency++
+		return false
+	}
 	if previous.Timestamp >= nextTimestamp || previous.Timestamp < windowStart {
 		budget.stats.PathsRejectedByTimestamp++
 		return false
 	}
-	if !flowAmountsMatch(previous.Amount, nextAmount) {
+	if previous.Amount <= 0 || previous.IncomingAmount() <= 0 || !flowAmountsMatch(previous.IncomingAmount(), nextAmount) {
 		budget.stats.PathsRejectedByAmount++
 		return false
 	}
@@ -153,7 +158,7 @@ func detectCycles(g *graph.SlidingGraph, tx graph.CompactTx, budget *temporalSea
 			}
 			hops := predecessorHops + 1
 			if previous.FromID == tx.ToID {
-				if hops >= 2 {
+				if hops >= 1 {
 					found[fmt.Sprintf("CYCLE_%d", hops+1)] = struct{}{}
 				}
 				continue

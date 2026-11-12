@@ -1,0 +1,8 @@
+{
+  "staged_files_reviewed": 87,
+  "total_staged_bytes": 3618481,
+  "high_confidence_secret_patterns_found": 0,
+  "raw_feature_tables_or_model_weights_staged": false,
+  "review_workflow_files_staged": false,
+  "note": "Targeted secret-pattern scan and explicit file review; not a claim of exhaustive security certification"
+}

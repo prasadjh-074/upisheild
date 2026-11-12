@@ -32,11 +32,12 @@ import (
 )
 
 const (
-	DefaultInput                    = "event_time/ordered_transactions.csv"
-	DefaultGraphWindowSeconds int64 = 7 * 24 * 60 * 60
-	DefaultMaxAccounts              = 520000
-	DefaultQueueCapacity            = 256
-	MaxReplaySpeed                  = 1000.0
+	DefaultInput                     = "event_time/ordered_transactions.csv"
+	DefaultGraphWindowSeconds  int64 = 24 * 60 * 60
+	LegacyMLGraphWindowSeconds int64 = 7 * 24 * 60 * 60
+	DefaultMaxAccounts               = 520000
+	DefaultQueueCapacity             = 256
+	MaxReplaySpeed                   = 1000.0
 )
 
 var MappingHeader = []string{"EventTimePosition", "SourceRowPosition", "Timestamp", "FromID", "ToID", "Amount", "Is_Laundering"}
@@ -134,6 +135,8 @@ type AsyncSink struct {
 	sink                                        Sink
 	wg                                          sync.WaitGroup
 	once                                        sync.Once
+	sendMu                                      sync.RWMutex
+	closing                                     chan struct{}
 	queued, accepted, rejected, failed, dropped atomic.Int64
 }
 
@@ -142,7 +145,7 @@ func NewAsyncSink(parent context.Context, sink Sink, capacity int) *AsyncSink {
 		capacity = DefaultQueueCapacity
 	}
 	ctx, cancel := context.WithCancel(parent)
-	a := &AsyncSink{ctx: ctx, cancel: cancel, queue: make(chan flags.IncomingFlag, capacity), sink: sink}
+	a := &AsyncSink{ctx: ctx, cancel: cancel, queue: make(chan flags.IncomingFlag, capacity), sink: sink, closing: make(chan struct{})}
 	a.wg.Add(1)
 	go a.worker()
 	return a
@@ -161,17 +164,44 @@ func (a *AsyncSink) worker() {
 		}
 	}
 }
+
+// TrySend retains its historical name but now applies bounded backpressure.
+// False means admission was cancelled/closed, never silent queue overflow.
 func (a *AsyncSink) TrySend(item flags.IncomingFlag) bool {
+	a.sendMu.RLock()
+	defer a.sendMu.RUnlock()
 	select {
+	case <-a.closing:
+		a.dropped.Add(1)
+		return false
+	case <-a.ctx.Done():
+		a.dropped.Add(1)
+		return false
+	default:
+	}
+	select {
+	case <-a.closing:
+		a.dropped.Add(1)
+		return false
+	case <-a.ctx.Done():
+		a.dropped.Add(1)
+		return false
 	case a.queue <- item:
 		a.queued.Add(1)
 		return true
-	default:
-		a.dropped.Add(1)
-		return false
 	}
 }
-func (a *AsyncSink) Close() { a.once.Do(func() { close(a.queue) }); a.wg.Wait(); a.cancel() }
+
+// Close stops admission, drains accepted work, and cancels delivery after a
+// 30-second grace period. Sinks must honor context cancellation. Failed HTTP
+// requests are counted, not retried (their acceptance may be ambiguous).
+func (a *AsyncSink) Close() {
+	a.once.Do(func() { close(a.closing); a.sendMu.Lock(); close(a.queue); a.sendMu.Unlock() })
+	timer := time.AfterFunc(30*time.Second, a.cancel)
+	a.wg.Wait()
+	timer.Stop()
+	a.cancel()
+}
 func (a *AsyncSink) Counts() (int64, int64, int64, int64, int64) {
 	return a.queued.Load(), a.accepted.Load(), a.rejected.Load(), a.failed.Load(), a.dropped.Load()
 }
@@ -360,6 +390,9 @@ func Replay(ctx context.Context, cfg Config) (Metrics, error) {
 	}
 	if cfg.GraphWindowSeconds <= 0 {
 		cfg.GraphWindowSeconds = DefaultGraphWindowSeconds
+		if cfg.Policy == "ml" {
+			cfg.GraphWindowSeconds = LegacyMLGraphWindowSeconds
+		}
 	}
 	if cfg.MaxAccounts <= 0 {
 		cfg.MaxAccounts = DefaultMaxAccounts
@@ -427,6 +460,9 @@ func Replay(ctx context.Context, cfg Config) (Metrics, error) {
 		}
 		groups++
 		ts := group[0].tx.Timestamp
+		if cfg.Policy == "rules" {
+			g.AdvanceTime(ts)
+		}
 		if replayStart.IsZero() {
 			replayStart = start
 			firstTs = ts
@@ -463,7 +499,9 @@ func Replay(ctx context.Context, cfg Config) (Metrics, error) {
 			candidateCount += int64(len(cs))
 			for _, c := range cs {
 				if async != nil {
-					async.TrySend(c)
+					if !async.TrySend(c) {
+						return fmt.Errorf("candidate admission cancelled or closed: %w", ctx.Err())
+					}
 				}
 			}
 			sampleRuntime(&peakHeap, &peakSys, &peakRuntime)

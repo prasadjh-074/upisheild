@@ -1,0 +1,5 @@
+ok  	upishield/internal/flags	3.705s
+ok  	upishield/internal/api	2.712s
+ok  	upishield/internal/replayer	4.058s
+ok  	upishield/internal/batchsim	5.007s
+ok  	upishield/cmd/api	5.761s

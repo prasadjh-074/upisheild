@@ -1,0 +1,1835 @@
+- link "Skip to candidates":
+  - /url: "#main"
+- banner:
+  - generic: U
+  - paragraph: UPIShield
+  - heading "Live review console" [level=1]
+  - generic: Live
+- main:
+  - region "Review candidates as they arrive.":
+    - paragraph: REAL-TIME SIGNALS
+    - heading "Review candidates as they arrive." [level=2]
+    - paragraph: A focused stream for analysts. Every item stays a candidate until a human review is completed.
+    - generic: "!"
+    - strong: Manual review only
+    - paragraph: Automated actions are disabled for this release.
+  - region "Session summary":
+    - article:
+      - generic: Session candidates
+      - strong: "1"
+      - generic: received in this browser
+    - article:
+      - generic: Visible queue
+      - strong: "100"
+      - generic: most recent items
+    - article:
+      - generic: Release state
+      - strong: Manual review
+      - generic: review before any action
+  - region "Latest candidates":
+    - paragraph: INBOX
+    - heading "Latest candidates" [level=2]
+    - generic: 100 most recent candidates
+    - article:
+      - text: Account
+      - strong: "10003"
+      - text: Source row
+      - strong: "5"
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 1 Sept 2022, 17:00:00
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: HOLD_45M
+      - generic: PASSTHRU_96
+    - article:
+      - text: Account
+      - strong: "995001"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "995000"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994999"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994998"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994997"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994996"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994995"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994994"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994993"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994992"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994991"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994990"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994989"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994988"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994987"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994986"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994985"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994984"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994983"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994982"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994981"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994980"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994979"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994978"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994977"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994976"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994975"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994974"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994973"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994972"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994971"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994970"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994969"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994968"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994967"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994966"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994965"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994964"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994963"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994962"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994961"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994960"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994959"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994958"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994957"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994956"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994955"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994954"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994953"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994952"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994951"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994950"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994949"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994948"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994947"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994946"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994945"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994944"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994943"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994942"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994941"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994940"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994939"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994938"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994937"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994936"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994935"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994934"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994933"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994932"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994931"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994930"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994929"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994928"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994927"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994926"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994925"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994924"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994923"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994922"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994921"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994920"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994919"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994918"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994917"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994916"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994915"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994914"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994913"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994912"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994911"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994910"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994909"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994908"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994907"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994906"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994905"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994904"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+    - article:
+      - text: Account
+      - strong: "994903"
+      - text: Source row
+      - strong: Not supplied
+      - text: Amount
+      - strong: 19,500.00
+      - text: Model score
+      - strong: Not supplied
+      - text: Detection time
+      - strong: 15 Nov 2023, 03:43:20
+      - text: Release
+      - strong: Manual review only
+      - text: Reason codes
+      - generic: FANIN_3
+      - generic: FANOUT_3
+      - generic: PASSTHRU_96
+      - generic: HOLD_45M
+- contentinfo:
+  - generic: Redis-backed candidate store • automated actions disabled
+  - generic: Candidate signals are not human decisions

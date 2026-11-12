@@ -1,0 +1,162 @@
+{
+  "environment": "test-owned loopback services; no full-data live claim",
+  "started_utc": "2026-11-12T15:33:44Z",
+  "compressed_ttl": {
+    "configured_ms": 2000,
+    "initial_pttl_ms": 1992,
+    "counted_down_pttl_ms": 1615,
+    "refreshed_pttl_ms": 1989,
+    "lookup_after_expiry": {
+      "account": "993001",
+      "flagged": false,
+      "latency_ms": 0,
+      "manual_review_only": true,
+      "risk_score": 0
+    },
+    "recent_after_expiry": {
+      "cursor": "73b0afe1e319d2bb90f8a155:3",
+      "dropped_events": 0,
+      "flags": [
+        {
+          "id": 7,
+          "event_timestamp": 1700000000,
+          "detection_timestamp": 1700000000,
+          "flag_availability_timestamp": 1700000000,
+          "account_id": "993002",
+          "amount": 19500,
+          "reason_codes": [
+            "FANIN_3",
+            "FANOUT_3",
+            "PASSTHRU_96",
+            "HOLD_45M"
+          ],
+          "detection_time": "2026-11-12T15:33:45.650018Z",
+          "expires_at": "2026-11-12T21:03:47.650025+05:30",
+          "decision": "manual_review_candidate",
+          "release_status": "manual_review_only"
+        }
+      ],
+      "history_evictions": 0
+    },
+    "pass": true
+  },
+  "default_ttl": {
+    "initial_pttl_ms": 86399987,
+    "counted_down_pttl_ms": 86399766,
+    "refreshed_pttl_ms": 86399989,
+    "pass": true,
+    "natural_24h_expiration_tested": false
+  },
+  "SSE_reconnect": {
+    "pass": true,
+    "protocol_ids": [
+      "6039c7c521cbea3f18583562:4325",
+      "6039c7c521cbea3f18583562:4326",
+      "6039c7c521cbea3f18583562:4327",
+      "6039c7c521cbea3f18583562:4328"
+    ],
+    "missed_ids_replayed": [
+      6434,
+      6435
+    ],
+    "duplicate_replayed": false,
+    "capture": "sse_reconnect_capture.txt"
+  },
+  "replay_window_expiration": {
+    "pass": true,
+    "posted_to_exceed_1000_retention": 1002,
+    "response": {
+      "retry": "2000",
+      "event": "reset",
+      "data": "{\"cursor\":\"6039c7c521cbea3f18583562:5330\",\"reason\":\"replay_window_expired\"}"
+    }
+  },
+  "runtime_failure_recovery": {
+    "pass": true,
+    "fallback_health": {
+      "automated_actions_allowed": false,
+      "dropped_events": 0,
+      "history_evictions": 0,
+      "recent_flags": 0,
+      "status": "ok",
+      "store": "memory",
+      "subscribers": 0
+    },
+    "expired_on_fallback": {
+      "account": "993001",
+      "flagged": false,
+      "latency_ms": 0,
+      "manual_review_only": true,
+      "risk_score": 0
+    },
+    "fallback_candidate": {
+      "id": 8,
+      "event_timestamp": 1700000000,
+      "detection_timestamp": 1700000000,
+      "flag_availability_timestamp": 1700000000,
+      "account_id": "993020",
+      "amount": 19500,
+      "reason_codes": [
+        "FANIN_3",
+        "FANOUT_3",
+        "PASSTHRU_96",
+        "HOLD_45M"
+      ],
+      "detection_time": "2026-11-12T15:33:49.101472Z",
+      "expires_at": "2026-11-12T21:03:51.101479+05:30",
+      "decision": "manual_review_candidate",
+      "release_status": "manual_review_only"
+    },
+    "recovered_health": {
+      "automated_actions_allowed": false,
+      "dropped_events": 0,
+      "history_evictions": 0,
+      "recent_flags": 1,
+      "status": "ok",
+      "store": "redis",
+      "subscribers": 0
+    },
+    "recovered_candidate": {
+      "id": 8,
+      "event_timestamp": 1700000000,
+      "detection_timestamp": 1700000000,
+      "flag_availability_timestamp": 1700000000,
+      "account_id": "993020",
+      "amount": 19500,
+      "reason_codes": [
+        "FANIN_3",
+        "FANOUT_3",
+        "PASSTHRU_96",
+        "HOLD_45M"
+      ],
+      "detection_time": "2026-11-12T15:33:49.101472Z",
+      "expires_at": "2026-11-12T21:03:51.101479+05:30",
+      "decision": "manual_review_candidate",
+      "release_status": "manual_review_only"
+    },
+    "total_transition_seconds_before_expiry_wait": 2.7372480420046488,
+    "no_lifetime_extension": true,
+    "expired_after_recovery": true
+  },
+  "safety_rejections": [
+    {
+      "field": "decision",
+      "status": 403,
+      "response": "client-supplied decisions are not accepted\n"
+    },
+    {
+      "field": "release_status",
+      "status": 400,
+      "response": "release_status must be manual_review_only\n"
+    }
+  ],
+  "health_final": {
+    "automated_actions_allowed": false,
+    "dropped_events": 0,
+    "history_evictions": 6438,
+    "recent_flags": 1000,
+    "status": "ok",
+    "store": "redis",
+    "subscribers": 1
+  }
+}

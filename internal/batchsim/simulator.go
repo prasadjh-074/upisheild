@@ -60,7 +60,7 @@ type ModeMetrics struct {
 	AUPRC                           *float64         `json:"auprc"`
 	ReasonCodeDistribution          map[string]int64 `json:"reason_code_distribution"`
 	EscapedLabeledTransactionCount  int64            `json:"escaped_labeled_transaction_count"`
-	EscapedLabeledAmount            float64          `json:"escaped_labeled_amount"`
+	EscapedLabeledAmount            float64          `json:"escaped_labeled_amount,omitempty"`
 	AccountsWithLabeledTransactions int64            `json:"accounts_with_labeled_transactions"`
 	AccountsFlagged                 int64            `json:"accounts_flagged"`
 	TimeToFlagCount                 int64            `json:"time_to_flag_count"`
@@ -100,6 +100,7 @@ type Metrics struct {
 
 type Config struct {
 	MappingPath          string
+	RawInputPath         string
 	StreamingFlagsPath   string
 	DailyBatchFlagsPath  string
 	WeeklyBatchFlagsPath string
@@ -114,6 +115,7 @@ type txGroup struct {
 
 type pendingFlag struct {
 	availability int64
+	detection    int64
 	account      uint32
 }
 
@@ -176,7 +178,7 @@ func (s *modeState) recordFlag(flag Flag) {
 	if delay := flag.FlagAvailabilityTimestamp - flag.DetectionTimestamp; delay > s.availabilityDelayMaximum {
 		s.availabilityDelayMaximum = delay
 	}
-	heap.Push(&s.pending, pendingFlag{availability: flag.FlagAvailabilityTimestamp, account: flag.Account})
+	heap.Push(&s.pending, pendingFlag{availability: flag.FlagAvailabilityTimestamp, detection: flag.DetectionTimestamp, account: flag.Account})
 	if _, exists := s.flaggedTransactions[flag.SourceRowPosition]; !exists {
 		s.flaggedTransactions[flag.SourceRowPosition] = struct{}{}
 	}
@@ -330,6 +332,9 @@ func processGroup(group []eventtime.Transaction, streaming, daily, weekly *modeS
 		return nil, nil, nil, nil
 	}
 	ts := group[0].Timestamp
+	streaming.graph.AdvanceTime(ts)
+	daily.graph.AdvanceTime(ts)
+	weekly.graph.AdvanceTime(ts)
 	streaming.promote(ts)
 	daily.promote(ts)
 	weekly.promote(ts)
@@ -403,8 +408,11 @@ func processGroup(group []eventtime.Transaction, streaming, daily, weekly *modeS
 	return streamingFlags, dailyFlags, weeklyFlags, nil
 }
 
-func batchClose(timestamp int64) int64 { return timestamp/tBatch()*tBatch() + tBatch() }
-func tBatch() int64                    { return BatchDurationSeconds }
+func batchClose(timestamp int64) int64 {
+	t := time.Unix(timestamp, 0).UTC()
+	return time.Date(t.Year(), t.Month(), t.Day()+1, 0, 0, 0, 0, time.UTC).Unix()
+}
+func tBatch() int64 { return BatchDurationSeconds }
 
 // weeklyBatchClose returns the exclusive end of the fixed UTC calendar week
 // containing timestamp. Weeks start on Monday at 00:00 UTC. The calendar

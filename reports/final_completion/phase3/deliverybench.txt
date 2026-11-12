@@ -1,0 +1,5 @@
+UPIShield candidate POST-to-SSE delivery latency
+sample_count=1000 successful=1000 errors=0 warmup=20
+p50_ms=0.297 p95_ms=0.559 p99_ms=0.631
+store=redis machine=darwin/arm64 cpus=8
+scope=HTTP POST, API validation, candidate persistence, and delivery to one active SSE subscriber; excludes detector and browser rendering

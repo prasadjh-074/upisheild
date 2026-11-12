@@ -95,3 +95,9 @@ func checkMuleRisk(acctID uint32, node *graph.AccountNode, detectionTimestamp in
 	}
 	return false, ""
 }
+
+// CheckProjectedMuleRisk evaluates an already-projected, currency-local snapshot.
+// Callers may use a separate six-hour fan-in degree and a 24-hour amount state.
+func CheckProjectedMuleRisk(node *graph.AccountNode, timestamp int64) (bool, string) {
+	return checkMuleRisk(0, node, timestamp)
+}

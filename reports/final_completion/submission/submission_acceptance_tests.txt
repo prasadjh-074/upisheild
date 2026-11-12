@@ -1,0 +1,11 @@
+test_every_requirement_has_evidence_and_four_way_status (__main__.SubmissionAcceptance.test_every_requirement_has_evidence_and_four_way_status) ... ok
+test_live_benchmark_denominators_and_safety (__main__.SubmissionAcceptance.test_live_benchmark_denominators_and_safety) ... ok
+test_no_raw_data_models_credentials_or_review_files_in_package (__main__.SubmissionAcceptance.test_no_raw_data_models_credentials_or_review_files_in_package) ... ok
+test_report_and_slides_agree_with_evidence (__main__.SubmissionAcceptance.test_report_and_slides_agree_with_evidence) ... ok
+test_synopsis_has_exact_original_cover_and_three_students (__main__.SubmissionAcceptance.test_synopsis_has_exact_original_cover_and_three_students) ... ok
+test_trace_benchmark_uses_actual_production_queue (__main__.SubmissionAcceptance.test_trace_benchmark_uses_actual_production_queue) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.100s
+
+OK

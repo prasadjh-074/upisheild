@@ -1,0 +1,10 @@
+flowchart LR
+ T[Ordered event-time transactions] --> G[24h graph and rules]
+ G --> Q[Bounded producer backpressure]
+ Q --> A[Manual-review API]
+ A --> R[Redis absolute expiry]
+ R -. expiry-preserving bounded mirror .-> M[Memory fallback]
+ A --> H[SSE bounded replay]
+ H --> D[Dashboard 100 active candidates]
+ D --> U[Human review]
+ E[Frozen experimental ML] -. not promoted .-> G

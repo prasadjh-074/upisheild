@@ -42,6 +42,7 @@ without overwriting existing files.
 
 func main() {
 	mapping := flag.String("mapping", "event_time/ordered_transactions.csv", "timestamp/source-row ordered transaction mapping")
+	rawInput := flag.String("raw-input", "", "original 11-column ledger; enables verified currency-separated 24h mode")
 	outDir := flag.String("out-dir", "event_time/m6", "new M6 output directory")
 	window := flag.Int64("graph-window-seconds", batchsim.DefaultGraphWindowSeconds, "rolling graph window")
 	maxAccounts := flag.Int("max-accounts", batchsim.DefaultMaxAccounts, "graph account capacity")
@@ -51,11 +52,24 @@ func main() {
 	}
 	config := batchsim.Config{
 		MappingPath:          *mapping,
+		RawInputPath:         *rawInput,
 		StreamingFlagsPath:   filepath.Join(*outDir, "streaming_flags.csv"),
 		DailyBatchFlagsPath:  filepath.Join(*outDir, "daily_batch_flags.csv"),
 		WeeklyBatchFlagsPath: filepath.Join(*outDir, "weekly_batch_flags.csv"),
 		GraphWindowSeconds:   *window,
 		MaxAccounts:          *maxAccounts,
+	}
+	if *rawInput != "" {
+		measured, err := batchsim.RunCurrency(config)
+		if err != nil {
+			fail(err)
+		}
+		if err = batchsim.WriteCurrencyMetrics(filepath.Join(*outDir, "currency_metrics.json"), measured); err != nil {
+			fail(err)
+		}
+		encoded, _ := json.MarshalIndent(measured, "", "  ")
+		fmt.Printf("Currency-aware M6 complete:\n%s\n", encoded)
+		return
 	}
 	_, streamErr := os.Stat(config.StreamingFlagsPath)
 	_, dailyErr := os.Stat(config.DailyBatchFlagsPath)

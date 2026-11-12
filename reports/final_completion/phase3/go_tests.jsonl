@@ -1,0 +1,741 @@
+{"Time":"2026-11-12T21:47:39.951938+05:30","Action":"start","Package":"upishield/cmd/api"}
+{"Time":"2026-11-12T21:47:39.95233+05:30","Action":"start","Package":"upishield/cmd/batchsim"}
+{"Time":"2026-11-12T21:47:39.952382+05:30","Action":"output","Package":"upishield/cmd/batchsim","Output":"?   \tupishield/cmd/batchsim\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:39.952427+05:30","Action":"skip","Package":"upishield/cmd/batchsim","Elapsed":0}
+{"Time":"2026-11-12T21:47:39.952404+05:30","Action":"start","Package":"upishield/cmd/dashboarddemo"}
+{"Time":"2026-11-12T21:47:39.952466+05:30","Action":"start","Package":"upishield/cmd/deliverybench"}
+{"Time":"2026-11-12T21:47:39.952474+05:30","Action":"output","Package":"upishield/cmd/deliverybench","Output":"?   \tupishield/cmd/deliverybench\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:39.952488+05:30","Action":"skip","Package":"upishield/cmd/deliverybench","Elapsed":0}
+{"Time":"2026-11-12T21:47:39.952505+05:30","Action":"start","Package":"upishield/cmd/eventtime"}
+{"Time":"2026-11-12T21:47:39.952551+05:30","Action":"start","Package":"upishield/cmd/eventtimev2"}
+{"Time":"2026-11-12T21:47:39.952604+05:30","Action":"output","Package":"upishield/cmd/eventtimev2","Output":"?   \tupishield/cmd/eventtimev2\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:39.952622+05:30","Action":"start","Package":"upishield/cmd/flagreplay"}
+{"Time":"2026-11-12T21:47:39.952637+05:30","Action":"skip","Package":"upishield/cmd/eventtimev2","Elapsed":0}
+{"Time":"2026-11-12T21:47:39.95265+05:30","Action":"output","Package":"upishield/cmd/flagreplay","Output":"?   \tupishield/cmd/flagreplay\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:39.952657+05:30","Action":"start","Package":"upishield/cmd/graph"}
+{"Time":"2026-11-12T21:47:39.952728+05:30","Action":"output","Package":"upishield/cmd/graph","Output":"?   \tupishield/cmd/graph\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:39.952723+05:30","Action":"skip","Package":"upishield/cmd/flagreplay","Elapsed":0}
+{"Time":"2026-11-12T21:47:39.952745+05:30","Action":"skip","Package":"upishield/cmd/graph","Elapsed":0}
+{"Time":"2026-11-12T21:47:39.952789+05:30","Action":"start","Package":"upishield/cmd/observabilityaudit"}
+{"Time":"2026-11-12T21:47:39.953001+05:30","Action":"start","Package":"upishield/cmd/patternablation"}
+{"Time":"2026-11-12T21:47:39.953061+05:30","Action":"output","Package":"upishield/cmd/patternablation","Output":"?   \tupishield/cmd/patternablation\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:39.953095+05:30","Action":"skip","Package":"upishield/cmd/patternablation","Elapsed":0}
+{"Time":"2026-11-12T21:47:39.953248+05:30","Action":"start","Package":"upishield/cmd/preprocess"}
+{"Time":"2026-11-12T21:47:39.95346+05:30","Action":"start","Package":"upishield/cmd/replayer"}
+{"Time":"2026-11-12T21:47:39.953419+05:30","Action":"output","Package":"upishield/cmd/preprocess","Output":"?   \tupishield/cmd/preprocess\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:39.953527+05:30","Action":"skip","Package":"upishield/cmd/preprocess","Elapsed":0}
+{"Time":"2026-11-12T21:47:39.95353+05:30","Action":"output","Package":"upishield/cmd/replayer","Output":"?   \tupishield/cmd/replayer\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:39.953559+05:30","Action":"skip","Package":"upishield/cmd/replayer","Elapsed":0}
+{"Time":"2026-11-12T21:47:39.953593+05:30","Action":"start","Package":"upishield/cmd/riskbench"}
+{"Time":"2026-11-12T21:47:39.953642+05:30","Action":"output","Package":"upishield/cmd/riskbench","Output":"?   \tupishield/cmd/riskbench\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:39.953679+05:30","Action":"skip","Package":"upishield/cmd/riskbench","Elapsed":0}
+{"Time":"2026-11-12T21:47:39.953684+05:30","Action":"start","Package":"upishield/cmd/streamer"}
+{"Time":"2026-11-12T21:47:39.953824+05:30","Action":"start","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/cmd/amlsimcross"}
+{"Time":"2026-11-12T21:47:39.954142+05:30","Action":"start","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/temporal_window_sensitivity/cmd/windowreplay"}
+{"Time":"2026-11-12T21:47:40.068492+05:30","Action":"start","Package":"upishield/experimental/completionphase2"}
+{"Time":"2026-11-12T21:47:40.068529+05:30","Action":"output","Package":"upishield/experimental/completionphase2","Output":"?   \tupishield/experimental/completionphase2\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:40.068538+05:30","Action":"skip","Package":"upishield/experimental/completionphase2","Elapsed":0}
+{"Time":"2026-11-12T21:47:40.068549+05:30","Action":"start","Package":"upishield/experimental/completionphase2/cmd"}
+{"Time":"2026-11-12T21:47:40.068555+05:30","Action":"output","Package":"upishield/experimental/completionphase2/cmd","Output":"?   \tupishield/experimental/completionphase2/cmd\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:40.068565+05:30","Action":"skip","Package":"upishield/experimental/completionphase2/cmd","Elapsed":0}
+{"Time":"2026-11-12T21:47:40.06857+05:30","Action":"start","Package":"upishield/experimental/completionphase3"}
+{"Time":"2026-11-12T21:47:40.068575+05:30","Action":"output","Package":"upishield/experimental/completionphase3","Output":"?   \tupishield/experimental/completionphase3\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:40.06858+05:30","Action":"skip","Package":"upishield/experimental/completionphase3","Elapsed":0}
+{"Time":"2026-11-12T21:47:40.068588+05:30","Action":"start","Package":"upishield/experimental/completionphase3/cmd"}
+{"Time":"2026-11-12T21:47:40.068594+05:30","Action":"output","Package":"upishield/experimental/completionphase3/cmd","Output":"?   \tupishield/experimental/completionphase3/cmd\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:40.068598+05:30","Action":"skip","Package":"upishield/experimental/completionphase3/cmd","Elapsed":0}
+{"Time":"2026-11-12T21:47:40.068607+05:30","Action":"start","Package":"upishield/experimental/phase1b"}
+{"Time":"2026-11-12T21:47:40.387288+05:30","Action":"run","Package":"upishield/cmd/eventtime","Test":"TestEventTimeModelMatchesPythonPredictions"}
+{"Time":"2026-11-12T21:47:40.388984+05:30","Action":"output","Package":"upishield/cmd/eventtime","Test":"TestEventTimeModelMatchesPythonPredictions","Output":"=== RUN   TestEventTimeModelMatchesPythonPredictions\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:40.420475+05:30","Action":"output","Package":"upishield/cmd/eventtime","Test":"TestEventTimeModelMatchesPythonPredictions","Output":"    event_time_parity_test.go:74: compared 200 event-time samples; max absolute error 2.22e-16 (tolerance 1.0e-12)\n"}
+{"Time":"2026-11-12T21:47:40.420523+05:30","Action":"output","Package":"upishield/cmd/eventtime","Test":"TestEventTimeModelMatchesPythonPredictions","Output":"--- PASS: TestEventTimeModelMatchesPythonPredictions (0.03s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:40.420536+05:30","Action":"pass","Package":"upishield/cmd/eventtime","Test":"TestEventTimeModelMatchesPythonPredictions","Elapsed":0.03}
+{"Time":"2026-11-12T21:47:40.420557+05:30","Action":"run","Package":"upishield/cmd/eventtime","Test":"TestBatchReplayWritesTimestampSourceOrderAndIsolatedFeatures"}
+{"Time":"2026-11-12T21:47:40.420562+05:30","Action":"output","Package":"upishield/cmd/eventtime","Test":"TestBatchReplayWritesTimestampSourceOrderAndIsolatedFeatures","Output":"=== RUN   TestBatchReplayWritesTimestampSourceOrderAndIsolatedFeatures\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:40.423587+05:30","Action":"output","Package":"upishield/cmd/eventtime","Test":"TestBatchReplayWritesTimestampSourceOrderAndIsolatedFeatures","Output":"--- PASS: TestBatchReplayWritesTimestampSourceOrderAndIsolatedFeatures (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:40.423599+05:30","Action":"pass","Package":"upishield/cmd/eventtime","Test":"TestBatchReplayWritesTimestampSourceOrderAndIsolatedFeatures","Elapsed":0}
+{"Time":"2026-11-12T21:47:40.423607+05:30","Action":"run","Package":"upishield/cmd/eventtime","Test":"TestWatermarkModeReportsLateRowsWithoutApplyingThem"}
+{"Time":"2026-11-12T21:47:40.423613+05:30","Action":"output","Package":"upishield/cmd/eventtime","Test":"TestWatermarkModeReportsLateRowsWithoutApplyingThem","Output":"=== RUN   TestWatermarkModeReportsLateRowsWithoutApplyingThem\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:40.425564+05:30","Action":"output","Package":"upishield/cmd/eventtime","Test":"TestWatermarkModeReportsLateRowsWithoutApplyingThem","Output":"--- PASS: TestWatermarkModeReportsLateRowsWithoutApplyingThem (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:40.425572+05:30","Action":"pass","Package":"upishield/cmd/eventtime","Test":"TestWatermarkModeReportsLateRowsWithoutApplyingThem","Elapsed":0}
+{"Time":"2026-11-12T21:47:40.425577+05:30","Action":"output","Package":"upishield/cmd/eventtime","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:40.426516+05:30","Action":"output","Package":"upishield/cmd/eventtime","Output":"ok  \tupishield/cmd/eventtime\t0.474s\n"}
+{"Time":"2026-11-12T21:47:40.426561+05:30","Action":"pass","Package":"upishield/cmd/eventtime","Elapsed":0.474}
+{"Time":"2026-11-12T21:47:40.427455+05:30","Action":"start","Package":"upishield/experimental/phase1b/cmd"}
+{"Time":"2026-11-12T21:47:40.42747+05:30","Action":"output","Package":"upishield/experimental/phase1b/cmd","Output":"?   \tupishield/experimental/phase1b/cmd\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:40.427483+05:30","Action":"skip","Package":"upishield/experimental/phase1b/cmd","Elapsed":0}
+{"Time":"2026-11-12T21:47:40.427495+05:30","Action":"start","Package":"upishield/experimental/phase1b/runner"}
+{"Time":"2026-11-12T21:47:40.427501+05:30","Action":"output","Package":"upishield/experimental/phase1b/runner","Output":"?   \tupishield/experimental/phase1b/runner\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:40.427507+05:30","Action":"skip","Package":"upishield/experimental/phase1b/runner","Elapsed":0}
+{"Time":"2026-11-12T21:47:40.427513+05:30","Action":"start","Package":"upishield/experimental/phase3"}
+{"Time":"2026-11-12T21:47:41.074782+05:30","Action":"run","Package":"upishield/cmd/dashboarddemo","Test":"TestReadinessCompletesBeforeReplay"}
+{"Time":"2026-11-12T21:47:41.074892+05:30","Action":"output","Package":"upishield/cmd/dashboarddemo","Test":"TestReadinessCompletesBeforeReplay","Output":"=== RUN   TestReadinessCompletesBeforeReplay\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.076141+05:30","Action":"output","Package":"upishield/cmd/dashboarddemo","Test":"TestReadinessCompletesBeforeReplay","Output":"--- PASS: TestReadinessCompletesBeforeReplay (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.076162+05:30","Action":"pass","Package":"upishield/cmd/dashboarddemo","Test":"TestReadinessCompletesBeforeReplay","Elapsed":0}
+{"Time":"2026-11-12T21:47:41.076175+05:30","Action":"run","Package":"upishield/cmd/dashboarddemo","Test":"TestSeededDemoCandidateReachesSSEHub"}
+{"Time":"2026-11-12T21:47:41.07619+05:30","Action":"output","Package":"upishield/cmd/dashboarddemo","Test":"TestSeededDemoCandidateReachesSSEHub","Output":"=== RUN   TestSeededDemoCandidateReachesSSEHub\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.076238+05:30","Action":"output","Package":"upishield/cmd/dashboarddemo","Test":"TestSeededDemoCandidateReachesSSEHub","Output":"--- PASS: TestSeededDemoCandidateReachesSSEHub (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.076248+05:30","Action":"pass","Package":"upishield/cmd/dashboarddemo","Test":"TestSeededDemoCandidateReachesSSEHub","Elapsed":0}
+{"Time":"2026-11-12T21:47:41.076255+05:30","Action":"run","Package":"upishield/cmd/dashboarddemo","Test":"TestCSVReplayReachesInMemoryStore"}
+{"Time":"2026-11-12T21:47:41.076261+05:30","Action":"output","Package":"upishield/cmd/dashboarddemo","Test":"TestCSVReplayReachesInMemoryStore","Output":"=== RUN   TestCSVReplayReachesInMemoryStore\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.077363+05:30","Action":"output","Package":"upishield/cmd/dashboarddemo","Test":"TestCSVReplayReachesInMemoryStore","Output":"--- PASS: TestCSVReplayReachesInMemoryStore (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.07737+05:30","Action":"pass","Package":"upishield/cmd/dashboarddemo","Test":"TestCSVReplayReachesInMemoryStore","Elapsed":0}
+{"Time":"2026-11-12T21:47:41.077387+05:30","Action":"run","Package":"upishield/cmd/dashboarddemo","Test":"TestInvalidCSVFailsClearly"}
+{"Time":"2026-11-12T21:47:41.077392+05:30","Action":"output","Package":"upishield/cmd/dashboarddemo","Test":"TestInvalidCSVFailsClearly","Output":"=== RUN   TestInvalidCSVFailsClearly\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.078584+05:30","Action":"output","Package":"upishield/cmd/dashboarddemo","Test":"TestInvalidCSVFailsClearly","Output":"--- PASS: TestInvalidCSVFailsClearly (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.07892+05:30","Action":"pass","Package":"upishield/cmd/dashboarddemo","Test":"TestInvalidCSVFailsClearly","Elapsed":0}
+{"Time":"2026-11-12T21:47:41.078928+05:30","Action":"run","Package":"upishield/cmd/dashboarddemo","Test":"TestGracefulShutdownReturns"}
+{"Time":"2026-11-12T21:47:41.078933+05:30","Action":"output","Package":"upishield/cmd/dashboarddemo","Test":"TestGracefulShutdownReturns","Output":"=== RUN   TestGracefulShutdownReturns\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.07894+05:30","Action":"output","Package":"upishield/cmd/dashboarddemo","Test":"TestGracefulShutdownReturns","Output":"--- PASS: TestGracefulShutdownReturns (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.078945+05:30","Action":"pass","Package":"upishield/cmd/dashboarddemo","Test":"TestGracefulShutdownReturns","Elapsed":0}
+{"Time":"2026-11-12T21:47:41.07895+05:30","Action":"output","Package":"upishield/cmd/dashboarddemo","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.0793+05:30","Action":"output","Package":"upishield/cmd/dashboarddemo","Output":"ok  \tupishield/cmd/dashboarddemo\t1.127s\n"}
+{"Time":"2026-11-12T21:47:41.079313+05:30","Action":"pass","Package":"upishield/cmd/dashboarddemo","Elapsed":1.127}
+{"Time":"2026-11-12T21:47:41.080478+05:30","Action":"start","Package":"upishield/experimental/phase3/cmd"}
+{"Time":"2026-11-12T21:47:41.885028+05:30","Action":"run","Package":"upishield/cmd/api","Test":"TestRedisOperationFailureFallsBackWithoutLosingSSE"}
+{"Time":"2026-11-12T21:47:41.885151+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestRedisOperationFailureFallsBackWithoutLosingSSE","Output":"=== RUN   TestRedisOperationFailureFallsBackWithoutLosingSSE\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.887126+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestRedisOperationFailureFallsBackWithoutLosingSSE","Output":"--- PASS: TestRedisOperationFailureFallsBackWithoutLosingSSE (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.887146+05:30","Action":"pass","Package":"upishield/cmd/api","Test":"TestRedisOperationFailureFallsBackWithoutLosingSSE","Elapsed":0}
+{"Time":"2026-11-12T21:47:41.887173+05:30","Action":"run","Package":"upishield/cmd/api","Test":"TestInMemoryFallbackAndHealth"}
+{"Time":"2026-11-12T21:47:41.887185+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestInMemoryFallbackAndHealth","Output":"=== RUN   TestInMemoryFallbackAndHealth\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.887248+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestInMemoryFallbackAndHealth","Output":"--- PASS: TestInMemoryFallbackAndHealth (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.88726+05:30","Action":"pass","Package":"upishield/cmd/api","Test":"TestInMemoryFallbackAndHealth","Elapsed":0}
+{"Time":"2026-11-12T21:47:41.887267+05:30","Action":"run","Package":"upishield/cmd/api","Test":"TestDashboardAndStaticAssets"}
+{"Time":"2026-11-12T21:47:41.887273+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestDashboardAndStaticAssets","Output":"=== RUN   TestDashboardAndStaticAssets\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.890324+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestDashboardAndStaticAssets","Output":"--- PASS: TestDashboardAndStaticAssets (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.890335+05:30","Action":"pass","Package":"upishield/cmd/api","Test":"TestDashboardAndStaticAssets","Elapsed":0}
+{"Time":"2026-11-12T21:47:41.890363+05:30","Action":"run","Package":"upishield/cmd/api","Test":"TestPostValidationAndSafeDecision"}
+{"Time":"2026-11-12T21:47:41.89037+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestPostValidationAndSafeDecision","Output":"=== RUN   TestPostValidationAndSafeDecision\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.890496+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestPostValidationAndSafeDecision","Output":"--- PASS: TestPostValidationAndSafeDecision (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.890506+05:30","Action":"pass","Package":"upishield/cmd/api","Test":"TestPostValidationAndSafeDecision","Elapsed":0}
+{"Time":"2026-11-12T21:47:41.890512+05:30","Action":"run","Package":"upishield/cmd/api","Test":"TestSSEHeadersAndFlagDelivery"}
+{"Time":"2026-11-12T21:47:41.890518+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestSSEHeadersAndFlagDelivery","Output":"=== RUN   TestSSEHeadersAndFlagDelivery\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.890652+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestSSEHeadersAndFlagDelivery","Output":"--- PASS: TestSSEHeadersAndFlagDelivery (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.890661+05:30","Action":"pass","Package":"upishield/cmd/api","Test":"TestSSEHeadersAndFlagDelivery","Elapsed":0}
+{"Time":"2026-11-12T21:47:41.890667+05:30","Action":"run","Package":"upishield/cmd/api","Test":"TestRecentFlagsAndBoundedHistory"}
+{"Time":"2026-11-12T21:47:41.890673+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestRecentFlagsAndBoundedHistory","Output":"=== RUN   TestRecentFlagsAndBoundedHistory\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.890849+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestRecentFlagsAndBoundedHistory","Output":"--- PASS: TestRecentFlagsAndBoundedHistory (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.890859+05:30","Action":"pass","Package":"upishield/cmd/api","Test":"TestRecentFlagsAndBoundedHistory","Elapsed":0}
+{"Time":"2026-11-12T21:47:41.890865+05:30","Action":"run","Package":"upishield/cmd/api","Test":"TestReplayPostsToHTTPServer"}
+{"Time":"2026-11-12T21:47:41.89087+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestReplayPostsToHTTPServer","Output":"=== RUN   TestReplayPostsToHTTPServer\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.892074+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestReplayPostsToHTTPServer","Output":"--- PASS: TestReplayPostsToHTTPServer (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.89209+05:30","Action":"pass","Package":"upishield/cmd/api","Test":"TestReplayPostsToHTTPServer","Elapsed":0}
+{"Time":"2026-11-12T21:47:41.892095+05:30","Action":"run","Package":"upishield/cmd/api","Test":"TestRiskCompatibilityAndNoAutomaticActionPath"}
+{"Time":"2026-11-12T21:47:41.8921+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestRiskCompatibilityAndNoAutomaticActionPath","Output":"=== RUN   TestRiskCompatibilityAndNoAutomaticActionPath\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.892218+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestRiskCompatibilityAndNoAutomaticActionPath","Output":"--- PASS: TestRiskCompatibilityAndNoAutomaticActionPath (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.892226+05:30","Action":"pass","Package":"upishield/cmd/api","Test":"TestRiskCompatibilityAndNoAutomaticActionPath","Elapsed":0}
+{"Time":"2026-11-12T21:47:41.892257+05:30","Action":"run","Package":"upishield/cmd/api","Test":"TestSSEReaderFormat"}
+{"Time":"2026-11-12T21:47:41.892262+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestSSEReaderFormat","Output":"=== RUN   TestSSEReaderFormat\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.892277+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestSSEReaderFormat","Output":"--- PASS: TestSSEReaderFormat (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:41.892294+05:30","Action":"pass","Package":"upishield/cmd/api","Test":"TestSSEReaderFormat","Elapsed":0}
+{"Time":"2026-11-12T21:47:41.892299+05:30","Action":"run","Package":"upishield/cmd/api","Test":"TestUnavailableRedisAtStartupSelectsMemory"}
+{"Time":"2026-11-12T21:47:41.892303+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestUnavailableRedisAtStartupSelectsMemory","Output":"=== RUN   TestUnavailableRedisAtStartupSelectsMemory\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.212772+05:30","Action":"run","Package":"upishield/cmd/observabilityaudit","Test":"TestHistoryCountsBeforeApply"}
+{"Time":"2026-11-12T21:47:42.212915+05:30","Action":"output","Package":"upishield/cmd/observabilityaudit","Test":"TestHistoryCountsBeforeApply","Output":"=== RUN   TestHistoryCountsBeforeApply\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.212955+05:30","Action":"output","Package":"upishield/cmd/observabilityaudit","Test":"TestHistoryCountsBeforeApply","Output":"--- PASS: TestHistoryCountsBeforeApply (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.21297+05:30","Action":"pass","Package":"upishield/cmd/observabilityaudit","Test":"TestHistoryCountsBeforeApply","Elapsed":0}
+{"Time":"2026-11-12T21:47:42.212986+05:30","Action":"run","Package":"upishield/cmd/observabilityaudit","Test":"TestQuantilesSortValues"}
+{"Time":"2026-11-12T21:47:42.212994+05:30","Action":"output","Package":"upishield/cmd/observabilityaudit","Test":"TestQuantilesSortValues","Output":"=== RUN   TestQuantilesSortValues\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.213005+05:30","Action":"output","Package":"upishield/cmd/observabilityaudit","Test":"TestQuantilesSortValues","Output":"--- PASS: TestQuantilesSortValues (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.21302+05:30","Action":"pass","Package":"upishield/cmd/observabilityaudit","Test":"TestQuantilesSortValues","Elapsed":0}
+{"Time":"2026-11-12T21:47:42.21303+05:30","Action":"run","Package":"upishield/cmd/observabilityaudit","Test":"TestReasonFlagsAreStable"}
+{"Time":"2026-11-12T21:47:42.213038+05:30","Action":"output","Package":"upishield/cmd/observabilityaudit","Test":"TestReasonFlagsAreStable","Output":"=== RUN   TestReasonFlagsAreStable\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.213047+05:30","Action":"output","Package":"upishield/cmd/observabilityaudit","Test":"TestReasonFlagsAreStable","Output":"--- PASS: TestReasonFlagsAreStable (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.213057+05:30","Action":"pass","Package":"upishield/cmd/observabilityaudit","Test":"TestReasonFlagsAreStable","Elapsed":0}
+{"Time":"2026-11-12T21:47:42.213065+05:30","Action":"output","Package":"upishield/cmd/observabilityaudit","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.213894+05:30","Action":"output","Package":"upishield/cmd/observabilityaudit","Output":"ok  \tupishield/cmd/observabilityaudit\t2.261s\n"}
+{"Time":"2026-11-12T21:47:42.213928+05:30","Action":"pass","Package":"upishield/cmd/observabilityaudit","Elapsed":2.261}
+{"Time":"2026-11-12T21:47:42.215337+05:30","Action":"start","Package":"upishield/internal/api"}
+{"Time":"2026-11-12T21:47:42.302363+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestUnavailableRedisAtStartupSelectsMemory","Output":"redis: 2026/11/12 21:47:42 pool.go:770: redis: connection pool: failed to dial after 5 attempts: dial tcp 127.0.0.1:1: connect: connection refused\n"}
+{"Time":"2026-11-12T21:47:42.549767+05:30","Action":"run","Package":"upishield/cmd/streamer","Test":"TestMLPositiveCandidateGetsDeterministicBehaviorReasons"}
+{"Time":"2026-11-12T21:47:42.549917+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestMLPositiveCandidateGetsDeterministicBehaviorReasons","Output":"=== RUN   TestMLPositiveCandidateGetsDeterministicBehaviorReasons\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.549976+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestMLPositiveCandidateGetsDeterministicBehaviorReasons","Output":"--- PASS: TestMLPositiveCandidateGetsDeterministicBehaviorReasons (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.55003+05:30","Action":"pass","Package":"upishield/cmd/streamer","Test":"TestMLPositiveCandidateGetsDeterministicBehaviorReasons","Elapsed":0}
+{"Time":"2026-11-12T21:47:42.550057+05:30","Action":"run","Package":"upishield/cmd/streamer","Test":"TestRulePatternAloneBelowThresholdDoesNotCreateAlert"}
+{"Time":"2026-11-12T21:47:42.550066+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestRulePatternAloneBelowThresholdDoesNotCreateAlert","Output":"=== RUN   TestRulePatternAloneBelowThresholdDoesNotCreateAlert\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.550088+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestRulePatternAloneBelowThresholdDoesNotCreateAlert","Output":"--- PASS: TestRulePatternAloneBelowThresholdDoesNotCreateAlert (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.550098+05:30","Action":"pass","Package":"upishield/cmd/streamer","Test":"TestRulePatternAloneBelowThresholdDoesNotCreateAlert","Elapsed":0}
+{"Time":"2026-11-12T21:47:42.550116+05:30","Action":"run","Package":"upishield/cmd/streamer","Test":"TestLightGBM4PredictionsMatchPython"}
+{"Time":"2026-11-12T21:47:42.550127+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestLightGBM4PredictionsMatchPython","Output":"=== RUN   TestLightGBM4PredictionsMatchPython\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.551584+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestLightGBM4PredictionsMatchPython","Output":"    lightgbm_v4_parity_test.go:70: compared 4 fixed Python samples; max absolute difference 0 (tolerance 1.0e-12)\n"}
+{"Time":"2026-11-12T21:47:42.551616+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestLightGBM4PredictionsMatchPython","Output":"--- PASS: TestLightGBM4PredictionsMatchPython (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.551664+05:30","Action":"pass","Package":"upishield/cmd/streamer","Test":"TestLightGBM4PredictionsMatchPython","Elapsed":0}
+{"Time":"2026-11-12T21:47:42.551676+05:30","Action":"run","Package":"upishield/cmd/streamer","Test":"TestLightGBM4LinearTreesAreRejected"}
+{"Time":"2026-11-12T21:47:42.551686+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestLightGBM4LinearTreesAreRejected","Output":"=== RUN   TestLightGBM4LinearTreesAreRejected\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.553138+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestLightGBM4LinearTreesAreRejected","Output":"--- PASS: TestLightGBM4LinearTreesAreRejected (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.553146+05:30","Action":"pass","Package":"upishield/cmd/streamer","Test":"TestLightGBM4LinearTreesAreRejected","Elapsed":0}
+{"Time":"2026-11-12T21:47:42.553152+05:30","Action":"run","Package":"upishield/cmd/streamer","Test":"TestTrainedModelPredictionsMatchPython"}
+{"Time":"2026-11-12T21:47:42.553158+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestTrainedModelPredictionsMatchPython","Output":"=== RUN   TestTrainedModelPredictionsMatchPython\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.556831+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestTrainedModelPredictionsMatchPython","Output":"    lightgbm_v4_parity_test.go:131: compared 6 trained-model Python samples; max absolute difference 1.08e-19 (tolerance 1.0e-12)\n"}
+{"Time":"2026-11-12T21:47:42.556854+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestTrainedModelPredictionsMatchPython","Output":"--- PASS: TestTrainedModelPredictionsMatchPython (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.556865+05:30","Action":"pass","Package":"upishield/cmd/streamer","Test":"TestTrainedModelPredictionsMatchPython","Elapsed":0}
+{"Time":"2026-11-12T21:47:42.556882+05:30","Action":"run","Package":"upishield/cmd/streamer","Test":"TestPrecomputedScoringMatchesExistingInferencePath"}
+{"Time":"2026-11-12T21:47:42.556906+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestPrecomputedScoringMatchesExistingInferencePath","Output":"=== RUN   TestPrecomputedScoringMatchesExistingInferencePath\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.559489+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestPrecomputedScoringMatchesExistingInferencePath","Output":"--- PASS: TestPrecomputedScoringMatchesExistingInferencePath (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.559502+05:30","Action":"pass","Package":"upishield/cmd/streamer","Test":"TestPrecomputedScoringMatchesExistingInferencePath","Elapsed":0}
+{"Time":"2026-11-12T21:47:42.55951+05:30","Action":"run","Package":"upishield/cmd/streamer","Test":"TestPrecomputedScoringRejectsRowCountMismatch"}
+{"Time":"2026-11-12T21:47:42.559518+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestPrecomputedScoringRejectsRowCountMismatch","Output":"=== RUN   TestPrecomputedScoringRejectsRowCountMismatch\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.56269+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestPrecomputedScoringRejectsRowCountMismatch","Output":"--- PASS: TestPrecomputedScoringRejectsRowCountMismatch (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.562703+05:30","Action":"pass","Package":"upishield/cmd/streamer","Test":"TestPrecomputedScoringRejectsRowCountMismatch","Elapsed":0}
+{"Time":"2026-11-12T21:47:42.562712+05:30","Action":"run","Package":"upishield/cmd/streamer","Test":"TestCurrentModelReleaseIsManualReviewOnly"}
+{"Time":"2026-11-12T21:47:42.562718+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestCurrentModelReleaseIsManualReviewOnly","Output":"=== RUN   TestCurrentModelReleaseIsManualReviewOnly\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.562863+05:30","Action":"output","Package":"upishield/cmd/streamer","Test":"TestCurrentModelReleaseIsManualReviewOnly","Output":"--- PASS: TestCurrentModelReleaseIsManualReviewOnly (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.562871+05:30","Action":"pass","Package":"upishield/cmd/streamer","Test":"TestCurrentModelReleaseIsManualReviewOnly","Elapsed":0}
+{"Time":"2026-11-12T21:47:42.562879+05:30","Action":"output","Package":"upishield/cmd/streamer","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.564039+05:30","Action":"output","Package":"upishield/cmd/streamer","Output":"ok  \tupishield/cmd/streamer\t2.610s\n"}
+{"Time":"2026-11-12T21:47:42.564063+05:30","Action":"pass","Package":"upishield/cmd/streamer","Elapsed":2.61}
+{"Time":"2026-11-12T21:47:42.565198+05:30","Action":"start","Package":"upishield/internal/batchsim"}
+{"Time":"2026-11-12T21:47:42.740068+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestUnavailableRedisAtStartupSelectsMemory","Output":"redis: 2026/11/12 21:47:42 pool.go:770: redis: connection pool: failed to dial after 5 attempts: dial tcp 127.0.0.1:1: connect: connection refused\n"}
+{"Time":"2026-11-12T21:47:42.897248+05:30","Action":"run","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/temporal_window_sensitivity/cmd/windowreplay","Test":"TestReplayStopsAtValidationEndWithoutParsingConfirmationRow"}
+{"Time":"2026-11-12T21:47:42.897433+05:30","Action":"output","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/temporal_window_sensitivity/cmd/windowreplay","Test":"TestReplayStopsAtValidationEndWithoutParsingConfirmationRow","Output":"=== RUN   TestReplayStopsAtValidationEndWithoutParsingConfirmationRow\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.901163+05:30","Action":"output","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/temporal_window_sensitivity/cmd/windowreplay","Test":"TestReplayStopsAtValidationEndWithoutParsingConfirmationRow","Output":"--- PASS: TestReplayStopsAtValidationEndWithoutParsingConfirmationRow (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.901201+05:30","Action":"pass","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/temporal_window_sensitivity/cmd/windowreplay","Test":"TestReplayStopsAtValidationEndWithoutParsingConfirmationRow","Elapsed":0}
+{"Time":"2026-11-12T21:47:42.901278+05:30","Action":"run","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/temporal_window_sensitivity/cmd/windowreplay","Test":"TestSameTimestampSignalsUsePreGroupState"}
+{"Time":"2026-11-12T21:47:42.901291+05:30","Action":"output","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/temporal_window_sensitivity/cmd/windowreplay","Test":"TestSameTimestampSignalsUsePreGroupState","Output":"=== RUN   TestSameTimestampSignalsUsePreGroupState\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.901312+05:30","Action":"output","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/temporal_window_sensitivity/cmd/windowreplay","Test":"TestSameTimestampSignalsUsePreGroupState","Output":"--- PASS: TestSameTimestampSignalsUsePreGroupState (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.901325+05:30","Action":"pass","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/temporal_window_sensitivity/cmd/windowreplay","Test":"TestSameTimestampSignalsUsePreGroupState","Elapsed":0}
+{"Time":"2026-11-12T21:47:42.901351+05:30","Action":"output","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/temporal_window_sensitivity/cmd/windowreplay","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:42.902172+05:30","Action":"output","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/temporal_window_sensitivity/cmd/windowreplay","Output":"ok  \tupishield/event_time_v3/causal_transaction_attribute_ablation/temporal_window_sensitivity/cmd/windowreplay\t2.948s\n"}
+{"Time":"2026-11-12T21:47:42.9022+05:30","Action":"pass","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/temporal_window_sensitivity/cmd/windowreplay","Elapsed":2.948}
+{"Time":"2026-11-12T21:47:42.903651+05:30","Action":"start","Package":"upishield/internal/detectors"}
+{"Time":"2026-11-12T21:47:43.183536+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestUnavailableRedisAtStartupSelectsMemory","Output":"redis: 2026/11/12 21:47:43 pool.go:770: redis: connection pool: failed to dial after 5 attempts: dial tcp 127.0.0.1:1: connect: connection refused\n"}
+{"Time":"2026-11-12T21:47:43.212843+05:30","Action":"run","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/cmd/amlsimcross","Test":"TestSameTimestampRowsDoNotSeeEachOther"}
+{"Time":"2026-11-12T21:47:43.212982+05:30","Action":"output","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/cmd/amlsimcross","Test":"TestSameTimestampRowsDoNotSeeEachOther","Output":"=== RUN   TestSameTimestampRowsDoNotSeeEachOther\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.213041+05:30","Action":"output","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/cmd/amlsimcross","Test":"TestSameTimestampRowsDoNotSeeEachOther","Output":"--- PASS: TestSameTimestampRowsDoNotSeeEachOther (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.213056+05:30","Action":"pass","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/cmd/amlsimcross","Test":"TestSameTimestampRowsDoNotSeeEachOther","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.213076+05:30","Action":"run","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/cmd/amlsimcross","Test":"TestSignalScoringHasNoLabelInput"}
+{"Time":"2026-11-12T21:47:43.213088+05:30","Action":"output","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/cmd/amlsimcross","Test":"TestSignalScoringHasNoLabelInput","Output":"=== RUN   TestSignalScoringHasNoLabelInput\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.213099+05:30","Action":"output","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/cmd/amlsimcross","Test":"TestSignalScoringHasNoLabelInput","Output":"--- PASS: TestSignalScoringHasNoLabelInput (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.213148+05:30","Action":"pass","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/cmd/amlsimcross","Test":"TestSignalScoringHasNoLabelInput","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.213159+05:30","Action":"output","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/cmd/amlsimcross","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.213966+05:30","Action":"output","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/cmd/amlsimcross","Output":"ok  \tupishield/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/cmd/amlsimcross\t3.260s\n"}
+{"Time":"2026-11-12T21:47:43.214011+05:30","Action":"pass","Package":"upishield/event_time_v3/causal_transaction_attribute_ablation/amlsim_cross_generator/cmd/amlsimcross","Elapsed":3.26}
+{"Time":"2026-11-12T21:47:43.215561+05:30","Action":"start","Package":"upishield/internal/eventtime"}
+{"Time":"2026-11-12T21:47:43.590086+05:30","Action":"run","Package":"upishield/experimental/phase1b","Test":"TestRulePassAndOneFanSuffice"}
+{"Time":"2026-11-12T21:47:43.590254+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestRulePassAndOneFanSuffice","Output":"=== RUN   TestRulePassAndOneFanSuffice\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590326+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestRulePassAndOneFanSuffice","Output":"--- PASS: TestRulePassAndOneFanSuffice (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590341+05:30","Action":"pass","Package":"upishield/experimental/phase1b","Test":"TestRulePassAndOneFanSuffice","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.59036+05:30","Action":"run","Package":"upishield/experimental/phase1b","Test":"TestRuleThresholdAndRecencyBoundaries"}
+{"Time":"2026-11-12T21:47:43.590368+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestRuleThresholdAndRecencyBoundaries","Output":"=== RUN   TestRuleThresholdAndRecencyBoundaries\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590391+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestRuleThresholdAndRecencyBoundaries","Output":"--- PASS: TestRuleThresholdAndRecencyBoundaries (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590406+05:30","Action":"pass","Package":"upishield/experimental/phase1b","Test":"TestRuleThresholdAndRecencyBoundaries","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.590424+05:30","Action":"run","Package":"upishield/experimental/phase1b","Test":"TestRuleIgnoresLabelsAndIdentifiers"}
+{"Time":"2026-11-12T21:47:43.590433+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestRuleIgnoresLabelsAndIdentifiers","Output":"=== RUN   TestRuleIgnoresLabelsAndIdentifiers\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590443+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestRuleIgnoresLabelsAndIdentifiers","Output":"--- PASS: TestRuleIgnoresLabelsAndIdentifiers (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590452+05:30","Action":"pass","Package":"upishield/experimental/phase1b","Test":"TestRuleIgnoresLabelsAndIdentifiers","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.590462+05:30","Action":"run","Package":"upishield/experimental/phase1b","Test":"TestRuleMotifUnionNotAllSignals"}
+{"Time":"2026-11-12T21:47:43.59047+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestRuleMotifUnionNotAllSignals","Output":"=== RUN   TestRuleMotifUnionNotAllSignals\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.59048+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestRuleMotifUnionNotAllSignals","Output":"--- PASS: TestRuleMotifUnionNotAllSignals (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590527+05:30","Action":"pass","Package":"upishield/experimental/phase1b","Test":"TestRuleMotifUnionNotAllSignals","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.590538+05:30","Action":"run","Package":"upishield/experimental/phase1b","Test":"TestRuleRepeatedSampleAndDiversity"}
+{"Time":"2026-11-12T21:47:43.590546+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestRuleRepeatedSampleAndDiversity","Output":"=== RUN   TestRuleRepeatedSampleAndDiversity\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590557+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestRuleRepeatedSampleAndDiversity","Output":"--- PASS: TestRuleRepeatedSampleAndDiversity (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590566+05:30","Action":"pass","Package":"upishield/experimental/phase1b","Test":"TestRuleRepeatedSampleAndDiversity","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.590574+05:30","Action":"run","Package":"upishield/experimental/phase1b","Test":"TestCooldownCausalAndCurrencySeparated"}
+{"Time":"2026-11-12T21:47:43.590582+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestCooldownCausalAndCurrencySeparated","Output":"=== RUN   TestCooldownCausalAndCurrencySeparated\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590607+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestCooldownCausalAndCurrencySeparated","Output":"--- PASS: TestCooldownCausalAndCurrencySeparated (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590617+05:30","Action":"pass","Package":"upishield/experimental/phase1b","Test":"TestCooldownCausalAndCurrencySeparated","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.590625+05:30","Action":"run","Package":"upishield/experimental/phase1b","Test":"TestInstrumentationPreservesTimestampIsolation"}
+{"Time":"2026-11-12T21:47:43.590633+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestInstrumentationPreservesTimestampIsolation","Output":"=== RUN   TestInstrumentationPreservesTimestampIsolation\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590664+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestInstrumentationPreservesTimestampIsolation","Output":"--- PASS: TestInstrumentationPreservesTimestampIsolation (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590677+05:30","Action":"pass","Package":"upishield/experimental/phase1b","Test":"TestInstrumentationPreservesTimestampIsolation","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.59069+05:30","Action":"run","Package":"upishield/experimental/phase1b","Test":"TestProbeFutureAndLabelIndependence"}
+{"Time":"2026-11-12T21:47:43.590702+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestProbeFutureAndLabelIndependence","Output":"=== RUN   TestProbeFutureAndLabelIndependence\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590716+05:30","Action":"output","Package":"upishield/experimental/phase1b","Test":"TestProbeFutureAndLabelIndependence","Output":"--- PASS: TestProbeFutureAndLabelIndependence (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.590736+05:30","Action":"pass","Package":"upishield/experimental/phase1b","Test":"TestProbeFutureAndLabelIndependence","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.590748+05:30","Action":"output","Package":"upishield/experimental/phase1b","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.591528+05:30","Action":"output","Package":"upishield/experimental/phase1b","Output":"ok  \tupishield/experimental/phase1b\t3.523s\n"}
+{"Time":"2026-11-12T21:47:43.591568+05:30","Action":"pass","Package":"upishield/experimental/phase1b","Elapsed":3.523}
+{"Time":"2026-11-12T21:47:43.593187+05:30","Action":"start","Package":"upishield/internal/eventtimev2"}
+{"Time":"2026-11-12T21:47:43.660696+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestUnavailableRedisAtStartupSelectsMemory","Output":"redis: 2026/11/12 21:47:43 pool.go:770: redis: connection pool: failed to dial after 5 attempts: dial tcp 127.0.0.1:1: connect: connection refused\n"}
+{"Time":"2026-11-12T21:47:43.660944+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestUnavailableRedisAtStartupSelectsMemory","Output":"--- PASS: TestUnavailableRedisAtStartupSelectsMemory (1.77s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.660982+05:30","Action":"pass","Package":"upishield/cmd/api","Test":"TestUnavailableRedisAtStartupSelectsMemory","Elapsed":1.77}
+{"Time":"2026-11-12T21:47:43.661022+05:30","Action":"run","Package":"upishield/cmd/api","Test":"TestRedisBackedRiskAndCompatibleRoutes"}
+{"Time":"2026-11-12T21:47:43.661044+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestRedisBackedRiskAndCompatibleRoutes","Output":"=== RUN   TestRedisBackedRiskAndCompatibleRoutes\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.665083+05:30","Action":"output","Package":"upishield/cmd/api","Test":"TestRedisBackedRiskAndCompatibleRoutes","Output":"--- PASS: TestRedisBackedRiskAndCompatibleRoutes (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.665125+05:30","Action":"pass","Package":"upishield/cmd/api","Test":"TestRedisBackedRiskAndCompatibleRoutes","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.665143+05:30","Action":"output","Package":"upishield/cmd/api","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.667607+05:30","Action":"output","Package":"upishield/cmd/api","Output":"ok  \tupishield/cmd/api\t3.715s\n"}
+{"Time":"2026-11-12T21:47:43.667643+05:30","Action":"pass","Package":"upishield/cmd/api","Elapsed":3.716}
+{"Time":"2026-11-12T21:47:43.670607+05:30","Action":"start","Package":"upishield/internal/flagreplay"}
+{"Time":"2026-11-12T21:47:43.670629+05:30","Action":"output","Package":"upishield/internal/flagreplay","Output":"?   \tupishield/internal/flagreplay\t[no test files]\n"}
+{"Time":"2026-11-12T21:47:43.670651+05:30","Action":"skip","Package":"upishield/internal/flagreplay","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.670674+05:30","Action":"start","Package":"upishield/internal/flags"}
+{"Time":"2026-11-12T21:47:43.94439+05:30","Action":"run","Package":"upishield/experimental/phase3","Test":"TestStaleExpiryBoundariesAndIsolation"}
+{"Time":"2026-11-12T21:47:43.944561+05:30","Action":"output","Package":"upishield/experimental/phase3","Test":"TestStaleExpiryBoundariesAndIsolation","Output":"=== RUN   TestStaleExpiryBoundariesAndIsolation\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.945221+05:30","Action":"output","Package":"upishield/experimental/phase3","Test":"TestStaleExpiryBoundariesAndIsolation","Output":"--- PASS: TestStaleExpiryBoundariesAndIsolation (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.945248+05:30","Action":"pass","Package":"upishield/experimental/phase3","Test":"TestStaleExpiryBoundariesAndIsolation","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.945268+05:30","Action":"run","Package":"upishield/experimental/phase3","Test":"TestCurrenciesAndCrossCurrencySettlement"}
+{"Time":"2026-11-12T21:47:43.945277+05:30","Action":"output","Package":"upishield/experimental/phase3","Test":"TestCurrenciesAndCrossCurrencySettlement","Output":"=== RUN   TestCurrenciesAndCrossCurrencySettlement\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.945367+05:30","Action":"output","Package":"upishield/experimental/phase3","Test":"TestCurrenciesAndCrossCurrencySettlement","Output":"--- PASS: TestCurrenciesAndCrossCurrencySettlement (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.945383+05:30","Action":"pass","Package":"upishield/experimental/phase3","Test":"TestCurrenciesAndCrossCurrencySettlement","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.945401+05:30","Action":"run","Package":"upishield/experimental/phase3","Test":"TestFutureLabelInvarianceDeterminismAndSchema"}
+{"Time":"2026-11-12T21:47:43.945408+05:30","Action":"output","Package":"upishield/experimental/phase3","Test":"TestFutureLabelInvarianceDeterminismAndSchema","Output":"=== RUN   TestFutureLabelInvarianceDeterminismAndSchema\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.945892+05:30","Action":"output","Package":"upishield/experimental/phase3","Test":"TestFutureLabelInvarianceDeterminismAndSchema","Output":"--- PASS: TestFutureLabelInvarianceDeterminismAndSchema (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.945905+05:30","Action":"pass","Package":"upishield/experimental/phase3","Test":"TestFutureLabelInvarianceDeterminismAndSchema","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.945913+05:30","Action":"run","Package":"upishield/experimental/phase3","Test":"TestFixedPointOverflowAndSelfTransfers"}
+{"Time":"2026-11-12T21:47:43.945919+05:30","Action":"output","Package":"upishield/experimental/phase3","Test":"TestFixedPointOverflowAndSelfTransfers","Output":"=== RUN   TestFixedPointOverflowAndSelfTransfers\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.946145+05:30","Action":"output","Package":"upishield/experimental/phase3","Test":"TestFixedPointOverflowAndSelfTransfers","Output":"--- PASS: TestFixedPointOverflowAndSelfTransfers (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.946176+05:30","Action":"pass","Package":"upishield/experimental/phase3","Test":"TestFixedPointOverflowAndSelfTransfers","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.94619+05:30","Action":"run","Package":"upishield/experimental/phase3","Test":"TestHistoricalReferenceOracle"}
+{"Time":"2026-11-12T21:47:43.9462+05:30","Action":"output","Package":"upishield/experimental/phase3","Test":"TestHistoricalReferenceOracle","Output":"=== RUN   TestHistoricalReferenceOracle\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.960529+05:30","Action":"output","Package":"upishield/experimental/phase3","Test":"TestHistoricalReferenceOracle","Output":"--- PASS: TestHistoricalReferenceOracle (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.960562+05:30","Action":"pass","Package":"upishield/experimental/phase3","Test":"TestHistoricalReferenceOracle","Elapsed":0.01}
+{"Time":"2026-11-12T21:47:43.960573+05:30","Action":"run","Package":"upishield/experimental/phase3","Test":"TestZeroInboundMissingValuesAndDuplicatePositions"}
+{"Time":"2026-11-12T21:47:43.96058+05:30","Action":"output","Package":"upishield/experimental/phase3","Test":"TestZeroInboundMissingValuesAndDuplicatePositions","Output":"=== RUN   TestZeroInboundMissingValuesAndDuplicatePositions\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.96069+05:30","Action":"output","Package":"upishield/experimental/phase3","Test":"TestZeroInboundMissingValuesAndDuplicatePositions","Output":"--- PASS: TestZeroInboundMissingValuesAndDuplicatePositions (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.9607+05:30","Action":"pass","Package":"upishield/experimental/phase3","Test":"TestZeroInboundMissingValuesAndDuplicatePositions","Elapsed":0}
+{"Time":"2026-11-12T21:47:43.960706+05:30","Action":"output","Package":"upishield/experimental/phase3","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:43.961756+05:30","Action":"output","Package":"upishield/experimental/phase3","Output":"ok  \tupishield/experimental/phase3\t3.534s\n"}
+{"Time":"2026-11-12T21:47:43.961771+05:30","Action":"pass","Package":"upishield/experimental/phase3","Elapsed":3.534}
+{"Time":"2026-11-12T21:47:43.962863+05:30","Action":"start","Package":"upishield/internal/graph"}
+{"Time":"2026-11-12T21:47:44.28179+05:30","Action":"run","Package":"upishield/experimental/phase3/cmd","Test":"TestRawSourceIdentityCurrencyAndStableOrder"}
+{"Time":"2026-11-12T21:47:44.281963+05:30","Action":"output","Package":"upishield/experimental/phase3/cmd","Test":"TestRawSourceIdentityCurrencyAndStableOrder","Output":"=== RUN   TestRawSourceIdentityCurrencyAndStableOrder\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:44.284623+05:30","Action":"output","Package":"upishield/experimental/phase3/cmd","Test":"TestRawSourceIdentityCurrencyAndStableOrder","Output":"--- PASS: TestRawSourceIdentityCurrencyAndStableOrder (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:44.28466+05:30","Action":"pass","Package":"upishield/experimental/phase3/cmd","Test":"TestRawSourceIdentityCurrencyAndStableOrder","Elapsed":0}
+{"Time":"2026-11-12T21:47:44.284715+05:30","Action":"run","Package":"upishield/experimental/phase3/cmd","Test":"TestSplitManifestPopulationAndGroupGuards"}
+{"Time":"2026-11-12T21:47:44.284727+05:30","Action":"output","Package":"upishield/experimental/phase3/cmd","Test":"TestSplitManifestPopulationAndGroupGuards","Output":"=== RUN   TestSplitManifestPopulationAndGroupGuards\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:44.286118+05:30","Action":"output","Package":"upishield/experimental/phase3/cmd","Test":"TestSplitManifestPopulationAndGroupGuards","Output":"--- PASS: TestSplitManifestPopulationAndGroupGuards (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:44.286132+05:30","Action":"pass","Package":"upishield/experimental/phase3/cmd","Test":"TestSplitManifestPopulationAndGroupGuards","Elapsed":0}
+{"Time":"2026-11-12T21:47:44.286142+05:30","Action":"output","Package":"upishield/experimental/phase3/cmd","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:44.287199+05:30","Action":"output","Package":"upishield/experimental/phase3/cmd","Output":"ok  \tupishield/experimental/phase3/cmd\t3.207s\n"}
+{"Time":"2026-11-12T21:47:44.287226+05:30","Action":"pass","Package":"upishield/experimental/phase3/cmd","Elapsed":3.207}
+{"Time":"2026-11-12T21:47:44.288512+05:30","Action":"start","Package":"upishield/internal/replayer"}
+{"Time":"2026-11-12T21:47:45.038614+05:30","Action":"run","Package":"upishield/internal/api","Test":"TestHTTPReconnectReplayStableIDsAndExplicitGap"}
+{"Time":"2026-11-12T21:47:45.038732+05:30","Action":"output","Package":"upishield/internal/api","Test":"TestHTTPReconnectReplayStableIDsAndExplicitGap","Output":"=== RUN   TestHTTPReconnectReplayStableIDsAndExplicitGap\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.094808+05:30","Action":"output","Package":"upishield/internal/api","Test":"TestHTTPReconnectReplayStableIDsAndExplicitGap","Output":"--- PASS: TestHTTPReconnectReplayStableIDsAndExplicitGap (0.06s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.09489+05:30","Action":"pass","Package":"upishield/internal/api","Test":"TestHTTPReconnectReplayStableIDsAndExplicitGap","Elapsed":0.06}
+{"Time":"2026-11-12T21:47:45.094946+05:30","Action":"run","Package":"upishield/internal/api","Test":"TestSnapshotCursorAndExpiredFlags"}
+{"Time":"2026-11-12T21:47:45.09496+05:30","Action":"output","Package":"upishield/internal/api","Test":"TestSnapshotCursorAndExpiredFlags","Output":"=== RUN   TestSnapshotCursorAndExpiredFlags\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.117223+05:30","Action":"output","Package":"upishield/internal/api","Test":"TestSnapshotCursorAndExpiredFlags","Output":"--- PASS: TestSnapshotCursorAndExpiredFlags (0.02s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.117311+05:30","Action":"pass","Package":"upishield/internal/api","Test":"TestSnapshotCursorAndExpiredFlags","Elapsed":0.02}
+{"Time":"2026-11-12T21:47:45.117344+05:30","Action":"run","Package":"upishield/internal/api","Test":"TestExpiredRetainedEventIsNotReplayedAsActive"}
+{"Time":"2026-11-12T21:47:45.117364+05:30","Action":"output","Package":"upishield/internal/api","Test":"TestExpiredRetainedEventIsNotReplayedAsActive","Output":"=== RUN   TestExpiredRetainedEventIsNotReplayedAsActive\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.170751+05:30","Action":"output","Package":"upishield/internal/api","Test":"TestExpiredRetainedEventIsNotReplayedAsActive","Output":"--- PASS: TestExpiredRetainedEventIsNotReplayedAsActive (0.05s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.170809+05:30","Action":"pass","Package":"upishield/internal/api","Test":"TestExpiredRetainedEventIsNotReplayedAsActive","Elapsed":0.05}
+{"Time":"2026-11-12T21:47:45.170834+05:30","Action":"output","Package":"upishield/internal/api","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.173789+05:30","Action":"output","Package":"upishield/internal/api","Output":"ok  \tupishield/internal/api\t2.958s\n"}
+{"Time":"2026-11-12T21:47:45.173943+05:30","Action":"pass","Package":"upishield/internal/api","Elapsed":2.959}
+{"Time":"2026-11-12T21:47:45.176832+05:30","Action":"start","Package":"upishield/reports/ml/phase2"}
+{"Time":"2026-11-12T21:47:45.890789+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencySynopsisFanPassAndHolding"}
+{"Time":"2026-11-12T21:47:45.890922+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencySynopsisFanPassAndHolding","Output":"=== RUN   TestCurrencySynopsisFanPassAndHolding\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891156+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencySynopsisFanPassAndHolding","Output":"--- PASS: TestCurrencySynopsisFanPassAndHolding (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891178+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencySynopsisFanPassAndHolding","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.891189+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyDistinctPeersNotTransferCounts"}
+{"Time":"2026-11-12T21:47:45.891196+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyDistinctPeersNotTransferCounts","Output":"=== RUN   TestCurrencyDistinctPeersNotTransferCounts\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891267+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyDistinctPeersNotTransferCounts","Output":"--- PASS: TestCurrencyDistinctPeersNotTransferCounts (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891282+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyDistinctPeersNotTransferCounts","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.891291+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencySixHourBoundaryAnd24HourExpiration"}
+{"Time":"2026-11-12T21:47:45.891298+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencySixHourBoundaryAnd24HourExpiration","Output":"=== RUN   TestCurrencySixHourBoundaryAnd24HourExpiration\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891431+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencySixHourBoundaryAnd24HourExpiration","Output":"--- PASS: TestCurrencySixHourBoundaryAnd24HourExpiration (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891455+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencySixHourBoundaryAnd24HourExpiration","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.891463+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencySeparationAndRecordedCredit"}
+{"Time":"2026-11-12T21:47:45.89147+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencySeparationAndRecordedCredit","Output":"=== RUN   TestCurrencySeparationAndRecordedCredit\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891494+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencySeparationAndRecordedCredit","Output":"--- PASS: TestCurrencySeparationAndRecordedCredit (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891505+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencySeparationAndRecordedCredit","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.891517+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyShortHoldBoundaryAndNegativePassThrough"}
+{"Time":"2026-11-12T21:47:45.891525+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyShortHoldBoundaryAndNegativePassThrough","Output":"=== RUN   TestCurrencyShortHoldBoundaryAndNegativePassThrough\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891661+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyShortHoldBoundaryAndNegativePassThrough","Output":"--- PASS: TestCurrencyShortHoldBoundaryAndNegativePassThrough (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891699+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyShortHoldBoundaryAndNegativePassThrough","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.891707+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds"}
+{"Time":"2026-11-12T21:47:45.891714+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds","Output":"=== RUN   TestCurrencyTemporalPositiveNegativeAndHopBounds\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891729+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle2"}
+{"Time":"2026-11-12T21:47:45.891736+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle2","Output":"=== RUN   TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle2\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891747+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle2","Output":"--- PASS: TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle2 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891757+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle2","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.891764+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle3"}
+{"Time":"2026-11-12T21:47:45.89177+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle3","Output":"=== RUN   TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle3\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891802+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle3","Output":"--- PASS: TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle3 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891813+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle3","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.891821+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle4"}
+{"Time":"2026-11-12T21:47:45.891828+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle4","Output":"=== RUN   TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle4\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891858+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle4","Output":"--- PASS: TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle4 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891867+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle4","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.891876+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle5"}
+{"Time":"2026-11-12T21:47:45.891882+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle5","Output":"=== RUN   TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle5\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891946+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle5","Output":"--- PASS: TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle5 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.891972+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds/cycle5","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.89208+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds","Output":"--- PASS: TestCurrencyTemporalPositiveNegativeAndHopBounds (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.892091+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyTemporalPositiveNegativeAndHopBounds","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.892099+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyCycleWindowBoundary"}
+{"Time":"2026-11-12T21:47:45.892106+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyCycleWindowBoundary","Output":"=== RUN   TestCurrencyCycleWindowBoundary\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.892127+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyCycleWindowBoundary","Output":"--- PASS: TestCurrencyCycleWindowBoundary (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.892134+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyCycleWindowBoundary","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.892141+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyFutureLabelAndReplayIndependence"}
+{"Time":"2026-11-12T21:47:45.892147+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyFutureLabelAndReplayIndependence","Output":"=== RUN   TestCurrencyFutureLabelAndReplayIndependence\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.892442+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyFutureLabelAndReplayIndependence","Output":"--- PASS: TestCurrencyFutureLabelAndReplayIndependence (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.892455+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyFutureLabelAndReplayIndependence","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.892464+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencySameGroupCannotCreateFanIn"}
+{"Time":"2026-11-12T21:47:45.89247+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencySameGroupCannotCreateFanIn","Output":"=== RUN   TestCurrencySameGroupCannotCreateFanIn\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.892531+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencySameGroupCannotCreateFanIn","Output":"--- PASS: TestCurrencySameGroupCannotCreateFanIn (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.892542+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencySameGroupCannotCreateFanIn","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.892549+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyExposureUsesEligibleDetectionNotPrelabelFlag"}
+{"Time":"2026-11-12T21:47:45.892556+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyExposureUsesEligibleDetectionNotPrelabelFlag","Output":"=== RUN   TestCurrencyExposureUsesEligibleDetectionNotPrelabelFlag\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.892566+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyExposureUsesEligibleDetectionNotPrelabelFlag","Output":"--- PASS: TestCurrencyExposureUsesEligibleDetectionNotPrelabelFlag (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.892573+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyExposureUsesEligibleDetectionNotPrelabelFlag","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.892591+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyMoneyParsingAndOverflow"}
+{"Time":"2026-11-12T21:47:45.892597+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyMoneyParsingAndOverflow","Output":"=== RUN   TestCurrencyMoneyParsingAndOverflow\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.892663+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyMoneyParsingAndOverflow","Output":"--- PASS: TestCurrencyMoneyParsingAndOverflow (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.892681+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyMoneyParsingAndOverflow","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.892692+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestDailyCloseBeforeEpoch"}
+{"Time":"2026-11-12T21:47:45.892698+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestDailyCloseBeforeEpoch","Output":"=== RUN   TestDailyCloseBeforeEpoch\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.892718+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestDailyCloseBeforeEpoch","Output":"--- PASS: TestDailyCloseBeforeEpoch (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.892725+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestDailyCloseBeforeEpoch","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.892731+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyEndToEndModesAndRefuseOverwrite"}
+{"Time":"2026-11-12T21:47:45.892737+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyEndToEndModesAndRefuseOverwrite","Output":"=== RUN   TestCurrencyEndToEndModesAndRefuseOverwrite\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.930262+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyEndToEndModesAndRefuseOverwrite","Output":"--- PASS: TestCurrencyEndToEndModesAndRefuseOverwrite (0.04s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.930281+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyEndToEndModesAndRefuseOverwrite","Elapsed":0.04}
+{"Time":"2026-11-12T21:47:45.930293+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyRejectMappingCorruption"}
+{"Time":"2026-11-12T21:47:45.930302+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyRejectMappingCorruption","Output":"=== RUN   TestCurrencyRejectMappingCorruption\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.935243+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyRejectMappingCorruption","Output":"--- PASS: TestCurrencyRejectMappingCorruption (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.935259+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyRejectMappingCorruption","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.935269+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyZeroAmountsAndSameTimeIsolationCannotCompletePath"}
+{"Time":"2026-11-12T21:47:45.935276+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyZeroAmountsAndSameTimeIsolationCannotCompletePath","Output":"=== RUN   TestCurrencyZeroAmountsAndSameTimeIsolationCannotCompletePath\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.935306+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyZeroAmountsAndSameTimeIsolationCannotCompletePath","Output":"--- PASS: TestCurrencyZeroAmountsAndSameTimeIsolationCannotCompletePath (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.935317+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyZeroAmountsAndSameTimeIsolationCannotCompletePath","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.935341+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyLargeAggregateRemainsExact"}
+{"Time":"2026-11-12T21:47:45.935349+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyLargeAggregateRemainsExact","Output":"=== RUN   TestCurrencyLargeAggregateRemainsExact\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.935359+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyLargeAggregateRemainsExact","Output":"--- PASS: TestCurrencyLargeAggregateRemainsExact (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.935367+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyLargeAggregateRemainsExact","Elapsed":0}
+{"Time":"2026-11-12T21:47:45.935374+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestCurrencyAwareDetectorThroughRedisAPIAndSSE"}
+{"Time":"2026-11-12T21:47:45.935382+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyAwareDetectorThroughRedisAPIAndSSE","Output":"=== RUN   TestCurrencyAwareDetectorThroughRedisAPIAndSSE\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.941179+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyAwareDetectorThroughRedisAPIAndSSE","Output":"    live_reliability_test.go:98: 6 INR transfers -\u003e causal currency graph -\u003e one 19500 INR candidate -\u003e HTTP/Redis/lookup/SSE; mixed-currency negative has zero candidates; wire_id=98d56548133c441466c7a529:1\n"}
+{"Time":"2026-11-12T21:47:45.992003+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestCurrencyAwareDetectorThroughRedisAPIAndSSE","Output":"--- PASS: TestCurrencyAwareDetectorThroughRedisAPIAndSSE (0.06s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:45.992082+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestCurrencyAwareDetectorThroughRedisAPIAndSSE","Elapsed":0.06}
+{"Time":"2026-11-12T21:47:45.992109+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestModesShareDetectorResultsButAvailabilityDiffers"}
+{"Time":"2026-11-12T21:47:45.992119+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestModesShareDetectorResultsButAvailabilityDiffers","Output":"=== RUN   TestModesShareDetectorResultsButAvailabilityDiffers\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.006614+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestModesShareDetectorResultsButAvailabilityDiffers","Output":"--- PASS: TestModesShareDetectorResultsButAvailabilityDiffers (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.00664+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestModesShareDetectorResultsButAvailabilityDiffers","Elapsed":0.01}
+{"Time":"2026-11-12T21:47:46.006652+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestPassThroughWorkedExampleHasExpectedReasonAndTimeToFlag"}
+{"Time":"2026-11-12T21:47:46.006657+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestPassThroughWorkedExampleHasExpectedReasonAndTimeToFlag","Output":"=== RUN   TestPassThroughWorkedExampleHasExpectedReasonAndTimeToFlag\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.014054+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestPassThroughWorkedExampleHasExpectedReasonAndTimeToFlag","Output":"--- PASS: TestPassThroughWorkedExampleHasExpectedReasonAndTimeToFlag (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.014085+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestPassThroughWorkedExampleHasExpectedReasonAndTimeToFlag","Elapsed":0.01}
+{"Time":"2026-11-12T21:47:46.014099+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary"}
+{"Time":"2026-11-12T21:47:46.014107+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary","Output":"=== RUN   TestWeeklyCloseUsesMondayUTCCalendarBoundary\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.014115+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary/monday_start"}
+{"Time":"2026-11-12T21:47:46.014122+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary/monday_start","Output":"=== RUN   TestWeeklyCloseUsesMondayUTCCalendarBoundary/monday_start\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.01413+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary/monday_start","Output":"--- PASS: TestWeeklyCloseUsesMondayUTCCalendarBoundary/monday_start (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.01414+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary/monday_start","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.014147+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary/sunday_end"}
+{"Time":"2026-11-12T21:47:46.014154+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary/sunday_end","Output":"=== RUN   TestWeeklyCloseUsesMondayUTCCalendarBoundary/sunday_end\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.014161+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary/sunday_end","Output":"--- PASS: TestWeeklyCloseUsesMondayUTCCalendarBoundary/sunday_end (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.014168+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary/sunday_end","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.014177+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary/next_monday"}
+{"Time":"2026-11-12T21:47:46.014184+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary/next_monday","Output":"=== RUN   TestWeeklyCloseUsesMondayUTCCalendarBoundary/next_monday\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.014191+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary/next_monday","Output":"--- PASS: TestWeeklyCloseUsesMondayUTCCalendarBoundary/next_monday (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.014199+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary/next_monday","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.014206+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary","Output":"--- PASS: TestWeeklyCloseUsesMondayUTCCalendarBoundary (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.014215+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestWeeklyCloseUsesMondayUTCCalendarBoundary","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.014221+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestGraphStateCarriesAcrossBatchBoundaryAndSameTimestampIsolated"}
+{"Time":"2026-11-12T21:47:46.014227+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestGraphStateCarriesAcrossBatchBoundaryAndSameTimestampIsolated","Output":"=== RUN   TestGraphStateCarriesAcrossBatchBoundaryAndSameTimestampIsolated\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.023257+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestGraphStateCarriesAcrossBatchBoundaryAndSameTimestampIsolated","Output":"--- PASS: TestGraphStateCarriesAcrossBatchBoundaryAndSameTimestampIsolated (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.023272+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestGraphStateCarriesAcrossBatchBoundaryAndSameTimestampIsolated","Elapsed":0.01}
+{"Time":"2026-11-12T21:47:46.023279+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestWeeklyGraphStateCarriesAcrossMondayBoundary"}
+{"Time":"2026-11-12T21:47:46.023284+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestWeeklyGraphStateCarriesAcrossMondayBoundary","Output":"=== RUN   TestWeeklyGraphStateCarriesAcrossMondayBoundary\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.031249+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestWeeklyGraphStateCarriesAcrossMondayBoundary","Output":"--- PASS: TestWeeklyGraphStateCarriesAcrossMondayBoundary (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.031282+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestWeeklyGraphStateCarriesAcrossMondayBoundary","Elapsed":0.01}
+{"Time":"2026-11-12T21:47:46.031294+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestEscapedMoneyAndAccountTimeDoNotDoubleCount"}
+{"Time":"2026-11-12T21:47:46.031301+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestEscapedMoneyAndAccountTimeDoNotDoubleCount","Output":"=== RUN   TestEscapedMoneyAndAccountTimeDoNotDoubleCount\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.039147+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestEscapedMoneyAndAccountTimeDoNotDoubleCount","Output":"--- PASS: TestEscapedMoneyAndAccountTimeDoNotDoubleCount (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.03917+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestEscapedMoneyAndAccountTimeDoNotDoubleCount","Elapsed":0.01}
+{"Time":"2026-11-12T21:47:46.039182+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestTimeToFlagRequiresDetectionAtOrAfterFirstLabel"}
+{"Time":"2026-11-12T21:47:46.03919+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestTimeToFlagRequiresDetectionAtOrAfterFirstLabel","Output":"=== RUN   TestTimeToFlagRequiresDetectionAtOrAfterFirstLabel\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.039199+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestTimeToFlagRequiresDetectionAtOrAfterFirstLabel","Output":"--- PASS: TestTimeToFlagRequiresDetectionAtOrAfterFirstLabel (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.039207+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestTimeToFlagRequiresDetectionAtOrAfterFirstLabel","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.039215+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestDeterministicOutputAcrossRepeatedRuns"}
+{"Time":"2026-11-12T21:47:46.039222+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestDeterministicOutputAcrossRepeatedRuns","Output":"=== RUN   TestDeterministicOutputAcrossRepeatedRuns\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.054418+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestDeterministicOutputAcrossRepeatedRuns","Output":"--- PASS: TestDeterministicOutputAcrossRepeatedRuns (0.02s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.054452+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestDeterministicOutputAcrossRepeatedRuns","Elapsed":0.02}
+{"Time":"2026-11-12T21:47:46.054465+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestPreLabelDetectionDoesNotReceiveWeeklyTimeToFlagCredit"}
+{"Time":"2026-11-12T21:47:46.054475+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestPreLabelDetectionDoesNotReceiveWeeklyTimeToFlagCredit","Output":"=== RUN   TestPreLabelDetectionDoesNotReceiveWeeklyTimeToFlagCredit\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.054532+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestPreLabelDetectionDoesNotReceiveWeeklyTimeToFlagCredit","Output":"--- PASS: TestPreLabelDetectionDoesNotReceiveWeeklyTimeToFlagCredit (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.054543+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestPreLabelDetectionDoesNotReceiveWeeklyTimeToFlagCredit","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.054552+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestEscapedFlagRequiresStrictlyEarlierAvailability"}
+{"Time":"2026-11-12T21:47:46.054561+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestEscapedFlagRequiresStrictlyEarlierAvailability","Output":"=== RUN   TestEscapedFlagRequiresStrictlyEarlierAvailability\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.054572+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestEscapedFlagRequiresStrictlyEarlierAvailability","Output":"--- PASS: TestEscapedFlagRequiresStrictlyEarlierAvailability (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.054581+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestEscapedFlagRequiresStrictlyEarlierAvailability","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.05459+05:30","Action":"run","Package":"upishield/internal/batchsim","Test":"TestWeeklyFinalPartialWeekIsClosedAtFollowingMonday"}
+{"Time":"2026-11-12T21:47:46.054599+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestWeeklyFinalPartialWeekIsClosedAtFollowingMonday","Output":"=== RUN   TestWeeklyFinalPartialWeekIsClosedAtFollowingMonday\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.062339+05:30","Action":"output","Package":"upishield/internal/batchsim","Test":"TestWeeklyFinalPartialWeekIsClosedAtFollowingMonday","Output":"--- PASS: TestWeeklyFinalPartialWeekIsClosedAtFollowingMonday (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.062367+05:30","Action":"pass","Package":"upishield/internal/batchsim","Test":"TestWeeklyFinalPartialWeekIsClosedAtFollowingMonday","Elapsed":0.01}
+{"Time":"2026-11-12T21:47:46.062379+05:30","Action":"output","Package":"upishield/internal/batchsim","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.064661+05:30","Action":"output","Package":"upishield/internal/batchsim","Output":"ok  \tupishield/internal/batchsim\t3.499s\n"}
+{"Time":"2026-11-12T21:47:46.064691+05:30","Action":"pass","Package":"upishield/internal/batchsim","Elapsed":3.5}
+{"Time":"2026-11-12T21:47:46.198275+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestDetectThreeHopCycle"}
+{"Time":"2026-11-12T21:47:46.198427+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestDetectThreeHopCycle","Output":"=== RUN   TestDetectThreeHopCycle\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198505+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestDetectThreeHopCycle","Output":"--- PASS: TestDetectThreeHopCycle (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198537+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestDetectThreeHopCycle","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.198549+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestDetectFiveHopCycle"}
+{"Time":"2026-11-12T21:47:46.198556+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestDetectFiveHopCycle","Output":"=== RUN   TestDetectFiveHopCycle\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.19857+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestDetectFiveHopCycle","Output":"--- PASS: TestDetectFiveHopCycle (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198583+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestDetectFiveHopCycle","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.19859+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestDetectForwardingChain"}
+{"Time":"2026-11-12T21:47:46.198597+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestDetectForwardingChain","Output":"=== RUN   TestDetectForwardingChain\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198609+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestDetectForwardingChain","Output":"--- PASS: TestDetectForwardingChain (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198627+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestDetectForwardingChain","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.198636+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsRejectNonIncreasingTimestamps"}
+{"Time":"2026-11-12T21:47:46.198642+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsRejectNonIncreasingTimestamps","Output":"=== RUN   TestTemporalPatternsRejectNonIncreasingTimestamps\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198651+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsRejectNonIncreasingTimestamps","Output":"--- PASS: TestTemporalPatternsRejectNonIncreasingTimestamps (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198658+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsRejectNonIncreasingTimestamps","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.198669+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsRejectPathsOutsideWindow"}
+{"Time":"2026-11-12T21:47:46.198676+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsRejectPathsOutsideWindow","Output":"=== RUN   TestTemporalPatternsRejectPathsOutsideWindow\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198685+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsRejectPathsOutsideWindow","Output":"--- PASS: TestTemporalPatternsRejectPathsOutsideWindow (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198692+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsRejectPathsOutsideWindow","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.198699+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestConfigurableWindowFindsPathBetweenOneAndSevenDays"}
+{"Time":"2026-11-12T21:47:46.198706+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestConfigurableWindowFindsPathBetweenOneAndSevenDays","Output":"=== RUN   TestConfigurableWindowFindsPathBetweenOneAndSevenDays\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198729+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestConfigurableWindowFindsPathBetweenOneAndSevenDays","Output":"--- PASS: TestConfigurableWindowFindsPathBetweenOneAndSevenDays (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198737+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestConfigurableWindowFindsPathBetweenOneAndSevenDays","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.198744+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestDefaultTemporalWindowMatchesExplicit24Hours"}
+{"Time":"2026-11-12T21:47:46.19875+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestDefaultTemporalWindowMatchesExplicit24Hours","Output":"=== RUN   TestDefaultTemporalWindowMatchesExplicit24Hours\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198787+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestDefaultTemporalWindowMatchesExplicit24Hours","Output":"--- PASS: TestDefaultTemporalWindowMatchesExplicit24Hours (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198797+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestDefaultTemporalWindowMatchesExplicit24Hours","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.198808+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsRejectBrokenFlowConservation"}
+{"Time":"2026-11-12T21:47:46.198814+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsRejectBrokenFlowConservation","Output":"=== RUN   TestTemporalPatternsRejectBrokenFlowConservation\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198822+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsRejectBrokenFlowConservation","Output":"--- PASS: TestTemporalPatternsRejectBrokenFlowConservation (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198829+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsRejectBrokenFlowConservation","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.198836+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsDoNotReportChainsLongerThanFiveHops"}
+{"Time":"2026-11-12T21:47:46.198843+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsDoNotReportChainsLongerThanFiveHops","Output":"=== RUN   TestTemporalPatternsDoNotReportChainsLongerThanFiveHops\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.19885+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsDoNotReportChainsLongerThanFiveHops","Output":"--- PASS: TestTemporalPatternsDoNotReportChainsLongerThanFiveHops (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198882+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestTemporalPatternsDoNotReportChainsLongerThanFiveHops","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.198889+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestTemporalReasonCodesAreUniqueSortedAndDeterministic"}
+{"Time":"2026-11-12T21:47:46.198896+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestTemporalReasonCodesAreUniqueSortedAndDeterministic","Output":"=== RUN   TestTemporalReasonCodesAreUniqueSortedAndDeterministic\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198905+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestTemporalReasonCodesAreUniqueSortedAndDeterministic","Output":"--- PASS: TestTemporalReasonCodesAreUniqueSortedAndDeterministic (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198912+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestTemporalReasonCodesAreUniqueSortedAndDeterministic","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.19892+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestTemporalSearchStatsCountTimestampAndAmountRejections"}
+{"Time":"2026-11-12T21:47:46.198927+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestTemporalSearchStatsCountTimestampAndAmountRejections","Output":"=== RUN   TestTemporalSearchStatsCountTimestampAndAmountRejections\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198936+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestTemporalSearchStatsCountTimestampAndAmountRejections","Output":"--- PASS: TestTemporalSearchStatsCountTimestampAndAmountRejections (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.198943+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestTemporalSearchStatsCountTimestampAndAmountRejections","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.198966+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestTemporalSearchStatsReportWorkBudgetExhaustion"}
+{"Time":"2026-11-12T21:47:46.198973+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestTemporalSearchStatsReportWorkBudgetExhaustion","Output":"=== RUN   TestTemporalSearchStatsReportWorkBudgetExhaustion\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.20281+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestTemporalSearchStatsReportWorkBudgetExhaustion","Output":"--- PASS: TestTemporalSearchStatsReportWorkBudgetExhaustion (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.202833+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestTemporalSearchStatsReportWorkBudgetExhaustion","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.202844+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestExplainMLCandidateUsesObservableConditionsAndStableCodes"}
+{"Time":"2026-11-12T21:47:46.202851+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestExplainMLCandidateUsesObservableConditionsAndStableCodes","Output":"=== RUN   TestExplainMLCandidateUsesObservableConditionsAndStableCodes\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.202879+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestExplainMLCandidateUsesObservableConditionsAndStableCodes","Output":"--- PASS: TestExplainMLCandidateUsesObservableConditionsAndStableCodes (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.202888+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestExplainMLCandidateUsesObservableConditionsAndStableCodes","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.202922+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestExplainMLCandidateRejectsWrongFeatureShape"}
+{"Time":"2026-11-12T21:47:46.202931+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestExplainMLCandidateRejectsWrongFeatureShape","Output":"=== RUN   TestExplainMLCandidateRejectsWrongFeatureShape\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.202965+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestExplainMLCandidateRejectsWrongFeatureShape","Output":"--- PASS: TestExplainMLCandidateRejectsWrongFeatureShape (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.202975+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestExplainMLCandidateRejectsWrongFeatureShape","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.202999+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestExtractFeaturesPreservesModelEdgeCountMeaning"}
+{"Time":"2026-11-12T21:47:46.203005+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestExtractFeaturesPreservesModelEdgeCountMeaning","Output":"=== RUN   TestExtractFeaturesPreservesModelEdgeCountMeaning\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.203033+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestExtractFeaturesPreservesModelEdgeCountMeaning","Output":"--- PASS: TestExtractFeaturesPreservesModelEdgeCountMeaning (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.203041+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestExtractFeaturesPreservesModelEdgeCountMeaning","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.203048+05:30","Action":"run","Package":"upishield/internal/detectors","Test":"TestSynopsisPassThroughUsesCurrentEdgeAndRoundsRatio"}
+{"Time":"2026-11-12T21:47:46.203055+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestSynopsisPassThroughUsesCurrentEdgeAndRoundsRatio","Output":"=== RUN   TestSynopsisPassThroughUsesCurrentEdgeAndRoundsRatio\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.203063+05:30","Action":"output","Package":"upishield/internal/detectors","Test":"TestSynopsisPassThroughUsesCurrentEdgeAndRoundsRatio","Output":"--- PASS: TestSynopsisPassThroughUsesCurrentEdgeAndRoundsRatio (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.203086+05:30","Action":"pass","Package":"upishield/internal/detectors","Test":"TestSynopsisPassThroughUsesCurrentEdgeAndRoundsRatio","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.203093+05:30","Action":"output","Package":"upishield/internal/detectors","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.204249+05:30","Action":"output","Package":"upishield/internal/detectors","Output":"ok  \tupishield/internal/detectors\t3.300s\n"}
+{"Time":"2026-11-12T21:47:46.204276+05:30","Action":"pass","Package":"upishield/internal/detectors","Elapsed":3.301}
+{"Time":"2026-11-12T21:47:46.525196+05:30","Action":"run","Package":"upishield/internal/eventtime","Test":"TestSortTransactionsByTimestampThenSourceRow"}
+{"Time":"2026-11-12T21:47:46.52538+05:30","Action":"output","Package":"upishield/internal/eventtime","Test":"TestSortTransactionsByTimestampThenSourceRow","Output":"=== RUN   TestSortTransactionsByTimestampThenSourceRow\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.525442+05:30","Action":"output","Package":"upishield/internal/eventtime","Test":"TestSortTransactionsByTimestampThenSourceRow","Output":"--- PASS: TestSortTransactionsByTimestampThenSourceRow (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.525456+05:30","Action":"pass","Package":"upishield/internal/eventtime","Test":"TestSortTransactionsByTimestampThenSourceRow","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.52547+05:30","Action":"run","Package":"upishield/internal/eventtime","Test":"TestSameTimestampTransactionsSharePreGroupState"}
+{"Time":"2026-11-12T21:47:46.52548+05:30","Action":"output","Package":"upishield/internal/eventtime","Test":"TestSameTimestampTransactionsSharePreGroupState","Output":"=== RUN   TestSameTimestampTransactionsSharePreGroupState\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.525612+05:30","Action":"output","Package":"upishield/internal/eventtime","Test":"TestSameTimestampTransactionsSharePreGroupState","Output":"--- PASS: TestSameTimestampTransactionsSharePreGroupState (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.525628+05:30","Action":"pass","Package":"upishield/internal/eventtime","Test":"TestSameTimestampTransactionsSharePreGroupState","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.525639+05:30","Action":"run","Package":"upishield/internal/eventtime","Test":"TestFutureEventDoesNotAffectEarlierFeatures"}
+{"Time":"2026-11-12T21:47:46.525648+05:30","Action":"output","Package":"upishield/internal/eventtime","Test":"TestFutureEventDoesNotAffectEarlierFeatures","Output":"=== RUN   TestFutureEventDoesNotAffectEarlierFeatures\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.525669+05:30","Action":"output","Package":"upishield/internal/eventtime","Test":"TestFutureEventDoesNotAffectEarlierFeatures","Output":"--- PASS: TestFutureEventDoesNotAffectEarlierFeatures (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.525678+05:30","Action":"pass","Package":"upishield/internal/eventtime","Test":"TestFutureEventDoesNotAffectEarlierFeatures","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.525688+05:30","Action":"run","Package":"upishield/internal/eventtime","Test":"TestWatermarkBufferKeepsTimestampGroupsTogetherAndReportsLate"}
+{"Time":"2026-11-12T21:47:46.525697+05:30","Action":"output","Package":"upishield/internal/eventtime","Test":"TestWatermarkBufferKeepsTimestampGroupsTogetherAndReportsLate","Output":"=== RUN   TestWatermarkBufferKeepsTimestampGroupsTogetherAndReportsLate\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.52575+05:30","Action":"output","Package":"upishield/internal/eventtime","Test":"TestWatermarkBufferKeepsTimestampGroupsTogetherAndReportsLate","Output":"--- PASS: TestWatermarkBufferKeepsTimestampGroupsTogetherAndReportsLate (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.525763+05:30","Action":"pass","Package":"upishield/internal/eventtime","Test":"TestWatermarkBufferKeepsTimestampGroupsTogetherAndReportsLate","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.525774+05:30","Action":"run","Package":"upishield/internal/eventtime","Test":"TestWatermarkBufferCapacityAppliesBackpressureWithoutDropping"}
+{"Time":"2026-11-12T21:47:46.525783+05:30","Action":"output","Package":"upishield/internal/eventtime","Test":"TestWatermarkBufferCapacityAppliesBackpressureWithoutDropping","Output":"=== RUN   TestWatermarkBufferCapacityAppliesBackpressureWithoutDropping\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.525794+05:30","Action":"output","Package":"upishield/internal/eventtime","Test":"TestWatermarkBufferCapacityAppliesBackpressureWithoutDropping","Output":"--- PASS: TestWatermarkBufferCapacityAppliesBackpressureWithoutDropping (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.525822+05:30","Action":"pass","Package":"upishield/internal/eventtime","Test":"TestWatermarkBufferCapacityAppliesBackpressureWithoutDropping","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.525831+05:30","Action":"output","Package":"upishield/internal/eventtime","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.527006+05:30","Action":"output","Package":"upishield/internal/eventtime","Output":"ok  \tupishield/internal/eventtime\t3.311s\n"}
+{"Time":"2026-11-12T21:47:46.527032+05:30","Action":"pass","Package":"upishield/internal/eventtime","Elapsed":3.312}
+{"Time":"2026-11-12T21:47:46.850268+05:30","Action":"run","Package":"upishield/internal/eventtimev2","Test":"TestNoPriorInboundUsesSentinel"}
+{"Time":"2026-11-12T21:47:46.850359+05:30","Action":"output","Package":"upishield/internal/eventtimev2","Test":"TestNoPriorInboundUsesSentinel","Output":"=== RUN   TestNoPriorInboundUsesSentinel\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.850384+05:30","Action":"output","Package":"upishield/internal/eventtimev2","Test":"TestNoPriorInboundUsesSentinel","Output":"--- PASS: TestNoPriorInboundUsesSentinel (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.850396+05:30","Action":"pass","Package":"upishield/internal/eventtimev2","Test":"TestNoPriorInboundUsesSentinel","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.850407+05:30","Action":"run","Package":"upishield/internal/eventtimev2","Test":"TestInboundThenOutgoing"}
+{"Time":"2026-11-12T21:47:46.850414+05:30","Action":"output","Package":"upishield/internal/eventtimev2","Test":"TestInboundThenOutgoing","Output":"=== RUN   TestInboundThenOutgoing\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.850424+05:30","Action":"output","Package":"upishield/internal/eventtimev2","Test":"TestInboundThenOutgoing","Output":"--- PASS: TestInboundThenOutgoing (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.850431+05:30","Action":"pass","Package":"upishield/internal/eventtimev2","Test":"TestInboundThenOutgoing","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.850439+05:30","Action":"run","Package":"upishield/internal/eventtimev2","Test":"TestMultipleInboundAndLookbackEviction"}
+{"Time":"2026-11-12T21:47:46.850445+05:30","Action":"output","Package":"upishield/internal/eventtimev2","Test":"TestMultipleInboundAndLookbackEviction","Output":"=== RUN   TestMultipleInboundAndLookbackEviction\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.850454+05:30","Action":"output","Package":"upishield/internal/eventtimev2","Test":"TestMultipleInboundAndLookbackEviction","Output":"--- PASS: TestMultipleInboundAndLookbackEviction (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.850464+05:30","Action":"pass","Package":"upishield/internal/eventtimev2","Test":"TestMultipleInboundAndLookbackEviction","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.850471+05:30","Action":"run","Package":"upishield/internal/eventtimev2","Test":"TestSameTimestampIsolationAndClipping"}
+{"Time":"2026-11-12T21:47:46.850477+05:30","Action":"output","Package":"upishield/internal/eventtimev2","Test":"TestSameTimestampIsolationAndClipping","Output":"=== RUN   TestSameTimestampIsolationAndClipping\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.850485+05:30","Action":"output","Package":"upishield/internal/eventtimev2","Test":"TestSameTimestampIsolationAndClipping","Output":"--- PASS: TestSameTimestampIsolationAndClipping (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.850491+05:30","Action":"pass","Package":"upishield/internal/eventtimev2","Test":"TestSameTimestampIsolationAndClipping","Elapsed":0}
+{"Time":"2026-11-12T21:47:46.850498+05:30","Action":"output","Package":"upishield/internal/eventtimev2","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:46.851427+05:30","Action":"output","Package":"upishield/internal/eventtimev2","Output":"ok  \tupishield/internal/eventtimev2\t3.258s\n"}
+{"Time":"2026-11-12T21:47:46.851445+05:30","Action":"pass","Package":"upishield/internal/eventtimev2","Elapsed":3.258}
+{"Time":"2026-11-12T21:47:47.274803+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestStoreEvictsOldestAndKeepsRecentOrder"}
+{"Time":"2026-11-12T21:47:47.274939+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestStoreEvictsOldestAndKeepsRecentOrder","Output":"=== RUN   TestStoreEvictsOldestAndKeepsRecentOrder\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.27499+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestStoreEvictsOldestAndKeepsRecentOrder","Output":"--- PASS: TestStoreEvictsOldestAndKeepsRecentOrder (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.275017+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestStoreEvictsOldestAndKeepsRecentOrder","Elapsed":0}
+{"Time":"2026-11-12T21:47:47.275031+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestHubReportsSlowSubscriberDrops"}
+{"Time":"2026-11-12T21:47:47.275039+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestHubReportsSlowSubscriberDrops","Output":"=== RUN   TestHubReportsSlowSubscriberDrops\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.275067+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestHubReportsSlowSubscriberDrops","Output":"--- PASS: TestHubReportsSlowSubscriberDrops (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.275076+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestHubReportsSlowSubscriberDrops","Elapsed":0}
+{"Time":"2026-11-12T21:47:47.27509+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestNormalizeRejectsClientDecision"}
+{"Time":"2026-11-12T21:47:47.275097+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestNormalizeRejectsClientDecision","Output":"=== RUN   TestNormalizeRejectsClientDecision\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.275112+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestNormalizeRejectsClientDecision","Output":"--- PASS: TestNormalizeRejectsClientDecision (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.27512+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestNormalizeRejectsClientDecision","Elapsed":0}
+{"Time":"2026-11-12T21:47:47.275127+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestStoreCannotPersistAutomatedAction"}
+{"Time":"2026-11-12T21:47:47.275134+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestStoreCannotPersistAutomatedAction","Output":"=== RUN   TestStoreCannotPersistAutomatedAction\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.27515+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestStoreCannotPersistAutomatedAction","Output":"--- PASS: TestStoreCannotPersistAutomatedAction (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.275157+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestStoreCannotPersistAutomatedAction","Elapsed":0}
+{"Time":"2026-11-12T21:47:47.275164+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestResilientStoreFallsBackAndKeepsMirroredCandidates"}
+{"Time":"2026-11-12T21:47:47.275189+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestResilientStoreFallsBackAndKeepsMirroredCandidates","Output":"=== RUN   TestResilientStoreFallsBackAndKeepsMirroredCandidates\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.275319+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestResilientStoreFallsBackAndKeepsMirroredCandidates","Output":"--- PASS: TestResilientStoreFallsBackAndKeepsMirroredCandidates (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.27534+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestResilientStoreFallsBackAndKeepsMirroredCandidates","Elapsed":0}
+{"Time":"2026-11-12T21:47:47.275349+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestRedisCandidateStorageAndTTLRefresh"}
+{"Time":"2026-11-12T21:47:47.275355+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestRedisCandidateStorageAndTTLRefresh","Output":"=== RUN   TestRedisCandidateStorageAndTTLRefresh\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.596084+05:30","Action":"run","Package":"upishield/internal/graph","Test":"TestLastExpiredMonetaryEdgeLeavesExactlyZero"}
+{"Time":"2026-11-12T21:47:47.596262+05:30","Action":"output","Package":"upishield/internal/graph","Test":"TestLastExpiredMonetaryEdgeLeavesExactlyZero","Output":"=== RUN   TestLastExpiredMonetaryEdgeLeavesExactlyZero\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.596305+05:30","Action":"output","Package":"upishield/internal/graph","Test":"TestLastExpiredMonetaryEdgeLeavesExactlyZero","Output":"--- PASS: TestLastExpiredMonetaryEdgeLeavesExactlyZero (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.596317+05:30","Action":"pass","Package":"upishield/internal/graph","Test":"TestLastExpiredMonetaryEdgeLeavesExactlyZero","Elapsed":0}
+{"Time":"2026-11-12T21:47:47.596333+05:30","Action":"run","Package":"upishield/internal/graph","Test":"TestSlidingGraphAmountsInsertAndEvict"}
+{"Time":"2026-11-12T21:47:47.596351+05:30","Action":"output","Package":"upishield/internal/graph","Test":"TestSlidingGraphAmountsInsertAndEvict","Output":"=== RUN   TestSlidingGraphAmountsInsertAndEvict\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.596363+05:30","Action":"output","Package":"upishield/internal/graph","Test":"TestSlidingGraphAmountsInsertAndEvict","Output":"--- PASS: TestSlidingGraphAmountsInsertAndEvict (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.596372+05:30","Action":"pass","Package":"upishield/internal/graph","Test":"TestSlidingGraphAmountsInsertAndEvict","Elapsed":0}
+{"Time":"2026-11-12T21:47:47.596383+05:30","Action":"run","Package":"upishield/internal/graph","Test":"TestRepeatedCounterpartyDegreeDecrementsAfterFinalEdge"}
+{"Time":"2026-11-12T21:47:47.59639+05:30","Action":"output","Package":"upishield/internal/graph","Test":"TestRepeatedCounterpartyDegreeDecrementsAfterFinalEdge","Output":"=== RUN   TestRepeatedCounterpartyDegreeDecrementsAfterFinalEdge\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.596403+05:30","Action":"output","Package":"upishield/internal/graph","Test":"TestRepeatedCounterpartyDegreeDecrementsAfterFinalEdge","Output":"--- PASS: TestRepeatedCounterpartyDegreeDecrementsAfterFinalEdge (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.596412+05:30","Action":"pass","Package":"upishield/internal/graph","Test":"TestRepeatedCounterpartyDegreeDecrementsAfterFinalEdge","Elapsed":0}
+{"Time":"2026-11-12T21:47:47.596435+05:30","Action":"run","Package":"upishield/internal/graph","Test":"TestSlidingGraphTotalsAndPeerRefsNeverGoNegative"}
+{"Time":"2026-11-12T21:47:47.596444+05:30","Action":"output","Package":"upishield/internal/graph","Test":"TestSlidingGraphTotalsAndPeerRefsNeverGoNegative","Output":"=== RUN   TestSlidingGraphTotalsAndPeerRefsNeverGoNegative\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.596985+05:30","Action":"output","Package":"upishield/internal/graph","Test":"TestSlidingGraphTotalsAndPeerRefsNeverGoNegative","Output":"--- PASS: TestSlidingGraphTotalsAndPeerRefsNeverGoNegative (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.597005+05:30","Action":"pass","Package":"upishield/internal/graph","Test":"TestSlidingGraphTotalsAndPeerRefsNeverGoNegative","Elapsed":0}
+{"Time":"2026-11-12T21:47:47.597014+05:30","Action":"run","Package":"upishield/internal/graph","Test":"TestSlidingGraphQueueAndAdjacencyStayBoundedAfterEvictions"}
+{"Time":"2026-11-12T21:47:47.597023+05:30","Action":"output","Package":"upishield/internal/graph","Test":"TestSlidingGraphQueueAndAdjacencyStayBoundedAfterEvictions","Output":"=== RUN   TestSlidingGraphQueueAndAdjacencyStayBoundedAfterEvictions\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.598934+05:30","Action":"output","Package":"upishield/internal/graph","Test":"TestSlidingGraphQueueAndAdjacencyStayBoundedAfterEvictions","Output":"--- PASS: TestSlidingGraphQueueAndAdjacencyStayBoundedAfterEvictions (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.598951+05:30","Action":"pass","Package":"upishield/internal/graph","Test":"TestSlidingGraphQueueAndAdjacencyStayBoundedAfterEvictions","Elapsed":0}
+{"Time":"2026-11-12T21:47:47.598959+05:30","Action":"output","Package":"upishield/internal/graph","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:47.599909+05:30","Action":"output","Package":"upishield/internal/graph","Output":"ok  \tupishield/internal/graph\t3.637s\n"}
+{"Time":"2026-11-12T21:47:47.599951+05:30","Action":"pass","Package":"upishield/internal/graph","Elapsed":3.637}
+{"Time":"2026-11-12T21:47:48.004309+05:30","Action":"run","Package":"upishield/internal/replayer","Test":"TestDefaultQueueBurstBackpressureNoLoss"}
+{"Time":"2026-11-12T21:47:48.004389+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestDefaultQueueBurstBackpressureNoLoss","Output":"=== RUN   TestDefaultQueueBurstBackpressureNoLoss\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.037021+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestDefaultQueueBurstBackpressureNoLoss","Output":"--- PASS: TestDefaultQueueBurstBackpressureNoLoss (0.03s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.037087+05:30","Action":"pass","Package":"upishield/internal/replayer","Test":"TestDefaultQueueBurstBackpressureNoLoss","Elapsed":0.03}
+{"Time":"2026-11-12T21:47:48.037125+05:30","Action":"run","Package":"upishield/internal/replayer","Test":"TestQueueCancellationAndConcurrentShutdown"}
+{"Time":"2026-11-12T21:47:48.037138+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestQueueCancellationAndConcurrentShutdown","Output":"=== RUN   TestQueueCancellationAndConcurrentShutdown\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.037187+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestQueueCancellationAndConcurrentShutdown","Output":"--- PASS: TestQueueCancellationAndConcurrentShutdown (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.037201+05:30","Action":"pass","Package":"upishield/internal/replayer","Test":"TestQueueCancellationAndConcurrentShutdown","Elapsed":0}
+{"Time":"2026-11-12T21:47:48.037209+05:30","Action":"run","Package":"upishield/internal/replayer","Test":"TestQueueConcurrentProducersAndClose"}
+{"Time":"2026-11-12T21:47:48.037218+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestQueueConcurrentProducersAndClose","Output":"=== RUN   TestQueueConcurrentProducersAndClose\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.037522+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestQueueConcurrentProducersAndClose","Output":"--- PASS: TestQueueConcurrentProducersAndClose (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.037549+05:30","Action":"pass","Package":"upishield/internal/replayer","Test":"TestQueueConcurrentProducersAndClose","Elapsed":0}
+{"Time":"2026-11-12T21:47:48.037561+05:30","Action":"run","Package":"upishield/internal/replayer","Test":"TestCloseUnblocksPendingAdmissionThenDrains"}
+{"Time":"2026-11-12T21:47:48.037568+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestCloseUnblocksPendingAdmissionThenDrains","Output":"=== RUN   TestCloseUnblocksPendingAdmissionThenDrains\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.037642+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestCloseUnblocksPendingAdmissionThenDrains","Output":"--- PASS: TestCloseUnblocksPendingAdmissionThenDrains (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.037654+05:30","Action":"pass","Package":"upishield/internal/replayer","Test":"TestCloseUnblocksPendingAdmissionThenDrains","Elapsed":0}
+{"Time":"2026-11-12T21:47:48.037663+05:30","Action":"run","Package":"upishield/internal/replayer","Test":"TestReplayRejectsInvalidOrdering"}
+{"Time":"2026-11-12T21:47:48.037669+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestReplayRejectsInvalidOrdering","Output":"=== RUN   TestReplayRejectsInvalidOrdering\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.041251+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestReplayRejectsInvalidOrdering","Output":"--- PASS: TestReplayRejectsInvalidOrdering (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.041275+05:30","Action":"pass","Package":"upishield/internal/replayer","Test":"TestReplayRejectsInvalidOrdering","Elapsed":0}
+{"Time":"2026-11-12T21:47:48.041287+05:30","Action":"run","Package":"upishield/internal/replayer","Test":"TestReplayUsesOnePacingPointPerTimestampGroup"}
+{"Time":"2026-11-12T21:47:48.041295+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestReplayUsesOnePacingPointPerTimestampGroup","Output":"=== RUN   TestReplayUsesOnePacingPointPerTimestampGroup\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.043075+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestReplayUsesOnePacingPointPerTimestampGroup","Output":"--- PASS: TestReplayUsesOnePacingPointPerTimestampGroup (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.043091+05:30","Action":"pass","Package":"upishield/internal/replayer","Test":"TestReplayUsesOnePacingPointPerTimestampGroup","Elapsed":0}
+{"Time":"2026-11-12T21:47:48.043101+05:30","Action":"run","Package":"upishield/internal/replayer","Test":"TestRulesReplayDeliversManualReviewCandidates"}
+{"Time":"2026-11-12T21:47:48.043108+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestRulesReplayDeliversManualReviewCandidates","Output":"=== RUN   TestRulesReplayDeliversManualReviewCandidates\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.045347+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestRulesReplayDeliversManualReviewCandidates","Output":"--- PASS: TestRulesReplayDeliversManualReviewCandidates (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.045362+05:30","Action":"pass","Package":"upishield/internal/replayer","Test":"TestRulesReplayDeliversManualReviewCandidates","Elapsed":0}
+{"Time":"2026-11-12T21:47:48.045376+05:30","Action":"run","Package":"upishield/internal/replayer","Test":"TestHTTPDelivery"}
+{"Time":"2026-11-12T21:47:48.045385+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestHTTPDelivery","Output":"=== RUN   TestHTTPDelivery\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.049682+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestHTTPDelivery","Output":"--- PASS: TestHTTPDelivery (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.0497+05:30","Action":"pass","Package":"upishield/internal/replayer","Test":"TestHTTPDelivery","Elapsed":0}
+{"Time":"2026-11-12T21:47:48.049708+05:30","Action":"run","Package":"upishield/internal/replayer","Test":"TestAsyncSinkIsBounded"}
+{"Time":"2026-11-12T21:47:48.049715+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestAsyncSinkIsBounded","Output":"=== RUN   TestAsyncSinkIsBounded\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.293501+05:30","Action":"run","Package":"upishield/reports/ml/phase2","Test":"TestLegacyStaleStateAndCorrectedExpiry"}
+{"Time":"2026-11-12T21:47:48.293643+05:30","Action":"output","Package":"upishield/reports/ml/phase2","Test":"TestLegacyStaleStateAndCorrectedExpiry","Output":"=== RUN   TestLegacyStaleStateAndCorrectedExpiry\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.293689+05:30","Action":"output","Package":"upishield/reports/ml/phase2","Test":"TestLegacyStaleStateAndCorrectedExpiry","Output":"    window_audit_test.go:36: verified legacy retains expired inbound amount 10; corrected path emits 0\n"}
+{"Time":"2026-11-12T21:47:48.29371+05:30","Action":"output","Package":"upishield/reports/ml/phase2","Test":"TestLegacyStaleStateAndCorrectedExpiry","Output":"--- PASS: TestLegacyStaleStateAndCorrectedExpiry (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.293727+05:30","Action":"pass","Package":"upishield/reports/ml/phase2","Test":"TestLegacyStaleStateAndCorrectedExpiry","Elapsed":0}
+{"Time":"2026-11-12T21:47:48.293738+05:30","Action":"run","Package":"upishield/reports/ml/phase2","Test":"TestCorrectedWindowBoundaryAndSameTimeIsolation"}
+{"Time":"2026-11-12T21:47:48.293746+05:30","Action":"output","Package":"upishield/reports/ml/phase2","Test":"TestCorrectedWindowBoundaryAndSameTimeIsolation","Output":"=== RUN   TestCorrectedWindowBoundaryAndSameTimeIsolation\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.29378+05:30","Action":"output","Package":"upishield/reports/ml/phase2","Test":"TestCorrectedWindowBoundaryAndSameTimeIsolation","Output":"--- PASS: TestCorrectedWindowBoundaryAndSameTimeIsolation (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.293791+05:30","Action":"pass","Package":"upishield/reports/ml/phase2","Test":"TestCorrectedWindowBoundaryAndSameTimeIsolation","Elapsed":0}
+{"Time":"2026-11-12T21:47:48.293799+05:30","Action":"run","Package":"upishield/reports/ml/phase2","Test":"TestCorrectedFutureNoninterferenceDeterminismAndOrdering"}
+{"Time":"2026-11-12T21:47:48.293807+05:30","Action":"output","Package":"upishield/reports/ml/phase2","Test":"TestCorrectedFutureNoninterferenceDeterminismAndOrdering","Output":"=== RUN   TestCorrectedFutureNoninterferenceDeterminismAndOrdering\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.293883+05:30","Action":"output","Package":"upishield/reports/ml/phase2","Test":"TestCorrectedFutureNoninterferenceDeterminismAndOrdering","Output":"--- PASS: TestCorrectedFutureNoninterferenceDeterminismAndOrdering (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.293899+05:30","Action":"pass","Package":"upishield/reports/ml/phase2","Test":"TestCorrectedFutureNoninterferenceDeterminismAndOrdering","Elapsed":0}
+{"Time":"2026-11-12T21:47:48.293907+05:30","Action":"output","Package":"upishield/reports/ml/phase2","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.294762+05:30","Action":"output","Package":"upishield/reports/ml/phase2","Output":"ok  \tupishield/reports/ml/phase2\t3.118s\n"}
+{"Time":"2026-11-12T21:47:48.294797+05:30","Action":"pass","Package":"upishield/reports/ml/phase2","Elapsed":3.118}
+{"Time":"2026-11-12T21:47:48.483448+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestRedisCandidateStorageAndTTLRefresh","Output":"--- PASS: TestRedisCandidateStorageAndTTLRefresh (1.21s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.483512+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestRedisCandidateStorageAndTTLRefresh","Elapsed":1.21}
+{"Time":"2026-11-12T21:47:48.483545+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestRedisDefaultCandidateTTLIs24Hours"}
+{"Time":"2026-11-12T21:47:48.483559+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestRedisDefaultCandidateTTLIs24Hours","Output":"=== RUN   TestRedisDefaultCandidateTTLIs24Hours\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.485322+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestRedisDefaultCandidateTTLIs24Hours","Output":"--- PASS: TestRedisDefaultCandidateTTLIs24Hours (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.485367+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestRedisDefaultCandidateTTLIs24Hours","Elapsed":0}
+{"Time":"2026-11-12T21:47:48.485386+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestRedisCandidateExpiresAndLookupClears"}
+{"Time":"2026-11-12T21:47:48.485396+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestRedisCandidateExpiresAndLookupClears","Output":"=== RUN   TestRedisCandidateExpiresAndLookupClears\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.596288+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestRedisCandidateExpiresAndLookupClears","Output":"--- PASS: TestRedisCandidateExpiresAndLookupClears (0.11s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.596367+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestRedisCandidateExpiresAndLookupClears","Elapsed":0.11}
+{"Time":"2026-11-12T21:47:48.596401+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestRedisRecentExpiryAndRecoveryDoNotExtendTTL"}
+{"Time":"2026-11-12T21:47:48.596423+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestRedisRecentExpiryAndRecoveryDoNotExtendTTL","Output":"=== RUN   TestRedisRecentExpiryAndRecoveryDoNotExtendTTL\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.669903+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestAsyncSinkIsBounded","Output":"--- PASS: TestAsyncSinkIsBounded (0.62s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.67+05:30","Action":"pass","Package":"upishield/internal/replayer","Test":"TestAsyncSinkIsBounded","Elapsed":0.62}
+{"Time":"2026-11-12T21:47:48.670038+05:30","Action":"run","Package":"upishield/internal/replayer","Test":"TestInvalidReplaySpeed"}
+{"Time":"2026-11-12T21:47:48.670061+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestInvalidReplaySpeed","Output":"=== RUN   TestInvalidReplaySpeed\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.670142+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestInvalidReplaySpeed","Output":"--- PASS: TestInvalidReplaySpeed (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.67017+05:30","Action":"pass","Package":"upishield/internal/replayer","Test":"TestInvalidReplaySpeed","Elapsed":0}
+{"Time":"2026-11-12T21:47:48.670189+05:30","Action":"run","Package":"upishield/internal/replayer","Test":"TestRulesExpireBeforeDetectionAndDefaultTo24Hours"}
+{"Time":"2026-11-12T21:47:48.670206+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestRulesExpireBeforeDetectionAndDefaultTo24Hours","Output":"=== RUN   TestRulesExpireBeforeDetectionAndDefaultTo24Hours\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.675534+05:30","Action":"output","Package":"upishield/internal/replayer","Test":"TestRulesExpireBeforeDetectionAndDefaultTo24Hours","Output":"--- PASS: TestRulesExpireBeforeDetectionAndDefaultTo24Hours (0.01s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.675556+05:30","Action":"pass","Package":"upishield/internal/replayer","Test":"TestRulesExpireBeforeDetectionAndDefaultTo24Hours","Elapsed":0.01}
+{"Time":"2026-11-12T21:47:48.675569+05:30","Action":"output","Package":"upishield/internal/replayer","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.678337+05:30","Action":"output","Package":"upishield/internal/replayer","Output":"ok  \tupishield/internal/replayer\t4.390s\n"}
+{"Time":"2026-11-12T21:47:48.678366+05:30","Action":"pass","Package":"upishield/internal/replayer","Elapsed":4.39}
+{"Time":"2026-11-12T21:47:48.801327+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestRedisRecentExpiryAndRecoveryDoNotExtendTTL","Output":"--- PASS: TestRedisRecentExpiryAndRecoveryDoNotExtendTTL (0.20s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.801412+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestRedisRecentExpiryAndRecoveryDoNotExtendTTL","Elapsed":0.2}
+{"Time":"2026-11-12T21:47:48.801442+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestRedisConcurrentWritesPreserveLatestID"}
+{"Time":"2026-11-12T21:47:48.801461+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestRedisConcurrentWritesPreserveLatestID","Output":"=== RUN   TestRedisConcurrentWritesPreserveLatestID\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.83461+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestRedisConcurrentWritesPreserveLatestID","Output":"--- PASS: TestRedisConcurrentWritesPreserveLatestID (0.03s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.834643+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestRedisConcurrentWritesPreserveLatestID","Elapsed":0.03}
+{"Time":"2026-11-12T21:47:48.834653+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestRestartedAPIFallbackCannotReuseAnOlderRedisID"}
+{"Time":"2026-11-12T21:47:48.834701+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestRestartedAPIFallbackCannotReuseAnOlderRedisID","Output":"=== RUN   TestRestartedAPIFallbackCannotReuseAnOlderRedisID\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.836402+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestRestartedAPIFallbackCannotReuseAnOlderRedisID","Output":"--- PASS: TestRestartedAPIFallbackCannotReuseAnOlderRedisID (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.836415+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestRestartedAPIFallbackCannotReuseAnOlderRedisID","Elapsed":0}
+{"Time":"2026-11-12T21:47:48.836423+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestAbsoluteExpiryMirrorDoesNotRefreshOrResurrect"}
+{"Time":"2026-11-12T21:47:48.836428+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestAbsoluteExpiryMirrorDoesNotRefreshOrResurrect","Output":"=== RUN   TestAbsoluteExpiryMirrorDoesNotRefreshOrResurrect\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.895511+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestAbsoluteExpiryMirrorDoesNotRefreshOrResurrect","Output":"--- PASS: TestAbsoluteExpiryMirrorDoesNotRefreshOrResurrect (0.06s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.895524+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestAbsoluteExpiryMirrorDoesNotRefreshOrResurrect","Elapsed":0.06}
+{"Time":"2026-11-12T21:47:48.895534+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestExpiryRefreshRecentAndAccountAgree"}
+{"Time":"2026-11-12T21:47:48.895541+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestExpiryRefreshRecentAndAccountAgree","Output":"=== RUN   TestExpiryRefreshRecentAndAccountAgree\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.969047+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestExpiryRefreshRecentAndAccountAgree","Output":"--- PASS: TestExpiryRefreshRecentAndAccountAgree (0.07s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:48.969119+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestExpiryRefreshRecentAndAccountAgree","Elapsed":0.07}
+{"Time":"2026-11-12T21:47:48.96915+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestFallbackRecoveryPreservesIDsAndExpiry"}
+{"Time":"2026-11-12T21:47:48.96917+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestFallbackRecoveryPreservesIDsAndExpiry","Output":"=== RUN   TestFallbackRecoveryPreservesIDsAndExpiry\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.091362+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestFallbackRecoveryPreservesIDsAndExpiry","Output":"--- PASS: TestFallbackRecoveryPreservesIDsAndExpiry (0.12s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.091408+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestFallbackRecoveryPreservesIDsAndExpiry","Elapsed":0.12}
+{"Time":"2026-11-12T21:47:49.091433+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestConcurrentExpiryReadsWrites"}
+{"Time":"2026-11-12T21:47:49.091451+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestConcurrentExpiryReadsWrites","Output":"=== RUN   TestConcurrentExpiryReadsWrites\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.096447+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestConcurrentExpiryReadsWrites","Output":"--- PASS: TestConcurrentExpiryReadsWrites (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.096467+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestConcurrentExpiryReadsWrites","Elapsed":0}
+{"Time":"2026-11-12T21:47:49.096605+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestReplayOrderingNoDuplicateAndOverflowRecovery"}
+{"Time":"2026-11-12T21:47:49.096651+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestReplayOrderingNoDuplicateAndOverflowRecovery","Output":"=== RUN   TestReplayOrderingNoDuplicateAndOverflowRecovery\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.096672+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestReplayOrderingNoDuplicateAndOverflowRecovery","Output":"--- PASS: TestReplayOrderingNoDuplicateAndOverflowRecovery (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.096686+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestReplayOrderingNoDuplicateAndOverflowRecovery","Elapsed":0}
+{"Time":"2026-11-12T21:47:49.096696+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestReplayWindowExpiredAndRestart"}
+{"Time":"2026-11-12T21:47:49.096704+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestReplayWindowExpiredAndRestart","Output":"=== RUN   TestReplayWindowExpiredAndRestart\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.097122+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestReplayWindowExpiredAndRestart","Output":"--- PASS: TestReplayWindowExpiredAndRestart (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.097138+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestReplayWindowExpiredAndRestart","Elapsed":0}
+{"Time":"2026-11-12T21:47:49.097148+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestReplayAgeExpiry"}
+{"Time":"2026-11-12T21:47:49.097156+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestReplayAgeExpiry","Output":"=== RUN   TestReplayAgeExpiry\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.119239+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestReplayAgeExpiry","Output":"--- PASS: TestReplayAgeExpiry (0.02s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.11927+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestReplayAgeExpiry","Elapsed":0.02}
+{"Time":"2026-11-12T21:47:49.119286+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestConcurrentReplaySubscribeHasNoGapOrDuplicate"}
+{"Time":"2026-11-12T21:47:49.119297+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestConcurrentReplaySubscribeHasNoGapOrDuplicate","Output":"=== RUN   TestConcurrentReplaySubscribeHasNoGapOrDuplicate\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.121085+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestConcurrentReplaySubscribeHasNoGapOrDuplicate","Output":"--- PASS: TestConcurrentReplaySubscribeHasNoGapOrDuplicate (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.121129+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestConcurrentReplaySubscribeHasNoGapOrDuplicate","Elapsed":0}
+{"Time":"2026-11-12T21:47:49.121145+05:30","Action":"run","Package":"upishield/internal/flags","Test":"TestUnverifiedInitialIdentitySequenceRejectsAdmission"}
+{"Time":"2026-11-12T21:47:49.121154+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestUnverifiedInitialIdentitySequenceRejectsAdmission","Output":"=== RUN   TestUnverifiedInitialIdentitySequenceRejectsAdmission\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.121202+05:30","Action":"output","Package":"upishield/internal/flags","Test":"TestUnverifiedInitialIdentitySequenceRejectsAdmission","Output":"--- PASS: TestUnverifiedInitialIdentitySequenceRejectsAdmission (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.12122+05:30","Action":"pass","Package":"upishield/internal/flags","Test":"TestUnverifiedInitialIdentitySequenceRejectsAdmission","Elapsed":0}
+{"Time":"2026-11-12T21:47:49.121231+05:30","Action":"output","Package":"upishield/internal/flags","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-12T21:47:49.123357+05:30","Action":"output","Package":"upishield/internal/flags","Output":"ok  \tupishield/internal/flags\t5.453s\n"}
+{"Time":"2026-11-12T21:47:49.123384+05:30","Action":"pass","Package":"upishield/internal/flags","Elapsed":5.453}

@@ -8,6 +8,19 @@ type CompactTx struct {
 	FromID    uint32
 	ToID      uint32
 	Amount    float64
+	// Optional recorded-ledger sides. Zero values preserve historical semantics.
+	ReceivedAmount         float64
+	SeparateReceivedAmount bool
+	OmitIncoming           bool
+	OmitOutgoing           bool
+}
+
+// IncomingAmount uses the recorded credit value when explicitly supplied.
+func (tx CompactTx) IncomingAmount() float64 {
+	if tx.SeparateReceivedAmount {
+		return tx.ReceivedAmount
+	}
+	return tx.Amount
 }
 
 // ActiveEdge is one transaction that is still inside the rolling source-order
@@ -49,15 +62,15 @@ func ProjectAccountNode(node *AccountNode, accountID uint32, tx CompactTx) Accou
 		return AccountNode{}
 	}
 	projected := *node
-	if tx.FromID == accountID {
+	if tx.FromID == accountID && !tx.OmitOutgoing {
 		projected.OutAmountWindow += tx.Amount
 		projected.OutTxCount++
 		if node.outPeerRefs == nil || node.outPeerRefs[tx.ToID] == 0 {
 			projected.OutDegree++
 		}
 	}
-	if tx.ToID == accountID {
-		projected.InAmountWindow += tx.Amount
+	if tx.ToID == accountID && !tx.OmitIncoming {
+		projected.InAmountWindow += tx.IncomingAmount()
 		projected.InTxCount++
 		projected.LastInTimestamp = tx.Timestamp
 		if node.inPeerRefs == nil || node.inPeerRefs[tx.FromID] == 0 {
@@ -117,80 +130,88 @@ func (g *SlidingGraph) AdvanceTime(timestamp int64) {
 
 func (g *SlidingGraph) add(edge *ActiveEdge) {
 	tx := edge.Transaction
-	from := &g.Nodes[tx.FromID]
-	to := &g.Nodes[tx.ToID]
-
-	from.OutAmountWindow += tx.Amount
-	to.InAmountWindow += tx.Amount
-	from.OutTxCount++
-	to.InTxCount++
-	to.LastInTimestamp = tx.Timestamp
-
-	if from.outPeerRefs == nil {
-		from.outPeerRefs = make(map[uint32]uint32)
+	if !tx.OmitOutgoing {
+		from := &g.Nodes[tx.FromID]
+		from.OutAmountWindow += tx.Amount
+		from.OutTxCount++
+		if from.outPeerRefs == nil {
+			from.outPeerRefs = make(map[uint32]uint32)
+		}
+		if from.outPeerRefs[tx.ToID] == 0 {
+			from.OutDegree++
+		}
+		from.outPeerRefs[tx.ToID]++
+		edge.outNext = from.outHead
+		if from.outHead != nil {
+			from.outHead.outPrev = edge
+		}
+		from.outHead = edge
 	}
-	if from.outPeerRefs[tx.ToID] == 0 {
-		from.OutDegree++
+	if !tx.OmitIncoming {
+		to := &g.Nodes[tx.ToID]
+		to.InAmountWindow += tx.IncomingAmount()
+		to.InTxCount++
+		to.LastInTimestamp = tx.Timestamp
+		if to.inPeerRefs == nil {
+			to.inPeerRefs = make(map[uint32]uint32)
+		}
+		if to.inPeerRefs[tx.FromID] == 0 {
+			to.InDegree++
+		}
+		to.inPeerRefs[tx.FromID]++
+		edge.inNext = to.inHead
+		if to.inHead != nil {
+			to.inHead.inPrev = edge
+		}
+		to.inHead = edge
 	}
-	from.outPeerRefs[tx.ToID]++
-	if to.inPeerRefs == nil {
-		to.inPeerRefs = make(map[uint32]uint32)
-	}
-	if to.inPeerRefs[tx.FromID] == 0 {
-		to.InDegree++
-	}
-	to.inPeerRefs[tx.FromID]++
-
-	edge.outNext = from.outHead
-	if from.outHead != nil {
-		from.outHead.outPrev = edge
-	}
-	from.outHead = edge
-	edge.inNext = to.inHead
-	if to.inHead != nil {
-		to.inHead.inPrev = edge
-	}
-	to.inHead = edge
 }
 
 func (g *SlidingGraph) evict(edge *ActiveEdge) {
 	tx := edge.Transaction
-	from := &g.Nodes[tx.FromID]
-	to := &g.Nodes[tx.ToID]
-
-	from.OutAmountWindow = subtractNonNegative(from.OutAmountWindow, tx.Amount)
-	to.InAmountWindow = subtractNonNegative(to.InAmountWindow, tx.Amount)
-	if from.OutTxCount > 0 {
-		from.OutTxCount--
-	}
-	if to.InTxCount > 0 {
-		to.InTxCount--
-	}
-
-	if edge.outPrev != nil {
-		edge.outPrev.outNext = edge.outNext
-	} else {
-		from.outHead = edge.outNext
-	}
-	if edge.outNext != nil {
-		edge.outNext.outPrev = edge.outPrev
-	}
-	if edge.inPrev != nil {
-		edge.inPrev.inNext = edge.inNext
-	} else {
-		to.inHead = edge.inNext
-		if to.inHead == nil {
-			to.LastInTimestamp = 0
-		} else {
-			to.LastInTimestamp = to.inHead.Transaction.Timestamp
+	if !tx.OmitOutgoing {
+		from := &g.Nodes[tx.FromID]
+		from.OutAmountWindow = subtractNonNegative(from.OutAmountWindow, tx.Amount)
+		if from.OutTxCount > 0 {
+			from.OutTxCount--
 		}
+		if from.OutTxCount == 0 {
+			from.OutAmountWindow = 0
+		}
+		if edge.outPrev != nil {
+			edge.outPrev.outNext = edge.outNext
+		} else {
+			from.outHead = edge.outNext
+		}
+		if edge.outNext != nil {
+			edge.outNext.outPrev = edge.outPrev
+		}
+		decrementPeer(from.outPeerRefs, tx.ToID, &from.OutDegree)
 	}
-	if edge.inNext != nil {
-		edge.inNext.inPrev = edge.inPrev
+	if !tx.OmitIncoming {
+		to := &g.Nodes[tx.ToID]
+		to.InAmountWindow = subtractNonNegative(to.InAmountWindow, tx.IncomingAmount())
+		if to.InTxCount > 0 {
+			to.InTxCount--
+		}
+		if to.InTxCount == 0 {
+			to.InAmountWindow = 0
+		}
+		if edge.inPrev != nil {
+			edge.inPrev.inNext = edge.inNext
+		} else {
+			to.inHead = edge.inNext
+			if to.inHead == nil {
+				to.LastInTimestamp = 0
+			} else {
+				to.LastInTimestamp = to.inHead.Transaction.Timestamp
+			}
+		}
+		if edge.inNext != nil {
+			edge.inNext.inPrev = edge.inPrev
+		}
+		decrementPeer(to.inPeerRefs, tx.FromID, &to.InDegree)
 	}
-
-	decrementPeer(from.outPeerRefs, tx.ToID, &from.OutDegree)
-	decrementPeer(to.inPeerRefs, tx.FromID, &to.InDegree)
 	edge.outPrev, edge.outNext, edge.inPrev, edge.inNext = nil, nil, nil, nil
 }
 

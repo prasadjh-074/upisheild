@@ -1,0 +1,5 @@
+=== RUN   TestCurrencyAwareDetectorThroughRedisAPIAndSSE
+    live_reliability_test.go:98: 6 INR transfers -> causal currency graph -> one 19500 INR candidate -> HTTP/Redis/lookup/SSE; mixed-currency negative has zero candidates; wire_id=b4f937f27a4fc9df4e624df7:1
+--- PASS: TestCurrencyAwareDetectorThroughRedisAPIAndSSE (0.06s)
+PASS
+ok  	upishield/internal/batchsim	0.659s

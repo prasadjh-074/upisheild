@@ -47,7 +47,7 @@ func main() {
 }
 
 func configuredStore(ctx context.Context, redisAddr string, ttl time.Duration, capacity int) (flags.CandidateStore, *flags.RedisStore, error) {
-	memory := flags.NewStore(capacity)
+	memory := flags.NewStoreWithTTL(capacity, ttl)
 	if strings.TrimSpace(redisAddr) == "" {
 		return memory, nil, nil
 	}

@@ -1,0 +1,566 @@
+{
+  "generated_utc": "2026-11-12T16:20:10.585998+00:00",
+  "status": "academic manual-review prototype; not production-ready",
+  "tests": {
+    "Go_passed": 152,
+    "Go_failed": 0,
+    "Go_skipped": 0,
+    "Python_passed": 59,
+    "race_packages_passed": 5,
+    "queue_stress_repetitions": 10
+  },
+  "repaired_default_queue_bursts": [
+    {
+      "cases": 1100,
+      "transactions": 6600,
+      "queue_capacity": 256,
+      "replay_metrics": {
+        "input_path": "reports/final_completion/phase3/work/default_burst_run2/fixture.csv",
+        "rows_processed": 6600,
+        "timestamp_groups_processed": 6,
+        "start_row": 0,
+        "max_events": 0,
+        "configured_speed": 0,
+        "no_pacing_mode": true,
+        "policy": "rules",
+        "wall_clock_runtime_seconds": 0.436370791,
+        "throughput_events_per_second": 15124.752013935782,
+        "candidate_count": 1100,
+        "api_queued": 1100,
+        "api_accepted": 1100,
+        "api_rejected": 0,
+        "api_failed": 0,
+        "api_dropped": 0,
+        "processing_latency_p50_ms": 0.001375,
+        "processing_latency_p95_ms": 0.009209,
+        "processing_latency_p99_ms": 0.019333,
+        "peak_go_heap_alloc_bytes": 73450568,
+        "peak_go_sys_bytes": 86333720,
+        "peak_runtime_total_memory_bytes": 86333720,
+        "late_or_rejected_events": 0,
+        "temporal_search_counters": {
+          "searches_performed": 13200,
+          "edges_examined": 19800,
+          "branching_limit_hits": 0,
+          "work_budget_exhaustions": 0,
+          "paths_rejected_by_timestamp": 0,
+          "paths_rejected_by_amount_conservation": 19800,
+          "paths_rejected_by_incomplete_currency_side": 0
+        },
+        "maximum_edges_examined_per_event": 6,
+        "configured_work_budget_per_event": 4096,
+        "configured_branching_cap": 16,
+        "work_budget_limit_reached": false,
+        "branching_limit_reached": false,
+        "manual_review_only": true,
+        "latency_excludes_intentional_replay_pacing": true,
+        "latency_excludes_external_browser_render": true,
+        "go_version": "go1.27.3",
+        "os": "darwin",
+        "architecture": "arm64",
+        "benchmark_configuration": {
+          "graph_window_seconds": 86400,
+          "queue_capacity": 256,
+          "skipped_before_start_row": 0
+        }
+      },
+      "duplicate_event_ids": 0,
+      "latency": {
+        "HTTP_POST_roundtrip": {
+          "max_ms": 0.709416,
+          "p50_ms": 0.21175,
+          "p95_ms": 0.280125,
+          "p99_ms": 0.517708,
+          "samples": 1000
+        },
+        "POST_start_to_SSE": {
+          "max_ms": 0.920042,
+          "p50_ms": 0.244708,
+          "p95_ms": 0.3245,
+          "p99_ms": 0.53925,
+          "samples": 1000
+        },
+        "async_queue_and_handoff": {
+          "max_ms": 66.716084,
+          "p50_ms": 56.356709,
+          "p95_ms": 62.459584,
+          "p99_ms": 65.716833,
+          "samples": 1000
+        },
+        "detector_processing": {
+          "max_ms": 0.064209,
+          "p50_ms": 0.003541,
+          "p95_ms": 0.010416,
+          "p99_ms": 0.01825,
+          "samples": 1000
+        },
+        "group_buffer_and_expiration": {
+          "max_ms": 204.678708,
+          "p50_ms": 95.488167,
+          "p95_ms": 194.40025,
+          "p99_ms": 202.614334,
+          "samples": 1000
+        },
+        "validated_input_ready_to_SSE": {
+          "max_ms": 266.780166,
+          "p50_ms": 151.935875,
+          "p95_ms": 251.475333,
+          "p99_ms": 263.958334,
+          "samples": 1000
+        }
+      }
+    },
+    {
+      "cases": 1100,
+      "transactions": 6600,
+      "queue_capacity": 256,
+      "replay_metrics": {
+        "input_path": "reports/final_completion/phase3/work/default_burst_run3/fixture.csv",
+        "rows_processed": 6600,
+        "timestamp_groups_processed": 6,
+        "start_row": 0,
+        "max_events": 0,
+        "configured_speed": 0,
+        "no_pacing_mode": true,
+        "policy": "rules",
+        "wall_clock_runtime_seconds": 0.576659,
+        "throughput_events_per_second": 11445.238867337543,
+        "candidate_count": 1100,
+        "api_queued": 1100,
+        "api_accepted": 1100,
+        "api_rejected": 0,
+        "api_failed": 0,
+        "api_dropped": 0,
+        "processing_latency_p50_ms": 0.001375,
+        "processing_latency_p95_ms": 0.005458,
+        "processing_latency_p99_ms": 0.011791,
+        "peak_go_heap_alloc_bytes": 74660008,
+        "peak_go_sys_bytes": 90548520,
+        "peak_runtime_total_memory_bytes": 90548520,
+        "late_or_rejected_events": 0,
+        "temporal_search_counters": {
+          "searches_performed": 13200,
+          "edges_examined": 19800,
+          "branching_limit_hits": 0,
+          "work_budget_exhaustions": 0,
+          "paths_rejected_by_timestamp": 0,
+          "paths_rejected_by_amount_conservation": 19800,
+          "paths_rejected_by_incomplete_currency_side": 0
+        },
+        "maximum_edges_examined_per_event": 6,
+        "configured_work_budget_per_event": 4096,
+        "configured_branching_cap": 16,
+        "work_budget_limit_reached": false,
+        "branching_limit_reached": false,
+        "manual_review_only": true,
+        "latency_excludes_intentional_replay_pacing": true,
+        "latency_excludes_external_browser_render": true,
+        "go_version": "go1.27.3",
+        "os": "darwin",
+        "architecture": "arm64",
+        "benchmark_configuration": {
+          "graph_window_seconds": 86400,
+          "queue_capacity": 256,
+          "skipped_before_start_row": 0
+        }
+      },
+      "duplicate_event_ids": 0,
+      "latency": {
+        "HTTP_POST_roundtrip": {
+          "max_ms": 0.790084,
+          "p50_ms": 0.31875,
+          "p95_ms": 0.565167,
+          "p99_ms": 0.62725,
+          "samples": 1000
+        },
+        "POST_start_to_SSE": {
+          "max_ms": 0.786209,
+          "p50_ms": 0.321459,
+          "p95_ms": 0.592542,
+          "p99_ms": 0.68525,
+          "samples": 1000
+        },
+        "async_queue_and_handoff": {
+          "max_ms": 98.751125,
+          "p50_ms": 92.248417,
+          "p95_ms": 97.137041,
+          "p99_ms": 98.230125,
+          "samples": 1000
+        },
+        "detector_processing": {
+          "max_ms": 0.048625,
+          "p50_ms": 0.003583,
+          "p95_ms": 0.007042,
+          "p99_ms": 0.014167,
+          "samples": 1000
+        },
+        "group_buffer_and_expiration": {
+          "max_ms": 318.928292,
+          "p50_ms": 139.185625,
+          "p95_ms": 301.108917,
+          "p99_ms": 315.396459,
+          "samples": 1000
+        },
+        "validated_input_ready_to_SSE": {
+          "max_ms": 407.523833,
+          "p50_ms": 232.484458,
+          "p95_ms": 390.123084,
+          "p99_ms": 403.870875,
+          "samples": 1000
+        }
+      }
+    },
+    {
+      "cases": 1100,
+      "transactions": 6600,
+      "queue_capacity": 256,
+      "replay_metrics": {
+        "input_path": "reports/final_completion/phase3/work/default_burst_run4/fixture.csv",
+        "rows_processed": 6600,
+        "timestamp_groups_processed": 6,
+        "start_row": 0,
+        "max_events": 0,
+        "configured_speed": 0,
+        "no_pacing_mode": true,
+        "policy": "rules",
+        "wall_clock_runtime_seconds": 0.566750875,
+        "throughput_events_per_second": 11645.328293494033,
+        "candidate_count": 1100,
+        "api_queued": 1100,
+        "api_accepted": 1100,
+        "api_rejected": 0,
+        "api_failed": 0,
+        "api_dropped": 0,
+        "processing_latency_p50_ms": 0.001375,
+        "processing_latency_p95_ms": 0.009125,
+        "processing_latency_p99_ms": 0.019834,
+        "peak_go_heap_alloc_bytes": 74662248,
+        "peak_go_sys_bytes": 86284568,
+        "peak_runtime_total_memory_bytes": 86284568,
+        "late_or_rejected_events": 0,
+        "temporal_search_counters": {
+          "searches_performed": 13200,
+          "edges_examined": 19800,
+          "branching_limit_hits": 0,
+          "work_budget_exhaustions": 0,
+          "paths_rejected_by_timestamp": 0,
+          "paths_rejected_by_amount_conservation": 19800,
+          "paths_rejected_by_incomplete_currency_side": 0
+        },
+        "maximum_edges_examined_per_event": 6,
+        "configured_work_budget_per_event": 4096,
+        "configured_branching_cap": 16,
+        "work_budget_limit_reached": false,
+        "branching_limit_reached": false,
+        "manual_review_only": true,
+        "latency_excludes_intentional_replay_pacing": true,
+        "latency_excludes_external_browser_render": true,
+        "go_version": "go1.27.3",
+        "os": "darwin",
+        "architecture": "arm64",
+        "benchmark_configuration": {
+          "graph_window_seconds": 86400,
+          "queue_capacity": 256,
+          "skipped_before_start_row": 0
+        }
+      },
+      "duplicate_event_ids": 0,
+      "latency": {
+        "HTTP_POST_roundtrip": {
+          "max_ms": 0.771875,
+          "p50_ms": 0.31075,
+          "p95_ms": 0.550416,
+          "p99_ms": 0.608584,
+          "samples": 1000
+        },
+        "POST_start_to_SSE": {
+          "max_ms": 0.768292,
+          "p50_ms": 0.312,
+          "p95_ms": 0.583291,
+          "p99_ms": 0.654125,
+          "samples": 1000
+        },
+        "async_queue_and_handoff": {
+          "max_ms": 95.330709,
+          "p50_ms": 90.124125,
+          "p95_ms": 92.826625,
+          "p99_ms": 94.259375,
+          "samples": 1000
+        },
+        "detector_processing": {
+          "max_ms": 0.049917,
+          "p50_ms": 0.003542,
+          "p95_ms": 0.006875,
+          "p99_ms": 0.012542,
+          "samples": 1000
+        },
+        "group_buffer_and_expiration": {
+          "max_ms": 311.23975,
+          "p50_ms": 135.393834,
+          "p95_ms": 293.494791,
+          "p99_ms": 307.450208,
+          "samples": 1000
+        },
+        "validated_input_ready_to_SSE": {
+          "max_ms": 396.75725,
+          "p50_ms": 226.43575,
+          "p95_ms": 381.960875,
+          "p99_ms": 393.887667,
+          "samples": 1000
+        }
+      }
+    }
+  ],
+  "worst_fixture_p99_ms": 403.870875,
+  "lookup_p99_ms": 0.155,
+  "live_checks": {
+    "environment": "test-owned loopback services; no full-data live claim",
+    "started_utc": "2026-11-12T16:15:05Z",
+    "compressed_ttl": {
+      "configured_ms": 2000,
+      "initial_pttl_ms": 1990,
+      "counted_down_pttl_ms": 1614,
+      "refreshed_pttl_ms": 1992,
+      "lookup_after_expiry": {
+        "account": "993001",
+        "flagged": false,
+        "latency_ms": 0,
+        "manual_review_only": true,
+        "risk_score": 0
+      },
+      "recent_after_expiry": {
+        "cursor": "67ec8f38b19cb3c8118567c2:3",
+        "dropped_events": 0,
+        "flags": [
+          {
+            "id": 3,
+            "event_timestamp": 1700000000,
+            "detection_timestamp": 1700000000,
+            "flag_availability_timestamp": 1700000000,
+            "account_id": "993002",
+            "amount": 19500,
+            "reason_codes": [
+              "FANIN_3",
+              "FANOUT_3",
+              "PASSTHRU_96",
+              "HOLD_45M"
+            ],
+            "detection_time": "2026-11-12T16:15:06.808086Z",
+            "expires_at": "2026-11-12T21:45:08.808099+05:30",
+            "decision": "manual_review_candidate",
+            "release_status": "manual_review_only"
+          }
+        ],
+        "history_evictions": 0
+      },
+      "pass": true
+    },
+    "default_ttl": {
+      "initial_pttl_ms": 86399986,
+      "counted_down_pttl_ms": 86399761,
+      "refreshed_pttl_ms": 86399989,
+      "pass": true,
+      "natural_24h_expiration_tested": false
+    },
+    "SSE_reconnect": {
+      "pass": true,
+      "protocol_ids": [
+        "60ec6d093bceccc8bcc0ef2b:3",
+        "60ec6d093bceccc8bcc0ef2b:4",
+        "60ec6d093bceccc8bcc0ef2b:5",
+        "60ec6d093bceccc8bcc0ef2b:6"
+      ],
+      "missed_ids_replayed": [
+        4,
+        5
+      ],
+      "duplicate_replayed": false,
+      "capture": "sse_reconnect_capture.txt"
+    },
+    "replay_window_expiration": {
+      "pass": true,
+      "posted_to_exceed_1000_retention": 1002,
+      "response": {
+        "retry": "2000",
+        "event": "reset",
+        "data": "{\"cursor\":\"60ec6d093bceccc8bcc0ef2b:1008\",\"reason\":\"replay_window_expired\"}"
+      }
+    },
+    "runtime_failure_recovery": {
+      "pass": true,
+      "fallback_health": {
+        "automated_actions_allowed": false,
+        "dropped_events": 0,
+        "history_evictions": 0,
+        "recent_flags": 0,
+        "status": "ok",
+        "store": "memory",
+        "subscribers": 0
+      },
+      "expired_on_fallback": {
+        "account": "993001",
+        "flagged": false,
+        "latency_ms": 0,
+        "manual_review_only": true,
+        "risk_score": 0
+      },
+      "fallback_candidate": {
+        "id": 4,
+        "event_timestamp": 1700000000,
+        "detection_timestamp": 1700000000,
+        "flag_availability_timestamp": 1700000000,
+        "account_id": "993020",
+        "amount": 19500,
+        "reason_codes": [
+          "FANIN_3",
+          "FANOUT_3",
+          "PASSTHRU_96",
+          "HOLD_45M"
+        ],
+        "detection_time": "2026-11-12T16:15:10.103211Z",
+        "expires_at": "2026-11-12T21:45:12.103216+05:30",
+        "decision": "manual_review_candidate",
+        "release_status": "manual_review_only"
+      },
+      "recovered_health": {
+        "automated_actions_allowed": false,
+        "dropped_events": 0,
+        "history_evictions": 0,
+        "recent_flags": 1,
+        "status": "ok",
+        "store": "redis",
+        "subscribers": 0
+      },
+      "recovered_candidate": {
+        "id": 4,
+        "event_timestamp": 1700000000,
+        "detection_timestamp": 1700000000,
+        "flag_availability_timestamp": 1700000000,
+        "account_id": "993020",
+        "amount": 19500,
+        "reason_codes": [
+          "FANIN_3",
+          "FANOUT_3",
+          "PASSTHRU_96",
+          "HOLD_45M"
+        ],
+        "detection_time": "2026-11-12T16:15:10.103211Z",
+        "expires_at": "2026-11-12T21:45:12.103216+05:30",
+        "decision": "manual_review_candidate",
+        "release_status": "manual_review_only"
+      },
+      "total_transition_seconds_before_expiry_wait": 2.784584542000016,
+      "no_lifetime_extension": true,
+      "expired_after_recovery": true
+    },
+    "safety_rejections": [
+      {
+        "field": "decision",
+        "status": 403,
+        "response": "client-supplied decisions are not accepted\n"
+      },
+      {
+        "field": "release_status",
+        "status": 400,
+        "response": "release_status must be manual_review_only\n"
+      }
+    ],
+    "health_final": {
+      "automated_actions_allowed": false,
+      "dropped_events": 0,
+      "history_evictions": 8,
+      "recent_flags": 1000,
+      "status": "ok",
+      "store": "redis",
+      "subscribers": 0
+    }
+  },
+  "dashboard": {
+    "sessionCounter": "1",
+    "visibleQueue": "100",
+    "matchingCards": 1,
+    "browserErrors": []
+  },
+  "release_statuses": {
+    "ml/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false,
+      "sha256": "b25ddad7eb9202cd00c65cfe76f858a9f0ce6086c92e4cdf57faa2132c527a13"
+    },
+    "event_time/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false,
+      "sha256": "bbe59a67fd7252a9bab0b3cec0441411ae9431eea4e92131be026b9cd750f428"
+    },
+    "event_time_v2/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false,
+      "sha256": "b2cbeaa2c40ad5c049dcafb154cb5e7679b54aa01df51f66bfb5c1a6084b4ead"
+    },
+    "event_time_v3/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false,
+      "sha256": "a561434ec6555a7b09dcfb65b55da6128e76d00602b61dc8c8e2d97f536796db"
+    }
+  },
+  "protected_artifacts_unchanged_count": 442,
+  "intentional_reliability_source_changes": [
+    {
+      "path": "cmd/api/main.go",
+      "before_sha256": "daa19c0fb2465bb2bc066b1eba07f7cc0590f17c85ac60163175b883a78446b2",
+      "after_sha256": "08e1c582edf477a36148c8a72f29737ed7c0e9d922b3f0f318244c3a1337eadd",
+      "reason": "approved reliability source repair; not an immutable model/data artifact"
+    },
+    {
+      "path": "internal/api/server.go",
+      "before_sha256": "0013238830d751cb8dfc2cce51303978fb7cc7def38cc487c1788e0df4d8a026",
+      "after_sha256": "1ed63b56b373ff6fff1b6a448b22e7629a02234c7d18037d72ede9edba386fcc",
+      "reason": "approved reliability source repair; not an immutable model/data artifact"
+    },
+    {
+      "path": "internal/flags/flags.go",
+      "before_sha256": "069e1006485b489b1184674759efb2f02e52da8e18c276c4b07d4053edf3c4dd",
+      "after_sha256": "13d914b351847007bb625c2a94c7e661d18a9c2fc1c8a2ee89a7a0faf89580d2",
+      "reason": "approved reliability source repair; not an immutable model/data artifact"
+    },
+    {
+      "path": "internal/flags/redis_integration_test.go",
+      "before_sha256": "8bf722c6af123f77584a296332070ee45295689eb948365b52d395e5dd59c997",
+      "after_sha256": "b887a4dd4f79e56abfb12520ac0e2bda25b4880e4fc3c32f67868889ade1c28e",
+      "reason": "approved reliability source repair; not an immutable model/data artifact"
+    },
+    {
+      "path": "internal/flags/redis_store.go",
+      "before_sha256": "2ebc8e5565497ab000864fb5d17462d3bb66d182c7884a238324a9b6f3197377",
+      "after_sha256": "abd4840b0062f4d44bc19071f2157bcd7b192d84c906343e68be870c73a049db",
+      "reason": "approved reliability source repair; not an immutable model/data artifact"
+    },
+    {
+      "path": "internal/flags/resilient_store.go",
+      "before_sha256": "11a00ff62165c55d5479fd711f15c8bd4256fb696c0fb79d2431bea44f5a42b8",
+      "after_sha256": "25fa82beff9ce2f8716575952005d6592311fdb6ccfd91ddd60302ad8f0412a1",
+      "reason": "approved reliability source repair; not an immutable model/data artifact"
+    },
+    {
+      "path": "internal/replayer/replayer.go",
+      "before_sha256": "3593ba8febde8c5bc5b2327c6fb6c46410c4d9c960455210d5a68ee1764c11fe",
+      "after_sha256": "6b10fc047fbdf293c8e5f2814138adc8d55d64e660d2f81fb2bcdc7d0d8ffbdf",
+      "reason": "approved reliability source repair; not an immutable model/data artifact"
+    },
+    {
+      "path": "internal/replayer/replayer_test.go",
+      "before_sha256": "2310257b127411c5435362e2c195e5ac1a9a946d29a32c302f05fcb84623e543",
+      "after_sha256": "4cb931b6e35b7f84e1939d4484fb8e239a433bbfb7d1046b5cb63f18954d8d20",
+      "reason": "approved reliability source repair; not an immutable model/data artifact"
+    }
+  ],
+  "unexpected_protected_changes": [],
+  "constraints": {
+    "ML_training": false,
+    "model_promotion": false,
+    "review_pilot": false,
+    "reviewer_labels_used": false,
+    "production_deployment": false,
+    "push": false
+  }
+}

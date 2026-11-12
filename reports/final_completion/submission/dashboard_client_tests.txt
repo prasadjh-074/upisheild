@@ -1,0 +1,1 @@
+PASS: initial snapshot is not a session event; duplicate suppression; native retry retained; repeated snapshot failures retry; counter preserved on reset; offline bootstrap resynchronizes (6 checks).

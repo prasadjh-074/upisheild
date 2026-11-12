@@ -1,0 +1,495 @@
+{
+  "hardware": {
+    "CPU": "Apple M2",
+    "logical_CPUs": 8,
+    "RAM_bytes": 17179869184,
+    "macOS": "26.2",
+    "Go": "go version go1.27.3 darwin/arm64",
+    "Python": "Python 3.14.3",
+    "Redis": "Redis server v=8.10.2 sha=00000000:1 malloc=libc bits=64 build=764b3e45065a66fb",
+    "Docker_available": false
+  },
+  "repaired_default_queue_fixture": [
+    {
+      "SSE_benchmark_clients": 1,
+      "async_workers": 1,
+      "cases": 1100,
+      "duplicate_event_ids": 0,
+      "engineering_fixture": true,
+      "errors": null,
+      "latency": {
+        "HTTP_POST_roundtrip": {
+          "max_ms": 0.709416,
+          "p50_ms": 0.21175,
+          "p95_ms": 0.280125,
+          "p99_ms": 0.517708,
+          "samples": 1000
+        },
+        "POST_start_to_SSE": {
+          "max_ms": 0.920042,
+          "p50_ms": 0.244708,
+          "p95_ms": 0.3245,
+          "p99_ms": 0.53925,
+          "samples": 1000
+        },
+        "async_queue_and_handoff": {
+          "max_ms": 66.716084,
+          "p50_ms": 56.356709,
+          "p95_ms": 62.459584,
+          "p99_ms": 65.716833,
+          "samples": 1000
+        },
+        "detector_processing": {
+          "max_ms": 0.064209,
+          "p50_ms": 0.003541,
+          "p95_ms": 0.010416,
+          "p99_ms": 0.01825,
+          "samples": 1000
+        },
+        "group_buffer_and_expiration": {
+          "max_ms": 204.678708,
+          "p50_ms": 95.488167,
+          "p95_ms": 194.40025,
+          "p99_ms": 202.614334,
+          "samples": 1000
+        },
+        "validated_input_ready_to_SSE": {
+          "max_ms": 266.780166,
+          "p50_ms": 151.935875,
+          "p95_ms": 251.475333,
+          "p99_ms": 263.958334,
+          "samples": 1000
+        }
+      },
+      "manual_review_only": true,
+      "not_fraud_accuracy_evidence": true,
+      "queue_capacity": 256,
+      "reason_codes_match_synopsis": true,
+      "replay_metrics": {
+        "input_path": "reports/final_completion/phase3/work/default_burst_run2/fixture.csv",
+        "rows_processed": 6600,
+        "timestamp_groups_processed": 6,
+        "start_row": 0,
+        "max_events": 0,
+        "configured_speed": 0,
+        "no_pacing_mode": true,
+        "policy": "rules",
+        "wall_clock_runtime_seconds": 0.436370791,
+        "throughput_events_per_second": 15124.752013935782,
+        "candidate_count": 1100,
+        "api_queued": 1100,
+        "api_accepted": 1100,
+        "api_rejected": 0,
+        "api_failed": 0,
+        "api_dropped": 0,
+        "processing_latency_p50_ms": 0.001375,
+        "processing_latency_p95_ms": 0.009209,
+        "processing_latency_p99_ms": 0.019333,
+        "peak_go_heap_alloc_bytes": 73450568,
+        "peak_go_sys_bytes": 86333720,
+        "peak_runtime_total_memory_bytes": 86333720,
+        "late_or_rejected_events": 0,
+        "temporal_search_counters": {
+          "searches_performed": 13200,
+          "edges_examined": 19800,
+          "branching_limit_hits": 0,
+          "work_budget_exhaustions": 0,
+          "paths_rejected_by_timestamp": 0,
+          "paths_rejected_by_amount_conservation": 19800,
+          "paths_rejected_by_incomplete_currency_side": 0
+        },
+        "maximum_edges_examined_per_event": 6,
+        "configured_work_budget_per_event": 4096,
+        "configured_branching_cap": 16,
+        "work_budget_limit_reached": false,
+        "branching_limit_reached": false,
+        "manual_review_only": true,
+        "latency_excludes_intentional_replay_pacing": true,
+        "latency_excludes_external_browser_render": true,
+        "go_version": "go1.27.3",
+        "os": "darwin",
+        "architecture": "arm64",
+        "benchmark_configuration": {
+          "graph_window_seconds": 86400,
+          "queue_capacity": 256,
+          "skipped_before_start_row": 0
+        }
+      },
+      "transactions": 6600,
+      "wall_seconds": 0.438520958,
+      "warmup_candidates": 100
+    },
+    {
+      "SSE_benchmark_clients": 1,
+      "async_workers": 1,
+      "cases": 1100,
+      "duplicate_event_ids": 0,
+      "engineering_fixture": true,
+      "errors": null,
+      "latency": {
+        "HTTP_POST_roundtrip": {
+          "max_ms": 0.790084,
+          "p50_ms": 0.31875,
+          "p95_ms": 0.565167,
+          "p99_ms": 0.62725,
+          "samples": 1000
+        },
+        "POST_start_to_SSE": {
+          "max_ms": 0.786209,
+          "p50_ms": 0.321459,
+          "p95_ms": 0.592542,
+          "p99_ms": 0.68525,
+          "samples": 1000
+        },
+        "async_queue_and_handoff": {
+          "max_ms": 98.751125,
+          "p50_ms": 92.248417,
+          "p95_ms": 97.137041,
+          "p99_ms": 98.230125,
+          "samples": 1000
+        },
+        "detector_processing": {
+          "max_ms": 0.048625,
+          "p50_ms": 0.003583,
+          "p95_ms": 0.007042,
+          "p99_ms": 0.014167,
+          "samples": 1000
+        },
+        "group_buffer_and_expiration": {
+          "max_ms": 318.928292,
+          "p50_ms": 139.185625,
+          "p95_ms": 301.108917,
+          "p99_ms": 315.396459,
+          "samples": 1000
+        },
+        "validated_input_ready_to_SSE": {
+          "max_ms": 407.523833,
+          "p50_ms": 232.484458,
+          "p95_ms": 390.123084,
+          "p99_ms": 403.870875,
+          "samples": 1000
+        }
+      },
+      "manual_review_only": true,
+      "not_fraud_accuracy_evidence": true,
+      "queue_capacity": 256,
+      "reason_codes_match_synopsis": true,
+      "replay_metrics": {
+        "input_path": "reports/final_completion/phase3/work/default_burst_run3/fixture.csv",
+        "rows_processed": 6600,
+        "timestamp_groups_processed": 6,
+        "start_row": 0,
+        "max_events": 0,
+        "configured_speed": 0,
+        "no_pacing_mode": true,
+        "policy": "rules",
+        "wall_clock_runtime_seconds": 0.576659,
+        "throughput_events_per_second": 11445.238867337543,
+        "candidate_count": 1100,
+        "api_queued": 1100,
+        "api_accepted": 1100,
+        "api_rejected": 0,
+        "api_failed": 0,
+        "api_dropped": 0,
+        "processing_latency_p50_ms": 0.001375,
+        "processing_latency_p95_ms": 0.005458,
+        "processing_latency_p99_ms": 0.011791,
+        "peak_go_heap_alloc_bytes": 74660008,
+        "peak_go_sys_bytes": 90548520,
+        "peak_runtime_total_memory_bytes": 90548520,
+        "late_or_rejected_events": 0,
+        "temporal_search_counters": {
+          "searches_performed": 13200,
+          "edges_examined": 19800,
+          "branching_limit_hits": 0,
+          "work_budget_exhaustions": 0,
+          "paths_rejected_by_timestamp": 0,
+          "paths_rejected_by_amount_conservation": 19800,
+          "paths_rejected_by_incomplete_currency_side": 0
+        },
+        "maximum_edges_examined_per_event": 6,
+        "configured_work_budget_per_event": 4096,
+        "configured_branching_cap": 16,
+        "work_budget_limit_reached": false,
+        "branching_limit_reached": false,
+        "manual_review_only": true,
+        "latency_excludes_intentional_replay_pacing": true,
+        "latency_excludes_external_browser_render": true,
+        "go_version": "go1.27.3",
+        "os": "darwin",
+        "architecture": "arm64",
+        "benchmark_configuration": {
+          "graph_window_seconds": 86400,
+          "queue_capacity": 256,
+          "skipped_before_start_row": 0
+        }
+      },
+      "transactions": 6600,
+      "wall_seconds": 0.578801083,
+      "warmup_candidates": 100
+    },
+    {
+      "SSE_benchmark_clients": 1,
+      "async_workers": 1,
+      "cases": 1100,
+      "duplicate_event_ids": 0,
+      "engineering_fixture": true,
+      "errors": null,
+      "latency": {
+        "HTTP_POST_roundtrip": {
+          "max_ms": 0.771875,
+          "p50_ms": 0.31075,
+          "p95_ms": 0.550416,
+          "p99_ms": 0.608584,
+          "samples": 1000
+        },
+        "POST_start_to_SSE": {
+          "max_ms": 0.768292,
+          "p50_ms": 0.312,
+          "p95_ms": 0.583291,
+          "p99_ms": 0.654125,
+          "samples": 1000
+        },
+        "async_queue_and_handoff": {
+          "max_ms": 95.330709,
+          "p50_ms": 90.124125,
+          "p95_ms": 92.826625,
+          "p99_ms": 94.259375,
+          "samples": 1000
+        },
+        "detector_processing": {
+          "max_ms": 0.049917,
+          "p50_ms": 0.003542,
+          "p95_ms": 0.006875,
+          "p99_ms": 0.012542,
+          "samples": 1000
+        },
+        "group_buffer_and_expiration": {
+          "max_ms": 311.23975,
+          "p50_ms": 135.393834,
+          "p95_ms": 293.494791,
+          "p99_ms": 307.450208,
+          "samples": 1000
+        },
+        "validated_input_ready_to_SSE": {
+          "max_ms": 396.75725,
+          "p50_ms": 226.43575,
+          "p95_ms": 381.960875,
+          "p99_ms": 393.887667,
+          "samples": 1000
+        }
+      },
+      "manual_review_only": true,
+      "not_fraud_accuracy_evidence": true,
+      "queue_capacity": 256,
+      "reason_codes_match_synopsis": true,
+      "replay_metrics": {
+        "input_path": "reports/final_completion/phase3/work/default_burst_run4/fixture.csv",
+        "rows_processed": 6600,
+        "timestamp_groups_processed": 6,
+        "start_row": 0,
+        "max_events": 0,
+        "configured_speed": 0,
+        "no_pacing_mode": true,
+        "policy": "rules",
+        "wall_clock_runtime_seconds": 0.566750875,
+        "throughput_events_per_second": 11645.328293494033,
+        "candidate_count": 1100,
+        "api_queued": 1100,
+        "api_accepted": 1100,
+        "api_rejected": 0,
+        "api_failed": 0,
+        "api_dropped": 0,
+        "processing_latency_p50_ms": 0.001375,
+        "processing_latency_p95_ms": 0.009125,
+        "processing_latency_p99_ms": 0.019834,
+        "peak_go_heap_alloc_bytes": 74662248,
+        "peak_go_sys_bytes": 86284568,
+        "peak_runtime_total_memory_bytes": 86284568,
+        "late_or_rejected_events": 0,
+        "temporal_search_counters": {
+          "searches_performed": 13200,
+          "edges_examined": 19800,
+          "branching_limit_hits": 0,
+          "work_budget_exhaustions": 0,
+          "paths_rejected_by_timestamp": 0,
+          "paths_rejected_by_amount_conservation": 19800,
+          "paths_rejected_by_incomplete_currency_side": 0
+        },
+        "maximum_edges_examined_per_event": 6,
+        "configured_work_budget_per_event": 4096,
+        "configured_branching_cap": 16,
+        "work_budget_limit_reached": false,
+        "branching_limit_reached": false,
+        "manual_review_only": true,
+        "latency_excludes_intentional_replay_pacing": true,
+        "latency_excludes_external_browser_render": true,
+        "go_version": "go1.27.3",
+        "os": "darwin",
+        "architecture": "arm64",
+        "benchmark_configuration": {
+          "graph_window_seconds": 86400,
+          "queue_capacity": 256,
+          "skipped_before_start_row": 0
+        }
+      },
+      "transactions": 6600,
+      "wall_seconds": 0.568868,
+      "warmup_candidates": 100
+    }
+  ],
+  "lookup_raw": "UPIShield /risk/{account} Redis latency\nsample_count=10000 successful=10000 errors=0\np50_ms=0.104 p95_ms=0.119 p99_ms=0.155\nredis_address=127.0.0.1:26389 redis_version=8.10.2 machine=darwin/arm64 cpus=8\n",
+  "post_to_SSE_raw": "UPIShield candidate POST-to-SSE delivery latency\nsample_count=1000 successful=1000 errors=0 warmup=20\np50_ms=0.297 p95_ms=0.559 p99_ms=0.631\nstore=redis machine=darwin/arm64 cpus=8\nscope=HTTP POST, API validation, candidate persistence, and delivery to one active SSE subscriber; excludes detector and browser rendering\n",
+  "historical_core_measurements_reused": [
+    {
+      "repeat": 1,
+      "rows": 5078345,
+      "full_process_wall_seconds": 34.88,
+      "throughput_events_per_second": 145594.75344036697,
+      "peak_rss_bytes": 1663942656,
+      "CPU_user_seconds": 37.85,
+      "CPU_system_seconds": 2.22,
+      "process_CPU_percent_of_one_core": 114.87958715596329,
+      "Go_replay_runtime_seconds": 26.464162041,
+      "source_mapping_sha256": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+      "raw_ledger_sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040"
+    },
+    {
+      "repeat": 2,
+      "rows": 5078345,
+      "full_process_wall_seconds": 33.26,
+      "throughput_events_per_second": 152686.2597714973,
+      "peak_rss_bytes": 1635647488,
+      "CPU_user_seconds": 37.57,
+      "CPU_system_seconds": 1.75,
+      "process_CPU_percent_of_one_core": 118.22008418520747,
+      "Go_replay_runtime_seconds": 25.7954885,
+      "source_mapping_sha256": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+      "raw_ledger_sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040"
+    },
+    {
+      "repeat": 3,
+      "rows": 5078345,
+      "full_process_wall_seconds": 34.31,
+      "throughput_events_per_second": 148013.55290002914,
+      "peak_rss_bytes": 1643888640,
+      "CPU_user_seconds": 38.14,
+      "CPU_system_seconds": 2.02,
+      "process_CPU_percent_of_one_core": 117.05042261731275,
+      "Go_replay_runtime_seconds": 27.1055965,
+      "source_mapping_sha256": "4a784da1097993ec917d74862113cb3a67f3a147bd757ec3432ed4cc25635606",
+      "raw_ledger_sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040"
+    }
+  ],
+  "initial_preoptimization_contended_burst": {
+    "SSE_benchmark_clients": 1,
+    "async_workers": 1,
+    "cases": 1100,
+    "duplicate_event_ids": 0,
+    "engineering_fixture": true,
+    "errors": null,
+    "latency": {
+      "HTTP_POST_roundtrip": {
+        "max_ms": 45.871417,
+        "p50_ms": 4.6665,
+        "p95_ms": 6.391583,
+        "p99_ms": 12.678583,
+        "samples": 1000
+      },
+      "POST_start_to_SSE": {
+        "max_ms": 45.895542,
+        "p50_ms": 4.742291,
+        "p95_ms": 6.422042,
+        "p99_ms": 14.312125,
+        "samples": 1000
+      },
+      "async_queue_and_handoff": {
+        "max_ms": 1523.925459,
+        "p50_ms": 1232.777208,
+        "p95_ms": 1505.610917,
+        "p99_ms": 1517.892958,
+        "samples": 1000
+      },
+      "detector_processing": {
+        "max_ms": 0.4325,
+        "p50_ms": 0.007459,
+        "p95_ms": 0.025042,
+        "p99_ms": 0.045833,
+        "samples": 1000
+      },
+      "group_buffer_and_expiration": {
+        "max_ms": 2997.411583,
+        "p50_ms": 478.337667,
+        "p95_ms": 2736.545125,
+        "p99_ms": 2948.012584,
+        "samples": 1000
+      },
+      "validated_input_ready_to_SSE": {
+        "max_ms": 4412.185792,
+        "p50_ms": 1721.078625,
+        "p95_ms": 4123.083542,
+        "p99_ms": 4353.887542,
+        "samples": 1000
+      }
+    },
+    "manual_review_only": true,
+    "not_fraud_accuracy_evidence": true,
+    "queue_capacity": 256,
+    "reason_codes_match_synopsis": true,
+    "replay_metrics": {
+      "input_path": "reports/final_completion/phase3/work/default_burst_run1/fixture.csv",
+      "rows_processed": 6600,
+      "timestamp_groups_processed": 6,
+      "start_row": 0,
+      "max_events": 0,
+      "configured_speed": 0,
+      "no_pacing_mode": true,
+      "policy": "rules",
+      "wall_clock_runtime_seconds": 4.873842958,
+      "throughput_events_per_second": 1354.1675546124561,
+      "candidate_count": 1100,
+      "api_queued": 1100,
+      "api_accepted": 1100,
+      "api_rejected": 0,
+      "api_failed": 0,
+      "api_dropped": 0,
+      "processing_latency_p50_ms": 0.002542,
+      "processing_latency_p95_ms": 0.012125,
+      "processing_latency_p99_ms": 0.024333,
+      "peak_go_heap_alloc_bytes": 74626984,
+      "peak_go_sys_bytes": 89938200,
+      "peak_runtime_total_memory_bytes": 89938200,
+      "late_or_rejected_events": 0,
+      "temporal_search_counters": {
+        "searches_performed": 13200,
+        "edges_examined": 19800,
+        "branching_limit_hits": 0,
+        "work_budget_exhaustions": 0,
+        "paths_rejected_by_timestamp": 0,
+        "paths_rejected_by_amount_conservation": 19800,
+        "paths_rejected_by_incomplete_currency_side": 0
+      },
+      "maximum_edges_examined_per_event": 6,
+      "configured_work_budget_per_event": 4096,
+      "configured_branching_cap": 16,
+      "work_budget_limit_reached": false,
+      "branching_limit_reached": false,
+      "manual_review_only": true,
+      "latency_excludes_intentional_replay_pacing": true,
+      "latency_excludes_external_browser_render": true,
+      "go_version": "go1.27.3",
+      "os": "darwin",
+      "architecture": "arm64",
+      "benchmark_configuration": {
+        "graph_window_seconds": 86400,
+        "queue_capacity": 256,
+        "skipped_before_start_row": 0
+      }
+    },
+    "transactions": 6600,
+    "wall_seconds": 4.877375667,
+    "warmup_candidates": 100
+  },
+  "full_data_live_stack_verified": false,
+  "browser_render_p99_verified": false
+}

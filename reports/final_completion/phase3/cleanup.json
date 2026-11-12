@@ -1,0 +1,30 @@
+{
+  "services": [
+    {
+      "kind": "redis",
+      "port": 26389,
+      "pid": 3050,
+      "cleanup": "stopped verified test-owned Redis"
+    },
+    {
+      "kind": "redis",
+      "port": 26390,
+      "pid": 3753,
+      "cleanup": "stopped verified test-owned Redis"
+    },
+    {
+      "kind": "api",
+      "port": 28090,
+      "pid": 3052,
+      "cleanup": "stopped verified test-owned API"
+    },
+    {
+      "kind": "api",
+      "port": 28091,
+      "pid": 3053,
+      "cleanup": "stopped verified test-owned API"
+    }
+  ],
+  "user_owned_services_targeted": false,
+  "flush_used": false
+}
