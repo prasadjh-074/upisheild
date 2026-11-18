@@ -1,0 +1,47 @@
+{
+  "automated_actions_allowed": false,
+  "emitted_rows": 526,
+  "feature_sha256": "52e18193f3b8495fdbc4f931f6ec08b758342bd3af65fc3110ce41f55a98e543",
+  "population_counts": {
+    "ordinary_20220901_10": {
+      "Rows": 5077237,
+      "Positives": 4522
+    },
+    "sparse_pattern_tail_20220911_18": {
+      "Rows": 1108,
+      "Positives": 655
+    },
+    "split_test": {
+      "Rows": 1015564,
+      "Positives": 1797
+    },
+    "split_train": {
+      "Rows": 3046861,
+      "Positives": 2297
+    },
+    "split_validation": {
+      "Rows": 1015920,
+      "Positives": 1083
+    }
+  },
+  "purpose": "experimental features only; no trained model; sampled outputs are not a full training population",
+  "release_status": "manual_review_only",
+  "runtime_seconds": 56.2052645,
+  "sample_every_source_rows": 10000,
+  "sampling_policy": "every Nth original source row plus first event each UTC day; selection independent of label; every input row updates historical state",
+  "source_path": "HI-Small_Trans.csv",
+  "source_sha256_after": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+  "source_sha256_before": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+  "split_manifest_sha256": "d0b8acb9f0723f14c57beda23f4a1e8125dc278a41d40e5277ec54a24e797ee7",
+  "status": "complete",
+  "summary": {
+    "rows_processed": 5078345,
+    "timestamp_groups": 15018,
+    "expired_by_window": {
+      "3600": 5078344,
+      "86400": 5078330
+    },
+    "schema_version": "phase3-causal-currency-v1",
+    "schema_sha256": "17686d6d677a25fc694d2d5bfc1342cce4057f028bedceaae43563a8f66add71"
+  }
+}

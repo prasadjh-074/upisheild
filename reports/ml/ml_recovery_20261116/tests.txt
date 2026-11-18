@@ -1,0 +1,14 @@
+test_category_codes_follow_declared_order_not_dictionary_order (test_recovery.ThresholdTests.test_category_codes_follow_declared_order_not_dictionary_order) ... ok
+test_counts_match_selected_threshold (test_recovery.ThresholdTests.test_counts_match_selected_threshold) ... ok
+test_deleted_data_stays_absent (test_recovery.ThresholdTests.test_deleted_data_stays_absent) ... ok
+test_high_precision_with_low_count_fails_support (test_recovery.ThresholdTests.test_high_precision_with_low_count_fails_support) ... ok
+test_invalid_category_contract_rejected (test_recovery.ThresholdTests.test_invalid_category_contract_rejected) ... ok
+test_no_precision_target_has_no_fake_threshold (test_recovery.ThresholdTests.test_no_precision_target_has_no_fake_threshold) ... ok
+test_precision_undefined_with_no_alerts (test_recovery.ThresholdTests.test_precision_undefined_with_no_alerts) ... ok
+test_queue_excludes_labels_from_admission (test_recovery.ThresholdTests.test_queue_excludes_labels_from_admission) ... ok
+test_tied_scores_are_never_split (test_recovery.ThresholdTests.test_tied_scores_are_never_split) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.009s
+
+OK

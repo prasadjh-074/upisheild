@@ -64,6 +64,7 @@ func (s *Server) Handler() http.Handler {
 	mux.Handle("/static/", http.FileServer(http.FS(dashboardFiles)))
 	mux.HandleFunc("/events", s.events)
 	mux.HandleFunc("/api/flags", s.flagsAPI)
+	mux.Handle("/api/network", http.TimeoutHandler(http.HandlerFunc(s.network), 5*time.Second, "network query timed out"))
 	mux.HandleFunc("/health", s.health)
 	mux.HandleFunc("/risk/", s.risk)
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {

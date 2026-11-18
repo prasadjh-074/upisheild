@@ -1,0 +1,242 @@
+[
+  {
+    "method": "frozen_Phase4",
+    "split": "validation",
+    "ACH_budget": 100,
+    "nonACH_budget": 0,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "180a7a5a908294bf73bfeb34df7b53151699e7dafc7d06c40e74449d5dc51eaa",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "frozen_Phase4",
+    "split": "validation",
+    "ACH_budget": 90,
+    "nonACH_budget": 10,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "69e678ed2f2d66feace83380bc903e40135bc27a0bfd26ee5e3f34600d34b09b",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "frozen_Phase4",
+    "split": "validation",
+    "ACH_budget": 75,
+    "nonACH_budget": 25,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "1fe871058a103408d1503c778cb9c6e1d58e76642e07f78f1b700ca4fd057ecd",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "November16_ensemble",
+    "split": "validation",
+    "ACH_budget": 100,
+    "nonACH_budget": 0,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "e0208093a594c252b4dda094fd29ffbd1a44e551e4b6b11d990c65672949d6a1",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "November16_ensemble",
+    "split": "validation",
+    "ACH_budget": 90,
+    "nonACH_budget": 10,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "5773542691d0bcdf73a863fc9531d0806360c63869d6956d4b6d33b61ed912d7",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "November16_ensemble",
+    "split": "validation",
+    "ACH_budget": 75,
+    "nonACH_budget": 25,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "861fde5ddaf035e19358a7e96eb4d7b927e89f9650e6cc71069a02ea1cba5c40",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "A_nonACH",
+    "split": "validation",
+    "ACH_budget": 100,
+    "nonACH_budget": 0,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "180a7a5a908294bf73bfeb34df7b53151699e7dafc7d06c40e74449d5dc51eaa",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "A_nonACH",
+    "split": "validation",
+    "ACH_budget": 90,
+    "nonACH_budget": 10,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "c5a570d1d58e3776352be169a666b392e69464f57b25522a4b2f785d1c29678f",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "A_nonACH",
+    "split": "validation",
+    "ACH_budget": 75,
+    "nonACH_budget": 25,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "715d33674ca50e184d438896c1772cb85c04a1296fa0dcff74d418c3406cbaf1",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "B_nonACH_weight3",
+    "split": "validation",
+    "ACH_budget": 100,
+    "nonACH_budget": 0,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "180a7a5a908294bf73bfeb34df7b53151699e7dafc7d06c40e74449d5dc51eaa",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "B_nonACH_weight3",
+    "split": "validation",
+    "ACH_budget": 90,
+    "nonACH_budget": 10,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "642c0a209680866d2e0f0608354bcd54de002d66511420433f68fca374767210",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "B_nonACH_weight3",
+    "split": "validation",
+    "ACH_budget": 75,
+    "nonACH_budget": 25,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "4e4c4f6aeacab6879ee51ec9be4323a764f83e3a751e853c01de5aec08eb050a",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "frozen_Phase4",
+    "split": "historical",
+    "ACH_budget": 100,
+    "nonACH_budget": 0,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "92c1e27c69fa33c479e4871265ac096b28a8c22d42eb82ba0693f2f3305f039d",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "frozen_Phase4",
+    "split": "historical",
+    "ACH_budget": 90,
+    "nonACH_budget": 10,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "e2d5a827e460aa3b994911d4e01783d75b639aae09c24a4e3fc49cb7c7506429",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "frozen_Phase4",
+    "split": "historical",
+    "ACH_budget": 75,
+    "nonACH_budget": 25,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "132f39a2623ba562847eab73e033757c33fc10bc540ded7fe7aa03ceaa5b4906",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "November16_ensemble",
+    "split": "historical",
+    "ACH_budget": 100,
+    "nonACH_budget": 0,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "cc6cedaece9a0f79ce16bfd3a801bdbd17a3258316ec425d06d08d08aa740042",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "November16_ensemble",
+    "split": "historical",
+    "ACH_budget": 90,
+    "nonACH_budget": 10,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "f13d48883f287614e863bed349d752683f784f23c098aad00272ebd560ce3551",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "November16_ensemble",
+    "split": "historical",
+    "ACH_budget": 75,
+    "nonACH_budget": 25,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "497b92b0a94e6976b76408aa37e9efacb592242f1e48e74996230cd296c2dcec",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "A_nonACH",
+    "split": "historical",
+    "ACH_budget": 100,
+    "nonACH_budget": 0,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "92c1e27c69fa33c479e4871265ac096b28a8c22d42eb82ba0693f2f3305f039d",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "A_nonACH",
+    "split": "historical",
+    "ACH_budget": 90,
+    "nonACH_budget": 10,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "bbfe19ba0d62cee49c1eee802ed8727c5883c5bfac9470fb0bc1987c01f9a62f",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "A_nonACH",
+    "split": "historical",
+    "ACH_budget": 75,
+    "nonACH_budget": 25,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "4132d5a18222829e74ec6e4cd7e47da12a1b9d6069f59b69509963464cbc4a93",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "B_nonACH_weight3",
+    "split": "historical",
+    "ACH_budget": 100,
+    "nonACH_budget": 0,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "92c1e27c69fa33c479e4871265ac096b28a8c22d42eb82ba0693f2f3305f039d",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "B_nonACH_weight3",
+    "split": "historical",
+    "ACH_budget": 90,
+    "nonACH_budget": 10,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "283d1b4d4d19f32363e9a6eb9a8eada2486dd8b6d0ce449b46710709b5647584",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  },
+  {
+    "method": "B_nonACH_weight3",
+    "split": "historical",
+    "ACH_budget": 75,
+    "nonACH_budget": 25,
+    "identical_to_independent_prefix_check": true,
+    "admission_sha256": "67d62f8b5f886d4973a0885e87be8da3f21646bc0ded4659d3287f1d0c31f65e",
+    "nonACH_TP": 0,
+    "daily_limit_verified": true
+  }
+]

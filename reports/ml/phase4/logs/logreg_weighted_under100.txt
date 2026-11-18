@@ -1,0 +1,11 @@
+{
+  "name": "logreg_weighted_under100",
+  "fit_seconds": 55.22609862498939,
+  "validation_ap": 0.15175414737696008,
+  "precision": 0.28258221680876977,
+  "recall": 0.21421975992613113,
+  "f1": 0.24369747899159663,
+  "warnings": [
+    "The max_iter was reached which means the coef_ did not converge"
+  ]
+}

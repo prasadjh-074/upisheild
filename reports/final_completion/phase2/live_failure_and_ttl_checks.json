@@ -1,0 +1,141 @@
+{
+  "main_health_before": {
+    "automated_actions_allowed": false,
+    "dropped_events": 5633,
+    "recent_flags": 1000,
+    "status": "ok",
+    "store": "redis",
+    "subscribers": 0
+  },
+  "invalid_requests": [
+    {
+      "case": "automatic_decision",
+      "status": 403,
+      "rejected": true,
+      "response": "client-supplied decisions are not accepted\n"
+    },
+    {
+      "case": "automatic_release",
+      "status": 400,
+      "rejected": true,
+      "response": "release_status must be manual_review_only\n"
+    },
+    {
+      "case": "unknown_field",
+      "status": 400,
+      "rejected": true,
+      "response": "invalid JSON candidate: json: unknown field \"automatic_block\"\n"
+    },
+    {
+      "case": "negative_amount",
+      "status": 400,
+      "rejected": true,
+      "response": "amount must be a finite non-negative number\n"
+    }
+  ],
+  "default_ttl": {
+    "first_pttl_ms": 86399984,
+    "counted_down_pttl_ms": 86399713,
+    "refreshed_pttl_ms": 86399991,
+    "decreased": true,
+    "refreshed": true,
+    "near_24h": true,
+    "natural_24h_expiration_tested": false
+  },
+  "repeated_payload": {
+    "first_id": 6634,
+    "second_id": 6635,
+    "idempotent": false,
+    "meaning": "distinct POST attempts receive new payload IDs; no exactly-once business idempotency"
+  },
+  "compressed_ttl": {
+    "configured_seconds": 2,
+    "decreased_ms": 1336,
+    "refreshed_ms": 1993,
+    "account_lookup_after_expiration": {
+      "account": "99129101",
+      "flagged": false,
+      "latency_ms": 0,
+      "manual_review_only": true,
+      "risk_score": 0
+    },
+    "expired_account_still_in_recent_list": true,
+    "stale_recent_records": 2,
+    "per_account_expiry_passed": true,
+    "recent_list_ttl_consistency_passed": false
+  },
+  "SSE_reconnect": {
+    "missed_payload_id": 4,
+    "observed_on_reconnect": [],
+    "replayed_missed_candidate": false,
+    "protocol_id_frame_present": false,
+    "scope": "candidate posted while disconnected; reconnect sent Last-Event-ID; endpoint sends live events only"
+  },
+  "short_health_before_outage": {
+    "automated_actions_allowed": false,
+    "dropped_events": 0,
+    "recent_flags": 4,
+    "status": "ok",
+    "store": "redis",
+    "subscribers": 0
+  },
+  "runtime_outage": {
+    "health": {
+      "automated_actions_allowed": false,
+      "dropped_events": 0,
+      "recent_flags": 4,
+      "status": "ok",
+      "store": "memory",
+      "subscribers": 0
+    },
+    "health_transition_seconds": 1.740859667013865,
+    "new_candidate_status": 202,
+    "new_candidate": {
+      "accepted": true,
+      "flag": {
+        "id": 5,
+        "source_row_position": 99,
+        "event_timestamp": 1700000000,
+        "detection_timestamp": 1700000000,
+        "flag_availability_timestamp": 1700000000,
+        "account_id": "99129104",
+        "amount": 125.5,
+        "reason_codes": [
+          "PHASE2_TEST"
+        ],
+        "detection_time": "2026-11-11T19:37:59.611078Z",
+        "decision": "manual_review_candidate",
+        "release_status": "manual_review_only"
+      }
+    },
+    "expired_account_lookup_on_fallback": {
+      "account": "99129101",
+      "decision": "manual_review_candidate",
+      "detection_time": "2026-11-11T19:37:55.217425Z",
+      "flagged": true,
+      "manual_review_only": true,
+      "reasons": [
+        "PHASE2_TEST"
+      ],
+      "release_status": "manual_review_only",
+      "risk_score": 0
+    },
+    "availability_fallback_passed": true,
+    "fallback_preserves_expiration": false,
+    "safety_passed": true
+  },
+  "main_health_after": {
+    "automated_actions_allowed": false,
+    "dropped_events": 5635,
+    "recent_flags": 1000,
+    "status": "ok",
+    "store": "redis",
+    "subscribers": 0
+  },
+  "main_dropped_counter_breakdown": {
+    "health_combined": 5635,
+    "bounded_history_evictions": 5635,
+    "hub_transport_drops_inferred": 0,
+    "client_async_queue_drops": "recorded independently by replay bench"
+  }
+}

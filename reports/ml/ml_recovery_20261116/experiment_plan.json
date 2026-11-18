@@ -1,0 +1,217 @@
+{
+  "created_unix": 1794848477.6390789,
+  "scope": "Controlled improvement on corrected existing HI-Small; all prior historical labels examined, development evidence only",
+  "training": [
+    0,
+    3046861
+  ],
+  "validation": [
+    3046861,
+    4062781
+  ],
+  "historical_diagnostic": [
+    4062781,
+    5078345
+  ],
+  "new_data_downloads": false,
+  "deleted_TransXion_stays_deleted": true,
+  "retrain_frozen_models": false,
+  "new_fits_maximum": 7,
+  "seed": 42,
+  "early_stopping": "60rounds within maximum cap; LightGBM AP,CatBoost PRAUC,XGBoost aucpr; final AP uses sklearn consistently",
+  "runs": [
+    {
+      "name": "lgb_budget1800",
+      "family": "lgb",
+      "extras": false,
+      "params": {
+        "n_estimators": 1800,
+        "learning_rate": 0.05,
+        "num_leaves": 15,
+        "max_depth": 4,
+        "min_child_samples": 300,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 10,
+        "reg_alpha": 0,
+        "min_split_gain": 0.01,
+        "scale_pos_weight": 1,
+        "max_bin": 127,
+        "n_jobs": 4,
+        "random_state": 42,
+        "verbosity": -1,
+        "metric": "average_precision",
+        "deterministic": true,
+        "force_col_wise": true
+      }
+    },
+    {
+      "name": "lgb_depth6",
+      "family": "lgb",
+      "extras": false,
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "max_depth": 6,
+        "min_child_samples": 100,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 10,
+        "reg_alpha": 0,
+        "min_split_gain": 0.01,
+        "scale_pos_weight": 1,
+        "max_bin": 127,
+        "n_jobs": 4,
+        "random_state": 42,
+        "verbosity": -1,
+        "metric": "average_precision",
+        "deterministic": true,
+        "force_col_wise": true
+      }
+    },
+    {
+      "name": "lgb_depth8",
+      "family": "lgb",
+      "extras": false,
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.04,
+        "num_leaves": 63,
+        "max_depth": 8,
+        "min_child_samples": 50,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 10,
+        "reg_alpha": 0,
+        "min_split_gain": 0.01,
+        "scale_pos_weight": 1,
+        "max_bin": 127,
+        "n_jobs": 4,
+        "random_state": 42,
+        "verbosity": -1,
+        "metric": "average_precision",
+        "deterministic": true,
+        "force_col_wise": true
+      }
+    },
+    {
+      "name": "lgb_context_motifs",
+      "family": "lgb",
+      "extras": true,
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "max_depth": 6,
+        "min_child_samples": 100,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 10,
+        "reg_alpha": 0,
+        "min_split_gain": 0.01,
+        "scale_pos_weight": 1,
+        "max_bin": 127,
+        "n_jobs": 4,
+        "random_state": 42,
+        "verbosity": -1,
+        "metric": "average_precision",
+        "deterministic": true,
+        "force_col_wise": true
+      }
+    },
+    {
+      "name": "lgb_depth6_weight3",
+      "family": "lgb",
+      "extras": false,
+      "params": {
+        "n_estimators": 1200,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "max_depth": 6,
+        "min_child_samples": 100,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 10,
+        "reg_alpha": 0,
+        "min_split_gain": 0.01,
+        "scale_pos_weight": 3,
+        "max_bin": 127,
+        "n_jobs": 4,
+        "random_state": 42,
+        "verbosity": -1,
+        "metric": "average_precision",
+        "deterministic": true,
+        "force_col_wise": true
+      }
+    },
+    {
+      "name": "cat_native",
+      "family": "cat",
+      "extras": false,
+      "params": {
+        "iterations": 1000,
+        "depth": 6,
+        "learning_rate": 0.05,
+        "l2_leaf_reg": 10,
+        "loss_function": "Logloss",
+        "eval_metric": "PRAUC",
+        "random_seed": 42,
+        "thread_count": 4,
+        "has_time": true,
+        "one_hot_max_size": 32,
+        "allow_writing_files": false,
+        "verbose": false
+      }
+    },
+    {
+      "name": "xgb_depth6",
+      "family": "xgb",
+      "extras": false,
+      "params": {
+        "n_estimators": 1000,
+        "max_depth": 6,
+        "learning_rate": 0.05,
+        "min_child_weight": 3,
+        "reg_lambda": 10,
+        "subsample": 0.8,
+        "colsample_bytree": 0.9,
+        "max_bin": 256,
+        "max_delta_step": 1,
+        "objective": "binary:logistic",
+        "eval_metric": "aucpr",
+        "tree_method": "hist",
+        "n_jobs": 4,
+        "random_state": 42,
+        "early_stopping_rounds": 60
+      }
+    }
+  ],
+  "primary_selection": "highest validation average precision, then validation F1, then lexical name; frozen baseline included; no selection from current historical scoring",
+  "thresholds": "max validation F1 with>=50alerts; additionally maximize recall at validation precision>=.50,.75,.90 with>=50alerts and separate Wilson lower>=.90 gate; ties lower cutoff",
+  "ensembles": "best new LightGBM with each successful non-LightGBM family; arithmetic mean weights .25/.5/.75, validation only; do not train a meta-model on test",
+  "queue_budgets": [
+    25,
+    50,
+    100,
+    200
+  ],
+  "queue_unit": "causal connected cases/day via unchanged experimental/mlprecision/queues.py; also100individual alerts/day",
+  "comparisons": "same frozen 148encoded causal features; motif run adds the existing verified15 prior fields; native cat uses identical108numeric/missing plus3original low-cardinality categories; no account IDs,timestamps,labels as features",
+  "development_gain_gate": "validation AP>=frozen+.02 and F1>=frozen; independent generalization and promotion remain unverified regardless",
+  "prohibited": [
+    "redownload deleted dataset",
+    "new source datasets",
+    "production API/dashboard/Go changes",
+    "reviewer/AI labels",
+    "review pilot",
+    "model promotion",
+    "financial actions",
+    "push/merge/deploy"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "selected": "ensemble_xgb_depth6_lgb0.5",
+  "delta_validation_AP": 0.008381649031510119,
+  "delta_validation_F1": 0.015820252385349343,
+  "development_gain_gate": false,
+  "independent_validation": false,
+  "production_or_shadow_promotion": false,
+  "reason": "Known historical/development populations, no independent confirmation; no live schema adapter or release changes"
+}

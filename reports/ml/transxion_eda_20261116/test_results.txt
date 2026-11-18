@@ -1,0 +1,13 @@
+test_currency_separation_and_fx_sides (test_eda.PriorStateTests.test_currency_separation_and_fx_sides) ... ok
+test_expiration_and_inclusive_boundary (test_eda.PriorStateTests.test_expiration_and_inclusive_boundary) ... ok
+test_future_events_do_not_change_past (test_eda.PriorStateTests.test_future_events_do_not_change_past) ... ok
+test_order_and_alignment_fail_closed (test_eda.PriorStateTests.test_order_and_alignment_fail_closed) ... ok
+test_reproducible_and_no_label_argument (test_eda.PriorStateTests.test_reproducible_and_no_label_argument) ... ok
+test_same_timestamp_isolation (test_eda.PriorStateTests.test_same_timestamp_isolation) ... ok
+test_schema_and_missing_history (test_eda.PriorStateTests.test_schema_and_missing_history) ... ok
+test_unique_peers_and_repeated_pair_expire (test_eda.PriorStateTests.test_unique_peers_and_repeated_pair_expire) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

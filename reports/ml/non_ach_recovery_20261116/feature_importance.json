@@ -1,0 +1,210 @@
+{
+  "methods": {
+    "A_nonACH": [
+      {
+        "feature": "Sender_OutCount_3600s",
+        "source": "Sender_OutCount_3600s",
+        "gain": 6480.058059081435
+      },
+      {
+        "feature": "Sender_OutPeers_3600s",
+        "source": "Sender_OutPeers_3600s",
+        "gain": 3360.9731413424015
+      },
+      {
+        "feature": "Sender_OutPeers_86400s",
+        "source": "Sender_OutPeers_86400s",
+        "gain": 2380.1307052001357
+      },
+      {
+        "feature": "Sender_OutCount_86400s",
+        "source": "Sender_OutCount_86400s",
+        "gain": 706.9380665719509
+      },
+      {
+        "feature": "LogReceivedAmount",
+        "source": "LogReceivedAmount",
+        "gain": 423.5555920302868
+      },
+      {
+        "feature": "PaymentCurrency=Bitcoin",
+        "source": "PaymentCurrency",
+        "gain": 353.0842192173004
+      },
+      {
+        "feature": "Sender_LogPaidVsPriorCurrencyMean_86400s",
+        "source": "Sender_LogPaidVsPriorCurrencyMean_86400s",
+        "gain": 351.838072091341
+      },
+      {
+        "feature": "Receiver_InPeers_3600s",
+        "source": "Receiver_InPeers_3600s",
+        "gain": 313.78355050086975
+      },
+      {
+        "feature": "Sender_SecondsSinceIn_86400s",
+        "source": "Sender_SecondsSinceIn_86400s",
+        "gain": 257.7706718146801
+      },
+      {
+        "feature": "PairPriorCount_86400s",
+        "source": "PairPriorCount_86400s",
+        "gain": 232.43773126602173
+      },
+      {
+        "feature": "Receiver_SecondsSinceIn_86400s",
+        "source": "Receiver_SecondsSinceIn_86400s",
+        "gain": 210.4562018364668
+      },
+      {
+        "feature": "SecondsSincePair_86400s",
+        "source": "SecondsSincePair_86400s",
+        "gain": 193.5669164173305
+      },
+      {
+        "feature": "Sender_SecondsSinceOut_86400s",
+        "source": "Sender_SecondsSinceOut_86400s",
+        "gain": 191.99658156186342
+      },
+      {
+        "feature": "LogPaidAmount",
+        "source": "LogPaidAmount",
+        "gain": 191.1485004797578
+      },
+      {
+        "feature": "Receiver_SecondsSinceOut_86400s",
+        "source": "Receiver_SecondsSinceOut_86400s",
+        "gain": 179.27006077766418
+      },
+      {
+        "feature": "Receiver_InAmountInCurrency_86400s",
+        "source": "Receiver_InAmountInCurrency_86400s",
+        "gain": 158.02125477790833
+      },
+      {
+        "feature": "Sender_OutAmountInCurrency_3600s",
+        "source": "Sender_OutAmountInCurrency_3600s",
+        "gain": 150.48215490579605
+      },
+      {
+        "feature": "Sender_LogPaidVsPriorCurrencyMean_3600s",
+        "source": "Sender_LogPaidVsPriorCurrencyMean_3600s",
+        "gain": 138.9026469886303
+      },
+      {
+        "feature": "Sender_OutMeanInCurrency_3600s",
+        "source": "Sender_OutMeanInCurrency_3600s",
+        "gain": 137.65785910189152
+      },
+      {
+        "feature": "Receiver_OutInCountRatio_86400s",
+        "source": "Receiver_OutInCountRatio_86400s",
+        "gain": 132.1542847454548
+      }
+    ],
+    "B_nonACH_weight3": [
+      {
+        "feature": "Sender_OutCount_3600s",
+        "source": "Sender_OutCount_3600s",
+        "gain": 22424.180053710938
+      },
+      {
+        "feature": "Sender_OutPeers_3600s",
+        "source": "Sender_OutPeers_3600s",
+        "gain": 7774.9235496521
+      },
+      {
+        "feature": "Sender_OutPeers_86400s",
+        "source": "Sender_OutPeers_86400s",
+        "gain": 4648.190019607544
+      },
+      {
+        "feature": "PaymentCurrency=Bitcoin",
+        "source": "PaymentCurrency",
+        "gain": 972.9278030395508
+      },
+      {
+        "feature": "PairPriorCount_86400s",
+        "source": "PairPriorCount_86400s",
+        "gain": 384.37960052490234
+      },
+      {
+        "feature": "LogReceivedAmount",
+        "source": "LogReceivedAmount",
+        "gain": 330.77458845078945
+      },
+      {
+        "feature": "Receiver_InPeers_3600s",
+        "source": "Receiver_InPeers_3600s",
+        "gain": 268.3594980239868
+      },
+      {
+        "feature": "Sender_SecondsSinceIn_3600s",
+        "source": "Sender_SecondsSinceIn_3600s",
+        "gain": 231.01300048828125
+      },
+      {
+        "feature": "SecondsSincePair_86400s",
+        "source": "SecondsSincePair_86400s",
+        "gain": 161.91731214523315
+      },
+      {
+        "feature": "LogPaidAmount",
+        "source": "LogPaidAmount",
+        "gain": 134.2292513847351
+      },
+      {
+        "feature": "Sender_LogPaidVsPriorCurrencyMean_86400s",
+        "source": "Sender_LogPaidVsPriorCurrencyMean_86400s",
+        "gain": 124.57691049575806
+      },
+      {
+        "feature": "Receiver_PassRatioInCurrency_3600s",
+        "source": "Receiver_PassRatioInCurrency_3600s",
+        "gain": 105.93099975585938
+      },
+      {
+        "feature": "Receiver_OutCount_86400s",
+        "source": "Receiver_OutCount_86400s",
+        "gain": 97.3218092918396
+      },
+      {
+        "feature": "Receiver_OutInCountRatio_86400s",
+        "source": "Receiver_OutInCountRatio_86400s",
+        "gain": 91.75962972640991
+      },
+      {
+        "feature": "Sender_InAmountInCurrency_86400s",
+        "source": "Sender_InAmountInCurrency_86400s",
+        "gain": 89.08699798583984
+      },
+      {
+        "feature": "Sender_InAmountInCurrency_3600s",
+        "source": "Sender_InAmountInCurrency_3600s",
+        "gain": 82.88249969482422
+      },
+      {
+        "feature": "Sender_InMeanInCurrency_86400s",
+        "source": "Sender_InMeanInCurrency_86400s",
+        "gain": 82.72550201416016
+      },
+      {
+        "feature": "Receiver_OutAmountInCurrency_86400s",
+        "source": "Receiver_OutAmountInCurrency_86400s",
+        "gain": 76.89109802246094
+      },
+      {
+        "feature": "PairPriorCount_3600s",
+        "source": "PairPriorCount_3600s",
+        "gain": 70.69060134887695
+      },
+      {
+        "feature": "Sender_OutAmountInCurrency_86400s",
+        "source": "Sender_OutAmountInCurrency_86400s",
+        "gain": 62.04990005493164
+      }
+    ]
+  },
+  "scope": "training split gain model-dependence diagnostic, not causal attribution; correlated predictors and synthetic hub artifacts limit interpretation",
+  "forbidden_predictors_present": []
+}

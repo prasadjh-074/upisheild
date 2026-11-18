@@ -1,0 +1,26 @@
+{
+  "purpose": "post-diagnostic verification of preprocessing/training source against already recorded Phase4 source hashes; original pre-diagnostic frozen manifest is unchanged",
+  "verified_unix_time": 1794406701.1671512,
+  "phase4_source_code_hashes_verified": {
+    "experimental/phase4/plot_results.py": {
+      "phase4_recorded_sha256": "f15f3d222470c364ac68a3134e8a786bb16d0f1902851847a3d655896ac320b1",
+      "current_sha256": "f15f3d222470c364ac68a3134e8a786bb16d0f1902851847a3d655896ac320b1"
+    },
+    "experimental/phase4/prepare.py": {
+      "phase4_recorded_sha256": "28778a1ba824db49018f97060cfe94452d86457ae8e3551f21a7b9e12d5af1c9",
+      "current_sha256": "28778a1ba824db49018f97060cfe94452d86457ae8e3551f21a7b9e12d5af1c9"
+    },
+    "experimental/phase4/summarize.py": {
+      "phase4_recorded_sha256": "37cdf26e312686382217ea0b944a8f8d27b4bedc6a99cb302013699c06598f6f",
+      "current_sha256": "37cdf26e312686382217ea0b944a8f8d27b4bedc6a99cb302013699c06598f6f"
+    },
+    "experimental/phase4/test_training.py": {
+      "phase4_recorded_sha256": "d7c3f3f689f77a1e21eb08c8021e36fb703326da34458f69a33a2404ed3fbaf1",
+      "current_sha256": "d7c3f3f689f77a1e21eb08c8021e36fb703326da34458f69a33a2404ed3fbaf1"
+    },
+    "experimental/phase4/train.py": {
+      "phase4_recorded_sha256": "68818a2bedcb29b1fe19e9e6272ec6bec84056435d6c16056cb6b193b15c89d5",
+      "current_sha256": "68818a2bedcb29b1fe19e9e6272ec6bec84056435d6c16056cb6b193b15c89d5"
+    }
+  }
+}

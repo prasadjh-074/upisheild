@@ -1,0 +1,98 @@
+{
+  "name": "B_nonACH_weight3",
+  "params": {
+    "n_estimators": 800,
+    "learning_rate": 0.05,
+    "num_leaves": 15,
+    "max_depth": 4,
+    "min_child_samples": 100,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.9,
+    "reg_lambda": 10,
+    "reg_alpha": 0,
+    "min_split_gain": 0.01,
+    "max_bin": 127,
+    "n_jobs": 4,
+    "random_state": 42,
+    "verbosity": -1,
+    "metric": "average_precision",
+    "deterministic": true,
+    "force_col_wise": true,
+    "scale_pos_weight": 3
+  },
+  "model_sha256": "4198ede1a570e0b3258eb9c2bb55160b8d24d0e6895465271afd876fb85c175d",
+  "best_iteration": 12,
+  "fit_and_validation_seconds": 35.466271917000995,
+  "peak_process_rss_bytes": 4747837440,
+  "training_rows": 2708207,
+  "training_positives": 392,
+  "thresholds": {
+    "Bitcoin": {
+      "status": "selected",
+      "threshold": 0.0005598190148011119,
+      "alerts": 4867,
+      "tp": 14,
+      "fp": 4853,
+      "precision": 0.0028765153071707416,
+      "recall": 0.9333333333333333,
+      "f1": 0.005735354362965997,
+      "precision_wilson95": [
+        0.0017142966720288895,
+        0.004822861042893579
+      ]
+    },
+    "Cash": {
+      "status": "selected",
+      "threshold": 0.0016827582281555803,
+      "alerts": 16127,
+      "tp": 23,
+      "fp": 16104,
+      "precision": 0.0014261796986420289,
+      "recall": 0.8518518518518519,
+      "f1": 0.0028475919276959266,
+      "precision_wilson95": [
+        0.0009505646239372779,
+        0.0021392592360225835
+      ]
+    },
+    "Cheque": {
+      "status": "selected",
+      "threshold": 0.0025537817594376466,
+      "alerts": 99,
+      "tp": 1,
+      "fp": 98,
+      "precision": 0.010101010101010102,
+      "recall": 0.01694915254237288,
+      "f1": 0.012658227848101266,
+      "precision_wilson95": [
+        0.0017853072791701452,
+        0.0550153146458709
+      ]
+    },
+    "Credit Card": {
+      "status": "selected",
+      "threshold": 0.0025537817594376466,
+      "alerts": 188,
+      "tp": 3,
+      "fp": 185,
+      "precision": 0.015957446808510637,
+      "recall": 0.05263157894736842,
+      "f1": 0.024489795918367346,
+      "precision_wilson95": [
+        0.005441558415519358,
+        0.04585839979576754
+      ]
+    },
+    "Reinvestment": {
+      "threshold": null,
+      "status": "no_validation_positives"
+    },
+    "Wire": {
+      "threshold": null,
+      "status": "no_validation_positives"
+    }
+  },
+  "nonACH_validation_AP": 0.001655456669734772,
+  "prediction_contract": "ACH probabilities from frozen Phase4; new model predicts nonACH only; routing is not jointly calibrated"
+}

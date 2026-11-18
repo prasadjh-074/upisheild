@@ -1,0 +1,11 @@
+{
+  "name": "logistic_sgd_weighted_original",
+  "fit_seconds": 51.68570187501609,
+  "validation_ap": 0.015773614797483942,
+  "precision": 0.01718903922317605,
+  "recall": 0.7894736842105263,
+  "f1": 0.03364552180072407,
+  "warnings": [
+    "Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit."
+  ]
+}

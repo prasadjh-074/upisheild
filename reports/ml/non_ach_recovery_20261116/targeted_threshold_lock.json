@@ -1,0 +1,143 @@
+{
+  "created_unix": 1794853171.982521,
+  "training_plan_sha256": "911f1ebc161155e736ba499013bba0cd46205f39c70a47a809dece3bdf9efec8",
+  "validation_only": true,
+  "thresholds": {
+    "A_nonACH": {
+      "Bitcoin": {
+        "status": "selected",
+        "threshold": 0.005031140784367693,
+        "alerts": 47,
+        "tp": 2,
+        "fp": 45,
+        "precision": 0.0425531914893617,
+        "recall": 0.13333333333333333,
+        "f1": 0.06451612903225806,
+        "precision_wilson95": [
+          0.01174827596678972,
+          0.1424852767789906
+        ]
+      },
+      "Cash": {
+        "status": "selected",
+        "threshold": 0.00046256951309316954,
+        "alerts": 19517,
+        "tp": 27,
+        "fp": 19490,
+        "precision": 0.001383409335451145,
+        "recall": 1.0,
+        "f1": 0.002762996316004912,
+        "precision_wilson95": [
+          0.0009509755352744626,
+          0.0020120862232419793
+        ]
+      },
+      "Cheque": {
+        "status": "selected",
+        "threshold": 0.0010007615709537161,
+        "alerts": 38163,
+        "tp": 46,
+        "fp": 38117,
+        "precision": 0.0012053559730629143,
+        "recall": 0.7796610169491526,
+        "f1": 0.002406990738318246,
+        "precision_wilson95": [
+          0.0009038602703517081,
+          0.0016072581548944585
+        ]
+      },
+      "Credit Card": {
+        "status": "selected",
+        "threshold": 0.0014974957759964814,
+        "alerts": 7774,
+        "tp": 17,
+        "fp": 7757,
+        "precision": 0.002186776434268073,
+        "recall": 0.2982456140350877,
+        "f1": 0.004341718809858256,
+        "precision_wilson95": [
+          0.0013658117719817806,
+          0.0034994788129501953
+        ]
+      },
+      "Reinvestment": {
+        "threshold": null,
+        "status": "no_validation_positives"
+      },
+      "Wire": {
+        "threshold": null,
+        "status": "no_validation_positives"
+      }
+    },
+    "B_nonACH_weight3": {
+      "Bitcoin": {
+        "status": "selected",
+        "threshold": 0.0005598190148011119,
+        "alerts": 4867,
+        "tp": 14,
+        "fp": 4853,
+        "precision": 0.0028765153071707416,
+        "recall": 0.9333333333333333,
+        "f1": 0.005735354362965997,
+        "precision_wilson95": [
+          0.0017142966720288895,
+          0.004822861042893579
+        ]
+      },
+      "Cash": {
+        "status": "selected",
+        "threshold": 0.0016827582281555803,
+        "alerts": 16127,
+        "tp": 23,
+        "fp": 16104,
+        "precision": 0.0014261796986420289,
+        "recall": 0.8518518518518519,
+        "f1": 0.0028475919276959266,
+        "precision_wilson95": [
+          0.0009505646239372779,
+          0.0021392592360225835
+        ]
+      },
+      "Cheque": {
+        "status": "selected",
+        "threshold": 0.0025537817594376466,
+        "alerts": 99,
+        "tp": 1,
+        "fp": 98,
+        "precision": 0.010101010101010102,
+        "recall": 0.01694915254237288,
+        "f1": 0.012658227848101266,
+        "precision_wilson95": [
+          0.0017853072791701452,
+          0.0550153146458709
+        ]
+      },
+      "Credit Card": {
+        "status": "selected",
+        "threshold": 0.0025537817594376466,
+        "alerts": 188,
+        "tp": 3,
+        "fp": 185,
+        "precision": 0.015957446808510637,
+        "recall": 0.05263157894736842,
+        "f1": 0.024489795918367346,
+        "precision_wilson95": [
+          0.005441558415519358,
+          0.04585839979576754
+        ]
+      },
+      "Reinvestment": {
+        "threshold": null,
+        "status": "no_validation_positives"
+      },
+      "Wire": {
+        "threshold": null,
+        "status": "no_validation_positives"
+      }
+    }
+  },
+  "fit_hashes": {
+    "A_nonACH": "158367ffcde4fef4c585a9fbd3b6b76a010233c378c226d3f834ea95f4205de7",
+    "B_nonACH_weight3": "210943babcaab05b4d1f80a8f7e936212420a9074c077d5abb2ef781119b856a"
+  }
+}

@@ -1,0 +1,4 @@
+ok  	upishield/internal/graph	2.900s
+ok  	upishield/internal/detectors	4.790s
+ok  	upishield/internal/batchsim	6.643s
+ok  	upishield/internal/replayer	2.716s

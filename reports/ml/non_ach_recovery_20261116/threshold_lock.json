@@ -1,0 +1,450 @@
+{
+  "created_unix": 1794852641.9801211,
+  "selection_population": "validation",
+  "thresholds": {
+    "frozen_Phase4": {
+      "Bitcoin": {
+        "status": "selected",
+        "threshold": 0.0032619038198114245,
+        "alerts": 88,
+        "tp": 3,
+        "fp": 85,
+        "precision": 0.03409090909090909,
+        "recall": 0.2,
+        "f1": 0.05825242718446602,
+        "precision_wilson95": [
+          0.01166099719958577,
+          0.09549604219269808
+        ],
+        "other_policies": {
+          "f1": {
+            "status": "selected",
+            "threshold": 0.0032619038198114245,
+            "alerts": 88,
+            "tp": 3,
+            "fp": 85,
+            "precision": 0.03409090909090909,
+            "recall": 0.2,
+            "f1": 0.05825242718446602,
+            "precision_wilson95": [
+              0.01166099719958577,
+              0.09549604219269808
+            ]
+          },
+          "precision0.5": {
+            "threshold": null,
+            "status": "unsupported"
+          },
+          "precision0.75": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.9": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "wilson90": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.1": {
+            "threshold": null,
+            "status": "unsupported"
+          }
+        }
+      },
+      "Cash": {
+        "status": "selected",
+        "threshold": 0.002450270588078466,
+        "alerts": 290,
+        "tp": 1,
+        "fp": 289,
+        "precision": 0.0034482758620689655,
+        "recall": 0.037037037037037035,
+        "f1": 0.006309148264984227,
+        "precision_wilson95": [
+          0.0006089649232823395,
+          0.0192706628329168
+        ],
+        "other_policies": {
+          "f1": {
+            "status": "selected",
+            "threshold": 0.002450270588078466,
+            "alerts": 290,
+            "tp": 1,
+            "fp": 289,
+            "precision": 0.0034482758620689655,
+            "recall": 0.037037037037037035,
+            "f1": 0.006309148264984227,
+            "precision_wilson95": [
+              0.0006089649232823395,
+              0.0192706628329168
+            ]
+          },
+          "precision0.5": {
+            "threshold": null,
+            "status": "unsupported"
+          },
+          "precision0.75": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.9": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "wilson90": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.1": {
+            "threshold": null,
+            "status": "unsupported"
+          }
+        }
+      },
+      "Cheque": {
+        "status": "selected",
+        "threshold": 0.0010605369061119667,
+        "alerts": 29350,
+        "tp": 36,
+        "fp": 29314,
+        "precision": 0.0012265758091993186,
+        "recall": 0.6101694915254238,
+        "f1": 0.0024482301336325616,
+        "precision_wilson95": [
+          0.0008861613966915238,
+          0.0016975365130723072
+        ],
+        "other_policies": {
+          "f1": {
+            "status": "selected",
+            "threshold": 0.0010605369061119667,
+            "alerts": 29350,
+            "tp": 36,
+            "fp": 29314,
+            "precision": 0.0012265758091993186,
+            "recall": 0.6101694915254238,
+            "f1": 0.0024482301336325616,
+            "precision_wilson95": [
+              0.0008861613966915238,
+              0.0016975365130723072
+            ]
+          },
+          "precision0.5": {
+            "threshold": null,
+            "status": "unsupported"
+          },
+          "precision0.75": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.9": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "wilson90": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.1": {
+            "threshold": null,
+            "status": "unsupported"
+          }
+        }
+      },
+      "Credit Card": {
+        "status": "selected",
+        "threshold": 0.002509221389150868,
+        "alerts": 1266,
+        "tp": 3,
+        "fp": 1263,
+        "precision": 0.002369668246445498,
+        "recall": 0.05263157894736842,
+        "f1": 0.0045351473922902496,
+        "precision_wilson95": [
+          0.0008062211461371187,
+          0.006943926521772316
+        ],
+        "other_policies": {
+          "f1": {
+            "status": "selected",
+            "threshold": 0.002509221389150868,
+            "alerts": 1266,
+            "tp": 3,
+            "fp": 1263,
+            "precision": 0.002369668246445498,
+            "recall": 0.05263157894736842,
+            "f1": 0.0045351473922902496,
+            "precision_wilson95": [
+              0.0008062211461371187,
+              0.006943926521772316
+            ]
+          },
+          "precision0.5": {
+            "threshold": null,
+            "status": "unsupported"
+          },
+          "precision0.75": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.9": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "wilson90": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.1": {
+            "threshold": null,
+            "status": "unsupported"
+          }
+        }
+      },
+      "Reinvestment": {
+        "threshold": null,
+        "status": "no_validation_positives"
+      },
+      "Wire": {
+        "threshold": null,
+        "status": "no_validation_positives"
+      }
+    },
+    "November16_ensemble": {
+      "Bitcoin": {
+        "status": "selected",
+        "threshold": 0.004493522496845278,
+        "alerts": 74,
+        "tp": 3,
+        "fp": 71,
+        "precision": 0.04054054054054054,
+        "recall": 0.2,
+        "f1": 0.06741573033707865,
+        "precision_wilson95": [
+          0.013882431221979213,
+          0.11254709579091371
+        ],
+        "other_policies": {
+          "f1": {
+            "status": "selected",
+            "threshold": 0.004493522496845278,
+            "alerts": 74,
+            "tp": 3,
+            "fp": 71,
+            "precision": 0.04054054054054054,
+            "recall": 0.2,
+            "f1": 0.06741573033707865,
+            "precision_wilson95": [
+              0.013882431221979213,
+              0.11254709579091371
+            ]
+          },
+          "precision0.5": {
+            "threshold": null,
+            "status": "unsupported"
+          },
+          "precision0.75": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.9": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "wilson90": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.1": {
+            "threshold": null,
+            "status": "unsupported"
+          }
+        }
+      },
+      "Cash": {
+        "status": "selected",
+        "threshold": 0.0016153263356953826,
+        "alerts": 2133,
+        "tp": 4,
+        "fp": 2129,
+        "precision": 0.001875293014533521,
+        "recall": 0.14814814814814814,
+        "f1": 0.003703703703703704,
+        "precision_wilson95": [
+          0.0007294990029342811,
+          0.004812072072361647
+        ],
+        "other_policies": {
+          "f1": {
+            "status": "selected",
+            "threshold": 0.0016153263356953826,
+            "alerts": 2133,
+            "tp": 4,
+            "fp": 2129,
+            "precision": 0.001875293014533521,
+            "recall": 0.14814814814814814,
+            "f1": 0.003703703703703704,
+            "precision_wilson95": [
+              0.0007294990029342811,
+              0.004812072072361647
+            ]
+          },
+          "precision0.5": {
+            "threshold": null,
+            "status": "unsupported"
+          },
+          "precision0.75": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.9": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "wilson90": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.1": {
+            "threshold": null,
+            "status": "unsupported"
+          }
+        }
+      },
+      "Cheque": {
+        "status": "selected",
+        "threshold": 0.004542975458771497,
+        "alerts": 450,
+        "tp": 1,
+        "fp": 449,
+        "precision": 0.0022222222222222222,
+        "recall": 0.01694915254237288,
+        "f1": 0.003929273084479371,
+        "precision_wilson95": [
+          0.00039238455363755677,
+          0.012478759558830555
+        ],
+        "other_policies": {
+          "f1": {
+            "status": "selected",
+            "threshold": 0.004542975458771497,
+            "alerts": 450,
+            "tp": 1,
+            "fp": 449,
+            "precision": 0.0022222222222222222,
+            "recall": 0.01694915254237288,
+            "f1": 0.003929273084479371,
+            "precision_wilson95": [
+              0.00039238455363755677,
+              0.012478759558830555
+            ]
+          },
+          "precision0.5": {
+            "threshold": null,
+            "status": "unsupported"
+          },
+          "precision0.75": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.9": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "wilson90": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.1": {
+            "threshold": null,
+            "status": "unsupported"
+          }
+        }
+      },
+      "Credit Card": {
+        "status": "selected",
+        "threshold": 0.0028553897557205637,
+        "alerts": 1082,
+        "tp": 3,
+        "fp": 1079,
+        "precision": 0.0027726432532347504,
+        "recall": 0.05263157894736842,
+        "f1": 0.0052677787532923615,
+        "precision_wilson95": [
+          0.0009433872024199414,
+          0.008120052713921515
+        ],
+        "other_policies": {
+          "f1": {
+            "status": "selected",
+            "threshold": 0.0028553897557205637,
+            "alerts": 1082,
+            "tp": 3,
+            "fp": 1079,
+            "precision": 0.0027726432532347504,
+            "recall": 0.05263157894736842,
+            "f1": 0.0052677787532923615,
+            "precision_wilson95": [
+              0.0009433872024199414,
+              0.008120052713921515
+            ]
+          },
+          "precision0.5": {
+            "threshold": null,
+            "status": "unsupported"
+          },
+          "precision0.75": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.9": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "wilson90": {
+            "status": "no_supported_threshold",
+            "threshold": null,
+            "minimum_alerts": 20
+          },
+          "precision0.1": {
+            "threshold": null,
+            "status": "unsupported"
+          }
+        }
+      },
+      "Reinvestment": {
+        "threshold": null,
+        "status": "no_validation_positives"
+      },
+      "Wire": {
+        "threshold": null,
+        "status": "no_validation_positives"
+      }
+    }
+  }
+}

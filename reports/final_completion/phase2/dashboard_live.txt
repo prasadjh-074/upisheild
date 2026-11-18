@@ -1,0 +1,39 @@
+Browser tab: 1979813111, Title: "UPIShield | Live review console", URL: "http://127.0.0.1:28080/".
+0 AXWebArea UPIShield | Live review console, URL: 127.0.0.1:28080/
+	1 link Description: Skip to candidates, Value: 127.0.0.1:28080/#main
+	2 container
+		3 text UPISHIELD
+		4 heading Live review console, Value: 1
+			5 text Live review console
+		6 text Live
+	7 container main
+		8 container Review candidates as they arrive.
+			9 text REAL-TIME SIGNALS
+			10 heading Review candidates as they arrive., Value: 2, ID: page-title
+				11 text Review candidates as they arrive.
+			12 text A focused stream for analysts. Every item stays a candidate until a human review is completed.
+			13 text Manual review only
+			14 text Automated actions are disabled for this release.
+		15 container Session summary
+			16 container
+				17 text Session candidates
+				38 text 1
+				19 text received in this browser
+			20 container
+				21 text Visible queue
+				39 text 1
+				23 text most recent items
+			24 container
+				25 text Release state Manual review review before any action
+		26 container Latest candidates
+			27 text INBOX
+			28 heading Latest candidates, Value: 2, ID: queue-title
+				29 text Latest candidates
+			40 text 1 most recent candidate
+			41 container
+				42 text ACCOUNT 10003 SOURCE ROW 5 AMOUNT 19,500.00 MODEL SCORE Not supplied DETECTION TIME 1 Sept 2022, 17:00:00 RELEASE Manual review only REASON CODES FANIN_3 FANOUT_3 HOLD_45M PASSTHRU_96
+	35 container
+		36 text Redis-backed candidate store • automated actions disabled
+		37 text Candidate signals are not human decisions
+
+The focused UI element is 0 AXWebArea UPIShield | Live review console, URL: 127.0.0.1:28080/

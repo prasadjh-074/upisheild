@@ -1,0 +1,61 @@
+{
+  "dataset": "TransXion",
+  "publisher_repository": "https://github.com/chaos-max/TransXion",
+  "commit": "d178307da56f28066ce043963e78cecc2026c625",
+  "commit_date": "2026-11-03T07:36:07Z",
+  "retrieved_utc": "2026-11-16T14:43:21.917545+00:00",
+  "license_paths_in_repository": [
+    "aml-terraformer/LICENSE",
+    "txsim/LICENSE"
+  ],
+  "software_license": "MIT in two component directories; root README directs to these",
+  "data_license_scope": "No separate data/ license found; repository distribution suggests intended research access, but CSV-specific reuse/redistribution terms not explicitly verified. Local academic EDA only; no dataset redistribution or commercial-use claim.",
+  "publisher_code_executed": false,
+  "files": [
+    {
+      "file": "tx.csv",
+      "url": "https://media.githubusercontent.com/media/chaos-max/TransXion/d178307da56f28066ce043963e78cecc2026c625/data/tx.csv",
+      "sha256": "d6c345f07a8d8e26123dba5fe4f6572ef198e04fb94f9b53facb3fef6d197a35",
+      "bytes": 245159741,
+      "expected_lfs_sha256": "d6c345f07a8d8e26123dba5fe4f6572ef198e04fb94f9b53facb3fef6d197a35",
+      "expected_lfs_bytes": 245159741,
+      "lfs_integrity_verified": true,
+      "download_seconds": 48.59115891599504
+    },
+    {
+      "file": "person.csv",
+      "url": "https://raw.githubusercontent.com/chaos-max/TransXion/d178307da56f28066ce043963e78cecc2026c625/data/person.csv",
+      "sha256": "7144f32a5cc6be43f764653252a59edad1a4606e4e920020110e2cab2a1a4434",
+      "bytes": 3171850,
+      "expected_lfs_sha256": null,
+      "expected_lfs_bytes": null,
+      "lfs_integrity_verified": false,
+      "download_seconds": 1.8794215000016266
+    },
+    {
+      "file": "merchant.csv",
+      "url": "https://raw.githubusercontent.com/chaos-max/TransXion/d178307da56f28066ce043963e78cecc2026c625/data/merchant.csv",
+      "sha256": "bc76ec3904042fad8f6aebc496070621482b72c4bdce7dfa7a2414b7ff622504",
+      "bytes": 198493,
+      "expected_lfs_sha256": null,
+      "expected_lfs_bytes": null,
+      "lfs_integrity_verified": false,
+      "download_seconds": 1.9999699160034652
+    }
+  ],
+  "documentation": {
+    "README.md": {
+      "sha256": "1416bc06abe360850f6a0b62a7aa6840baf1fcee154c570a026905729a74e41e",
+      "path": "reports/ml/transxion_eda_20261116/raw/README.upstream.md"
+    },
+    "txsim/LICENSE": {
+      "sha256": "d9f086ae9e3ea2bae83ca9055c3b362d57f36033354b17458c1b583c457537c8",
+      "path": "reports/ml/transxion_eda_20261116/raw/txsim.LICENSE"
+    },
+    "aml-terraformer/LICENSE": {
+      "sha256": "ee050cc395fec223d10922ea149007301288563d69488bfc19f1d6fb1208b51d",
+      "path": "reports/ml/transxion_eda_20261116/raw/aml-terraformer.LICENSE"
+    }
+  },
+  "raw_files_unchanged_after_download": true
+}

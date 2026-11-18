@@ -1,0 +1,25 @@
+{
+  "early_fit_roundoff_intervals": [
+    {
+      "method": "lgb_budget1800",
+      "group": "validation_nonACH",
+      "key": "recall_wilson95",
+      "original_interval": [
+        -1.734723475976807e-18,
+        0.0237359379276846
+      ]
+    },
+    {
+      "method": "lgb_depth6",
+      "group": "validation_nonACH",
+      "key": "recall_wilson95",
+      "original_interval": [
+        -1.734723475976807e-18,
+        0.0237359379276846
+      ]
+    }
+  ],
+  "final_evaluation_intervals": "clamped to[0,1]; underlying confusion counts and scores unchanged",
+  "selection_lock_preserved": true,
+  "cause": "floating point roundoff near zero"
+}

@@ -1,0 +1,9 @@
+{
+  "full_candidate_key_parity": true,
+  "methods": {
+    "baseline": 178749,
+    "coverage": 229085,
+    "workload": 2712
+  },
+  "labels_used_for_predicates": false
+}

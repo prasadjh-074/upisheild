@@ -1,0 +1,41 @@
+TRAIN logreg_weighted_under100
+VALIDATION logreg_weighted_under100 AP 0.15175414737696008 fit_s 55.22609862498939
+TRAIN rf_balanced_under100
+VALIDATION rf_balanced_under100 AP 0.250617323939046 fit_s 14.317692874989007
+TRAIN xgb_original
+VALIDATION xgb_original AP 0.43773935243202783 fit_s 186.86311229201965
+TRAIN xgb_weight10
+VALIDATION xgb_weight10 AP 0.406598706982917 fit_s 180.90315641698544
+TRAIN lgb_original
+VALIDATION lgb_original AP 0.46596636273759295 fit_s 126.69141479200334
+TRAIN lgb_weight10
+VALIDATION lgb_weight10 AP 0.4313813436868444 fit_s 133.40672245799215
+TRAIN lgb_under100
+VALIDATION lgb_under100 AP 0.4201256151850924 fit_s 37.66417604201706
+TRAIN logistic_sgd_original
+VALIDATION logistic_sgd_original AP 0.2054916102028516 fit_s 13.45677404201706
+TRAIN logistic_sgd_weighted_original
+VALIDATION logistic_sgd_weighted_original AP 0.015773614797483942 fit_s 51.68570187501609
+TRAIN lgb_ablation_basic
+VALIDATION lgb_ablation_basic AP 0.05003709582164229 fit_s 6.665822374983691
+TRAIN lgb_ablation_basic_temporal
+VALIDATION lgb_ablation_basic_temporal AP 0.2087338680043368 fit_s 69.80384837501333
+TRAIN lgb_ablation_basic_graph
+VALIDATION lgb_ablation_basic_graph AP 0.3099376926732941 fit_s 44.397087584016845
+TRAIN lgb_ablation_basic_currency
+VALIDATION lgb_ablation_basic_currency AP 0.2953830028892875 fit_s 48.104532124998514
+SELECTION LOCKED lgb_original
+DIAGNOSTIC COMPLETE logreg_weighted_under100
+DIAGNOSTIC COMPLETE rf_balanced_under100
+DIAGNOSTIC COMPLETE xgb_original
+DIAGNOSTIC COMPLETE xgb_weight10
+DIAGNOSTIC COMPLETE lgb_original
+DIAGNOSTIC COMPLETE lgb_weight10
+DIAGNOSTIC COMPLETE lgb_under100
+DIAGNOSTIC COMPLETE logistic_sgd_original
+DIAGNOSTIC COMPLETE logistic_sgd_weighted_original
+DIAGNOSTIC COMPLETE lgb_ablation_basic
+DIAGNOSTIC COMPLETE lgb_ablation_basic_temporal
+DIAGNOSTIC COMPLETE lgb_ablation_basic_graph
+DIAGNOSTIC COMPLETE lgb_ablation_basic_currency
+ALL EXPERIMENTS COMPLETE

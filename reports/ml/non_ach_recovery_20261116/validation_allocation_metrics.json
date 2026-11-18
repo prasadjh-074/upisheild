@@ -1,0 +1,2258 @@
+[
+  {
+    "method": "frozen_Phase4",
+    "split": "validation",
+    "ACH_budget": 100,
+    "nonACH_budget": 0,
+    "groups": {
+      "all": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 197,
+        "fp": 103,
+        "fn": 886,
+        "alerts": 300,
+        "precision": 0.6566666666666666,
+        "recall": 0.1819021237303786,
+        "f1": 0.2848879248011569,
+        "precision_wilson95": [
+          0.6012598041861245,
+          0.7081120648301845
+        ],
+        "recall_wilson95": [
+          0.1600645493776004,
+          0.20598834232233743
+        ],
+        "fp_per1000": 0.1013859359004646,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014734,
+        "fp_per_tp": 0.5228426395939086
+      },
+      "ACH": {
+        "rows": 122934,
+        "positives": 925,
+        "prevalence": 0.0075243626661460625,
+        "threshold": 0.5,
+        "tp": 197,
+        "fp": 103,
+        "fn": 728,
+        "alerts": 300,
+        "precision": 0.6566666666666666,
+        "recall": 0.21297297297297296,
+        "f1": 0.3216326530612245,
+        "precision_wilson95": [
+          0.6012598041861245,
+          0.7081120648301845
+        ],
+        "recall_wilson95": [
+          0.1878042991386478,
+          0.24051579256549985
+        ],
+        "fp_per1000": 0.837847950933021,
+        "alert_rate": 0.002440333837668993,
+        "tn": 121906,
+        "fp_per_tp": 0.5228426395939086
+      },
+      "nonACH": {
+        "rows": 892986,
+        "positives": 158,
+        "prevalence": 0.00017693446481803745,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 158,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.0237359379276846
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 892828,
+        "fp_per_tp": null
+      },
+      "Cheque": {
+        "rows": 418777,
+        "positives": 59,
+        "prevalence": 0.00014088643836695903,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 59,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06112937052678522
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 418718,
+        "fp_per_tp": null
+      },
+      "Credit Card": {
+        "rows": 296572,
+        "positives": 57,
+        "prevalence": 0.00019219616147175055,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 57,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06313883485297568
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 296515,
+        "fp_per_tp": null
+      },
+      "ordinary": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 197,
+        "fp": 103,
+        "fn": 886,
+        "alerts": 300,
+        "precision": 0.6566666666666666,
+        "recall": 0.1819021237303786,
+        "f1": 0.2848879248011569,
+        "precision_wilson95": [
+          0.6012598041861245,
+          0.7081120648301845
+        ],
+        "recall_wilson95": [
+          0.1600645493776004,
+          0.20598834232233743
+        ],
+        "fp_per1000": 0.1013859359004646,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014734,
+        "fp_per_tp": 0.5228426395939086
+      },
+      "late": {
+        "rows": 0
+      }
+    },
+    "nonACH_TP_days": 0,
+    "days": [
+      {
+        "UTC_day": 19241,
+        "rows": 202060,
+        "ACH_admitted": 100,
+        "nonACH_admitted": 0
+      },
+      {
+        "UTC_day": 19242,
+        "rows": 482751,
+        "ACH_admitted": 100,
+        "nonACH_admitted": 0
+      },
+      {
+        "UTC_day": 19243,
+        "rows": 331109,
+        "ACH_admitted": 100,
+        "nonACH_admitted": 0
+      }
+    ],
+    "ACH_TP_lost": 0,
+    "incremental_nonACH_TP": 0,
+    "incremental_total_FP": 0,
+    "nonACH_FP_per_TP": null,
+    "utilization_observed_days": 1.0,
+    "passes_research_gate": false
+  },
+  {
+    "method": "frozen_Phase4",
+    "split": "validation",
+    "ACH_budget": 90,
+    "nonACH_budget": 10,
+    "groups": {
+      "all": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 175,
+        "fp": 125,
+        "fn": 908,
+        "alerts": 300,
+        "precision": 0.5833333333333334,
+        "recall": 0.1615881809787627,
+        "f1": 0.2530730296456978,
+        "precision_wilson95": [
+          0.5268355964602711,
+          0.6377239083356381
+        ],
+        "recall_wilson95": [
+          0.14086905889557202,
+          0.18469954722352003
+        ],
+        "fp_per1000": 0.12304118434522403,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014712,
+        "fp_per_tp": 0.7142857142857143
+      },
+      "ACH": {
+        "rows": 122934,
+        "positives": 925,
+        "prevalence": 0.0075243626661460625,
+        "threshold": 0.5,
+        "tp": 175,
+        "fp": 95,
+        "fn": 750,
+        "alerts": 270,
+        "precision": 0.6481481481481481,
+        "recall": 0.1891891891891892,
+        "f1": 0.2928870292887029,
+        "precision_wilson95": [
+          0.5894709511443409,
+          0.7026688889825788
+        ],
+        "recall_wilson95": [
+          0.16525433733653067,
+          0.215694914508827
+        ],
+        "fp_per1000": 0.7727723819285145,
+        "alert_rate": 0.002196300453902094,
+        "tn": 121914,
+        "fp_per_tp": 0.5428571428571428
+      },
+      "nonACH": {
+        "rows": 892986,
+        "positives": 158,
+        "prevalence": 0.00017693446481803745,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 30,
+        "fn": 158,
+        "alerts": 30,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.11351339317396321
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.0237359379276846
+        ],
+        "fp_per1000": 0.03359515154772863,
+        "alert_rate": 3.359515154772863e-05,
+        "tn": 892798,
+        "fp_per_tp": null
+      },
+      "Cheque": {
+        "rows": 418777,
+        "positives": 59,
+        "prevalence": 0.00014088643836695903,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 25,
+        "fn": 59,
+        "alerts": 25,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.13319225093904213
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06112937052678522
+        ],
+        "fp_per1000": 0.0596976433758301,
+        "alert_rate": 5.96976433758301e-05,
+        "tn": 418693,
+        "fp_per_tp": null
+      },
+      "Credit Card": {
+        "rows": 296572,
+        "positives": 57,
+        "prevalence": 0.00019219616147175055,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 2,
+        "fn": 57,
+        "alerts": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.6576197724933345
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06313883485297568
+        ],
+        "fp_per1000": 0.006743724963921072,
+        "alert_rate": 6.743724963921072e-06,
+        "tn": 296513,
+        "fp_per_tp": null
+      },
+      "ordinary": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 175,
+        "fp": 125,
+        "fn": 908,
+        "alerts": 300,
+        "precision": 0.5833333333333334,
+        "recall": 0.1615881809787627,
+        "f1": 0.2530730296456978,
+        "precision_wilson95": [
+          0.5268355964602711,
+          0.6377239083356381
+        ],
+        "recall_wilson95": [
+          0.14086905889557202,
+          0.18469954722352003
+        ],
+        "fp_per1000": 0.12304118434522403,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014712,
+        "fp_per_tp": 0.7142857142857143
+      },
+      "late": {
+        "rows": 0
+      }
+    },
+    "nonACH_TP_days": 0,
+    "days": [
+      {
+        "UTC_day": 19241,
+        "rows": 202060,
+        "ACH_admitted": 90,
+        "nonACH_admitted": 10
+      },
+      {
+        "UTC_day": 19242,
+        "rows": 482751,
+        "ACH_admitted": 90,
+        "nonACH_admitted": 10
+      },
+      {
+        "UTC_day": 19243,
+        "rows": 331109,
+        "ACH_admitted": 90,
+        "nonACH_admitted": 10
+      }
+    ],
+    "ACH_TP_lost": 22,
+    "incremental_nonACH_TP": 0,
+    "incremental_total_FP": 22,
+    "nonACH_FP_per_TP": null,
+    "utilization_observed_days": 1.0,
+    "passes_research_gate": false
+  },
+  {
+    "method": "frozen_Phase4",
+    "split": "validation",
+    "ACH_budget": 75,
+    "nonACH_budget": 25,
+    "groups": {
+      "all": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 145,
+        "fp": 155,
+        "fn": 938,
+        "alerts": 300,
+        "precision": 0.48333333333333334,
+        "recall": 0.13388734995383195,
+        "f1": 0.2096890817064353,
+        "precision_wilson95": [
+          0.42735441283359143,
+          0.5397336862072268
+        ],
+        "recall_wilson95": [
+          0.11489487269231288,
+          0.15546788945289855
+        ],
+        "fp_per1000": 0.1525710685880778,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014682,
+        "fp_per_tp": 1.0689655172413792
+      },
+      "ACH": {
+        "rows": 122934,
+        "positives": 925,
+        "prevalence": 0.0075243626661460625,
+        "threshold": 0.5,
+        "tp": 145,
+        "fp": 80,
+        "fn": 780,
+        "alerts": 225,
+        "precision": 0.6444444444444445,
+        "recall": 0.15675675675675677,
+        "f1": 0.25217391304347825,
+        "precision_wilson95": [
+          0.5799529892090881,
+          0.7040864516115107
+        ],
+        "recall_wilson95": [
+          0.1347520680482478,
+          0.18160058398966894
+        ],
+        "fp_per1000": 0.6507556900450648,
+        "alert_rate": 0.0018302503782517449,
+        "tn": 121929,
+        "fp_per_tp": 0.5517241379310345
+      },
+      "nonACH": {
+        "rows": 892986,
+        "positives": 158,
+        "prevalence": 0.00017693446481803745,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 75,
+        "fn": 158,
+        "alerts": 75,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.0487238424828033
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.0237359379276846
+        ],
+        "fp_per1000": 0.08398787886932157,
+        "alert_rate": 8.398787886932158e-05,
+        "tn": 892753,
+        "fp_per_tp": null
+      },
+      "Cheque": {
+        "rows": 418777,
+        "positives": 59,
+        "prevalence": 0.00014088643836695903,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 67,
+        "fn": 59,
+        "alerts": 67,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          3.469446951953614e-18,
+          0.05422613939129897
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06112937052678522
+        ],
+        "fp_per1000": 0.15998968424722465,
+        "alert_rate": 0.00015998968424722467,
+        "tn": 418651,
+        "fp_per_tp": null
+      },
+      "Credit Card": {
+        "rows": 296572,
+        "positives": 57,
+        "prevalence": 0.00019219616147175055,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 4,
+        "fn": 57,
+        "alerts": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.48989083645458353
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06313883485297568
+        ],
+        "fp_per1000": 0.013487449927842144,
+        "alert_rate": 1.3487449927842143e-05,
+        "tn": 296511,
+        "fp_per_tp": null
+      },
+      "ordinary": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 145,
+        "fp": 155,
+        "fn": 938,
+        "alerts": 300,
+        "precision": 0.48333333333333334,
+        "recall": 0.13388734995383195,
+        "f1": 0.2096890817064353,
+        "precision_wilson95": [
+          0.42735441283359143,
+          0.5397336862072268
+        ],
+        "recall_wilson95": [
+          0.11489487269231288,
+          0.15546788945289855
+        ],
+        "fp_per1000": 0.1525710685880778,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014682,
+        "fp_per_tp": 1.0689655172413792
+      },
+      "late": {
+        "rows": 0
+      }
+    },
+    "nonACH_TP_days": 0,
+    "days": [
+      {
+        "UTC_day": 19241,
+        "rows": 202060,
+        "ACH_admitted": 75,
+        "nonACH_admitted": 25
+      },
+      {
+        "UTC_day": 19242,
+        "rows": 482751,
+        "ACH_admitted": 75,
+        "nonACH_admitted": 25
+      },
+      {
+        "UTC_day": 19243,
+        "rows": 331109,
+        "ACH_admitted": 75,
+        "nonACH_admitted": 25
+      }
+    ],
+    "ACH_TP_lost": 52,
+    "incremental_nonACH_TP": 0,
+    "incremental_total_FP": 52,
+    "nonACH_FP_per_TP": null,
+    "utilization_observed_days": 1.0,
+    "passes_research_gate": false
+  },
+  {
+    "method": "November16_ensemble",
+    "split": "validation",
+    "ACH_budget": 100,
+    "nonACH_budget": 0,
+    "groups": {
+      "all": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 197,
+        "fp": 103,
+        "fn": 886,
+        "alerts": 300,
+        "precision": 0.6566666666666666,
+        "recall": 0.1819021237303786,
+        "f1": 0.2848879248011569,
+        "precision_wilson95": [
+          0.6012598041861245,
+          0.7081120648301845
+        ],
+        "recall_wilson95": [
+          0.1600645493776004,
+          0.20598834232233743
+        ],
+        "fp_per1000": 0.1013859359004646,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014734,
+        "fp_per_tp": 0.5228426395939086
+      },
+      "ACH": {
+        "rows": 122934,
+        "positives": 925,
+        "prevalence": 0.0075243626661460625,
+        "threshold": 0.5,
+        "tp": 197,
+        "fp": 103,
+        "fn": 728,
+        "alerts": 300,
+        "precision": 0.6566666666666666,
+        "recall": 0.21297297297297296,
+        "f1": 0.3216326530612245,
+        "precision_wilson95": [
+          0.6012598041861245,
+          0.7081120648301845
+        ],
+        "recall_wilson95": [
+          0.1878042991386478,
+          0.24051579256549985
+        ],
+        "fp_per1000": 0.837847950933021,
+        "alert_rate": 0.002440333837668993,
+        "tn": 121906,
+        "fp_per_tp": 0.5228426395939086
+      },
+      "nonACH": {
+        "rows": 892986,
+        "positives": 158,
+        "prevalence": 0.00017693446481803745,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 158,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.0237359379276846
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 892828,
+        "fp_per_tp": null
+      },
+      "Cheque": {
+        "rows": 418777,
+        "positives": 59,
+        "prevalence": 0.00014088643836695903,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 59,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06112937052678522
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 418718,
+        "fp_per_tp": null
+      },
+      "Credit Card": {
+        "rows": 296572,
+        "positives": 57,
+        "prevalence": 0.00019219616147175055,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 57,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06313883485297568
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 296515,
+        "fp_per_tp": null
+      },
+      "ordinary": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 197,
+        "fp": 103,
+        "fn": 886,
+        "alerts": 300,
+        "precision": 0.6566666666666666,
+        "recall": 0.1819021237303786,
+        "f1": 0.2848879248011569,
+        "precision_wilson95": [
+          0.6012598041861245,
+          0.7081120648301845
+        ],
+        "recall_wilson95": [
+          0.1600645493776004,
+          0.20598834232233743
+        ],
+        "fp_per1000": 0.1013859359004646,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014734,
+        "fp_per_tp": 0.5228426395939086
+      },
+      "late": {
+        "rows": 0
+      }
+    },
+    "nonACH_TP_days": 0,
+    "days": [
+      {
+        "UTC_day": 19241,
+        "rows": 202060,
+        "ACH_admitted": 100,
+        "nonACH_admitted": 0
+      },
+      {
+        "UTC_day": 19242,
+        "rows": 482751,
+        "ACH_admitted": 100,
+        "nonACH_admitted": 0
+      },
+      {
+        "UTC_day": 19243,
+        "rows": 331109,
+        "ACH_admitted": 100,
+        "nonACH_admitted": 0
+      }
+    ],
+    "ACH_TP_lost": 0,
+    "incremental_nonACH_TP": 0,
+    "incremental_total_FP": 0,
+    "nonACH_FP_per_TP": null,
+    "utilization_observed_days": 1.0,
+    "passes_research_gate": false
+  },
+  {
+    "method": "November16_ensemble",
+    "split": "validation",
+    "ACH_budget": 90,
+    "nonACH_budget": 10,
+    "groups": {
+      "all": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 175,
+        "fp": 125,
+        "fn": 908,
+        "alerts": 300,
+        "precision": 0.5833333333333334,
+        "recall": 0.1615881809787627,
+        "f1": 0.2530730296456978,
+        "precision_wilson95": [
+          0.5268355964602711,
+          0.6377239083356381
+        ],
+        "recall_wilson95": [
+          0.14086905889557202,
+          0.18469954722352003
+        ],
+        "fp_per1000": 0.12304118434522403,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014712,
+        "fp_per_tp": 0.7142857142857143
+      },
+      "ACH": {
+        "rows": 122934,
+        "positives": 925,
+        "prevalence": 0.0075243626661460625,
+        "threshold": 0.5,
+        "tp": 175,
+        "fp": 95,
+        "fn": 750,
+        "alerts": 270,
+        "precision": 0.6481481481481481,
+        "recall": 0.1891891891891892,
+        "f1": 0.2928870292887029,
+        "precision_wilson95": [
+          0.5894709511443409,
+          0.7026688889825788
+        ],
+        "recall_wilson95": [
+          0.16525433733653067,
+          0.215694914508827
+        ],
+        "fp_per1000": 0.7727723819285145,
+        "alert_rate": 0.002196300453902094,
+        "tn": 121914,
+        "fp_per_tp": 0.5428571428571428
+      },
+      "nonACH": {
+        "rows": 892986,
+        "positives": 158,
+        "prevalence": 0.00017693446481803745,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 30,
+        "fn": 158,
+        "alerts": 30,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.11351339317396321
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.0237359379276846
+        ],
+        "fp_per1000": 0.03359515154772863,
+        "alert_rate": 3.359515154772863e-05,
+        "tn": 892798,
+        "fp_per_tp": null
+      },
+      "Cheque": {
+        "rows": 418777,
+        "positives": 59,
+        "prevalence": 0.00014088643836695903,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 3,
+        "fn": 59,
+        "alerts": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.561497031755032
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06112937052678522
+        ],
+        "fp_per1000": 0.007163717205099612,
+        "alert_rate": 7.163717205099611e-06,
+        "tn": 418715,
+        "fp_per_tp": null
+      },
+      "Credit Card": {
+        "rows": 296572,
+        "positives": 57,
+        "prevalence": 0.00019219616147175055,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 9,
+        "fn": 57,
+        "alerts": 9,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.2991450484195325
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06313883485297568
+        ],
+        "fp_per1000": 0.03034676233764482,
+        "alert_rate": 3.034676233764482e-05,
+        "tn": 296506,
+        "fp_per_tp": null
+      },
+      "ordinary": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 175,
+        "fp": 125,
+        "fn": 908,
+        "alerts": 300,
+        "precision": 0.5833333333333334,
+        "recall": 0.1615881809787627,
+        "f1": 0.2530730296456978,
+        "precision_wilson95": [
+          0.5268355964602711,
+          0.6377239083356381
+        ],
+        "recall_wilson95": [
+          0.14086905889557202,
+          0.18469954722352003
+        ],
+        "fp_per1000": 0.12304118434522403,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014712,
+        "fp_per_tp": 0.7142857142857143
+      },
+      "late": {
+        "rows": 0
+      }
+    },
+    "nonACH_TP_days": 0,
+    "days": [
+      {
+        "UTC_day": 19241,
+        "rows": 202060,
+        "ACH_admitted": 90,
+        "nonACH_admitted": 10
+      },
+      {
+        "UTC_day": 19242,
+        "rows": 482751,
+        "ACH_admitted": 90,
+        "nonACH_admitted": 10
+      },
+      {
+        "UTC_day": 19243,
+        "rows": 331109,
+        "ACH_admitted": 90,
+        "nonACH_admitted": 10
+      }
+    ],
+    "ACH_TP_lost": 22,
+    "incremental_nonACH_TP": 0,
+    "incremental_total_FP": 22,
+    "nonACH_FP_per_TP": null,
+    "utilization_observed_days": 1.0,
+    "passes_research_gate": false
+  },
+  {
+    "method": "November16_ensemble",
+    "split": "validation",
+    "ACH_budget": 75,
+    "nonACH_budget": 25,
+    "groups": {
+      "all": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 145,
+        "fp": 155,
+        "fn": 938,
+        "alerts": 300,
+        "precision": 0.48333333333333334,
+        "recall": 0.13388734995383195,
+        "f1": 0.2096890817064353,
+        "precision_wilson95": [
+          0.42735441283359143,
+          0.5397336862072268
+        ],
+        "recall_wilson95": [
+          0.11489487269231288,
+          0.15546788945289855
+        ],
+        "fp_per1000": 0.1525710685880778,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014682,
+        "fp_per_tp": 1.0689655172413792
+      },
+      "ACH": {
+        "rows": 122934,
+        "positives": 925,
+        "prevalence": 0.0075243626661460625,
+        "threshold": 0.5,
+        "tp": 145,
+        "fp": 80,
+        "fn": 780,
+        "alerts": 225,
+        "precision": 0.6444444444444445,
+        "recall": 0.15675675675675677,
+        "f1": 0.25217391304347825,
+        "precision_wilson95": [
+          0.5799529892090881,
+          0.7040864516115107
+        ],
+        "recall_wilson95": [
+          0.1347520680482478,
+          0.18160058398966894
+        ],
+        "fp_per1000": 0.6507556900450648,
+        "alert_rate": 0.0018302503782517449,
+        "tn": 121929,
+        "fp_per_tp": 0.5517241379310345
+      },
+      "nonACH": {
+        "rows": 892986,
+        "positives": 158,
+        "prevalence": 0.00017693446481803745,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 75,
+        "fn": 158,
+        "alerts": 75,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.0487238424828033
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.0237359379276846
+        ],
+        "fp_per1000": 0.08398787886932157,
+        "alert_rate": 8.398787886932158e-05,
+        "tn": 892753,
+        "fp_per_tp": null
+      },
+      "Cheque": {
+        "rows": 418777,
+        "positives": 59,
+        "prevalence": 0.00014088643836695903,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 7,
+        "fn": 59,
+        "alerts": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.35433043506667483
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06112937052678522
+        ],
+        "fp_per1000": 0.016715340145232425,
+        "alert_rate": 1.6715340145232427e-05,
+        "tn": 418711,
+        "fp_per_tp": null
+      },
+      "Credit Card": {
+        "rows": 296572,
+        "positives": 57,
+        "prevalence": 0.00019219616147175055,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 21,
+        "fn": 57,
+        "alerts": 21,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.15463901892483975
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06313883485297568
+        ],
+        "fp_per1000": 0.07080911212117125,
+        "alert_rate": 7.080911212117125e-05,
+        "tn": 296494,
+        "fp_per_tp": null
+      },
+      "ordinary": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 145,
+        "fp": 155,
+        "fn": 938,
+        "alerts": 300,
+        "precision": 0.48333333333333334,
+        "recall": 0.13388734995383195,
+        "f1": 0.2096890817064353,
+        "precision_wilson95": [
+          0.42735441283359143,
+          0.5397336862072268
+        ],
+        "recall_wilson95": [
+          0.11489487269231288,
+          0.15546788945289855
+        ],
+        "fp_per1000": 0.1525710685880778,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014682,
+        "fp_per_tp": 1.0689655172413792
+      },
+      "late": {
+        "rows": 0
+      }
+    },
+    "nonACH_TP_days": 0,
+    "days": [
+      {
+        "UTC_day": 19241,
+        "rows": 202060,
+        "ACH_admitted": 75,
+        "nonACH_admitted": 25
+      },
+      {
+        "UTC_day": 19242,
+        "rows": 482751,
+        "ACH_admitted": 75,
+        "nonACH_admitted": 25
+      },
+      {
+        "UTC_day": 19243,
+        "rows": 331109,
+        "ACH_admitted": 75,
+        "nonACH_admitted": 25
+      }
+    ],
+    "ACH_TP_lost": 52,
+    "incremental_nonACH_TP": 0,
+    "incremental_total_FP": 52,
+    "nonACH_FP_per_TP": null,
+    "utilization_observed_days": 1.0,
+    "passes_research_gate": false
+  },
+  {
+    "method": "A_nonACH",
+    "split": "validation",
+    "ACH_budget": 100,
+    "nonACH_budget": 0,
+    "groups": {
+      "all": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 197,
+        "fp": 103,
+        "fn": 886,
+        "alerts": 300,
+        "precision": 0.6566666666666666,
+        "recall": 0.1819021237303786,
+        "f1": 0.2848879248011569,
+        "precision_wilson95": [
+          0.6012598041861245,
+          0.7081120648301845
+        ],
+        "recall_wilson95": [
+          0.1600645493776004,
+          0.20598834232233743
+        ],
+        "fp_per1000": 0.1013859359004646,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014734,
+        "fp_per_tp": 0.5228426395939086
+      },
+      "ACH": {
+        "rows": 122934,
+        "positives": 925,
+        "prevalence": 0.0075243626661460625,
+        "threshold": 0.5,
+        "tp": 197,
+        "fp": 103,
+        "fn": 728,
+        "alerts": 300,
+        "precision": 0.6566666666666666,
+        "recall": 0.21297297297297296,
+        "f1": 0.3216326530612245,
+        "precision_wilson95": [
+          0.6012598041861245,
+          0.7081120648301845
+        ],
+        "recall_wilson95": [
+          0.1878042991386478,
+          0.24051579256549985
+        ],
+        "fp_per1000": 0.837847950933021,
+        "alert_rate": 0.002440333837668993,
+        "tn": 121906,
+        "fp_per_tp": 0.5228426395939086
+      },
+      "nonACH": {
+        "rows": 892986,
+        "positives": 158,
+        "prevalence": 0.00017693446481803745,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 158,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.0237359379276846
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 892828,
+        "fp_per_tp": null
+      },
+      "Cheque": {
+        "rows": 418777,
+        "positives": 59,
+        "prevalence": 0.00014088643836695903,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 59,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06112937052678522
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 418718,
+        "fp_per_tp": null
+      },
+      "Credit Card": {
+        "rows": 296572,
+        "positives": 57,
+        "prevalence": 0.00019219616147175055,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 57,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06313883485297568
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 296515,
+        "fp_per_tp": null
+      },
+      "ordinary": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 197,
+        "fp": 103,
+        "fn": 886,
+        "alerts": 300,
+        "precision": 0.6566666666666666,
+        "recall": 0.1819021237303786,
+        "f1": 0.2848879248011569,
+        "precision_wilson95": [
+          0.6012598041861245,
+          0.7081120648301845
+        ],
+        "recall_wilson95": [
+          0.1600645493776004,
+          0.20598834232233743
+        ],
+        "fp_per1000": 0.1013859359004646,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014734,
+        "fp_per_tp": 0.5228426395939086
+      },
+      "late": {
+        "rows": 0
+      }
+    },
+    "nonACH_TP_days": 0,
+    "days": [
+      {
+        "UTC_day": 19241,
+        "rows": 202060,
+        "ACH_admitted": 100,
+        "nonACH_admitted": 0
+      },
+      {
+        "UTC_day": 19242,
+        "rows": 482751,
+        "ACH_admitted": 100,
+        "nonACH_admitted": 0
+      },
+      {
+        "UTC_day": 19243,
+        "rows": 331109,
+        "ACH_admitted": 100,
+        "nonACH_admitted": 0
+      }
+    ],
+    "ACH_TP_lost": 0,
+    "incremental_nonACH_TP": 0,
+    "incremental_total_FP": 0,
+    "nonACH_FP_per_TP": null,
+    "utilization_observed_days": 1.0,
+    "passes_research_gate": false
+  },
+  {
+    "method": "A_nonACH",
+    "split": "validation",
+    "ACH_budget": 90,
+    "nonACH_budget": 10,
+    "groups": {
+      "all": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 175,
+        "fp": 125,
+        "fn": 908,
+        "alerts": 300,
+        "precision": 0.5833333333333334,
+        "recall": 0.1615881809787627,
+        "f1": 0.2530730296456978,
+        "precision_wilson95": [
+          0.5268355964602711,
+          0.6377239083356381
+        ],
+        "recall_wilson95": [
+          0.14086905889557202,
+          0.18469954722352003
+        ],
+        "fp_per1000": 0.12304118434522403,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014712,
+        "fp_per_tp": 0.7142857142857143
+      },
+      "ACH": {
+        "rows": 122934,
+        "positives": 925,
+        "prevalence": 0.0075243626661460625,
+        "threshold": 0.5,
+        "tp": 175,
+        "fp": 95,
+        "fn": 750,
+        "alerts": 270,
+        "precision": 0.6481481481481481,
+        "recall": 0.1891891891891892,
+        "f1": 0.2928870292887029,
+        "precision_wilson95": [
+          0.5894709511443409,
+          0.7026688889825788
+        ],
+        "recall_wilson95": [
+          0.16525433733653067,
+          0.215694914508827
+        ],
+        "fp_per1000": 0.7727723819285145,
+        "alert_rate": 0.002196300453902094,
+        "tn": 121914,
+        "fp_per_tp": 0.5428571428571428
+      },
+      "nonACH": {
+        "rows": 892986,
+        "positives": 158,
+        "prevalence": 0.00017693446481803745,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 30,
+        "fn": 158,
+        "alerts": 30,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.11351339317396321
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.0237359379276846
+        ],
+        "fp_per1000": 0.03359515154772863,
+        "alert_rate": 3.359515154772863e-05,
+        "tn": 892798,
+        "fp_per_tp": null
+      },
+      "Cheque": {
+        "rows": 418777,
+        "positives": 59,
+        "prevalence": 0.00014088643836695903,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 15,
+        "fn": 59,
+        "alerts": 15,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.20388330103583963
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06112937052678522
+        ],
+        "fp_per1000": 0.035818586025498055,
+        "alert_rate": 3.5818586025498055e-05,
+        "tn": 418703,
+        "fp_per_tp": null
+      },
+      "Credit Card": {
+        "rows": 296572,
+        "positives": 57,
+        "prevalence": 0.00019219616147175055,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 4,
+        "fn": 57,
+        "alerts": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.48989083645458353
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06313883485297568
+        ],
+        "fp_per1000": 0.013487449927842144,
+        "alert_rate": 1.3487449927842143e-05,
+        "tn": 296511,
+        "fp_per_tp": null
+      },
+      "ordinary": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 175,
+        "fp": 125,
+        "fn": 908,
+        "alerts": 300,
+        "precision": 0.5833333333333334,
+        "recall": 0.1615881809787627,
+        "f1": 0.2530730296456978,
+        "precision_wilson95": [
+          0.5268355964602711,
+          0.6377239083356381
+        ],
+        "recall_wilson95": [
+          0.14086905889557202,
+          0.18469954722352003
+        ],
+        "fp_per1000": 0.12304118434522403,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014712,
+        "fp_per_tp": 0.7142857142857143
+      },
+      "late": {
+        "rows": 0
+      }
+    },
+    "nonACH_TP_days": 0,
+    "days": [
+      {
+        "UTC_day": 19241,
+        "rows": 202060,
+        "ACH_admitted": 90,
+        "nonACH_admitted": 10
+      },
+      {
+        "UTC_day": 19242,
+        "rows": 482751,
+        "ACH_admitted": 90,
+        "nonACH_admitted": 10
+      },
+      {
+        "UTC_day": 19243,
+        "rows": 331109,
+        "ACH_admitted": 90,
+        "nonACH_admitted": 10
+      }
+    ],
+    "ACH_TP_lost": 22,
+    "incremental_nonACH_TP": 0,
+    "incremental_total_FP": 22,
+    "nonACH_FP_per_TP": null,
+    "utilization_observed_days": 1.0,
+    "passes_research_gate": false
+  },
+  {
+    "method": "A_nonACH",
+    "split": "validation",
+    "ACH_budget": 75,
+    "nonACH_budget": 25,
+    "groups": {
+      "all": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 145,
+        "fp": 155,
+        "fn": 938,
+        "alerts": 300,
+        "precision": 0.48333333333333334,
+        "recall": 0.13388734995383195,
+        "f1": 0.2096890817064353,
+        "precision_wilson95": [
+          0.42735441283359143,
+          0.5397336862072268
+        ],
+        "recall_wilson95": [
+          0.11489487269231288,
+          0.15546788945289855
+        ],
+        "fp_per1000": 0.1525710685880778,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014682,
+        "fp_per_tp": 1.0689655172413792
+      },
+      "ACH": {
+        "rows": 122934,
+        "positives": 925,
+        "prevalence": 0.0075243626661460625,
+        "threshold": 0.5,
+        "tp": 145,
+        "fp": 80,
+        "fn": 780,
+        "alerts": 225,
+        "precision": 0.6444444444444445,
+        "recall": 0.15675675675675677,
+        "f1": 0.25217391304347825,
+        "precision_wilson95": [
+          0.5799529892090881,
+          0.7040864516115107
+        ],
+        "recall_wilson95": [
+          0.1347520680482478,
+          0.18160058398966894
+        ],
+        "fp_per1000": 0.6507556900450648,
+        "alert_rate": 0.0018302503782517449,
+        "tn": 121929,
+        "fp_per_tp": 0.5517241379310345
+      },
+      "nonACH": {
+        "rows": 892986,
+        "positives": 158,
+        "prevalence": 0.00017693446481803745,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 75,
+        "fn": 158,
+        "alerts": 75,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.0487238424828033
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.0237359379276846
+        ],
+        "fp_per1000": 0.08398787886932157,
+        "alert_rate": 8.398787886932158e-05,
+        "tn": 892753,
+        "fp_per_tp": null
+      },
+      "Cheque": {
+        "rows": 418777,
+        "positives": 59,
+        "prevalence": 0.00014088643836695903,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 38,
+        "fn": 59,
+        "alerts": 38,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.09180986822557935
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06112937052678522
+        ],
+        "fp_per1000": 0.09074041793126175,
+        "alert_rate": 9.074041793126174e-05,
+        "tn": 418680,
+        "fp_per_tp": null
+      },
+      "Credit Card": {
+        "rows": 296572,
+        "positives": 57,
+        "prevalence": 0.00019219616147175055,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 10,
+        "fn": 57,
+        "alerts": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          2.7755575615628914e-17,
+          0.27753279986287815
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06313883485297568
+        ],
+        "fp_per1000": 0.03371862481960536,
+        "alert_rate": 3.3718624819605355e-05,
+        "tn": 296505,
+        "fp_per_tp": null
+      },
+      "ordinary": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 145,
+        "fp": 155,
+        "fn": 938,
+        "alerts": 300,
+        "precision": 0.48333333333333334,
+        "recall": 0.13388734995383195,
+        "f1": 0.2096890817064353,
+        "precision_wilson95": [
+          0.42735441283359143,
+          0.5397336862072268
+        ],
+        "recall_wilson95": [
+          0.11489487269231288,
+          0.15546788945289855
+        ],
+        "fp_per1000": 0.1525710685880778,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014682,
+        "fp_per_tp": 1.0689655172413792
+      },
+      "late": {
+        "rows": 0
+      }
+    },
+    "nonACH_TP_days": 0,
+    "days": [
+      {
+        "UTC_day": 19241,
+        "rows": 202060,
+        "ACH_admitted": 75,
+        "nonACH_admitted": 25
+      },
+      {
+        "UTC_day": 19242,
+        "rows": 482751,
+        "ACH_admitted": 75,
+        "nonACH_admitted": 25
+      },
+      {
+        "UTC_day": 19243,
+        "rows": 331109,
+        "ACH_admitted": 75,
+        "nonACH_admitted": 25
+      }
+    ],
+    "ACH_TP_lost": 52,
+    "incremental_nonACH_TP": 0,
+    "incremental_total_FP": 52,
+    "nonACH_FP_per_TP": null,
+    "utilization_observed_days": 1.0,
+    "passes_research_gate": false
+  },
+  {
+    "method": "B_nonACH_weight3",
+    "split": "validation",
+    "ACH_budget": 100,
+    "nonACH_budget": 0,
+    "groups": {
+      "all": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 197,
+        "fp": 103,
+        "fn": 886,
+        "alerts": 300,
+        "precision": 0.6566666666666666,
+        "recall": 0.1819021237303786,
+        "f1": 0.2848879248011569,
+        "precision_wilson95": [
+          0.6012598041861245,
+          0.7081120648301845
+        ],
+        "recall_wilson95": [
+          0.1600645493776004,
+          0.20598834232233743
+        ],
+        "fp_per1000": 0.1013859359004646,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014734,
+        "fp_per_tp": 0.5228426395939086
+      },
+      "ACH": {
+        "rows": 122934,
+        "positives": 925,
+        "prevalence": 0.0075243626661460625,
+        "threshold": 0.5,
+        "tp": 197,
+        "fp": 103,
+        "fn": 728,
+        "alerts": 300,
+        "precision": 0.6566666666666666,
+        "recall": 0.21297297297297296,
+        "f1": 0.3216326530612245,
+        "precision_wilson95": [
+          0.6012598041861245,
+          0.7081120648301845
+        ],
+        "recall_wilson95": [
+          0.1878042991386478,
+          0.24051579256549985
+        ],
+        "fp_per1000": 0.837847950933021,
+        "alert_rate": 0.002440333837668993,
+        "tn": 121906,
+        "fp_per_tp": 0.5228426395939086
+      },
+      "nonACH": {
+        "rows": 892986,
+        "positives": 158,
+        "prevalence": 0.00017693446481803745,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 158,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.0237359379276846
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 892828,
+        "fp_per_tp": null
+      },
+      "Cheque": {
+        "rows": 418777,
+        "positives": 59,
+        "prevalence": 0.00014088643836695903,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 59,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06112937052678522
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 418718,
+        "fp_per_tp": null
+      },
+      "Credit Card": {
+        "rows": 296572,
+        "positives": 57,
+        "prevalence": 0.00019219616147175055,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 57,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06313883485297568
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 296515,
+        "fp_per_tp": null
+      },
+      "ordinary": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 197,
+        "fp": 103,
+        "fn": 886,
+        "alerts": 300,
+        "precision": 0.6566666666666666,
+        "recall": 0.1819021237303786,
+        "f1": 0.2848879248011569,
+        "precision_wilson95": [
+          0.6012598041861245,
+          0.7081120648301845
+        ],
+        "recall_wilson95": [
+          0.1600645493776004,
+          0.20598834232233743
+        ],
+        "fp_per1000": 0.1013859359004646,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014734,
+        "fp_per_tp": 0.5228426395939086
+      },
+      "late": {
+        "rows": 0
+      }
+    },
+    "nonACH_TP_days": 0,
+    "days": [
+      {
+        "UTC_day": 19241,
+        "rows": 202060,
+        "ACH_admitted": 100,
+        "nonACH_admitted": 0
+      },
+      {
+        "UTC_day": 19242,
+        "rows": 482751,
+        "ACH_admitted": 100,
+        "nonACH_admitted": 0
+      },
+      {
+        "UTC_day": 19243,
+        "rows": 331109,
+        "ACH_admitted": 100,
+        "nonACH_admitted": 0
+      }
+    ],
+    "ACH_TP_lost": 0,
+    "incremental_nonACH_TP": 0,
+    "incremental_total_FP": 0,
+    "nonACH_FP_per_TP": null,
+    "utilization_observed_days": 1.0,
+    "passes_research_gate": false
+  },
+  {
+    "method": "B_nonACH_weight3",
+    "split": "validation",
+    "ACH_budget": 90,
+    "nonACH_budget": 10,
+    "groups": {
+      "all": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 175,
+        "fp": 125,
+        "fn": 908,
+        "alerts": 300,
+        "precision": 0.5833333333333334,
+        "recall": 0.1615881809787627,
+        "f1": 0.2530730296456978,
+        "precision_wilson95": [
+          0.5268355964602711,
+          0.6377239083356381
+        ],
+        "recall_wilson95": [
+          0.14086905889557202,
+          0.18469954722352003
+        ],
+        "fp_per1000": 0.12304118434522403,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014712,
+        "fp_per_tp": 0.7142857142857143
+      },
+      "ACH": {
+        "rows": 122934,
+        "positives": 925,
+        "prevalence": 0.0075243626661460625,
+        "threshold": 0.5,
+        "tp": 175,
+        "fp": 95,
+        "fn": 750,
+        "alerts": 270,
+        "precision": 0.6481481481481481,
+        "recall": 0.1891891891891892,
+        "f1": 0.2928870292887029,
+        "precision_wilson95": [
+          0.5894709511443409,
+          0.7026688889825788
+        ],
+        "recall_wilson95": [
+          0.16525433733653067,
+          0.215694914508827
+        ],
+        "fp_per1000": 0.7727723819285145,
+        "alert_rate": 0.002196300453902094,
+        "tn": 121914,
+        "fp_per_tp": 0.5428571428571428
+      },
+      "nonACH": {
+        "rows": 892986,
+        "positives": 158,
+        "prevalence": 0.00017693446481803745,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 30,
+        "fn": 158,
+        "alerts": 30,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.11351339317396321
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.0237359379276846
+        ],
+        "fp_per1000": 0.03359515154772863,
+        "alert_rate": 3.359515154772863e-05,
+        "tn": 892798,
+        "fp_per_tp": null
+      },
+      "Cheque": {
+        "rows": 418777,
+        "positives": 59,
+        "prevalence": 0.00014088643836695903,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 59,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06112937052678522
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 418718,
+        "fp_per_tp": null
+      },
+      "Credit Card": {
+        "rows": 296572,
+        "positives": 57,
+        "prevalence": 0.00019219616147175055,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 57,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06313883485297568
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 296515,
+        "fp_per_tp": null
+      },
+      "ordinary": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 175,
+        "fp": 125,
+        "fn": 908,
+        "alerts": 300,
+        "precision": 0.5833333333333334,
+        "recall": 0.1615881809787627,
+        "f1": 0.2530730296456978,
+        "precision_wilson95": [
+          0.5268355964602711,
+          0.6377239083356381
+        ],
+        "recall_wilson95": [
+          0.14086905889557202,
+          0.18469954722352003
+        ],
+        "fp_per1000": 0.12304118434522403,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014712,
+        "fp_per_tp": 0.7142857142857143
+      },
+      "late": {
+        "rows": 0
+      }
+    },
+    "nonACH_TP_days": 0,
+    "days": [
+      {
+        "UTC_day": 19241,
+        "rows": 202060,
+        "ACH_admitted": 90,
+        "nonACH_admitted": 10
+      },
+      {
+        "UTC_day": 19242,
+        "rows": 482751,
+        "ACH_admitted": 90,
+        "nonACH_admitted": 10
+      },
+      {
+        "UTC_day": 19243,
+        "rows": 331109,
+        "ACH_admitted": 90,
+        "nonACH_admitted": 10
+      }
+    ],
+    "ACH_TP_lost": 22,
+    "incremental_nonACH_TP": 0,
+    "incremental_total_FP": 22,
+    "nonACH_FP_per_TP": null,
+    "utilization_observed_days": 1.0,
+    "passes_research_gate": false
+  },
+  {
+    "method": "B_nonACH_weight3",
+    "split": "validation",
+    "ACH_budget": 75,
+    "nonACH_budget": 25,
+    "groups": {
+      "all": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 145,
+        "fp": 155,
+        "fn": 938,
+        "alerts": 300,
+        "precision": 0.48333333333333334,
+        "recall": 0.13388734995383195,
+        "f1": 0.2096890817064353,
+        "precision_wilson95": [
+          0.42735441283359143,
+          0.5397336862072268
+        ],
+        "recall_wilson95": [
+          0.11489487269231288,
+          0.15546788945289855
+        ],
+        "fp_per1000": 0.1525710685880778,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014682,
+        "fp_per_tp": 1.0689655172413792
+      },
+      "ACH": {
+        "rows": 122934,
+        "positives": 925,
+        "prevalence": 0.0075243626661460625,
+        "threshold": 0.5,
+        "tp": 145,
+        "fp": 80,
+        "fn": 780,
+        "alerts": 225,
+        "precision": 0.6444444444444445,
+        "recall": 0.15675675675675677,
+        "f1": 0.25217391304347825,
+        "precision_wilson95": [
+          0.5799529892090881,
+          0.7040864516115107
+        ],
+        "recall_wilson95": [
+          0.1347520680482478,
+          0.18160058398966894
+        ],
+        "fp_per1000": 0.6507556900450648,
+        "alert_rate": 0.0018302503782517449,
+        "tn": 121929,
+        "fp_per_tp": 0.5517241379310345
+      },
+      "nonACH": {
+        "rows": 892986,
+        "positives": 158,
+        "prevalence": 0.00017693446481803745,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 75,
+        "fn": 158,
+        "alerts": 75,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          0.0,
+          0.0487238424828033
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.0237359379276846
+        ],
+        "fp_per1000": 0.08398787886932157,
+        "alert_rate": 8.398787886932158e-05,
+        "tn": 892753,
+        "fp_per_tp": null
+      },
+      "Cheque": {
+        "rows": 418777,
+        "positives": 59,
+        "prevalence": 0.00014088643836695903,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 59,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06112937052678522
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 418718,
+        "fp_per_tp": null
+      },
+      "Credit Card": {
+        "rows": 296572,
+        "positives": 57,
+        "prevalence": 0.00019219616147175055,
+        "threshold": 0.5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 57,
+        "alerts": 0,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "precision_wilson95": [
+          null,
+          null
+        ],
+        "recall_wilson95": [
+          0.0,
+          0.06313883485297568
+        ],
+        "fp_per1000": 0.0,
+        "alert_rate": 0.0,
+        "tn": 296515,
+        "fp_per_tp": null
+      },
+      "ordinary": {
+        "rows": 1015920,
+        "positives": 1083,
+        "prevalence": 0.001066028821167021,
+        "threshold": 0.5,
+        "tp": 145,
+        "fp": 155,
+        "fn": 938,
+        "alerts": 300,
+        "precision": 0.48333333333333334,
+        "recall": 0.13388734995383195,
+        "f1": 0.2096890817064353,
+        "precision_wilson95": [
+          0.42735441283359143,
+          0.5397336862072268
+        ],
+        "recall_wilson95": [
+          0.11489487269231288,
+          0.15546788945289855
+        ],
+        "fp_per1000": 0.1525710685880778,
+        "alert_rate": 0.00029529884242853767,
+        "tn": 1014682,
+        "fp_per_tp": 1.0689655172413792
+      },
+      "late": {
+        "rows": 0
+      }
+    },
+    "nonACH_TP_days": 0,
+    "days": [
+      {
+        "UTC_day": 19241,
+        "rows": 202060,
+        "ACH_admitted": 75,
+        "nonACH_admitted": 25
+      },
+      {
+        "UTC_day": 19242,
+        "rows": 482751,
+        "ACH_admitted": 75,
+        "nonACH_admitted": 25
+      },
+      {
+        "UTC_day": 19243,
+        "rows": 331109,
+        "ACH_admitted": 75,
+        "nonACH_admitted": 25
+      }
+    ],
+    "ACH_TP_lost": 52,
+    "incremental_nonACH_TP": 0,
+    "incremental_total_FP": 52,
+    "nonACH_FP_per_TP": null,
+    "utilization_observed_days": 1.0,
+    "passes_research_gate": false
+  }
+]

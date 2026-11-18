@@ -1,0 +1,57 @@
+{
+  "vocabulary": {
+    "PaymentCurrency": [
+      "Australian Dollar",
+      "Bitcoin",
+      "Brazil Real",
+      "Canadian Dollar",
+      "Euro",
+      "Mexican Peso",
+      "Ruble",
+      "Rupee",
+      "Saudi Riyal",
+      "Shekel",
+      "Swiss Franc",
+      "UK Pound",
+      "US Dollar",
+      "Yen",
+      "Yuan"
+    ],
+    "ReceivingCurrency": [
+      "Australian Dollar",
+      "Bitcoin",
+      "Brazil Real",
+      "Canadian Dollar",
+      "Euro",
+      "Mexican Peso",
+      "Ruble",
+      "Rupee",
+      "Saudi Riyal",
+      "Shekel",
+      "Swiss Franc",
+      "UK Pound",
+      "US Dollar",
+      "Yen",
+      "Yuan"
+    ],
+    "PaymentFormat": [
+      "ACH",
+      "Bitcoin",
+      "Cash",
+      "Cheque",
+      "Credit Card",
+      "Reinvestment",
+      "Wire"
+    ]
+  },
+  "fitted_on_training_only": true,
+  "source_preprocessing_sha256": "e1e48387293a328cf2a41cae7d5b598c349af4c57a35a05bd99a7d97557fa5ce",
+  "names": [
+    "PaymentFormat",
+    "PaymentCurrency",
+    "ReceivingCurrency"
+  ],
+  "unknown_sentinel": "__UNKNOWN__",
+  "native_numeric_inputs": "identical108normalized/imputed numerical/missing columns as frozen preprocessing",
+  "no_ids_no_timestamps_no_labels": true
+}

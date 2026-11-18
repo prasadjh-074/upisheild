@@ -1,0 +1,9 @@
+# Training readiness
+
+**Pipeline repair accepted; no model training performed.** The experimental recorded-ledger generator has verified expiry, stable ordering, group isolation, currency separation, future/label invariance and deterministic output. Existing application code is unchanged. The full input was processed three times; small retained samples match byte-for-byte. All ground-truth rows and class counts remain intact.
+
+Before actual fitting: materialize a fresh complete table with sample-every=1; validate schema/hash/completion marker, exact row count, source identity, fixed split boundaries and label counts. The current 526-row sample must never be used as the full training population. Fit imputation, scaling and categorical vocabulary only on training. Model consumers must enforce the new schema; existing 12-feature scorers cannot consume it. Prespecify the small development-only comparison and independent confirmation plan.
+
+Limits: offline sorting retains the full input in memory; memory/RSS and live throughput are not measured here. Monetary arithmetic is limited to checked signed int64 micro-units and fails closed on unsupported precision/overflow. The source has no timezone annotation; UTC remains the project conversion convention. Received-side fields require an observed recorded transaction, not initiation-time availability. Rapid forwarding is a proxy, not proof of conserved flow or balance. No measured improvement in precision, recall or PR-AUC is claimed. Original generator horizon/seed remains unknown, and the historical test is not independent confirmation.
+
+All four releases remain manual_review_only with automatic actions false. No reviewer outcomes entered features or labels, no pilot ran, no saved threshold/model was changed, and no deployment or GitHub push occurred.

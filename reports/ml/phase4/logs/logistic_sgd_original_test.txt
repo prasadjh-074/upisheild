@@ -1,0 +1,1 @@
+logistic_sgd_original historical diagnostic AP 0.2533740108000282

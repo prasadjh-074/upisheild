@@ -1,0 +1,150 @@
+{
+  "validation": {
+    "causal_first_K_above_threshold_50": {
+      "selected": 150,
+      "tp": 99,
+      "fp": 51,
+      "precision": 0.66,
+      "recall": 0.09141274238227147,
+      "original_population_rows": 1015920,
+      "original_population_positives": 1083
+    },
+    "retrospective_best_K_above_threshold_50": {
+      "selected": 150,
+      "tp": 139,
+      "fp": 11,
+      "precision": 0.9266666666666666,
+      "recall": 0.1283471837488458,
+      "original_population_rows": 1015920,
+      "original_population_positives": 1083
+    },
+    "causal_first_K_above_threshold_100": {
+      "selected": 300,
+      "tp": 197,
+      "fp": 103,
+      "precision": 0.6566666666666666,
+      "recall": 0.1819021237303786,
+      "original_population_rows": 1015920,
+      "original_population_positives": 1083
+    },
+    "retrospective_best_K_above_threshold_100": {
+      "selected": 300,
+      "tp": 260,
+      "fp": 40,
+      "precision": 0.8666666666666667,
+      "recall": 0.24007386888273316,
+      "original_population_rows": 1015920,
+      "original_population_positives": 1083
+    },
+    "causal_first_K_above_threshold_500": {
+      "selected": 722,
+      "tp": 466,
+      "fp": 256,
+      "precision": 0.6454293628808865,
+      "recall": 0.43028624192059095,
+      "original_population_rows": 1015920,
+      "original_population_positives": 1083
+    },
+    "retrospective_best_K_above_threshold_500": {
+      "selected": 722,
+      "tp": 466,
+      "fp": 256,
+      "precision": 0.6454293628808865,
+      "recall": 0.43028624192059095,
+      "original_population_rows": 1015920,
+      "original_population_positives": 1083
+    },
+    "causal_first_K_above_threshold_1000": {
+      "selected": 722,
+      "tp": 466,
+      "fp": 256,
+      "precision": 0.6454293628808865,
+      "recall": 0.43028624192059095,
+      "original_population_rows": 1015920,
+      "original_population_positives": 1083
+    },
+    "retrospective_best_K_above_threshold_1000": {
+      "selected": 722,
+      "tp": 466,
+      "fp": 256,
+      "precision": 0.6454293628808865,
+      "recall": 0.43028624192059095,
+      "original_population_rows": 1015920,
+      "original_population_positives": 1083
+    }
+  },
+  "historical_test": {
+    "causal_first_K_above_threshold_50": {
+      "selected": 412,
+      "tp": 339,
+      "fp": 73,
+      "precision": 0.8228155339805825,
+      "recall": 0.18864774624373956,
+      "original_population_rows": 1015564,
+      "original_population_positives": 1797
+    },
+    "retrospective_best_K_above_threshold_50": {
+      "selected": 412,
+      "tp": 388,
+      "fp": 24,
+      "precision": 0.941747572815534,
+      "recall": 0.2159154145798553,
+      "original_population_rows": 1015564,
+      "original_population_positives": 1797
+    },
+    "causal_first_K_above_threshold_100": {
+      "selected": 692,
+      "tp": 536,
+      "fp": 156,
+      "precision": 0.7745664739884393,
+      "recall": 0.29827490261547024,
+      "original_population_rows": 1015564,
+      "original_population_positives": 1797
+    },
+    "retrospective_best_K_above_threshold_100": {
+      "selected": 692,
+      "tp": 616,
+      "fp": 76,
+      "precision": 0.8901734104046243,
+      "recall": 0.3427935447968837,
+      "original_population_rows": 1015564,
+      "original_population_positives": 1797
+    },
+    "causal_first_K_above_threshold_500": {
+      "selected": 1351,
+      "tp": 906,
+      "fp": 445,
+      "precision": 0.6706143597335307,
+      "recall": 0.5041736227045075,
+      "original_population_rows": 1015564,
+      "original_population_positives": 1797
+    },
+    "retrospective_best_K_above_threshold_500": {
+      "selected": 1351,
+      "tp": 907,
+      "fp": 444,
+      "precision": 0.6713545521835678,
+      "recall": 0.5047301057317752,
+      "original_population_rows": 1015564,
+      "original_population_positives": 1797
+    },
+    "causal_first_K_above_threshold_1000": {
+      "selected": 1356,
+      "tp": 907,
+      "fp": 449,
+      "precision": 0.6688790560471977,
+      "recall": 0.5047301057317752,
+      "original_population_rows": 1015564,
+      "original_population_positives": 1797
+    },
+    "retrospective_best_K_above_threshold_1000": {
+      "selected": 1356,
+      "tp": 907,
+      "fp": 449,
+      "precision": 0.6688790560471977,
+      "recall": 0.5047301057317752,
+      "original_population_rows": 1015564,
+      "original_population_positives": 1797
+    }
+  }
+}

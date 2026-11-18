@@ -1,0 +1,8 @@
+{
+  "created_unix": 1794853174.6437361,
+  "selection": "validation only",
+  "method": "frozen_Phase4",
+  "ACH_budget": 100,
+  "nonACH_budget": 0,
+  "nonACH_policy_qualified": false
+}

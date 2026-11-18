@@ -1,0 +1,11 @@
+{
+  "name": "lgb_ablation_basic_temporal",
+  "fit_seconds": 69.80384837501333,
+  "validation_ap": 0.2087338680043368,
+  "precision": 0.2810516772438803,
+  "recall": 0.28624192059095105,
+  "f1": 0.2836230558096981,
+  "warnings": [
+    "The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead."
+  ]
+}

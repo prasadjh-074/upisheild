@@ -1,0 +1,15 @@
+PERMUTATION validation payment_format 42 AP drop 0.44958452520967374
+PERMUTATION validation payment_format 43 AP drop 0.4397125588270623
+PERMUTATION validation currency_identity 42 AP drop 0.07637226740780556
+PERMUTATION validation currency_identity 43 AP drop 0.07294456790469905
+PERMUTATION validation current_amounts 42 AP drop 0.22155641869763038
+PERMUTATION validation current_amounts 43 AP drop 0.22180107253938858
+PERMUTATION validation temporal_history 42 AP drop 0.3750927870609614
+PERMUTATION validation temporal_history 43 AP drop 0.36943987188109434
+PERMUTATION validation graph_history 42 AP drop 0.36437755945424305
+PERMUTATION validation graph_history 43 AP drop 0.34871812642819805
+PERMUTATION validation currency_history 42 AP drop 0.3653061140455224
+PERMUTATION validation currency_history 43 AP drop 0.3508491652078207
+PERMUTATION ordinary_historical_test payment_format 42 AP drop 0.3929636373190331
+PERMUTATION ordinary_historical_test payment_format 43 AP drop 0.39280960539843873
+PHASE5 DIAGNOSTICS COMPLETE

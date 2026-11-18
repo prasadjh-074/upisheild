@@ -1,0 +1,67 @@
+{
+  "kind": "explicit_demonstration_fixture",
+  "url": "http://127.0.0.1:18084/?demo=1",
+  "backend": "memory",
+  "not_research_data": true,
+  "no_ground_truth_labels": true,
+  "producer_reason_codes": "Illustrative supplied candidate reasons; not a new detector evaluation",
+  "candidates": [
+    {
+      "id": 1,
+      "account": "42000",
+      "decision": "manual_review_candidate",
+      "release": "manual_review_only"
+    },
+    {
+      "id": 2,
+      "account": "42000",
+      "decision": "manual_review_candidate",
+      "release": "manual_review_only"
+    },
+    {
+      "id": 3,
+      "account": "42000",
+      "decision": "manual_review_candidate",
+      "release": "manual_review_only"
+    },
+    {
+      "id": 4,
+      "account": "42000",
+      "decision": "manual_review_candidate",
+      "release": "manual_review_only"
+    },
+    {
+      "id": 5,
+      "account": "42000",
+      "decision": "manual_review_candidate",
+      "release": "manual_review_only"
+    },
+    {
+      "id": 6,
+      "account": "42000",
+      "decision": "manual_review_candidate",
+      "release": "manual_review_only"
+    },
+    {
+      "id": 7,
+      "account": "80000",
+      "decision": "manual_review_candidate",
+      "release": "manual_review_only"
+    },
+    {
+      "id": 8,
+      "account": "80000",
+      "decision": "manual_review_candidate",
+      "release": "manual_review_only"
+    }
+  ],
+  "health": {
+    "automated_actions_allowed": false,
+    "dropped_events": 0,
+    "history_evictions": 0,
+    "recent_flags": 8,
+    "status": "ok",
+    "store": "memory",
+    "subscribers": 0
+  }
+}

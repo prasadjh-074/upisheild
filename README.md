@@ -246,3 +246,71 @@ verified source and report updates are pushed with the project history.
 Large transaction/feature CSVs, model artifacts, review workbooks, local agent
 tooling, virtual environments, and generated QA/build outputs are excluded by
 `.gitignore`. The private repository `https://github.com/prasadjh-074/upisheild` is published on `main`; the latest verified commit is recorded in the repository history.
+
+## Redesigned investigation console — 17 November 2026
+
+The current frontend work is on `experiment/frontend-redesign-20261117`; it has
+not been pushed or deployed. The ten views reuse the existing Go API and SSE:
+Overview, Live Monitor, Transaction Explorer, Network Intelligence, Risk & Alerts,
+Account Investigation, Detection Analytics, ML Research, System Health and
+About / Methodology. All candidates remain **manual review only**.
+
+To start from a new Terminal, with no Redis or Docker requirement:
+
+```sh
+cd /Users/prasadhemadri99/Desktop/upisheild
+go run ./cmd/api -addr 127.0.0.1:18080 -redis-addr ""
+```
+
+Leave that Terminal open. In Chrome, open <http://127.0.0.1:18080/>. An empty
+live feed is expected until a producer submits a candidate. Use another free
+port if 18080 is already occupied; do not stop an unrelated service.
+
+For a clearly labeled, isolated demonstration, use `http://127.0.0.1:18080/?demo=1`.
+In a **second** Terminal, post one sample (only to the demo API you just started):
+
+```sh
+curl -i http://127.0.0.1:18080/api/flags \
+  -H 'Content-Type: application/json' \
+  -d '{"account_id":"90000001","from_id":"90000001","to_id":"90000002","event_timestamp":1700000000,"detection_timestamp":1700000000,"amount":1250.50,"reason_codes":["FANIN_3","PASSTHRU_96"]}'
+```
+
+Open **Live Monitor**, inspect the record, then open **Network Intelligence** or
+**Account Investigation**. The amount has unknown source currency; the sample
+has no ML score. The demo parameter labels the workspace and never generates
+background events. Stop the API you started with `Ctrl-C`.
+
+To use an already running local Redis instead, replace the start command with:
+
+```sh
+cd /Users/prasadhemadri99/Desktop/upisheild
+go run ./cmd/api -addr 127.0.0.1:18080 -redis-addr 127.0.0.1:16379 -candidate-ttl 24h
+```
+
+The frontend adds `GET /api/network`, a bounded projection of explicit links in
+active retained candidates. It is **not** the full transaction graph. Explorer
+and export cover only the records actually retrieved (maximum 1,000). Currency,
+payment format, model version, live transaction rate and graph-engine state are
+not supplied by the existing live API and are never invented.
+
+Prebuilt static files are served directly by Go. To change/rebuild the frontend:
+
+```sh
+cd /Users/prasadhemadri99/Desktop/upisheild
+npm ci
+npm run build
+npm run check
+npm test
+npm run test:browser
+go test ./...
+```
+
+Browser tests use installed Google Chrome and an isolated memory API on port
+18083; they refuse to reuse an existing server. Set `UPISHIELD_CHROME` if Chrome
+is installed elsewhere. The build creates a small research summary with source
+hashes; it never loads weights or changes original research files. The research
+view uses the later Phase 2/3 and November 16 artifacts; older benchmark values
+above remain historical records, not newly measured telemetry.
+
+See [FRONTEND_REDESIGN_REPORT.md](FRONTEND_REDESIGN_REPORT.md) for scope, endpoint
+schema, exact tests, screenshots, provenance and remaining data limitations.

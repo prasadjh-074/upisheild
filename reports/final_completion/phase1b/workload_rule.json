@@ -1,0 +1,15 @@
+{
+  "degree": 3,
+  "min_volume": 5000,
+  "ratio_low": 0.8,
+  "ratio_high": 1.2,
+  "hold_seconds": 0,
+  "cycle_min": 2,
+  "sender_only": false,
+  "union_motifs": false,
+  "repeat": "none",
+  "diverse": false,
+  "name": "ablation_fan_pair",
+  "kind": "fan_pair",
+  "cooldown_seconds": 3600
+}

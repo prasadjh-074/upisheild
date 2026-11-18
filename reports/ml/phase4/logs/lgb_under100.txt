@@ -1,0 +1,11 @@
+{
+  "name": "lgb_under100",
+  "fit_seconds": 37.66417604201706,
+  "validation_ap": 0.4201256151850924,
+  "precision": 0.6225071225071225,
+  "recall": 0.40350877192982454,
+  "f1": 0.4896358543417367,
+  "warnings": [
+    "The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead."
+  ]
+}

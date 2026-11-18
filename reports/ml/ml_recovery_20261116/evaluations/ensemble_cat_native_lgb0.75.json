@@ -1,0 +1,695 @@
+{
+  "name": "ensemble_cat_native_lgb0.75",
+  "selected_by_validation": false,
+  "threshold": 0.13462442417859236,
+  "historical_diagnostic_only": true,
+  "populations": {
+    "validation_all": {
+      "rows": 1015920,
+      "positives": 1083,
+      "prevalence": 0.001066028821167021,
+      "threshold": 0.13462442417859236,
+      "tp": 441,
+      "fp": 156,
+      "fn": 642,
+      "alerts": 597,
+      "precision": 0.7386934673366834,
+      "recall": 0.407202216066482,
+      "f1": 0.525,
+      "precision_wilson95": [
+        0.7020044791256772,
+        0.7723302989027663
+      ],
+      "recall_wilson95": [
+        0.37831892219221486,
+        0.43674150049528515
+      ],
+      "fp_per1000": 0.1535553980628396,
+      "alert_rate": 0.00058764469643279,
+      "average_precision": 0.4721362316841909
+    },
+    "validation_ordinary": {
+      "rows": 1015920,
+      "positives": 1083,
+      "prevalence": 0.001066028821167021,
+      "threshold": 0.13462442417859236,
+      "tp": 441,
+      "fp": 156,
+      "fn": 642,
+      "alerts": 597,
+      "precision": 0.7386934673366834,
+      "recall": 0.407202216066482,
+      "f1": 0.525,
+      "precision_wilson95": [
+        0.7020044791256772,
+        0.7723302989027663
+      ],
+      "recall_wilson95": [
+        0.37831892219221486,
+        0.43674150049528515
+      ],
+      "fp_per1000": 0.1535553980628396,
+      "alert_rate": 0.00058764469643279,
+      "average_precision": 0.4721362316841909
+    },
+    "validation_tail": {
+      "rows": 0
+    },
+    "validation_ACH": {
+      "rows": 122934,
+      "positives": 925,
+      "prevalence": 0.0075243626661460625,
+      "threshold": 0.13462442417859236,
+      "tp": 441,
+      "fp": 156,
+      "fn": 484,
+      "alerts": 597,
+      "precision": 0.7386934673366834,
+      "recall": 0.47675675675675677,
+      "f1": 0.5795006570302234,
+      "precision_wilson95": [
+        0.7020044791256772,
+        0.7723302989027663
+      ],
+      "recall_wilson95": [
+        0.44473259321068936,
+        0.5089731769273113
+      ],
+      "fp_per1000": 1.2689735955878765,
+      "alert_rate": 0.004856264336961296,
+      "average_precision": 0.5509330418397158
+    },
+    "validation_nonACH": {
+      "rows": 892986,
+      "positives": 158,
+      "prevalence": 0.00017693446481803745,
+      "threshold": 0.13462442417859236,
+      "tp": 0,
+      "fp": 0,
+      "fn": 158,
+      "alerts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "precision_wilson95": [
+        null,
+        null
+      ],
+      "recall_wilson95": [
+        0.0,
+        0.0237359379276846
+      ],
+      "fp_per1000": 0.0,
+      "alert_rate": 0.0,
+      "average_precision": 0.0015229074228243333
+    },
+    "historical_all": {
+      "rows": 1015564,
+      "positives": 1797,
+      "prevalence": 0.0017694601226510588,
+      "threshold": 0.13462442417859236,
+      "tp": 844,
+      "fp": 286,
+      "fn": 953,
+      "alerts": 1130,
+      "precision": 0.7469026548672566,
+      "recall": 0.46967167501391205,
+      "f1": 0.5766996925179364,
+      "precision_wilson95": [
+        0.7207449155399885,
+        0.7713873800812834
+      ],
+      "recall_wilson95": [
+        0.4466858003778828,
+        0.4927869391761142
+      ],
+      "fp_per1000": 0.28161691434513236,
+      "alert_rate": 0.0011126822140209774,
+      "average_precision": 0.5626854276196991
+    },
+    "historical_ordinary": {
+      "rows": 1014456,
+      "positives": 1142,
+      "prevalence": 0.001125726497748547,
+      "threshold": 0.13462442417859236,
+      "tp": 444,
+      "fp": 261,
+      "fn": 698,
+      "alerts": 705,
+      "precision": 0.6297872340425532,
+      "recall": 0.38879159369527144,
+      "f1": 0.4807796426637791,
+      "precision_wilson95": [
+        0.59353047003687,
+        0.6646372735717767
+      ],
+      "recall_wilson95": [
+        0.36093663728692094,
+        0.4173922073846462
+      ],
+      "fp_per1000": 0.2572807494854385,
+      "alert_rate": 0.0006949537486100925,
+      "average_precision": 0.42685284655794165
+    },
+    "historical_tail": {
+      "rows": 1108,
+      "positives": 655,
+      "prevalence": 0.5911552346570397,
+      "threshold": 0.13462442417859236,
+      "tp": 400,
+      "fp": 25,
+      "fn": 255,
+      "alerts": 425,
+      "precision": 0.9411764705882353,
+      "recall": 0.6106870229007634,
+      "f1": 0.7407407407407407,
+      "precision_wilson95": [
+        0.9146070625918578,
+        0.9598419727958191
+      ],
+      "recall_wilson95": [
+        0.572804050788431,
+        0.6472792455170954
+      ],
+      "fp_per1000": 22.56317689530686,
+      "alert_rate": 0.3835740072202166,
+      "average_precision": 0.9465953255209315
+    },
+    "historical_ACH": {
+      "rows": 139209,
+      "positives": 1653,
+      "prevalence": 0.011874232269465336,
+      "threshold": 0.13462442417859236,
+      "tp": 844,
+      "fp": 286,
+      "fn": 809,
+      "alerts": 1130,
+      "precision": 0.7469026548672566,
+      "recall": 0.5105868118572293,
+      "f1": 0.6065397053539346,
+      "precision_wilson95": [
+        0.7207449155399885,
+        0.7713873800812834
+      ],
+      "recall_wilson95": [
+        0.4864920230938261,
+        0.5346325086552239
+      ],
+      "fp_per1000": 2.0544648693690784,
+      "alert_rate": 0.008117291267087616,
+      "average_precision": 0.6106388353399554
+    },
+    "historical_nonACH": {
+      "rows": 876355,
+      "positives": 144,
+      "prevalence": 0.0001643169720033548,
+      "threshold": 0.13462442417859236,
+      "tp": 0,
+      "fp": 0,
+      "fn": 144,
+      "alerts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "precision_wilson95": [
+        null,
+        null
+      ],
+      "recall_wilson95": [
+        0.0,
+        0.02598363714303535
+      ],
+      "fp_per1000": 0.0,
+      "alert_rate": 0.0,
+      "average_precision": 0.0012363380188061199
+    }
+  },
+  "validation_formats": {
+    "ACH": {
+      "rows": 122934,
+      "positives": 925,
+      "prevalence": 0.0075243626661460625,
+      "threshold": 0.13462442417859236,
+      "tp": 441,
+      "fp": 156,
+      "fn": 484,
+      "alerts": 597,
+      "precision": 0.7386934673366834,
+      "recall": 0.47675675675675677,
+      "f1": 0.5795006570302234,
+      "precision_wilson95": [
+        0.7020044791256772,
+        0.7723302989027663
+      ],
+      "recall_wilson95": [
+        0.44473259321068936,
+        0.5089731769273113
+      ],
+      "fp_per1000": 1.2689735955878765,
+      "alert_rate": 0.004856264336961296,
+      "average_precision": 0.5509330418397158
+    },
+    "Bitcoin": {
+      "rows": 30126,
+      "positives": 15,
+      "prevalence": 0.0004979087831109341,
+      "threshold": 0.13462442417859236,
+      "tp": 0,
+      "fp": 0,
+      "fn": 15,
+      "alerts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "precision_wilson95": [
+        null,
+        null
+      ],
+      "recall_wilson95": [
+        0.0,
+        0.20388330103583963
+      ],
+      "fp_per1000": 0.0,
+      "alert_rate": 0.0,
+      "average_precision": 0.019718824648467245
+    },
+    "Cash": {
+      "rows": 108850,
+      "positives": 27,
+      "prevalence": 0.00024804777216352777,
+      "threshold": 0.13462442417859236,
+      "tp": 0,
+      "fp": 0,
+      "fn": 27,
+      "alerts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "precision_wilson95": [
+        null,
+        null
+      ],
+      "recall_wilson95": [
+        0.0,
+        0.12455502974186107
+      ],
+      "fp_per1000": 0.0,
+      "alert_rate": 0.0,
+      "average_precision": 0.0011184734915587568
+    },
+    "Cheque": {
+      "rows": 418777,
+      "positives": 59,
+      "prevalence": 0.00014088643836695903,
+      "threshold": 0.13462442417859236,
+      "tp": 0,
+      "fp": 0,
+      "fn": 59,
+      "alerts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "precision_wilson95": [
+        null,
+        null
+      ],
+      "recall_wilson95": [
+        0.0,
+        0.06112937052678522
+      ],
+      "fp_per1000": 0.0,
+      "alert_rate": 0.0,
+      "average_precision": 0.0010953381732618514
+    },
+    "Credit Card": {
+      "rows": 296572,
+      "positives": 57,
+      "prevalence": 0.00019219616147175055,
+      "threshold": 0.13462442417859236,
+      "tp": 0,
+      "fp": 0,
+      "fn": 57,
+      "alerts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "precision_wilson95": [
+        null,
+        null
+      ],
+      "recall_wilson95": [
+        0.0,
+        0.06313883485297568
+      ],
+      "fp_per1000": 0.0,
+      "alert_rate": 0.0,
+      "average_precision": 0.001601891651005383
+    },
+    "Wire": {
+      "rows": 38661,
+      "positives": 0,
+      "prevalence": 0.0,
+      "threshold": 0.13462442417859236,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "alerts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": 0.0,
+      "precision_wilson95": [
+        null,
+        null
+      ],
+      "recall_wilson95": [
+        null,
+        null
+      ],
+      "fp_per1000": 0.0,
+      "alert_rate": 0.0,
+      "average_precision": null
+    }
+  },
+  "validation_calibration": {
+    "brier": 0.0007470363743543203,
+    "log_loss": 0.003856351074284902,
+    "fixed_bin_ECE": 0.0003154968299726116,
+    "bins": [
+      {
+        "min_score": 0,
+        "max_score": 0.0001,
+        "rows": 844533,
+        "positives": 2,
+        "mean_score": 1.0654819498625096e-05,
+        "observed_prevalence": 2.3681727060991104e-06
+      },
+      {
+        "min_score": 0.0001,
+        "max_score": 0.001,
+        "rows": 80817,
+        "positives": 93,
+        "mean_score": 0.0006105563833262346,
+        "observed_prevalence": 0.0011507479861910242
+      },
+      {
+        "min_score": 0.001,
+        "max_score": 0.01,
+        "rows": 78964,
+        "positives": 204,
+        "mean_score": 0.0024442161352341016,
+        "observed_prevalence": 0.002583455751988248
+      },
+      {
+        "min_score": 0.01,
+        "max_score": 0.05,
+        "rows": 10431,
+        "positives": 257,
+        "mean_score": 0.018413902390715556,
+        "observed_prevalence": 0.024638097977183394
+      },
+      {
+        "min_score": 0.05,
+        "max_score": 0.1,
+        "rows": 489,
+        "positives": 67,
+        "mean_score": 0.06777346666128406,
+        "observed_prevalence": 0.13701431492842536
+      },
+      {
+        "min_score": 0.1,
+        "max_score": 0.25,
+        "rows": 234,
+        "positives": 87,
+        "mean_score": 0.15692636557559933,
+        "observed_prevalence": 0.3717948717948718
+      },
+      {
+        "min_score": 0.25,
+        "max_score": 0.5,
+        "rows": 178,
+        "positives": 124,
+        "mean_score": 0.37140916368446975,
+        "observed_prevalence": 0.6966292134831461
+      },
+      {
+        "min_score": 0.5,
+        "max_score": 0.75,
+        "rows": 161,
+        "positives": 142,
+        "mean_score": 0.626455229860044,
+        "observed_prevalence": 0.8819875776397516
+      },
+      {
+        "min_score": 0.75,
+        "max_score": 0.9,
+        "rows": 77,
+        "positives": 71,
+        "mean_score": 0.8051277515259166,
+        "observed_prevalence": 0.922077922077922
+      },
+      {
+        "min_score": 0.9,
+        "max_score": 1,
+        "rows": 36,
+        "positives": 36,
+        "mean_score": 0.9507782901540125,
+        "observed_prevalence": 1.0
+      }
+    ],
+    "scope": "transaction-label calibration, not probability of account guilt; global low-prevalence means can conceal subgroup errors"
+  },
+  "historical_formats": {
+    "ACH": {
+      "rows": 139209,
+      "positives": 1653,
+      "prevalence": 0.011874232269465336,
+      "threshold": 0.13462442417859236,
+      "tp": 844,
+      "fp": 286,
+      "fn": 809,
+      "alerts": 1130,
+      "precision": 0.7469026548672566,
+      "recall": 0.5105868118572293,
+      "f1": 0.6065397053539346,
+      "precision_wilson95": [
+        0.7207449155399885,
+        0.7713873800812834
+      ],
+      "recall_wilson95": [
+        0.4864920230938261,
+        0.5346325086552239
+      ],
+      "fp_per1000": 2.0544648693690784,
+      "alert_rate": 0.008117291267087616,
+      "average_precision": 0.6106388353399554
+    },
+    "Bitcoin": {
+      "rows": 28779,
+      "positives": 13,
+      "prevalence": 0.0004517182667917579,
+      "threshold": 0.13462442417859236,
+      "tp": 0,
+      "fp": 0,
+      "fn": 13,
+      "alerts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "precision_wilson95": [
+        null,
+        null
+      ],
+      "recall_wilson95": [
+        0.0,
+        0.22809537235418867
+      ],
+      "fp_per1000": 0.0,
+      "alert_rate": 0.0,
+      "average_precision": 0.0012996043902902441
+    },
+    "Cash": {
+      "rows": 108580,
+      "positives": 22,
+      "prevalence": 0.00020261558298029103,
+      "threshold": 0.13462442417859236,
+      "tp": 0,
+      "fp": 0,
+      "fn": 22,
+      "alerts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "precision_wilson95": [
+        null,
+        null
+      ],
+      "recall_wilson95": [
+        0.0,
+        0.1486548746086139
+      ],
+      "fp_per1000": 0.0,
+      "alert_rate": 0.0,
+      "average_precision": 0.0015340132315171777
+    },
+    "Cheque": {
+      "rows": 411289,
+      "positives": 71,
+      "prevalence": 0.00017262800609790197,
+      "threshold": 0.13462442417859236,
+      "tp": 0,
+      "fp": 0,
+      "fn": 71,
+      "alerts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "precision_wilson95": [
+        null,
+        null
+      ],
+      "recall_wilson95": [
+        0.0,
+        0.05132795219688766
+      ],
+      "fp_per1000": 0.0,
+      "alert_rate": 0.0,
+      "average_precision": 0.0012636057677411331
+    },
+    "Credit Card": {
+      "rows": 291457,
+      "positives": 38,
+      "prevalence": 0.00013037943847634472,
+      "threshold": 0.13462442417859236,
+      "tp": 0,
+      "fp": 0,
+      "fn": 38,
+      "alerts": 0,
+      "precision": null,
+      "recall": 0.0,
+      "f1": 0.0,
+      "precision_wilson95": [
+        null,
+        null
+      ],
+      "recall_wilson95": [
+        0.0,
+        0.09180986822557935
+      ],
+      "fp_per1000": 0.0,
+      "alert_rate": 0.0,
+      "average_precision": 0.001533266725011457
+    },
+    "Wire": {
+      "rows": 36250,
+      "positives": 0,
+      "prevalence": 0.0,
+      "threshold": 0.13462442417859236,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "alerts": 0,
+      "precision": null,
+      "recall": null,
+      "f1": 0.0,
+      "precision_wilson95": [
+        null,
+        null
+      ],
+      "recall_wilson95": [
+        null,
+        null
+      ],
+      "fp_per1000": 0.0,
+      "alert_rate": 0.0,
+      "average_precision": null
+    }
+  },
+  "historical_calibration": {
+    "brier": 0.0011287969863372606,
+    "log_loss": 0.005435282460301616,
+    "fixed_bin_ECE": 0.0005680463494198522,
+    "bins": [
+      {
+        "min_score": 0,
+        "max_score": 0.0001,
+        "rows": 827157,
+        "positives": 5,
+        "mean_score": 1.3087649728658138e-05,
+        "observed_prevalence": 6.044801651923396e-06
+      },
+      {
+        "min_score": 0.0001,
+        "max_score": 0.001,
+        "rows": 79632,
+        "positives": 85,
+        "mean_score": 0.0005598901619269962,
+        "observed_prevalence": 0.0010674100863974282
+      },
+      {
+        "min_score": 0.001,
+        "max_score": 0.01,
+        "rows": 91574,
+        "positives": 252,
+        "mean_score": 0.002838053094501224,
+        "observed_prevalence": 0.0027518728023238036
+      },
+      {
+        "min_score": 0.01,
+        "max_score": 0.05,
+        "rows": 15157,
+        "positives": 437,
+        "mean_score": 0.018730603568788435,
+        "observed_prevalence": 0.028831562974203338
+      },
+      {
+        "min_score": 0.05,
+        "max_score": 0.1,
+        "rows": 762,
+        "positives": 125,
+        "mean_score": 0.06735703044129235,
+        "observed_prevalence": 0.16404199475065617
+      },
+      {
+        "min_score": 0.1,
+        "max_score": 0.25,
+        "rows": 404,
+        "positives": 163,
+        "mean_score": 0.15850017780860168,
+        "observed_prevalence": 0.4034653465346535
+      },
+      {
+        "min_score": 0.25,
+        "max_score": 0.5,
+        "rows": 297,
+        "positives": 187,
+        "mean_score": 0.37281169240670503,
+        "observed_prevalence": 0.6296296296296297
+      },
+      {
+        "min_score": 0.5,
+        "max_score": 0.75,
+        "rows": 337,
+        "positives": 305,
+        "mean_score": 0.6368031661328342,
+        "observed_prevalence": 0.9050445103857567
+      },
+      {
+        "min_score": 0.75,
+        "max_score": 0.9,
+        "rows": 174,
+        "positives": 168,
+        "mean_score": 0.8129325992270051,
+        "observed_prevalence": 0.9655172413793104
+      },
+      {
+        "min_score": 0.9,
+        "max_score": 1,
+        "rows": 70,
+        "positives": 70,
+        "mean_score": 0.9458131395078264,
+        "observed_prevalence": 1.0
+      }
+    ],
+    "scope": "transaction-label calibration, not probability of account guilt; global low-prevalence means can conceal subgroup errors"
+  }
+}

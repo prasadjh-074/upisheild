@@ -1,0 +1,11 @@
+{
+  "source_row_position": 3742893,
+  "event_time_position": 4549492,
+  "pattern_type": "STACK",
+  "format": "Bitcoin",
+  "label": 1,
+  "raw_timestamp": "2022/09/09 12:00",
+  "timestamp_matches_cached_row": true,
+  "source_csv_sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+  "accounts_not_exported": true
+}

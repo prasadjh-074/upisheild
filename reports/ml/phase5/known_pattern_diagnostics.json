@@ -1,0 +1,1829 @@
+{
+  "independent_unseen_pattern_test": false,
+  "total_exact_joined_pattern_rows": 3209,
+  "train_pattern_types": [
+    "BIPARTITE",
+    "CYCLE",
+    "FAN-IN",
+    "FAN-OUT",
+    "GATHER-SCATTER",
+    "RANDOM",
+    "SCATTER-GATHER",
+    "STACK"
+  ],
+  "test_types_not_in_training_records": [],
+  "by_type": [
+    {
+      "type": "BIPARTITE",
+      "present_in_training_records": true,
+      "test_listed_positive_rows": 74,
+      "detected_listed_rows": 33,
+      "conditional_recall": 0.44594594594594594,
+      "precision": null,
+      "average_precision": null,
+      "reason_precision_ap_unavailable": "supplied pattern membership enumerates positives only, no assignable negative population"
+    },
+    {
+      "type": "CYCLE",
+      "present_in_training_records": true,
+      "test_listed_positive_rows": 109,
+      "detected_listed_rows": 60,
+      "conditional_recall": 0.5504587155963303,
+      "precision": null,
+      "average_precision": null,
+      "reason_precision_ap_unavailable": "supplied pattern membership enumerates positives only, no assignable negative population"
+    },
+    {
+      "type": "FAN-IN",
+      "present_in_training_records": true,
+      "test_listed_positive_rows": 137,
+      "detected_listed_rows": 92,
+      "conditional_recall": 0.6715328467153284,
+      "precision": null,
+      "average_precision": null,
+      "reason_precision_ap_unavailable": "supplied pattern membership enumerates positives only, no assignable negative population"
+    },
+    {
+      "type": "FAN-OUT",
+      "present_in_training_records": true,
+      "test_listed_positive_rows": 140,
+      "detected_listed_rows": 109,
+      "conditional_recall": 0.7785714285714286,
+      "precision": null,
+      "average_precision": null,
+      "reason_precision_ap_unavailable": "supplied pattern membership enumerates positives only, no assignable negative population"
+    },
+    {
+      "type": "GATHER-SCATTER",
+      "present_in_training_records": true,
+      "test_listed_positive_rows": 401,
+      "detected_listed_rows": 302,
+      "conditional_recall": 0.7531172069825436,
+      "precision": null,
+      "average_precision": null,
+      "reason_precision_ap_unavailable": "supplied pattern membership enumerates positives only, no assignable negative population"
+    },
+    {
+      "type": "RANDOM",
+      "present_in_training_records": true,
+      "test_listed_positive_rows": 86,
+      "detected_listed_rows": 53,
+      "conditional_recall": 0.6162790697674418,
+      "precision": null,
+      "average_precision": null,
+      "reason_precision_ap_unavailable": "supplied pattern membership enumerates positives only, no assignable negative population"
+    },
+    {
+      "type": "SCATTER-GATHER",
+      "present_in_training_records": true,
+      "test_listed_positive_rows": 252,
+      "detected_listed_rows": 194,
+      "conditional_recall": 0.7698412698412699,
+      "precision": null,
+      "average_precision": null,
+      "reason_precision_ap_unavailable": "supplied pattern membership enumerates positives only, no assignable negative population"
+    },
+    {
+      "type": "STACK",
+      "present_in_training_records": true,
+      "test_listed_positive_rows": 140,
+      "detected_listed_rows": 62,
+      "conditional_recall": 0.44285714285714284,
+      "precision": null,
+      "average_precision": null,
+      "reason_precision_ap_unavailable": "supplied pattern membership enumerates positives only, no assignable negative population"
+    }
+  ],
+  "test_attempt_coverage": [
+    {
+      "attempt": 30,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 6,
+      "detected_test_rows": 6,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 46,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 48,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 3,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 76,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 79,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 4,
+      "detected_test_rows": 4,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 81,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 3,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 91,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 5,
+      "detected_test_rows": 5,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 93,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 3,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 115,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 5,
+      "detected_test_rows": 5,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 118,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 140,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 141,
+      "type": "STACK",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 144,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 145,
+      "type": "STACK",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 3,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 147,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 15,
+      "detected_test_rows": 12,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 149,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 155,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 10,
+      "detected_test_rows": 10,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 166,
+      "type": "CYCLE",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 2,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 169,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 2,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 173,
+      "type": "CYCLE",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 1,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 175,
+      "type": "STACK",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 5,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 176,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 6,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 178,
+      "type": "RANDOM",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 180,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 5,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 181,
+      "type": "CYCLE",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 2,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 182,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 2,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 183,
+      "type": "FAN-IN",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 1,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 185,
+      "type": "STACK",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 3,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 186,
+      "type": "FAN-IN",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 7,
+      "detected_test_rows": 5,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 188,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 190,
+      "type": "STACK",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 191,
+      "type": "RANDOM",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 3,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 192,
+      "type": "CYCLE",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 3,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 194,
+      "type": "STACK",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 2,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 195,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 16,
+      "detected_test_rows": 12,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 197,
+      "type": "STACK",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 1,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 198,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 2,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 204,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": true,
+      "listed_test_rows": 10,
+      "detected_test_rows": 8,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 205,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 6,
+      "detected_test_rows": 5,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 207,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 209,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 3,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 210,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 6,
+      "detected_test_rows": 5,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 211,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 5,
+      "detected_test_rows": 4,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 212,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 9,
+      "detected_test_rows": 7,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 213,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 214,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 14,
+      "detected_test_rows": 11,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 215,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 6,
+      "detected_test_rows": 5,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 217,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 6,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 218,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 6,
+      "detected_test_rows": 5,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 219,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 220,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 5,
+      "detected_test_rows": 5,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 221,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 222,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 225,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 7,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 226,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 4,
+      "detected_test_rows": 4,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 227,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 11,
+      "detected_test_rows": 10,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 228,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 10,
+      "detected_test_rows": 5,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 229,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 230,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 5,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 231,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 3,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 233,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 234,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 235,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 13,
+      "detected_test_rows": 12,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 236,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 238,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 10,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 239,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 14,
+      "detected_test_rows": 9,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 241,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 4,
+      "detected_test_rows": 4,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 242,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 243,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 244,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 5,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 245,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 246,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 9,
+      "detected_test_rows": 8,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 247,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 248,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 4,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 250,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 6,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 251,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 13,
+      "detected_test_rows": 12,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 252,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 6,
+      "detected_test_rows": 6,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 253,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 8,
+      "detected_test_rows": 4,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 254,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 9,
+      "detected_test_rows": 5,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 255,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 14,
+      "detected_test_rows": 7,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 256,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 257,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 5,
+      "detected_test_rows": 5,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 258,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 5,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 259,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 7,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 260,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 261,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 12,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 262,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 263,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 4,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 264,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 7,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 265,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 13,
+      "detected_test_rows": 8,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 266,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 267,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 268,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 21,
+      "detected_test_rows": 17,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 269,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 10,
+      "detected_test_rows": 9,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 270,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 18,
+      "detected_test_rows": 11,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 271,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 11,
+      "detected_test_rows": 9,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 272,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 13,
+      "detected_test_rows": 12,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 273,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 9,
+      "detected_test_rows": 8,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 274,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 275,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 276,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 277,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 9,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 280,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 8,
+      "detected_test_rows": 4,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 281,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 8,
+      "detected_test_rows": 4,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 282,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 7,
+      "detected_test_rows": 5,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 283,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 14,
+      "detected_test_rows": 4,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 284,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 16,
+      "detected_test_rows": 14,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 285,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 286,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 287,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 26,
+      "detected_test_rows": 20,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 288,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 289,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 8,
+      "detected_test_rows": 6,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 290,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 5,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 291,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 292,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 11,
+      "detected_test_rows": 8,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 293,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 4,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 294,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 10,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 295,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 7,
+      "detected_test_rows": 6,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 296,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 297,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 11,
+      "detected_test_rows": 7,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 298,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 6,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 299,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 22,
+      "detected_test_rows": 17,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 300,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 301,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 9,
+      "detected_test_rows": 4,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 302,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 303,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 27,
+      "detected_test_rows": 19,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 304,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 13,
+      "detected_test_rows": 8,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 305,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 26,
+      "detected_test_rows": 22,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 306,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 16,
+      "detected_test_rows": 16,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 307,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 8,
+      "detected_test_rows": 4,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 308,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 11,
+      "detected_test_rows": 8,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 309,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 310,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 311,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 312,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 3,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 313,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 4,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 314,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 315,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 11,
+      "detected_test_rows": 9,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 316,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 24,
+      "detected_test_rows": 16,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 317,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 318,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 8,
+      "detected_test_rows": 5,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 319,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 15,
+      "detected_test_rows": 15,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 320,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 25,
+      "detected_test_rows": 24,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 321,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 322,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 9,
+      "detected_test_rows": 4,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 323,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 10,
+      "detected_test_rows": 6,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 324,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 17,
+      "detected_test_rows": 14,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 325,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 326,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 3,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 327,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 328,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 11,
+      "detected_test_rows": 8,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 329,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 330,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 26,
+      "detected_test_rows": 21,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 331,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 17,
+      "detected_test_rows": 14,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 332,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 8,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 333,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 32,
+      "detected_test_rows": 28,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 334,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 335,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 336,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 4,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 337,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 6,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 338,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 339,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 5,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 340,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 10,
+      "detected_test_rows": 9,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 341,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 8,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 342,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 343,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 8,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 344,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 15,
+      "detected_test_rows": 7,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 345,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 22,
+      "detected_test_rows": 14,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 346,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 6,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 347,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 9,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 348,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 13,
+      "detected_test_rows": 10,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 349,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 8,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 350,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 351,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 8,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 352,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 13,
+      "detected_test_rows": 11,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 353,
+      "type": "FAN-OUT",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 10,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 354,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 2,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 355,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 14,
+      "detected_test_rows": 10,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 356,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 11,
+      "detected_test_rows": 7,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 357,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 358,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 10,
+      "detected_test_rows": 4,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 359,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 26,
+      "detected_test_rows": 21,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 360,
+      "type": "SCATTER-GATHER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 28,
+      "detected_test_rows": 22,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 361,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 6,
+      "detected_test_rows": 4,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 362,
+      "type": "STACK",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 2,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 363,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 364,
+      "type": "GATHER-SCATTER",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 7,
+      "detected_test_rows": 3,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 365,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 366,
+      "type": "CYCLE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 3,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 367,
+      "type": "FAN-IN",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 12,
+      "detected_test_rows": 6,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": false
+    },
+    {
+      "attempt": 368,
+      "type": "RANDOM",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 1,
+      "any_test_row_detected": true,
+      "all_listed_test_rows_detected": true
+    },
+    {
+      "attempt": 369,
+      "type": "BIPARTITE",
+      "has_listed_training_rows": false,
+      "listed_test_rows": 1,
+      "detected_test_rows": 0,
+      "any_test_row_detected": false,
+      "all_listed_test_rows_detected": false
+    }
+  ],
+  "test_attempts_without_listed_train_rows": 155,
+  "limitations": "new attempt IDs under the already inspected same generator are not independent confirmation; row membership is incomplete for all laundering labels"
+}

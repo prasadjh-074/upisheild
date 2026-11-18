@@ -1,0 +1,88 @@
+{
+  "created_UTC": "2026-11-17T09:25:14.328445+00:00",
+  "protected_files_checked": 1069,
+  "protected_changes": [],
+  "tests": {
+    "focused_tests.txt": {
+      "count": 10,
+      "passed": true,
+      "sha256": "c5c7c1919dc4bb798a7b9cb9270bf4d404263c6effb9d6aa81532887816feee5"
+    },
+    "regression_tests.txt": {
+      "count": 59,
+      "passed": true,
+      "sha256": "9630b6903e1e9d668b25234ff687e7bebfce498bf183dcbc1e588475a2959a77"
+    }
+  },
+  "release_files": {
+    "ml/release_status.json": {
+      "status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time/release_status.json": {
+      "status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time_v2/release_status.json": {
+      "status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time_v3/release_status.json": {
+      "status": "manual_review_only",
+      "automated_actions_allowed": false
+    }
+  },
+  "manual_only_all_four": true,
+  "model_fits": 2,
+  "models": {
+    "A_nonACH": {
+      "weight_hash_matches": true,
+      "reload_check": {
+        "selection_lock_sha256": "4309f22a7ac99953350f51868651ef355c6f6796ad6dccab35ef6f0b0fd81934",
+        "reload_rows": 256,
+        "reload_max_abs_error": 0.0,
+        "seconds": 2.4591945840002154,
+        "rows": 1015564
+      },
+      "historical_after_allocation_lock": true,
+      "selection_hash_matches": true
+    },
+    "B_nonACH_weight3": {
+      "weight_hash_matches": true,
+      "reload_check": {
+        "selection_lock_sha256": "4309f22a7ac99953350f51868651ef355c6f6796ad6dccab35ef6f0b0fd81934",
+        "reload_rows": 256,
+        "reload_max_abs_error": 0.0,
+        "seconds": 0.33679995800048346,
+        "rows": 1015564
+      },
+      "historical_after_allocation_lock": true,
+      "selection_hash_matches": true
+    }
+  },
+  "ordered_timestamp_then_source": true,
+  "timestamp_groups_preserved_at_splits": true,
+  "raw_history_cache_mismatches": 0,
+  "independent_admission_checks": 24,
+  "all_admission_checks_passed": true,
+  "forbidden_predictor_columns": [],
+  "deleted_raw_TransXion_files_found": [],
+  "new_prediction_hashes": {
+    "reports/ml/non_ach_recovery_20261116/work/B_nonACH_weight3_validation.npy": "d1e646691c417b48528d9d993d0e26a589a418240a7d944d3997a63b4a680387",
+    "reports/ml/non_ach_recovery_20261116/work/A_nonACH_validation.npy": "c9c315e7e0a8a4c91aa023b0271fb968572e6ffe65a5a2aae57225aa46e94317",
+    "reports/ml/non_ach_recovery_20261116/work/A_nonACH_historical.npy": "3ef67b0efb2e07c39e35dbbdacb88146d4ef98e0c54924e07390a4a082f50c4a",
+    "reports/ml/non_ach_recovery_20261116/work/B_nonACH_weight3_historical.npy": "707e3901fee08292aec305ec490ee1e29e0a8103fcd92201fd53a6f2e1291ddc"
+  },
+  "branch": "experiment/non-ach-recovery-20261116",
+  "HEAD": "9db03188d86cbde2222172254ebded2060736443",
+  "tracked_file_changes": [],
+  "push_merge_deploy": false,
+  "new_commit_created": false,
+  "research_files_uncommitted": true,
+  "completed_local_date": "2026-11-17 Asia/Kolkata",
+  "earlier_failed_assertion": {
+    "log": "work/initial_provenance_assertion_failure.log",
+    "reason": "Inherited all-ACH provenance claim contradicted by actual mapping; corrected assertion to verify each mapped row against its declared and raw formats",
+    "resolved": true
+  }
+}

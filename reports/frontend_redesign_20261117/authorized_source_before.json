@@ -1,0 +1,7 @@
+{
+  "internal/api/server.go": "1ed63b56b373ff6fff1b6a448b22e7629a02234c7d18037d72ede9edba386fcc",
+  "internal/api/static/app.js": "405156bd9a1d2ac7cff089ddc07e71b46dc8698dbeb760fcd7d3ddb59c6f0174",
+  "internal/api/static/index.html": "6e4a5b2430f0ea7ed7b5d9f89935ba08bc7f0188bde75ed9f270acc2e2c139c4",
+  "README.md": "2e8ca1ad061b7c3d8678015738f122affc603dd51d310c320b57916c9d7519c0",
+  "internal/api/static/style.css": "7c8d47938f3d133b1ed4ab383ea819251e7f8b5dbb3dc947c189107b759905b7"
+}

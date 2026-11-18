@@ -1,0 +1,70 @@
+{
+  "protected_files_unchanged": 362,
+  "release_statuses": {
+    "ml/release_status.json": "manual_review_only",
+    "event_time/release_status.json": "manual_review_only",
+    "event_time_v2/release_status.json": "manual_review_only",
+    "event_time_v3/release_status.json": "manual_review_only"
+  },
+  "original_phase1_byte_reproduction": {
+    "byte_identical_to_phase1": true,
+    "candidate_records": 178749,
+    "probe_rows": 8974266,
+    "source_snapshot_copy": {
+      "currency.go": "4c0ab328f4b4fa977d4736ff4ab273347de6812f192f92d0db6ef5d5b3b298db",
+      "simulator.go": "ee40f2f3f285ad31d5004c5dd5e48112af6c18452c4704eb27b9a37a45d876e7"
+    },
+    "all_original_phase1_files_preserved": true
+  },
+  "full_Go_offline_candidate_key_parity": {
+    "full_candidate_key_parity": true,
+    "methods": {
+      "baseline": 178749,
+      "coverage": 229085,
+      "workload": 2712
+    },
+    "labels_used_for_predicates": false
+  },
+  "repeat_flag_hashes": {
+    "coverage": {
+      "streaming_flags.csv": "4283b12b2e08e1dc8c713c592c65922343c39e9a90aa932e8888494514a927b0",
+      "daily_batch_flags.csv": "60a4dd4359072bcf6c64a1d385d6578d16fe1e67fe7ee1f39fb0c7f928cb19e7",
+      "weekly_batch_flags.csv": "3613d7794d2ef380b53052ec73949ad7f9cec923dda6cb897d486491ac39b31b"
+    },
+    "workload": {
+      "streaming_flags.csv": "034267b393ae31a0741c3e69b5bfc6174582a210a0dcb32f52c944525cc19f97",
+      "daily_batch_flags.csv": "c6d18e265917e8a9fc68399dbfe80832e2f2d5399d65a41579c4983591c527a1",
+      "weekly_batch_flags.csv": "652fca41914a159c0aae972c4ec882e50f141866eded9815f713dacce8491993"
+    }
+  },
+  "repeat_semantic_metrics_identical": true,
+  "Go_test_cases": {
+    "run": 132,
+    "output": 276,
+    "pass": 128,
+    "skip": 4
+  },
+  "new_Python_rule_tests_passed": 10,
+  "full_Python_regression_tests_passed": 59,
+  "race_tests_passed": true,
+  "production_rule_change": false,
+  "ML_training": false,
+  "AI_labels_used": false,
+  "push_or_deployment": false,
+  "source_hashes": {
+    "experimental/phase1b/analyze.py": "d35a4ed20eaba57c07eac9f6f7ba75a661c5b9bc204b16c64558910c4636bdaf",
+    "experimental/phase1b/annotation_check.py": "53e3a8d045e0d4597675f993ae95ab8b0d97ecda4cdc9d63bb8f148e1e8d5e3e",
+    "experimental/phase1b/baseline_details.py": "bb2b38581adc5ea6bd16eeec3f8676848e9de9167d9db2ad305bb66eadd0b2f6",
+    "experimental/phase1b/cmd/main.go": "b0ce02b2545c9edce3139400db3e4b321ce1cb8e30b37be5c3a0513c29fdcfcc",
+    "experimental/phase1b/currency.go": "2add60973354730da0efdaaf9f2793656802fafe61794ec95a57852d9a6711d5",
+    "experimental/phase1b/policy.go": "0fada936e1629c3f3cd5b82645d112a2e8a94951d43c421a97ccc7fef2a1347a",
+    "experimental/phase1b/policy_test.go": "fd66c5e019c41d832899e111a04549dda4c689c4e649675ee8f47c320dc2f0ce",
+    "experimental/phase1b/probe.go": "296dc80a6d27c91373d7a8375884b0cfef2a7854c179022761b29dd366c9d039",
+    "experimental/phase1b/report.py": "5d7c9b983f4858fa219b007ef9725fc742f42e2574bf64dc9fd6e85b6256a092",
+    "experimental/phase1b/runner/main.go": "b392bdccf97b39cbb99cfc2564045a0b788f203c01758acd5900caad1329159a",
+    "experimental/phase1b/simulator.go": "39ba4a27d5c21d60d9529c912d79c91e2c8e49df7622addf1425c3352e7d3186",
+    "experimental/phase1b/study.py": "b572d9d3a22f1b8746040a386ea813650e2c6ac28c9caae2b5d4766e51cd72b5",
+    "experimental/phase1b/test_rule_analysis.py": "4be305ea6d6194219d861cf8b665c1cb4b9fc17f6a160f684ba546762cff15c5",
+    "experimental/phase1b/test_rule_study.py": "4ad3c59bdd9f5fcd812df9fc6371b48430104e9a2385bf71ee9d71ba12145b6f"
+  }
+}

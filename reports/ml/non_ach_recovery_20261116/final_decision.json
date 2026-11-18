@@ -1,0 +1,17 @@
+{
+  "outcome": "REJECT",
+  "scope": "targeted nonACH model/threshold routing and slot reservation under fixed100individual alerts/day",
+  "selected_allocation": {
+    "created_unix": 1794853174.6437361,
+    "selection": "validation only",
+    "method": "frozen_Phase4",
+    "ACH_budget": 100,
+    "nonACH_budget": 0,
+    "nonACH_policy_qualified": false
+  },
+  "reason": "No tested nonACH reservation admitted a labeled true positive; lost ACH detections and increased false positives; no validation candidate passed the predeclared utility gate",
+  "new_models_trained": 2,
+  "independent_confirmation": false,
+  "deployment_allowed": false,
+  "manual_review_only": true
+}

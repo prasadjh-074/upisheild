@@ -1,0 +1,188 @@
+{
+  "generated_at": "2026-11-17T10:57:17.098092+00:00",
+  "branch": "experiment/frontend-redesign-20261117",
+  "base_commit_unchanged": "9db03188d86cbde2222172254ebded2060736443",
+  "git_commit_or_push_performed": false,
+  "skill": {
+    "name": "ui-ux-pro-max",
+    "source_commit": "e59ff376a41f7ca47b7541ad5c116495cbade3ee",
+    "design_system": "design-system/upishield"
+  },
+  "build": {
+    "status": "passed",
+    "commands": [
+      "npm run build",
+      "npm run check"
+    ]
+  },
+  "node_tests": {
+    "passed": 13,
+    "failed": 0,
+    "legacy_transport_checks_passed": 6
+  },
+  "browser_tests": {
+    "passed": 9,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "duration_ms": 12279.503,
+    "browser": "installed Google Chrome",
+    "desktop": [
+      1440,
+      1000
+    ],
+    "mobile": [
+      390,
+      844
+    ],
+    "isolated_api": "127.0.0.1:18083, in-memory",
+    "fixture_type": "Explicit sample candidates; not historical incidents or independent model validation"
+  },
+  "go_tests": {
+    "command": "go test ./...",
+    "status": "passed"
+  },
+  "race_tests": {
+    "command": "go test -race ./internal/api ./cmd/api ./internal/flags",
+    "status": "passed"
+  },
+  "log_integrity": {
+    "build": {
+      "log": "reports/frontend_redesign_20261117/work/build.log",
+      "sha256": "5adb1bffc7a1b85744aab79826b107c739d6e9b8beafc7077345f20b423f5a19",
+      "status": "passed"
+    },
+    "checks": {
+      "log": "reports/frontend_redesign_20261117/work/build-check.log",
+      "sha256": "7998821fc26ef07019a9d843c10377ede39b8ba9dd9a38a244a78608cca163f7",
+      "status": "passed"
+    },
+    "node": {
+      "log": "reports/frontend_redesign_20261117/work/node-tests.log",
+      "sha256": "34fc50517f9dc36e97018f1ae0483f2c60c8d2c0dce42d8864f1559e41ed7d16",
+      "status": "passed"
+    },
+    "go": {
+      "log": "reports/frontend_redesign_20261117/work/go-tests.log",
+      "sha256": "a3717a0bb2d14dafeb648173eea59c0d87b56a725aa8e03f46dddaf9e20716ae",
+      "status": "passed"
+    },
+    "race": {
+      "log": "reports/frontend_redesign_20261117/work/race-tests.log",
+      "sha256": "d2e846319f6ece7e22e29fe9b8a9d8cd291524f8d2a11ecf02a1af39fb3b6859",
+      "status": "passed"
+    }
+  },
+  "code_hashes": {
+    "frontend/components.ts": "4f6890a07511bf395349097c3f4ef9385da444dba8915789c48e7454d756c46b",
+    "frontend/core.js": "f0fa72d35792091a9c78abd7b4f21fd74f7ff681fa7667a64861a116b747bbab",
+    "frontend/core.ts": "6ab2b98a08ccd4a81fe4a5378c8abe9f8e1bb599be707588333b40c7fabb9060",
+    "frontend/playwright.config.mjs": "0307eeff362473a2299947c8d17dca61fb7744f80f29fca8e3c2eec94ea0713b",
+    "frontend/tests/browser/workspace.spec.mjs": "bc4a2b204a167027062332d601ede35bb5f3636d663a6af9e6da65fcadbe4341",
+    "frontend/tests/core.test.mjs": "b8c5a2d2fab33ef8ecad9f01300911464211a5f9b527b056863155282f65f666",
+    "frontend/tests/transport.test.mjs": "b804fd19e89e266a89265720630f9412d8b7dbe5bc4445bc7ba1f324d6921980",
+    "frontend/tsconfig.json": "655d2d13b1de52fa761c87f5013223fb168c1cf2a86045df84a10618238d88b2",
+    "internal/api/investigation.go": "8e028af01ea643637dd64ded40e769833d724afcc27c22ee91e6886ae2066ba0",
+    "internal/api/investigation_test.go": "b844b2f7c9b57ee762f2408a871dd6cfa4808a585c53199f3910754143c797ab",
+    "internal/api/server.go": "f12f7adeb7b7febf55255e5b199a3f08609b4aa633752f5e8222efa2645df19f",
+    "internal/api/static/app.js": "19f085688fd3ade01ecb6209edd57891cfb4301f8cba6c5c64b2a41d9e7af44f",
+    "internal/api/static/components.js": "44cd2fd921969e893129048e15ce91edb896524b0416cb4fe250c625167b6ae3",
+    "internal/api/static/core.js": "af8fcb43ad1b3e9248e73e6b904380700c9c5a80d43979f1131a5879bc483d82",
+    "internal/api/static/dashboard.js": "4e9f04d5d01ff6d02c0fb8618bedc6a958063a233d5e99a57641d3f7128920bb",
+    "internal/api/static/index.html": "a185a9f11814f435699cfd41ae429fde1918db3adc6dec12ffce0304541da02d",
+    "internal/api/static/mark.svg": "749e39ee9675a1c3ad9b9fb358ea417d81f190256f8ecf668a6b9eac5ab33a54",
+    "internal/api/static/research.json": "06df1cc6c38ed983669b735347aa7f3d1c0a78ce187983081df1a0b2a644b697",
+    "internal/api/static/style.css": "e2b0a9959276df67015001a169f891b7f6c39963c75b30dc54a762fdf73214de",
+    "internal/api/static/views.js": "e1c2f69e199544897b83135d4ba7eb3b1b0e97e4de96b5a05253499601b25179",
+    "scripts/build-research-snapshot.mjs": "cdcb7e163a75146e4c0aa1f1e4eae3c1f5e6649d067277625690edbee29b8214",
+    "scripts/vendor-frontend.mjs": "2d10c6a4142bc63ea6c9d684987e0b2c17ecb1351996fac7d1839e2d9c95457d"
+  },
+  "fresh_measurement_scope": "Frontend integration/UI verification only. Historical Redis, latency and ML metrics were read from hashed artifacts, not newly measured.",
+  "not_run": [
+    "review pilot",
+    "model training",
+    "model promotion",
+    "full-data replay",
+    "natural 24h expiration",
+    "Docker Compose",
+    "deployment",
+    "git push"
+  ],
+  "screenshots": {
+    "reports/frontend_redesign_20261117/screenshots/01-overview-desktop.png": {
+      "bytes": 251228,
+      "sha256": "567eda2d0ee2545236c9b4c9fa2cfda25a048580aefe99f5dbec47847cba9f2f"
+    },
+    "reports/frontend_redesign_20261117/screenshots/02-live-candidate-feed.png": {
+      "bytes": 351129,
+      "sha256": "1e2d826eb0dacf2bc138b7dc4c804d6d6c7af2bd5fec39fbd5781e7fcef5e365"
+    },
+    "reports/frontend_redesign_20261117/screenshots/03-network-intelligence.png": {
+      "bytes": 248469,
+      "sha256": "19bbcaacc98ea911690e5993b114e1f6caeadcf1a5aed25f4ef05f20b135314b"
+    },
+    "reports/frontend_redesign_20261117/screenshots/04-ml-research.png": {
+      "bytes": 465785,
+      "sha256": "dcfabd29317e6455b60d7bd71e840ab456de47c350741fea31cc24eaeaf6a9c9"
+    },
+    "reports/frontend_redesign_20261117/screenshots/05-network-mobile.png": {
+      "bytes": 256178,
+      "sha256": "1162cc9972b862ee673b045b190de62e89fe6955d5c1996f1dc009983247b6b9"
+    },
+    "reports/frontend_redesign_20261117/screenshots/06-overview-mobile-light.png": {
+      "bytes": 181222,
+      "sha256": "25416d1f920ed255da1b2ffe3b4a13766a161bdee3d027c51908ec99d8e2bb27"
+    },
+    "reports/frontend_redesign_20261117/screenshots/07-current-demo-preview.png": {
+      "bytes": 132438,
+      "sha256": "2cc6762f5d5e5b42da104425459abc62a21ac1487e042e129d48a2e79c7a8d76"
+    }
+  },
+  "secret_signature_scan": {
+    "files_scanned": 38,
+    "hits": [],
+    "scope": "New/changed frontend, build and documentation files; limited known signatures, not a universal guarantee"
+  },
+  "protected_artifacts": {
+    "checked_at": "2026-11-17T10:57:17.057664+00:00",
+    "protected_files_checked": 1129,
+    "unchanged": 1129,
+    "differences": [],
+    "release_statuses": {
+      "ml/release_status.json": {
+        "release_status": "manual_review_only",
+        "automated_actions_allowed": false
+      },
+      "event_time/release_status.json": {
+        "release_status": "manual_review_only",
+        "automated_actions_allowed": false
+      },
+      "event_time_v2/release_status.json": {
+        "release_status": "manual_review_only",
+        "automated_actions_allowed": false
+      },
+      "event_time_v3/release_status.json": {
+        "release_status": "manual_review_only",
+        "automated_actions_allowed": false
+      }
+    }
+  },
+  "tracked_changes": [
+    "README.md",
+    "internal/api/server.go",
+    "internal/api/static/app.js",
+    "internal/api/static/index.html",
+    "internal/api/static/style.css"
+  ],
+  "staged_files": [],
+  "platform": "macOS-26.2-arm64-arm-64bit-Mach-O",
+  "current_preview": {
+    "url": "http://127.0.0.1:18084/?demo=1#overview",
+    "chrome": "157.0.8103.79",
+    "retained": "8",
+    "connection": "Live",
+    "backend": "In-memory fallback store \u00b7 automated actions disabled",
+    "page_errors": [],
+    "scope": "Current isolated memory preview with explicit sample candidates, not historical evaluation"
+  }
+}

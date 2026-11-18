@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2021",
+    "module": "preserve",
+    "moduleDetection": "legacy",
+    "lib": ["ES2021", "DOM"],
+    "strict": true,
+    "outDir": "../internal/api/static",
+    "rootDir": ".",
+    "skipLibCheck": true,
+    "types": []
+  },
+  "files": ["core.ts", "components.ts"]
+}

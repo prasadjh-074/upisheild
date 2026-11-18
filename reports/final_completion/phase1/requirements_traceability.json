@@ -1,0 +1,170 @@
+[
+  {
+    "id": "R01",
+    "synopsis_reference": "\u00a74.2 M1",
+    "requirement": "Time sorted replay and selectable 1\u20131000x",
+    "status": "Implemented, prior tests + current regression",
+    "evidence": "internal/replayer/replayer.go; internal/replayer/replayer_test.go",
+    "limitation": "Existing cleaned replayer remains separate from the new currency adapter; rules now default to86400; see R02."
+  },
+  {
+    "id": "R02",
+    "synopsis_reference": "Objective1; \u00a74.2 M2",
+    "requirement": "24h graph with removal and updated amounts/peer counts",
+    "status": "Verified in corrected raw-ledger mode",
+    "evidence": "internal/graph/newgraph.go; internal/batchsim/currency.go; TestCurrencySixHourBoundaryAnd24HourExpiration",
+    "limitation": "Cleaned rules now default to24h and expire before detection, but cannot recover currency provenance. Precomputed ML keeps its historical7d configuration; do not replace frozen feature semantics silently."
+  },
+  {
+    "id": "R03",
+    "synopsis_reference": "\u00a74.2 M2\u2013M3; Phase3 repair",
+    "requirement": "Expire before detection; event ordering; same-time isolation; determinism",
+    "status": "Verified",
+    "evidence": "TestCurrencySameGroupCannotCreateFanIn; TestCurrencyFutureLabelAndReplayIndependence; two full matching runs",
+    "limitation": "Offline adapter retains original ledger in memory. Live watermark policy is a separate existing component."
+  },
+  {
+    "id": "R04",
+    "synopsis_reference": "Phase3 integrity repair; raw multi-currency data",
+    "requirement": "Currency-separated monetary state",
+    "status": "Verified in raw-ledger mode",
+    "evidence": "TestCurrencySeparationAndRecordedCredit; RunCurrency checks 5,078,345 aligned records",
+    "limitation": "Legacy cleaned monetary summaries mixed units and are historical only. No FX conversion. Native 5000-unit thresholds are not economically calibrated across currencies."
+  },
+  {
+    "id": "R05",
+    "synopsis_reference": "Objective2; \u00a74.2 M3",
+    "requirement": "Fan-in \u22653 distinct senders within 6h",
+    "status": "Verified",
+    "evidence": "TestCurrencySixHourBoundaryAnd24HourExpiration; TestCurrencyDistinctPeersNotTransferCounts",
+    "limitation": "Adds 6h sender degree while amounts/fan-out stay 24h. A lone signal remains a candidate precursor, not an automatic action."
+  },
+  {
+    "id": "R06",
+    "synopsis_reference": "Objective2; \u00a74.3",
+    "requirement": "Fan-out, pass-through, short holding and reason codes",
+    "status": "Verified, established policy explicitly bounded",
+    "evidence": "TestCurrencySynopsisFanPassAndHolding; TestCurrencyShortHoldBoundaryAndNegativePassThrough",
+    "limitation": "Pass-through uses 0.80\u20131.20 with minimum5000 native units; short hold\u226460min annotates an established candidate, not an independent enforcement trigger."
+  },
+  {
+    "id": "R07",
+    "synopsis_reference": "Objective2; \u00a74.2 M3",
+    "requirement": "Forwarding chains and cycles \u22645 hops, strictly increasing timestamps",
+    "status": "Verified bounded implementation",
+    "evidence": "TestCurrencyTemporalPositiveNegativeAndHopBounds; TestCurrencyCycleWindowBoundary; existing detector cap tests",
+    "limitation": "2\u20135-hop cycles and 3\u20135-hop maximal chains. Branch16/work4096 can miss paths; FX bridges and self transfers excluded."
+  },
+  {
+    "id": "R08",
+    "synopsis_reference": "\u00a74.3",
+    "requirement": "Six-transfer worked example and 90-minute TTF",
+    "status": "Verified",
+    "evidence": "TestCurrencySynopsisFanPassAndHolding; TestCurrencyEndToEndModesAndRefuseOverwrite; TestSynopsisPassThroughUsesCurrentEdgeAndRoundsRatio",
+    "limitation": "Legacy exact reason string remains tested; new mode adds explicit 6h/short-hold annotations."
+  },
+  {
+    "id": "R09",
+    "synopsis_reference": "\u00a74.2 M4; \u00a74.4",
+    "requirement": "LightGBM, chronological evaluation, no IDs/labels as inputs",
+    "status": "Implemented experimental; generalization unverified",
+    "evidence": "reports/ml/phase4/PHASE4_REPORT.md; reports/ml/phase5/PHASE5_REPORT.md; reports/ml/phase6/PHASE6_REPORT.md",
+    "limitation": "Frozen experimental historical P/R66.89/50.47%; non-ACH weakness persists. No training in this phase."
+  },
+  {
+    "id": "R10",
+    "synopsis_reference": "\u00a74.2 M4",
+    "requirement": "Shared train/serve feature path",
+    "status": "Partial",
+    "evidence": "experimental/phase3; Phase4 frozen schema; existing cmd/streamer parity tests",
+    "limitation": "83/148-feature experimental model is not integrated into live 12-feature scorer. No silent model replacement authorized."
+  },
+  {
+    "id": "R11",
+    "synopsis_reference": "\u00a74.4",
+    "requirement": "Threshold chosen using money escaped plus false-alarm costs",
+    "status": "Missing approved cost specification",
+    "evidence": "Phase4 validation-F1 selection and historical precision policy",
+    "limitation": "No agreed currency conversion or false-alert cost; cannot claim cost-based optimization. Saved thresholds preserved."
+  },
+  {
+    "id": "R12",
+    "synopsis_reference": "Objective3; \u00a74.2 M5",
+    "requirement": "Redis TTL store and risk API p99\u226410ms",
+    "status": "Previously measured; not remeasured here",
+    "evidence": "reports/verification_20261103.md (Nov11 lookup p99 .183ms,10,000 successes,0 errors)",
+    "limitation": "Redis hash vs serialized-value storage differs from literal synopsis implementation. Natural24h expiry untested. Current 4 Redis integration tests skip without endpoint."
+  },
+  {
+    "id": "R13",
+    "synopsis_reference": "\u00a74.2 M6; \u00a76.1",
+    "requirement": "Identical streaming/daily/weekly detector/data comparison",
+    "status": "Verified current corrected mode",
+    "evidence": "run1/currency_metrics.json; run2/currency_metrics.json; byte-identical CSV evidence",
+    "limitation": "This compares availability schedules, not proof that batch compute is slower. Prior M6 outputs preserved and not substituted."
+  },
+  {
+    "id": "R14",
+    "synopsis_reference": "Objective4; \u00a74.4",
+    "requirement": "TTF median/p90; precision/recall; flagged accounts",
+    "status": "Verified with units/censoring definitions",
+    "evidence": "streaming_vs_batch.md; run1/currency_metrics.json",
+    "limitation": "TTF is conditional on accounts detected after first label; no universal within-seconds claim. Transaction precision does not prove account guilt."
+  },
+  {
+    "id": "R15",
+    "synopsis_reference": "Objective4; \u00a74.4",
+    "requirement": "Money before flag and suspicious-activity-to-detection",
+    "status": "Verified simulated exposure proxies",
+    "evidence": "streaming_vs_batch.md; simulated_exposure_proxy in currency metrics",
+    "limitation": "Exact per-currency totals only; observed ledger flows, no intervention, prevented loss or recoverability claims."
+  },
+  {
+    "id": "R16",
+    "synopsis_reference": "\u00a74.4; \u00a76.1",
+    "requirement": "AUPRC and recall per supplied pattern",
+    "status": "Applicable evidence separated",
+    "evidence": "pattern_coverage.json; frozen Phase4/5 AP reports",
+    "limitation": "AUPRC not applied to this unranked binary comparison; exact 3209 pattern rows allow conditional recall, not independent generalization."
+  },
+  {
+    "id": "R17",
+    "synopsis_reference": "\u00a76.1",
+    "requirement": "\u22655000eps and\u22642GB laptop memory",
+    "status": "Measured for current offline core process",
+    "evidence": "native_resources.txt in two runs; verification_evidence.json",
+    "limitation": "Full process throughput/RSS distinct from microbenchmark, serving and browser latency. No production SLA."
+  },
+  {
+    "id": "R18",
+    "synopsis_reference": "\u00a72.1; \u00a76.1",
+    "requirement": "Within-seconds discovery; end-to-end p99\u22641s; payment-time<100ms",
+    "status": "Unverified or not achieved",
+    "evidence": "Current TTF metrics; prior API/delivery timing excludes full detector/browser path",
+    "limitation": "Model/data accuracy and long TTF prevent universal seconds claim. Full corrected-core\u2192Redis\u2192dashboard latency needs Phase2 verification."
+  },
+  {
+    "id": "R19",
+    "synopsis_reference": "\u00a75; \u00a76.2",
+    "requirement": "SSE live dashboard and demo",
+    "status": "Implemented and previously verified; corrected-core integration pending",
+    "evidence": "cmd/api/static; reports/verification_20261103.md; teacher demo handout",
+    "limitation": "Not launched or modified here; no new browser/Redis measurement claimed."
+  },
+  {
+    "id": "R20",
+    "synopsis_reference": "\u00a75; \u00a76.2",
+    "requirement": "Compose, GitHub, reports/slides/UML and monitoring",
+    "status": "Partial / historical deliverables present",
+    "evidence": "docker-compose.yml; README.md; reports/final/",
+    "limitation": "Compose untested; Prometheus/Grafana absent from Compose. Existing final report/deck need Phase2/3 reconciliation with current evidence; no push performed."
+  },
+  {
+    "id": "R21",
+    "synopsis_reference": "Current release constraints",
+    "requirement": "Manual review only; no automated financial decisions or AI labels",
+    "status": "Verified preserved",
+    "evidence": "Four release-status JSON files and248 protected hashes",
+    "limitation": "No review pilot, reviewer-label ingestion, model retraining, production deployment or push."
+  }
+]

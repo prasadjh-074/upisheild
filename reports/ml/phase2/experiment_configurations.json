@@ -1,0 +1,25 @@
+{
+  "status": "blocked_by_integrity_gate_not_executed",
+  "seed": 42,
+  "split_manifest": "event_time/split_manifest.json",
+  "training_rows": [0,3046861],
+  "validation_rows": [3046861,4062781],
+  "historical_diagnostic_test_rows": [4062781,5078345],
+  "preprocessing_fit": "training only; missing indicators; train-only currency medians and categorical vocabulary; exclude labels, IDs, row positions, reviewer outputs",
+  "candidate_models": {
+    "saved_v1": "reproduce frozen model and saved threshold only",
+    "logistic_regression": {"C":1.0,"class_weight":"balanced","max_iter":1000,"solver":"saga","random_state":42,"numeric_preprocessing":"log1p nonnegative values then train-fitted scaling; one-hot categorical unknown bucket"},
+    "random_forest": {"n_estimators":200,"max_depth":12,"min_samples_leaf":100,"class_weight":"balanced","n_jobs":6,"random_state":42},
+    "xgboost": {"n_estimators":300,"max_depth":4,"learning_rate":0.05,"subsample":0.8,"colsample_bytree":0.9,"tree_method":"hist","eval_metric":"aucpr","scale_pos_weight":1.0,"n_jobs":6,"random_state":42},
+    "lightgbm": {"n_estimators":1000,"num_leaves":15,"max_depth":4,"min_child_samples":300,"learning_rate":0.05,"reg_lambda":10.0,"subsample":0.8,"subsample_freq":1,"colsample_bytree":0.9,"min_split_gain":0.01,"random_state":42,"n_jobs":6}
+  },
+  "threshold_selection": "future experiments only: validation maximum F1 with minimum 50 alerts; deterministic ties higher recall then lower threshold; do not deploy resulting threshold",
+  "fixed_review_capacities": [50,100,500,1000],
+  "capacity_units": ["transactions over full split", "transactions per UTC day"],
+  "confirmation": "new later labeled window or independent compatible dataset required",
+  "aspirational_precision_recall_f1": [0.2,0.2,0.2],
+  "stretch_precision_recall": [0.4,0.4],
+  "release_status": "manual_review_only",
+  "automated_actions_allowed": false,
+  "release_gate": "unchanged; experimental F1 thresholds do not replace existing promotion policy"
+}

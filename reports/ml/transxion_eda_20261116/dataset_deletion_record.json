@@ -1,0 +1,23 @@
+{
+  "dataset": "TransXion",
+  "deleted_at_utc": "2026-11-16T16:05:39.544377+00:00",
+  "reason": "User requested deletion of the downloaded dataset",
+  "removed_files": [
+    {
+      "file": "tx.csv",
+      "bytes": 245159741
+    },
+    {
+      "file": "person.csv",
+      "bytes": 3171850
+    },
+    {
+      "file": "merchant.csv",
+      "bytes": 198493
+    }
+  ],
+  "bytes_removed": 248530084,
+  "EDA_report_and_10_figures_retained": true,
+  "download_metadata_and_license_records_retained": true,
+  "production_models_and_original_datasets_untouched": true
+}

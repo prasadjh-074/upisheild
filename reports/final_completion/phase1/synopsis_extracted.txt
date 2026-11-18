@@ -1,0 +1,272 @@
+         Dr. AMBEDKAR INSTITUTE OF TECHNOLOGY
+ (An Autonomous Institute, Affiliated to Visvesvaraya Technological University, Belagavi, Accredited by NAAC, with ‘A’ Grade)
+                       Near Jnana Bharathi Campus, Bengaluru – 560056
+
+
+
+
+              SCHOOL OF COMPUTER SCIENCE AND ENGINEERING
+                  INFORMATION SCIENCE & ENGINEERING PROGRAMME
+                               Mini Project Synopsis on
+                         “UPIShield”
+Real-Time Mule-Ring Detection on a Time-Aware Transaction Graph
+  DOMAIN: Data Science / Big Data (stream processing) / Cybersecurity — Financial fraud
+                                                      [ISM606]
+          Submitted in partial fulfilment of the requirement for the award of the Degree of
+
+                                    Bachelor of Engineering
+                                               In
+                               Information Science & Engineering
+                                                     Submitted by
+
+                                    PRASAD JAGADISH HEMADRI                         1DA24IS074
+                                    RIDA FATIMA                                     1DA24IS083
+                                    SHIBI SKANDHAN                                  1DA24IS089
+
+
+                                          For the academic year 2025-26
+                                              Under the Guidance of
+
+
+
+
+                                                 Dr. GIRIJA S
+                                      Assistant Professor, ISE Programme,
+                                            Dr.AIT, Bengaluru – 56.
+
+
+                            Visvesvaraya Technological University
+                               Jnana Sangama, Belagavi, Karnataka 590018.
+
+
+                                                                                                                                0
+                   TABLE OF CONTENTS
+
+Problem Statement and Motivation                   1
+
+
+
+Objectives                                         2
+
+
+Proposed System and Methodology                    3
+
+
+
+Programming Languages, Databases, Frameworks and   4
+Tools
+
+Expected Outcomes and Deliverables                 5
+
+
+Tentative Week-wise Work Plan                      6
+
+
+References                                         7
+                            Problem Statement and Motivation
+2.1 Problem statement
+A "money mule" is a bank or UPI account that receives stolen money and quickly forwards it to other accounts, so
+the money becomes hard to trace and recover. Mules work in groups (rings): money fans in from many victims,
+fans out within minutes, passes along chains of accounts, and sometimes moves in circles. Most fraud systems
+check one transaction at a time, and the large real systems that do look at account behaviour run as batch jobs (for
+example, once a week). A mule can therefore move money for several days before it is flagged. The problem is to
+build a system that watches the stream of transactions as a graph that changes over time, spots mule-ring patterns
+within seconds, and makes the result available at payment time in under 100 ms. The system must also prove its
+benefit with honest numbers: how much sooner it flags mules, and how much less money escapes, compared with
+batch checking on the same data.
+
+2.2 Motivation (gaps found in existing papers)
+   • Batch checking is slow. The NPCI paper [1] describes production mule detection at UPI scale and lists
+      temporal graph mining and GNNs as future work. We will quote its exact batch schedule and lookup design
+      from the paper in the final report. Any batch schedule leaves a delay between a mule's first illicit transfer and
+      the flag.
+   • "Real-time" is only promised. Several papers in our survey [2], [3], [4] list real-time detection as future
+      work and evaluate offline only.
+   • Graph methods are weak or static. FFDM-GNN [5] uses a static graph, and its own results show the GNN
+      does not beat a plain Random Forest. Nobody in our set models how money flows through a chain of
+      accounts over time.
+   • Results are often inflated. For example, [3] applies SMOTE before the train/test split on PaySim, so
+      synthetic fraud rows leak into the test set and scores reach ~99.9%. Only [1] and [6] use time-ordered
+      evaluation, and their precision is far lower (about 33–71%). Our project will use only honest, time-ordered
+      evaluation.
+This is a live problem in India. RBI Innovation Hub launched MuleHunter.AI in December 2024 to help banks
+find mule accounts, and it has since been adopted by over 20 banks [13], [14].
+
+
+
+
+                                                                                                                       1
+                                        Objectives
+1. To build a streaming service that keeps a sliding-window (24-hour) graph of accounts and transactions in
+   memory and updates it for every new transaction.
+2. To implement detectors for known mule and laundering patterns — fan-in, fan-out, pass-through (money in
+   ≈ money out), short holding time, forwarding chains and time-ordered cycles — and attach a clear reason
+   code to every flag.
+3. To train a LightGBM model on the same account features (time-ordered split, no data leakage) to rank
+   accounts, and to serve flags from Redis to a lookup API in under 10 ms.
+4. To measure the benefit of streaming over batch checking using two new metrics — time-to-flag and money
+   escaped before flag — along with precision, recall, AUPRC, latency (p50/p95/p99) and throughput
+
+
+
+
+                                                                                                          2
+                          Proposed System and Methodology
+     The system follows Input → Processing → Output. Input: a time-sorted transaction file is replayed as a live stream.
+Processing: each transaction becomes an edge in a time-aware graph; detectors and a model check the accounts touched by that
+ edge. Output: flags with reason codes are stored in Redis, served through a lookup API, and shown on a live dashboard. The
+         same data is also run through a batch simulator so that streaming and batch checking can be compared fairly.
+
+
+
+
+                           Figure 1: System architecture of UPIShield (Input → Processing → Output)
+
+
+4.1 Dataset
+   • IBM Transactions for Anti-Money Laundering (AMLworld), HI-Small variant [7]: about 5 million
+      synthetic bank transfers between about 515,000 accounts, roughly 1 in 1,000 labelled as laundering. A
+      separate file labels 8 laundering patterns (fan-in, fan-out, cycle, scatter-gather, gather-scatter, bipartite, stack,
+      random).
+   • Why this dataset: it is the only public dataset we found with account-to-account transfers, timestamps, full
+      labels and pattern labels. No public UPI dataset exists, so we use it as a stand-in and state this clearly.
+4.2 Modules
+   • M1 – Replayer: reads the sorted file and sends events at a chosen speed (1× to 1000× real time), so tests can
+      be repeated.
+   • M2 – Sliding-window graph: stores edges in time order with adjacency maps for in- and out-edges. Edges
+      older than 24 hours are removed. Per-account totals (money in, money out, number of senders and receivers)
+      are updated on every insert and removal.
+   • M3 – Pattern detectors: run only around the new edge, for example:
+         – Fan-in: ≥ k different senders into one account within 6 hours.
+         – Pass-through: money out ÷ money in ≥ 0.8 within the window, with a minimum amount.
+         – Temporal cycle: a depth-limited search (≤ 5 hops, ≤ 24 hours, timestamps increasing) that finds money
+            returning to its source.
+   • M4 – Scorer: a LightGBM model trained on the same features (degrees, amounts, pass-through ratio, holding
+      time, rule hits). One shared feature code path is used for training and serving, which avoids train/serve
+      mismatch.
+   • M5 – Flag store and API: each flag is a Redis hash with score, reason codes and a time-to-live (TTL). GET
+      /risk/{account} answers in milliseconds.
+   • M6 – Batch simulator and evaluator: runs the same detectors daily and weekly on the same data, then
+      computes all metrics.
+4.3 Worked example (pass-through mule)
+   • 10:00, 10:20, 10:45 — accounts A1, A2, A3 send ₹20,000 + ₹15,000 + ₹25,000 to M. Fan-in = 3, so M
+      becomes a candidate.
+   • 11:05, 11:10, 11:30 — M sends ₹19,000 + ₹19,000 + ₹19,500 to B1, B2, B3. Pass-through = 57,500 ÷ 60,000
+      = 0.96, and money is held for about 45 minutes.
+   • Result: M is flagged at 11:30 with reasons FANIN_3, FANOUT_3, PASSTHRU_96, HOLD_45M. Time-to-
+      flag is 90 minutes. A weekly batch job could flag M days later. This example will be our first unit test.
+4.4 Evaluation method
+   • Time-ordered split: first 60% of time for training, next 20% for validation, last 20% for testing. No
+      oversampling of validation or test data. Account IDs and labels are never used as features.
+   • Threshold chosen by cost (money escaped + cost of false alarms), not at a default of 0.5.
+   • Metrics: time-to-flag (median, p90), money escaped, precision, recall, AUPRC, recall per pattern type,
+      latency p50/p95/p99, events per second and peak memory
+                                                                                                                            3
+Programming Languages, Databases, Frameworks and Tools
+
+   Category                  Choice                            Why it is used
+  Languages           Go 1.22+ (streaming          Go gives fast concurrency (goroutines,
+                   service), Python 3.11 (data   channels) and low latency; Python has the
+                    analysis, model training)                best ML libraries.
+Database / store             Redis 7              Fast in-memory key–value store for flags
+                                                            with expiry (TTL).
+  Messaging         Go channels; Redpanda        Separates the producer from the processor;
+                   (Kafka API) as an upgrade      Kafka is the industry standard for event
+                                                                  streams.
+ ML libraries        LightGBM, scikit-learn      Fast tree model that works well on tabular
+                    (metrics), pandas / polars           data with class imbalance.
+Monitoring / UI     Prometheus + Grafana,        Latency histograms and a live view of flags.
+                    simple web dashboard
+                     (Server-Sent Events)
+    DevOps          Docker Compose, Git +         One-command setup and version history.
+                           GitHub
+  Hardware         Laptop with 4+ cores, 8–16       Enough for HI-Small with a 24-hour
+                   GB RAM, ~15 GB free disk             window. No GPU needed.
+
+
+
+
+                                                                                                4
+                         Expected Outcomes and Deliverables
+6.1 Expected outcomes
+A working streaming system that flags mule accounts within seconds of the suspicious transaction.
+A measured comparison of streaming vs daily vs weekly batch: time-to-flag and money escaped on the same test
+data.
+Honest accuracy numbers (precision, recall, AUPRC) with the base rate stated, plus recall per laundering pattern.
+Performance numbers on a laptop. Targets: ≥ 5,000 events/s, end-to-end p99 ≤ 1 s, lookup p99 ≤ 10 ms, memory ≤
+2 GB.
+
+6.2 Deliverables
+Source code on GitHub with commit history, Docker Compose setup and a README.
+Live demo following Input → Processing → Output: replay → flags with reasons → lookup API → dashboard.
+Test cases (including the worked example above), result tables and charts.
+Final report in the department format, presentation slides, and system/UML diagrams.
+
+
+
+
+                                                                                                                    5
+                           Tentative Week-wise Work Plan
+The plan covers 8 weeks after synopsis approval. Work is split between the two students, and each week
+ends with a working, testable result. Reviews follow the department schedule.
+
+ Week    Student 1                         Student 2                             End-of-week result
+ 1       Set up repo, Docker; load data,   Data study: counts, time range,       Spec and metrics frozen
+         convert accounts to integer IDs   labels, train/val/test cut times
+ 2       Replayer + sliding-window graph Baseline LightGBM on raw                Stream runs end to end
+         with edge removal; measure      columns; write the worked               (Review 1)
+         memory                          example as a test
+ 3       Redis flag store with TTL;        Fan-in, fan-out, pass-through,        First real flag in Redis
+         lookup API                        holding-time detectors
+ 4       Latency and throughput            Chain and bounded temporal-           All rules + batch mode
+         instruments (histograms)          cycle detectors; batch simulator      working
+ 5       Export feature rows from the Go   Train LightGBM on time split;         Model trained (Review 2)
+         service for training              choose cost-based threshold
+ 6       Model inside the stream; load     Time-to-flag and money-escaped        Full system working
+         tests at 1K–20K events/s          evaluator; dashboard
+ 7       Final benchmarks on a fixed       Final test run; per-pattern recall;   Results frozen
+         laptop; optional Redpanda swap    ablation (rules vs model vs both)
+ 8       Architecture and implementation   Results chapter; slides               Report + demo (Review
+         chapters; demo prep                                                     3)
+
+
+
+
+                                                                                                            6
+                                          References
+1. B. Dasari, T. S. Dhiraj, G. Jambhrunkar, T. Kailasam, C. Vikram, S. Singla, P. Naman and Y. Simmhan,
+    "Billion-scale Fintech Analytics: Scalable Data Management and Anomaly Detection at NPCI," in Proc.
+    IEEE 42nd Int. Conf. on Data Engineering (ICDE), 2026, DOI: 10.1109/ICDE65706.2026.00300.
+2. Y. Varde, S. K. Tiwari et al., "A Machine Learning Approach for Predictive Financial Analysis: Enhancing
+    Fraud Detection and Investment Strategies," in Proc. 7th Int. Conf. on Information Systems and Computer
+    Networks (ISCON), 2025.
+3. F. Sariat, I. J. Siddique, M. Hossain, M. M. Islam and T. Rahman, "AI Driven Fraud Detection in Financial
+    Ecosystems: A Hybrid Machine Learning Framework," in Proc. Int. Conf. on Electrical, Computer and
+    Communication Engineering (ECCE), 2025.
+4. 4. M. Souran and R. S. Shah, "Fraud Detection in Mobile Payments Using a Hybrid Machine Learning
+    Model," in Proc. Int. Conf. AMATHE, 2025.
+5. A. Kesharwani and P. Shukla, "FFDM-GNN: A Financial Fraud Detection Model using Graph Neural
+    Network," in Proc. Int. Conf. on Computing, Sciences and Communications (ICCSC), 2024.
+6. T. N. Quoc-Khanh, H. L. Thao, T. D. Ba et al., "Anomaly Detection in Digital Payment Transactions," in
+    Proc. RIVF Int. Conf. on Computing and Communication Technologies, 2025.
+7. E. Altman, J. Blanuša, L. von Niederhäusern, B. Egressy, A. Anghel and K. Atasu, "Realistic Synthetic
+    Financial Transactions for Anti-Money Laundering Models," NeurIPS Datasets and Benchmarks Track,
+    2023.
+8. J. Blanuša et al., "Graph Feature Preprocessor: Real-time Subgraph-based Feature Extraction for Financial
+    Crime Detection," ACM Int. Conf. on AI in Finance (ICAIF), 2024 (arXiv:2402.08593).
+9. B. Egressy et al., "Provably Powerful Graph Neural Networks for Directed Multigraphs," AAAI Conf. on
+    Artificial Intelligence, 2024.
+10. Y.-A. Le Borgne et al., Reproducible Machine Learning for Credit Card Fraud Detection – Practical
+    Handbook, Université Libre de Bruxelles, 2022. https://fraud-detection-handbook.github.io (Book/website)
+11. Business Standard, "15 more banks to adopt RBI's MuleHunter fraud detection tool by October," Aug.
+    2025. (Website)
+12. MediaNama, "RTI: 23 banks have implemented RBI's MuleHunter.AI," Dec. 2025.
+    https://www.medianama.com (Website)
+13. Kaggle, "IBM Transactions for Anti Money Laundering (AML),"
+    https://www.kaggle.com/datasets/ealtman2019/ibm-transactions-for-anti-money-laundering-aml (Website)
+
+
+
+
+                                                                                                           7
+

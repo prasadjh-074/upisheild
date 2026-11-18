@@ -1,0 +1,22 @@
+{
+  "exact_source_mappings": 3209,
+  "all_listed_rows_ACH": false,
+  "listed_ACH": 3208,
+  "listed_nonACH": 1,
+  "nonACH_listed_records": [
+    {
+      "event": 4549492,
+      "source": 3742893,
+      "type": "STACK",
+      "attempt": 259,
+      "format": "Bitcoin",
+      "raw_payment_format": "Bitcoin"
+    }
+  ],
+  "all_listed_labels_positive": true,
+  "nonACH_positive_total": 694,
+  "nonACH_without_listed_pattern": 693,
+  "unassigned_positive_total": 1968,
+  "nonACH_pattern_or_account_roles_exhaustive": false,
+  "correction": "Prior reports claimed3209ACH and0nonACH assignments; actual mapping has3208ACH and1Bitcoin. Historical reports preserved; this evidence supersedes the inherited categorical claim."
+}

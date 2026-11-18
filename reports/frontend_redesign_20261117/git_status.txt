@@ -1,0 +1,40 @@
+## experiment/frontend-redesign-20261117
+ M README.md
+ M internal/api/server.go
+ M internal/api/static/app.js
+ M internal/api/static/index.html
+ M internal/api/static/style.css
+?? FRONTEND_REDESIGN_REPORT.md
+?? design-system/
+?? experimental/completionphase2/
+?? experimental/mlrecovery/
+?? experimental/nonachrecovery/
+?? experimental/phase1b/
+?? experimental/phase4/
+?? experimental/phase5/
+?? experimental/phase6/
+?? experimental/transxioneda/
+?? frontend/
+?? internal/api/investigation.go
+?? internal/api/investigation_test.go
+?? internal/api/static/components.js
+?? internal/api/static/core.js
+?? internal/api/static/dashboard.js
+?? internal/api/static/mark.svg
+?? internal/api/static/research.json
+?? internal/api/static/vendor/
+?? internal/api/static/views.js
+?? ml/blinded_review_workflow.md
+?? ml/build_blinded_review_tasks.py
+?? ml/requirements-review-tools.txt
+?? ml/reviewer_outcome.schema.json
+?? ml/test_blinded_review_tasks.py
+?? package-lock.json
+?? package.json
+?? reports/final/teacher_dashboard_demo.md
+?? reports/final_completion/phase1/
+?? reports/final_completion/phase1b/
+?? reports/final_completion/phase2/
+?? reports/frontend_redesign_20261117/
+?? reports/ml/
+?? scripts/

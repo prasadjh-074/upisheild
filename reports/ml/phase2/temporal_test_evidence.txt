@@ -1,0 +1,30 @@
+=== RUN   TestLegacyStaleStateAndCorrectedExpiry
+    window_audit_test.go:24: verified legacy retains expired inbound amount 10; corrected path emits 0
+--- PASS: TestLegacyStaleStateAndCorrectedExpiry (0.00s)
+=== RUN   TestCorrectedWindowBoundaryAndSameTimeIsolation
+--- PASS: TestCorrectedWindowBoundaryAndSameTimeIsolation (0.00s)
+=== RUN   TestCorrectedFutureNoninterferenceDeterminismAndOrdering
+--- PASS: TestCorrectedFutureNoninterferenceDeterminismAndOrdering (0.00s)
+PASS
+ok  	upishield/reports/ml/phase2	0.821s
+=== RUN   TestSortTransactionsByTimestampThenSourceRow
+--- PASS: TestSortTransactionsByTimestampThenSourceRow (0.00s)
+=== RUN   TestSameTimestampTransactionsSharePreGroupState
+--- PASS: TestSameTimestampTransactionsSharePreGroupState (0.00s)
+=== RUN   TestFutureEventDoesNotAffectEarlierFeatures
+--- PASS: TestFutureEventDoesNotAffectEarlierFeatures (0.00s)
+=== RUN   TestWatermarkBufferKeepsTimestampGroupsTogetherAndReportsLate
+--- PASS: TestWatermarkBufferKeepsTimestampGroupsTogetherAndReportsLate (0.00s)
+=== RUN   TestWatermarkBufferCapacityAppliesBackpressureWithoutDropping
+--- PASS: TestWatermarkBufferCapacityAppliesBackpressureWithoutDropping (0.00s)
+PASS
+ok  	upishield/internal/eventtime	1.360s
+=== RUN   TestEventTimeModelMatchesPythonPredictions
+    event_time_parity_test.go:74: compared 200 event-time samples; max absolute error 2.22e-16 (tolerance 1.0e-12)
+--- PASS: TestEventTimeModelMatchesPythonPredictions (0.03s)
+=== RUN   TestBatchReplayWritesTimestampSourceOrderAndIsolatedFeatures
+--- PASS: TestBatchReplayWritesTimestampSourceOrderAndIsolatedFeatures (0.00s)
+=== RUN   TestWatermarkModeReportsLateRowsWithoutApplyingThem
+--- PASS: TestWatermarkModeReportsLateRowsWithoutApplyingThem (0.00s)
+PASS
+ok  	upishield/cmd/eventtime	1.986s

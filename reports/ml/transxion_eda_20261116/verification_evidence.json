@@ -1,0 +1,112 @@
+{
+  "data_integrity": {
+    "csv_parser_rows": 3029170,
+    "csv_parser_positives": 4641,
+    "csv_parser_format_label_counts_match": true,
+    "all_11_fields_every_record": true,
+    "raw_hashes_match_download": true,
+    "lfs_transaction_sha_verified": true,
+    "timestamps_monotone_in_source": true,
+    "unique_exact_rows": true,
+    "valid_binary_targets": true
+  },
+  "aggregate_reconciliations_passed": true,
+  "causal_tests_passed": 8,
+  "causal_tests_failed": 0,
+  "charts": 10,
+  "chart_files": [
+    {
+      "file": "01_class_distribution.png",
+      "sha256": "4de41e1cb5e0ce8cd4cbf7179f766ba9117f5267e03a2d606e91ddba102c65d9"
+    },
+    {
+      "file": "02_payment_formats.png",
+      "sha256": "3fe135cdafe9b5fe07484fde378d8d724a0cf6c508b180fff41b8a6705c54d30"
+    },
+    {
+      "file": "03_currency_coverage.png",
+      "sha256": "1f2a673c44f58add6bfcab29693af1c63aa5a4cabde93b8e42fcee9a8c58d55e"
+    },
+    {
+      "file": "04_native_amount_boxplots.png",
+      "sha256": "6a0e56600f57999b95b8fc6e61312edbae0c1f10f1b59c5e60cdf3221ff4851f"
+    },
+    {
+      "file": "05_CNY_amount_distributions.png",
+      "sha256": "5ce65cbcdbd3842d173b712233237610035eef229b1b4c5eb184ac17a178b181"
+    },
+    {
+      "file": "06_daily_activity.png",
+      "sha256": "ca2822c85c7cb01a81a7908a37a8354e74de17bfacddeded31281e8b3acdc6f0"
+    },
+    {
+      "file": "07_temporal_class_profiles.png",
+      "sha256": "bd4fcdef252caea7b1acd49f9c813a524d4d6a0767b2e5a2be9febe2c7459738"
+    },
+    {
+      "file": "08_causal_prior_state.png",
+      "sha256": "3ad9e5717093d82ddf28937eb3f95a3858c249a8a16eec727b0264b83e0a4832"
+    },
+    {
+      "file": "09_correlation_heatmap.png",
+      "sha256": "9ef287b3b6c74ef8a93ebf43554f57f8533d8a1cbb97c87cb6235f38670e5a65"
+    },
+    {
+      "file": "10_generation_signatures.png",
+      "sha256": "bba085b8dc531e92d33cb82474f3239ac804cf197f5fe81832208f95144371b4"
+    }
+  ],
+  "all_charts_visually_inspected": true,
+  "dataset_choice": "TransXion structural/schema fit, broader format coverage and one-year history; shortcut limitations documented",
+  "untouched_independent_holdout": false,
+  "schema_compatibility": "adapter required; no frozen model scoring attempted",
+  "prior_history_correlations": "seed20261116 uniform without-replacement label-independent sample",
+  "protected_artifacts": {
+    "files_checked": 911,
+    "mismatches": [],
+    "all_unchanged": true,
+    "release_files": [
+      {
+        "path": "ml/release_status.json",
+        "sha256": "b25ddad7eb9202cd00c65cfe76f858a9f0ce6086c92e4cdf57faa2132c527a13",
+        "manual_review_only": true,
+        "automated_actions_allowed": false
+      },
+      {
+        "path": "event_time/release_status.json",
+        "sha256": "bbe59a67fd7252a9bab0b3cec0441411ae9431eea4e92131be026b9cd750f428",
+        "manual_review_only": true,
+        "automated_actions_allowed": false
+      },
+      {
+        "path": "event_time_v2/release_status.json",
+        "sha256": "b2cbeaa2c40ad5c049dcafb154cb5e7679b54aa01df51f66bfb5c1a6084b4ead",
+        "manual_review_only": true,
+        "automated_actions_allowed": false
+      },
+      {
+        "path": "event_time_v3/release_status.json",
+        "sha256": "a561434ec6555a7b09dcfb65b55da6128e76d00602b61dc8c8e2d97f536796db",
+        "manual_review_only": true,
+        "automated_actions_allowed": false
+      }
+    ],
+    "existing_tracked_changes": [],
+    "raw_source_hashes_unchanged": true,
+    "raw_dataset_ignored_by_git": true,
+    "no_model_training_or_scoring": true,
+    "no_review_pilot": true,
+    "no_application_change": true,
+    "branch": "experiment/transxion-eda-20261116",
+    "commit_or_push_performed": false
+  },
+  "limitations": [
+    "Synthetic publisher labels, not real UPI ground truth",
+    "All positives are same-currency CNY",
+    "Paid/received equality and amount-precision artifacts",
+    "No supplied pattern/scenario membership for pattern-level confirmation",
+    "Source timezone unspecified",
+    "CSV-specific reuse/redistribution licensing scope unresolved",
+    "Full labels now EDA-exposed; no independent confirmation claim"
+  ]
+}

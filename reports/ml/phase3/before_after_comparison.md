@@ -1,0 +1,9 @@
+# Before/after feature comparison
+
+The representative sample contains 526 rows: every 10,000th original source row plus the first event each UTC day. Selection never reads labels. Every one of the 5,078,345 transactions updates state, including rows not retained. All sampled source/event positions, IDs, timestamps and labels match the saved v1 mapping; the comparison joins to the original v1 features.
+
+`before_after_comparison.csv` preserves v1 and phase3 amounts with explicit currency/window names. Numerically changed rows: sender inbound 365, sender outbound 387, receiver inbound 391 out of 526. These are numeric discrepancies, not economically comparable FX deltas. The comparison changes window (7d→24h), expiration timing, unit handling, received-vs-paid inflows, monetary serialization precision and count/peer semantics together. It is not a single-cause ablation and does not prove that expiration explains poor ML performance.
+
+An isolated stale-state regression is preserved in Phase 2's real legacy/v3 fixture: inbound 10 at t=100 with W=86,400 is stale in legacy at t=86,501, while corrected expiry yields 0. Phase3 independently tests 1h and 24h boundaries and a brute-force strict-history reference. At t=100+W the old edge is included; at t=101+W it is excluded.
+
+Development-only sample profiles are in `validation_evidence.json` (414 rows before the fixed validation end). Sender 24h currency-specific inbound amount has 243 observed values. The rolling currency amount-deviation feature is available for 329 rows with 327 distinct values; the directed-pair count has 10 distinct values, and the rapid-forwarding flag takes both 0 and 1. These establish nonconstant, available historical information, not predictive value. Actual predictive improvement remains untested because no model was trained. Multi-currency behavior is confirmed by both cross-currency test fixtures and Phase 2's 8,474 development nodes with multiple currencies.

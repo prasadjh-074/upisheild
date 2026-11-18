@@ -1,0 +1,278 @@
+{
+  "unique_exact_joins": 3209,
+  "total_laundering_rows": 5177,
+  "unassigned_positive_rows": 1968,
+  "coverage_by_format": [
+    {
+      "split": "train",
+      "format": "ACH",
+      "positives": 1905,
+      "annotated_pattern_positives": 1177,
+      "unassigned_positive_rows": 728
+    },
+    {
+      "split": "train",
+      "format": "Bitcoin",
+      "positives": 28,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 28
+    },
+    {
+      "split": "train",
+      "format": "Cash",
+      "positives": 59,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 59
+    },
+    {
+      "split": "train",
+      "format": "Cheque",
+      "positives": 194,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 194
+    },
+    {
+      "split": "train",
+      "format": "Credit Card",
+      "positives": 111,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 111
+    },
+    {
+      "split": "train",
+      "format": "Reinvestment",
+      "positives": 0,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 0
+    },
+    {
+      "split": "train",
+      "format": "Wire",
+      "positives": 0,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 0
+    },
+    {
+      "split": "validation",
+      "format": "ACH",
+      "positives": 925,
+      "annotated_pattern_positives": 693,
+      "unassigned_positive_rows": 232
+    },
+    {
+      "split": "validation",
+      "format": "Bitcoin",
+      "positives": 15,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 15
+    },
+    {
+      "split": "validation",
+      "format": "Cash",
+      "positives": 27,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 27
+    },
+    {
+      "split": "validation",
+      "format": "Cheque",
+      "positives": 59,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 59
+    },
+    {
+      "split": "validation",
+      "format": "Credit Card",
+      "positives": 57,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 57
+    },
+    {
+      "split": "validation",
+      "format": "Reinvestment",
+      "positives": 0,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 0
+    },
+    {
+      "split": "validation",
+      "format": "Wire",
+      "positives": 0,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 0
+    },
+    {
+      "split": "historical_test",
+      "format": "ACH",
+      "positives": 1653,
+      "annotated_pattern_positives": 1338,
+      "unassigned_positive_rows": 315
+    },
+    {
+      "split": "historical_test",
+      "format": "Bitcoin",
+      "positives": 13,
+      "annotated_pattern_positives": 1,
+      "unassigned_positive_rows": 12
+    },
+    {
+      "split": "historical_test",
+      "format": "Cash",
+      "positives": 22,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 22
+    },
+    {
+      "split": "historical_test",
+      "format": "Cheque",
+      "positives": 71,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 71
+    },
+    {
+      "split": "historical_test",
+      "format": "Credit Card",
+      "positives": 38,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 38
+    },
+    {
+      "split": "historical_test",
+      "format": "Reinvestment",
+      "positives": 0,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 0
+    },
+    {
+      "split": "historical_test",
+      "format": "Wire",
+      "positives": 0,
+      "annotated_pattern_positives": 0,
+      "unassigned_positive_rows": 0
+    }
+  ],
+  "by_type": [
+    {
+      "type": "BIPARTITE",
+      "attempts": 49,
+      "annotated_train_positives": 139,
+      "annotated_validation_positives": 50,
+      "annotated_test_positives": 74,
+      "formats": {
+        "ACH": 263
+      },
+      "accounts": 491,
+      "training_rows_touching_any_type_account": 10179,
+      "positive_training_rows_touching_any_type_account": 233,
+      "model_fit_performed": false
+    },
+    {
+      "type": "CYCLE",
+      "attempts": 54,
+      "annotated_train_positives": 113,
+      "annotated_validation_positives": 65,
+      "annotated_test_positives": 109,
+      "formats": {
+        "ACH": 287
+      },
+      "accounts": 271,
+      "training_rows_touching_any_type_account": 5635,
+      "positive_training_rows_touching_any_type_account": 243,
+      "model_fit_performed": false
+    },
+    {
+      "type": "FAN-IN",
+      "attempts": 40,
+      "annotated_train_positives": 117,
+      "annotated_validation_positives": 64,
+      "annotated_test_positives": 137,
+      "formats": {
+        "ACH": 318
+      },
+      "accounts": 338,
+      "training_rows_touching_any_type_account": 6842,
+      "positive_training_rows_touching_any_type_account": 227,
+      "model_fit_performed": false
+    },
+    {
+      "type": "FAN-OUT",
+      "attempts": 48,
+      "annotated_train_positives": 137,
+      "annotated_validation_positives": 65,
+      "annotated_test_positives": 140,
+      "formats": {
+        "ACH": 342
+      },
+      "accounts": 359,
+      "training_rows_touching_any_type_account": 6942,
+      "positive_training_rows_touching_any_type_account": 259,
+      "model_fit_performed": false
+    },
+    {
+      "type": "GATHER-SCATTER",
+      "attempts": 51,
+      "annotated_train_positives": 215,
+      "annotated_validation_positives": 100,
+      "annotated_test_positives": 401,
+      "formats": {
+        "ACH": 716
+      },
+      "accounts": 685,
+      "training_rows_touching_any_type_account": 11784,
+      "positive_training_rows_touching_any_type_account": 310,
+      "model_fit_performed": false
+    },
+    {
+      "type": "RANDOM",
+      "attempts": 41,
+      "annotated_train_positives": 60,
+      "annotated_validation_positives": 45,
+      "annotated_test_positives": 86,
+      "formats": {
+        "ACH": 191
+      },
+      "accounts": 211,
+      "training_rows_touching_any_type_account": 4471,
+      "positive_training_rows_touching_any_type_account": 168,
+      "model_fit_performed": false
+    },
+    {
+      "type": "SCATTER-GATHER",
+      "attempts": 44,
+      "annotated_train_positives": 227,
+      "annotated_validation_positives": 147,
+      "annotated_test_positives": 252,
+      "formats": {
+        "ACH": 626
+      },
+      "accounts": 369,
+      "training_rows_touching_any_type_account": 7043,
+      "positive_training_rows_touching_any_type_account": 348,
+      "model_fit_performed": false
+    },
+    {
+      "type": "STACK",
+      "attempts": 43,
+      "annotated_train_positives": 169,
+      "annotated_validation_positives": 157,
+      "annotated_test_positives": 140,
+      "formats": {
+        "ACH": 465,
+        "Bitcoin": 1
+      },
+      "accounts": 663,
+      "training_rows_touching_any_type_account": 15284,
+      "positive_training_rows_touching_any_type_account": 292,
+      "model_fit_performed": false
+    }
+  ],
+  "status": "strict_leave_one_pattern_type_out_not_supported",
+  "reason": "1968 positive rows lack exhaustive scenario/type provenance. Removing listed rows or accounts cannot certify that the held-out type or near-duplicate generator scenarios are absent from other training rows. Existing rolling-history features also include held-out scenario transactions; clean purged feature regeneration requires complete provenance. No LOPO model is fitted or claimed.",
+  "additional_data_required": [
+    "complete scenario and type membership for every positive and integration transaction",
+    "generator seed/template and duplicate-sequence lineage, including negative lookalikes",
+    "scenario-disjoint fresh train/validation/evaluation partitions with replayable causal context",
+    "currency/format-diverse instances for each pattern, especially non-ACH",
+    "untouched later or independent compatible labeled ledger"
+  ]
+}

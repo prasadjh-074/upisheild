@@ -1,0 +1,30 @@
+{
+  "supported_comparisons_completed": true,
+  "new_experimental_fits": 6,
+  "useful_non_ACH_improvement_demonstrated": false,
+  "independent_generalization_established": false,
+  "strict_pattern_holdout_status": "blocked_by_incomplete_scenario_provenance_and_unpurged_feature_context",
+  "all_four_release_statuses": "manual_review_only",
+  "automated_actions_allowed": false,
+  "frozen_threshold": 0.09536953007773108,
+  "frozen_model_preserved": true,
+  "python_tests_passed": 49,
+  "go_tests_passed": 98,
+  "go_tests_skipped": 4,
+  "protected_files_verified_unchanged": 147,
+  "branch": "experiment/ml-phase6-robustness-20261111",
+  "source_hashes_at_completion": {
+    "experimental/phase6/plot_results.py": "7d7d38f5d54b730bbce7571af4c21676911b160559750898515997dd03ad6797",
+    "experimental/phase6/profiles.py": "233f772631a10cc3c5c752810b0164846adf59ef44ced7a3e7e9a7071eb37615",
+    "experimental/phase6/report.py": "4cb443fdcdf6bd71f21ac21ff48bad98f47b410df63870ce4ed6c8289ffd097e",
+    "experimental/phase6/study.py": "f3a32e8237d4817c80cd344a30cba125f7cfa235a310fef82e5bdc2232104d59",
+    "experimental/phase6/test_study.py": "647816e97e4762ca235b50054cbd0e6ffa9bad047f630eddaf8ed36eb0e11ba0"
+  },
+  "additional_data_required": [
+    "exhaustive positive/integration scenario and pattern-type labels",
+    "generator template/seed and near-duplicate sequence lineage",
+    "causal replay context for scenario-disjoint partitions",
+    "untouched format-diverse labeled ledger, including non-ACH structured patterns and realistic legitimate negatives"
+  ],
+  "git_commit_or_push_performed": false
+}

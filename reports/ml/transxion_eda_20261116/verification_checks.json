@@ -1,0 +1,11 @@
+{
+  "csv_parser_rows": 3029170,
+  "csv_parser_positives": 4641,
+  "csv_parser_format_label_counts_match": true,
+  "all_11_fields_every_record": true,
+  "raw_hashes_match_download": true,
+  "lfs_transaction_sha_verified": true,
+  "timestamps_monotone_in_source": true,
+  "unique_exact_rows": true,
+  "valid_binary_targets": true
+}

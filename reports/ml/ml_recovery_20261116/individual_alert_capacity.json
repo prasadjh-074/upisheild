@@ -1,0 +1,104 @@
+[
+  {
+    "method": "ensemble_xgb_depth6_lgb0.5",
+    "split": "validation",
+    "unit": "100individual alerts perUTCday,first eligible events",
+    "overall": {
+      "rows": 1015920,
+      "positives": 1083,
+      "prevalence": 0.001066028821167021,
+      "threshold": 0.5,
+      "tp": 225,
+      "fp": 75,
+      "fn": 858,
+      "alerts": 300,
+      "precision": 0.75,
+      "recall": 0.2077562326869806,
+      "f1": 0.32537960954446854,
+      "precision_wilson95": [
+        0.6980484035459842,
+        0.7956301108417432
+      ],
+      "recall_wilson95": [
+        0.184647390707038,
+        0.23293095536852165
+      ],
+      "fp_per1000": 0.07382471060713441,
+      "alert_rate": 0.00029529884242853767
+    },
+    "ordinary": {
+      "rows": 1015920,
+      "positives": 1083,
+      "prevalence": 0.001066028821167021,
+      "threshold": 0.5,
+      "tp": 225,
+      "fp": 75,
+      "fn": 858,
+      "alerts": 300,
+      "precision": 0.75,
+      "recall": 0.2077562326869806,
+      "f1": 0.32537960954446854,
+      "precision_wilson95": [
+        0.6980484035459842,
+        0.7956301108417432
+      ],
+      "recall_wilson95": [
+        0.184647390707038,
+        0.23293095536852165
+      ],
+      "fp_per1000": 0.07382471060713441,
+      "alert_rate": 0.00029529884242853767
+    }
+  },
+  {
+    "method": "ensemble_xgb_depth6_lgb0.5",
+    "split": "historical",
+    "unit": "100individual alerts perUTCday,first eligible events",
+    "overall": {
+      "rows": 1015564,
+      "positives": 1797,
+      "prevalence": 0.0017694601226510588,
+      "threshold": 0.5,
+      "tp": 553,
+      "fp": 137,
+      "fn": 1244,
+      "alerts": 690,
+      "precision": 0.8014492753623188,
+      "recall": 0.3077351140790206,
+      "f1": 0.4447125050261359,
+      "precision_wilson95": [
+        0.7700515118637368,
+        0.8295090861827759
+      ],
+      "recall_wilson95": [
+        0.28682385933337434,
+        0.32946662719701075
+      ],
+      "fp_per1000": 0.1349004100184725,
+      "alert_rate": 0.0006794254227207739
+    },
+    "ordinary": {
+      "rows": 1014456,
+      "positives": 1142,
+      "prevalence": 0.001125726497748547,
+      "threshold": 0.5,
+      "tp": 183,
+      "fp": 117,
+      "fn": 959,
+      "alerts": 300,
+      "precision": 0.61,
+      "recall": 0.16024518388791595,
+      "f1": 0.2538141470180305,
+      "precision_wilson95": [
+        0.5537485679615926,
+        0.6634699783690075
+      ],
+      "recall_wilson95": [
+        0.14011369707408325,
+        0.18265474176503568
+      ],
+      "fp_per1000": 0.1153327497693345,
+      "alert_rate": 0.00029572499940855
+    }
+  }
+]

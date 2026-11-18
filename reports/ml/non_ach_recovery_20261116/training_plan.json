@@ -1,0 +1,61 @@
+{
+  "created_unix": 1794852951.32371,
+  "justification": "train/validation outbound activity survives recent-inbound disappearance; pooled objective tests global mixture underrepresentation without new features",
+  "fits": [
+    {
+      "name": "A_nonACH",
+      "params": {
+        "n_estimators": 800,
+        "learning_rate": 0.05,
+        "num_leaves": 15,
+        "max_depth": 4,
+        "min_child_samples": 100,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 10,
+        "reg_alpha": 0,
+        "min_split_gain": 0.01,
+        "max_bin": 127,
+        "n_jobs": 4,
+        "random_state": 42,
+        "verbosity": -1,
+        "metric": "average_precision",
+        "deterministic": true,
+        "force_col_wise": true,
+        "scale_pos_weight": 1
+      }
+    },
+    {
+      "name": "B_nonACH_weight3",
+      "params": {
+        "n_estimators": 800,
+        "learning_rate": 0.05,
+        "num_leaves": 15,
+        "max_depth": 4,
+        "min_child_samples": 100,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.9,
+        "reg_lambda": 10,
+        "reg_alpha": 0,
+        "min_split_gain": 0.01,
+        "max_bin": 127,
+        "n_jobs": 4,
+        "random_state": 42,
+        "verbosity": -1,
+        "metric": "average_precision",
+        "deterministic": true,
+        "force_col_wise": true,
+        "scale_pos_weight": 3
+      }
+    }
+  ],
+  "features": "unchanged148encoded causal inputs; no IDs/timestamps/labels",
+  "early_stopping": 60,
+  "training_filter": "PaymentFormat!=ACH; all original legitimate and positive rows",
+  "threshold": "validation per-format maxF1 >=20 candidates; precision10/50percent >=20 supported audit",
+  "historical_tuning": false,
+  "source_audit_sha256": "c89f48c9e06212c239b2214c74351badb051b485a4b95e0eb497aafda8683478",
+  "source_shift_sha256": "bcb77962d9f6147e99f9b7074f282797ecbf290e6c1d0fd008943b67e93e45c3"
+}

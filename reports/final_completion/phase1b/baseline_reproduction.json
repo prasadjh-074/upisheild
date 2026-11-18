@@ -1,0 +1,10 @@
+{
+  "byte_identical_to_phase1": true,
+  "candidate_records": 178749,
+  "probe_rows": 8974266,
+  "source_snapshot_copy": {
+    "currency.go": "4c0ab328f4b4fa977d4736ff4ab273347de6812f192f92d0db6ef5d5b3b298db",
+    "simulator.go": "ee40f2f3f285ad31d5004c5dd5e48112af6c18452c4704eb27b9a37a45d876e7"
+  },
+  "all_original_phase1_files_preserved": true
+}

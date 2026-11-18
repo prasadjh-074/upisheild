@@ -1,0 +1,3 @@
+# Full training feature tables and interrupted outputs are not submission artifacts.
+full_features*/
+*.partial

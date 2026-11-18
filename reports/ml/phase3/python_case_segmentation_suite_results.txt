@@ -1,0 +1,10 @@
+test_cases_partition_candidates_without_label_input (test_case_segmentation.CaseSegmentationTests.test_cases_partition_candidates_without_label_input) ... ok
+test_daily_case_budget_applies_after_bucketing (test_case_segmentation.CaseSegmentationTests.test_daily_case_budget_applies_after_bucketing) ... ok
+test_daily_grouping_matches_existing_transitive_case_policy (test_case_segmentation.CaseSegmentationTests.test_daily_grouping_matches_existing_transitive_case_policy) ... ok
+test_invalid_bucket_length_is_rejected (test_case_segmentation.CaseSegmentationTests.test_invalid_bucket_length_is_rejected) ... ok
+test_time_bucket_boundary_splits_linked_transactions (test_case_segmentation.CaseSegmentationTests.test_time_bucket_boundary_splits_linked_transactions) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK

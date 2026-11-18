@@ -1,0 +1,11 @@
+test_average_precision_groups_tied_scores (test_analyze.TemporalWindowAnalysisTests.test_average_precision_groups_tied_scores) ... ok
+test_case_grouping_is_transitive_and_preserves_endpoint_roles (test_analyze.TemporalWindowAnalysisTests.test_case_grouping_is_transitive_and_preserves_endpoint_roles) ... ok
+test_daily_budget_is_enforced_and_selection_has_no_label_input (test_analyze.TemporalWindowAnalysisTests.test_daily_budget_is_enforced_and_selection_has_no_label_input) ... ok
+test_pattern_join_filters_outside_validation_and_ignores_raw_source_labels (test_analyze.TemporalWindowAnalysisTests.test_pattern_join_filters_outside_validation_and_ignores_raw_source_labels) ... ok
+test_tie_breaking_is_deterministic (test_analyze.TemporalWindowAnalysisTests.test_tie_breaking_is_deterministic) ... ok
+test_wilson_lower_bound_is_null_without_observations (test_analyze.TemporalWindowAnalysisTests.test_wilson_lower_bound_is_null_without_observations) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.009s
+
+OK

@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "condition": "source_second_equals_zero",
+      "label": 0,
+      "class_rows": 3024529,
+      "rows_meeting_condition": 50380,
+      "class_fraction": 0.016657139012388376
+    },
+    {
+      "condition": "source_second_equals_zero",
+      "label": 1,
+      "class_rows": 4641,
+      "rows_meeting_condition": 65,
+      "class_fraction": 0.014005602240896359
+    },
+    {
+      "condition": "paid_whole_native_unit",
+      "label": 0,
+      "class_rows": 3024529,
+      "rows_meeting_condition": 30018,
+      "class_fraction": 0.009924851109048715
+    },
+    {
+      "condition": "paid_whole_native_unit",
+      "label": 1,
+      "class_rows": 4641,
+      "rows_meeting_condition": 1,
+      "class_fraction": 0.00021547080370609782
+    },
+    {
+      "condition": "same_currency_paid_equals_received",
+      "label": 0,
+      "class_rows": 3024529,
+      "rows_meeting_condition": 253962,
+      "class_fraction": 0.08396745410607734
+    },
+    {
+      "condition": "same_currency_paid_equals_received",
+      "label": 1,
+      "class_rows": 4641,
+      "rows_meeting_condition": 4641,
+      "class_fraction": 1.0
+    },
+    {
+      "condition": "payment_currency_CNY",
+      "label": 0,
+      "class_rows": 3024529,
+      "rows_meeting_condition": 2892256,
+      "class_fraction": 0.9562665790276768
+    },
+    {
+      "condition": "payment_currency_CNY",
+      "label": 1,
+      "class_rows": 4641,
+      "rows_meeting_condition": 4641,
+      "class_fraction": 1.0
+    }
+  ],
+  "interpretation": "Descriptive generator-artifact checks only; no classifier, fitted cutoff, ablation or performance claim. Shared signatures can inflate model metrics and require restricted development-only diagnostics."
+}

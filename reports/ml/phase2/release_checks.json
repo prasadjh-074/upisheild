@@ -1,0 +1,18 @@
+{
+  "ml/release_status.json": {
+    "status": "manual_review_only",
+    "automated_actions_allowed": false
+  },
+  "event_time/release_status.json": {
+    "status": "manual_review_only",
+    "automated_actions_allowed": false
+  },
+  "event_time_v2/release_status.json": {
+    "status": "manual_review_only",
+    "automated_actions_allowed": false
+  },
+  "event_time_v3/release_status.json": {
+    "status": "manual_review_only",
+    "automated_actions_allowed": false
+  }
+}

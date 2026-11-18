@@ -1,0 +1,15 @@
+test_append_future_candidates_preserves_previous_admission (test_study.Tests.test_append_future_candidates_preserves_previous_admission) ... ok
+test_arrival_order_no_retroactive_ranking (test_study.Tests.test_arrival_order_no_retroactive_ranking) ... ok
+test_bad_budget_and_order_rejected (test_study.Tests.test_bad_budget_and_order_rejected) ... ok
+test_daily_limit_and_reset (test_study.Tests.test_daily_limit_and_reset) ... ok
+test_deterministic_and_labels_absent (test_study.Tests.test_deterministic_and_labels_absent) ... ok
+test_future_event_does_not_change_past (test_study.Tests.test_future_event_does_not_change_past) ... ok
+test_inbound_boundary_and_missing_history (test_study.Tests.test_inbound_boundary_and_missing_history) ... ok
+test_no_slot_transfer (test_study.Tests.test_no_slot_transfer) ... ok
+test_same_timestamp_history_isolation (test_study.Tests.test_same_timestamp_history_isolation) ... ok
+test_unaligned_data_rejected (test_study.Tests.test_unaligned_data_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK

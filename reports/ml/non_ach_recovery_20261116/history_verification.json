@@ -1,0 +1,353 @@
+{
+  "compared_rows": 4062781,
+  "raw_latest_age_vs_cached_prior_flag_mismatches": 0,
+  "window_boundary": "[t-86400,t); strictly earlier groups",
+  "groups": [
+    {
+      "split": "train",
+      "format": "ACH",
+      "label": 0,
+      "rows": 336749,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        12420.0,
+        38880.0,
+        95280.0,
+        237600.0,
+        480780.0
+      ],
+      "positive_senders_also_in_training": null
+    },
+    {
+      "split": "train",
+      "format": "ACH",
+      "label": 1,
+      "rows": 1905,
+      "inbound_age_quantile_seconds": [
+        120.0,
+        19920.0,
+        58860.0,
+        155970.0,
+        291120.0,
+        480060.0
+      ],
+      "positive_senders_also_in_training": 1905
+    },
+    {
+      "split": "train",
+      "format": "Bitcoin",
+      "label": 0,
+      "rows": 87158,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        11820.0,
+        37620.0,
+        91320.0,
+        234660.0,
+        479460.0
+      ],
+      "positive_senders_also_in_training": null
+    },
+    {
+      "split": "train",
+      "format": "Bitcoin",
+      "label": 1,
+      "rows": 28,
+      "inbound_age_quantile_seconds": [
+        960.0,
+        42555.0,
+        92100.0,
+        183285.0,
+        298325.99999999994,
+        343800.0
+      ],
+      "positive_senders_also_in_training": 28
+    },
+    {
+      "split": "train",
+      "format": "Cash",
+      "label": 0,
+      "rows": 273402,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        11520.0,
+        35460.0,
+        86760.0,
+        219060.0,
+        480420.0
+      ],
+      "positive_senders_also_in_training": null
+    },
+    {
+      "split": "train",
+      "format": "Cash",
+      "label": 1,
+      "rows": 59,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        1755.0,
+        17940.0,
+        99900.0,
+        228828.0,
+        279900.0
+      ],
+      "positive_senders_also_in_training": 59
+    },
+    {
+      "split": "train",
+      "format": "Cheque",
+      "label": 0,
+      "rows": 1034071,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        13980.0,
+        39960.0,
+        97920.0,
+        238560.0,
+        480840.0
+      ],
+      "positive_senders_also_in_training": null
+    },
+    {
+      "split": "train",
+      "format": "Cheque",
+      "label": 1,
+      "rows": 194,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        1410.0,
+        29760.0,
+        181860.0,
+        254580.0,
+        454860.0
+      ],
+      "positive_senders_also_in_training": 194
+    },
+    {
+      "split": "train",
+      "format": "Credit Card",
+      "label": 0,
+      "rows": 735184,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        15720.0,
+        46380.0,
+        129540.0,
+        271380.0,
+        480780.0
+      ],
+      "positive_senders_also_in_training": null
+    },
+    {
+      "split": "train",
+      "format": "Credit Card",
+      "label": 1,
+      "rows": 111,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        855.0,
+        55140.0,
+        202830.0,
+        266880.0,
+        300720.0
+      ],
+      "positive_senders_also_in_training": 111
+    },
+    {
+      "split": "train",
+      "format": "Reinvestment",
+      "label": 0,
+      "rows": 481056,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        1560.0,
+        16500.0,
+        37920.0,
+        58620.0,
+        86280.0
+      ],
+      "positive_senders_also_in_training": null
+    },
+    {
+      "split": "train",
+      "format": "Wire",
+      "label": 0,
+      "rows": 96944,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        13740.0,
+        35340.0,
+        75660.0,
+        179226.00000000035,
+        480240.0
+      ],
+      "positive_senders_also_in_training": null
+    },
+    {
+      "split": "validation",
+      "format": "ACH",
+      "label": 0,
+      "rows": 122009,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        17640.0,
+        49620.0,
+        129600.0,
+        515880.0,
+        662340.0
+      ],
+      "positive_senders_also_in_training": null
+    },
+    {
+      "split": "validation",
+      "format": "ACH",
+      "label": 1,
+      "rows": 925,
+      "inbound_age_quantile_seconds": [
+        120.0,
+        19500.0,
+        53910.0,
+        285345.0,
+        511152.0,
+        657840.0
+      ],
+      "positive_senders_also_in_training": 159
+    },
+    {
+      "split": "validation",
+      "format": "Bitcoin",
+      "label": 0,
+      "rows": 30111,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        22740.0,
+        61020.0,
+        366780.0,
+        515820.0,
+        662340.0
+      ],
+      "positive_senders_also_in_training": null
+    },
+    {
+      "split": "validation",
+      "format": "Bitcoin",
+      "label": 1,
+      "rows": 15,
+      "inbound_age_quantile_seconds": [
+        1140.0,
+        153930.0,
+        392820.0,
+        506655.0,
+        603186.0000000001,
+        645000.0
+      ],
+      "positive_senders_also_in_training": 6
+    },
+    {
+      "split": "validation",
+      "format": "Cash",
+      "label": 0,
+      "rows": 108823,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        24480.0,
+        60000.0,
+        349980.0,
+        464520.0,
+        662400.0
+      ],
+      "positive_senders_also_in_training": null
+    },
+    {
+      "split": "validation",
+      "format": "Cash",
+      "label": 1,
+      "rows": 27,
+      "inbound_age_quantile_seconds": [
+        317640.0,
+        371070.0,
+        395580.0,
+        455700.0,
+        472248.0,
+        490500.0
+      ],
+      "positive_senders_also_in_training": 27
+    },
+    {
+      "split": "validation",
+      "format": "Cheque",
+      "label": 0,
+      "rows": 418718,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        25140.0,
+        61260.0,
+        369600.0,
+        499920.0,
+        662820.0
+      ],
+      "positive_senders_also_in_training": null
+    },
+    {
+      "split": "validation",
+      "format": "Cheque",
+      "label": 1,
+      "rows": 59,
+      "inbound_age_quantile_seconds": [
+        303600.0,
+        357270.0,
+        395580.0,
+        452550.0,
+        469764.0,
+        624900.0
+      ],
+      "positive_senders_also_in_training": 56
+    },
+    {
+      "split": "validation",
+      "format": "Credit Card",
+      "label": 0,
+      "rows": 296515,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        27540.0,
+        70560.0,
+        431400.0,
+        531420.0,
+        663060.0
+      ],
+      "positive_senders_also_in_training": null
+    },
+    {
+      "split": "validation",
+      "format": "Credit Card",
+      "label": 1,
+      "rows": 57,
+      "inbound_age_quantile_seconds": [
+        313380.0,
+        356820.0,
+        400320.0,
+        453420.0,
+        466992.0,
+        490140.0
+      ],
+      "positive_senders_also_in_training": 57
+    },
+    {
+      "split": "validation",
+      "format": "Wire",
+      "label": 0,
+      "rows": 38661,
+      "inbound_age_quantile_seconds": [
+        60.0,
+        19080.0,
+        44640.0,
+        87210.0,
+        436080.0,
+        662100.0
+      ],
+      "positive_senders_also_in_training": null
+    }
+  ],
+  "scope": "all retained prior activity, queried before equal-time updates; not a new model feature"
+}

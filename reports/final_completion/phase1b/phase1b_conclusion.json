@@ -1,0 +1,22 @@
+{
+  "study_completed": true,
+  "all_joint_optimization_goals_met": false,
+  "recommended_production_rules": "retain original Phase1 configuration",
+  "production_replacement_approved": false,
+  "coverage_finalist": "selected_rule.json",
+  "workload_finalist": "workload_rule.json",
+  "historical_results_are_diagnostic_only": true,
+  "ordinary_historical_true_positives_at_100_alerts_per_day": {
+    "baseline": 0,
+    "coverage": 0,
+    "workload": 0
+  },
+  "coverage_historical_sparse_tail_true_positives_at_100_per_day": 70,
+  "case_precision_available": false,
+  "protected_files_unchanged": 362,
+  "manual_review_only": true,
+  "automated_actions_allowed": false,
+  "ML_retraining_performed": false,
+  "AI_review_labels_used": false,
+  "push_performed": false
+}

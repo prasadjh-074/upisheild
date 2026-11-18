@@ -1,0 +1,129 @@
+{
+  "raw_11_field_contract": "Close structural match; header From Account/To Account differs from original duplicated Account header",
+  "prediction_time_boundary": "Prior graph state; current completed transfer observable; equal-time history excluded",
+  "categorical_compatibility": [
+    {
+      "feature": "PaymentFormat",
+      "frozen_training_categories": [
+        "ACH",
+        "Bitcoin",
+        "Cash",
+        "Cheque",
+        "Credit Card",
+        "Reinvestment",
+        "Wire"
+      ],
+      "new_literal_categories": [
+        "Card",
+        "Cash",
+        "Mobile",
+        "Transfer"
+      ],
+      "unseen_literal_categories": [
+        "Card",
+        "Mobile",
+        "Transfer"
+      ],
+      "rows_with_unseen_literal_category": 2363582,
+      "fraction_unseen": 0.780273804375456
+    },
+    {
+      "feature": "PaymentCurrency",
+      "frozen_training_categories": [
+        "Australian Dollar",
+        "Bitcoin",
+        "Brazil Real",
+        "Canadian Dollar",
+        "Euro",
+        "Mexican Peso",
+        "Ruble",
+        "Rupee",
+        "Saudi Riyal",
+        "Shekel",
+        "Swiss Franc",
+        "UK Pound",
+        "US Dollar",
+        "Yen",
+        "Yuan"
+      ],
+      "new_literal_categories": [
+        "AUD",
+        "CAD",
+        "CHF",
+        "CNY",
+        "EUR",
+        "GBP",
+        "JPY",
+        "USD"
+      ],
+      "unseen_literal_categories": [
+        "AUD",
+        "CAD",
+        "CHF",
+        "CNY",
+        "EUR",
+        "GBP",
+        "JPY",
+        "USD"
+      ],
+      "rows_with_unseen_literal_category": 3029170,
+      "fraction_unseen": 1.0
+    },
+    {
+      "feature": "ReceivingCurrency",
+      "frozen_training_categories": [
+        "Australian Dollar",
+        "Bitcoin",
+        "Brazil Real",
+        "Canadian Dollar",
+        "Euro",
+        "Mexican Peso",
+        "Ruble",
+        "Rupee",
+        "Saudi Riyal",
+        "Shekel",
+        "Swiss Franc",
+        "UK Pound",
+        "US Dollar",
+        "Yen",
+        "Yuan"
+      ],
+      "new_literal_categories": [
+        "AUD",
+        "CAD",
+        "CHF",
+        "CNY",
+        "EUR",
+        "GBP",
+        "JPY",
+        "USD"
+      ],
+      "unseen_literal_categories": [
+        "AUD",
+        "CAD",
+        "CHF",
+        "CNY",
+        "EUR",
+        "GBP",
+        "JPY",
+        "USD"
+      ],
+      "rows_with_unseen_literal_category": 3029170,
+      "fraction_unseen": 1.0
+    }
+  ],
+  "existing_model_usable_without_contract_audit": false,
+  "currency_mapping": "ISO codes vs original names need explicit identity mapping; no FX conversion. Payment-taxonomy mappings are not assumed.",
+  "frozen_feature_preprocessing_modified": false,
+  "old_HI_timestamp_bounds": {
+    "min": "2022-09-01 00:00:00",
+    "max": "2022-09-18 16:18:00"
+  },
+  "new_timestamp_bounds": {
+    "min": "2025-01-01 00:00:29",
+    "max": "2025-12-31 22:59:18"
+  },
+  "disjoint_recorded_date_ranges": true,
+  "exact_identical_timestamped_transaction_rows_possible": false,
+  "independence_not_established": "Disjoint dates/IDs do not establish independent laundering motifs, origin-cluster provenance, real-world validity or uncontaminated model selection. Full EDA exposes all labels; no untouched confirmation claim."
+}

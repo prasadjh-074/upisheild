@@ -1,0 +1,52 @@
+[
+  {
+    "priority": 1,
+    "finding": "The released files are internally readable and consistent",
+    "evidence": "Both CSV parsers agree on 3,029,170 rows/4,641 positive labels; transaction bytes match the publisher's Git-LFS SHA. Missing values, invalid numeric fields and exact duplicate excess are zero. This validates file integrity, not real-world label correctness."
+  },
+  {
+    "priority": 2,
+    "finding": "Payment-format coverage is broader than the examined IBM patterns",
+    "evidence": "Positive counts are Mobile 1419, Card 1245, Cash 1050 and Transfer 927. Format prevalences are close (0.138\u20130.158%). This supports a cross-format research study; actual model performance is unmeasured."
+  },
+  {
+    "priority": 3,
+    "finding": "Positive-currency coverage is narrow",
+    "evidence": "All 4641 positives use CNY on both sides and none is cross-currency. Seven other paid currencies have only benign labels. Multi-currency laundering generalization remains unsupported."
+  },
+  {
+    "priority": 4,
+    "finding": "Equal paid/received amounts are a potential generation shortcut",
+    "evidence": "100% of positives have same-currency equal amounts versus 8.397% of benign rows. This may reflect anomaly generation/embedding or fee mechanics. The cause is not established and this should not be advertised as a behavioural discovery."
+  },
+  {
+    "priority": 5,
+    "finding": "Amount precision is another strong artifact warning",
+    "evidence": "All 4641 positive CNY paid amounts fall off a 0.01 native-unit grid versus 9280/2892256 benign CNY rows (0.32086%). A future study must predefine representation/fee ablations using development data; learning this difference could produce misleading metrics."
+  },
+  {
+    "priority": 6,
+    "finding": "A new adapter is required",
+    "evidence": "The 11 raw fields are structurally close, but 78.03% of format values and 100% of currency literal values are unseen by frozen IBM preprocessing. Currency-code identity can be audited separately from FX conversion; Card/Mobile/Transfer must not be silently mapped to ACH or Wire."
+  },
+  {
+    "priority": 7,
+    "finding": "Prior repeated pairs provide a behavioural hypothesis",
+    "evidence": "A prior pair exists within 24 h for 2330/4641 positive transactions (50.20%) versus 86026/3024529 benign transactions (2.84%). It is a causal descriptive association, already represented in the old feature family, not proof of out-of-sample predictive gain."
+  },
+  {
+    "priority": 8,
+    "finding": "Receive-and-forward history is often absent",
+    "evidence": "3371/4641 positive transactions (72.64%) have no same-currency inbound in the prior 24 h. A receive-and-forward-only rule would not describe most labeled events under this observation policy; this does not establish that the events are inherently undetectable."
+  },
+  {
+    "priority": 9,
+    "finding": "Profiles join completely but need scrutiny",
+    "evidence": "All 47526 observed account keys map to person/merchant profiles. Merchant-sender rows have 37.60% label prevalence versus 0.09077% for person senders. This is a synthetic cohort association, not a rule for judging merchants; metadata availability at prediction time is unverified."
+  },
+  {
+    "priority": 10,
+    "finding": "This is development evidence, not untouched confirmation",
+    "evidence": "The entire 2025 ledger is now label-aware EDA exposed. Disjoint recorded dates exclude exact timestamped HI-row identity but not inherited motif dependence or external validity. Preserve a genuinely new compatible dataset/window for confirmation; no model is trained, scored or promoted here."
+  }
+]

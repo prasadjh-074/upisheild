@@ -1,0 +1,1001 @@
+{
+  "name": "B_no_format",
+  "configuration": {
+    "name": "B_no_format",
+    "columns": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139
+    ],
+    "format": null,
+    "weighting": false
+  },
+  "model_sha256": "712241993844cd7f457e532be8ff2a686f92f3f250f307f3f1714f6361b12d30",
+  "model_path": "reports/ml/phase6/work/B_no_format.joblib",
+  "fit_seconds": 66.85140395900817,
+  "best_iteration": 598,
+  "training_rows": 3046861,
+  "training_positives": 2297,
+  "validation_rows": 1015920,
+  "validation_positives": 1083,
+  "threshold": 0.06891379176057842,
+  "threshold_selection": {
+    "selected_threshold": 0.06891379176057842,
+    "precision": 0.37001209189842804,
+    "recall": 0.28254847645429365,
+    "f1": 0.32041884816753924,
+    "alerts": 827,
+    "validation_thresholds_evaluated": 987247,
+    "any_validation_threshold_reaches_20pct_all_three": true,
+    "selected_reaches_20pct_all_three": true,
+    "top_validation_thresholds": [
+      {
+        "threshold": 0.06891379176057842,
+        "precision": 0.37001209189842804,
+        "recall": 0.28254847645429365,
+        "f1": 0.32041884816753924,
+        "alerts": 827
+      },
+      {
+        "threshold": 0.0689039459286441,
+        "precision": 0.3695652173913043,
+        "recall": 0.28254847645429365,
+        "f1": 0.3202511773940345,
+        "alerts": 828
+      },
+      {
+        "threshold": 0.06888861196859747,
+        "precision": 0.3691194209891435,
+        "recall": 0.28254847645429365,
+        "f1": 0.32008368200836823,
+        "alerts": 829
+      },
+      {
+        "threshold": 0.06887824220935748,
+        "precision": 0.3686746987951807,
+        "recall": 0.28254847645429365,
+        "f1": 0.319916361735494,
+        "alerts": 830
+      },
+      {
+        "threshold": 0.06946830576338318,
+        "precision": 0.37163814180929094,
+        "recall": 0.2807017543859649,
+        "f1": 0.31983166754339826,
+        "alerts": 818
+      },
+      {
+        "threshold": 0.06875095389566135,
+        "precision": 0.36823104693140796,
+        "recall": 0.28254847645429365,
+        "f1": 0.31974921630094044,
+        "alerts": 831
+      },
+      {
+        "threshold": 0.06894249919012752,
+        "precision": 0.3696969696969697,
+        "recall": 0.28162511542012925,
+        "f1": 0.319706498951782,
+        "alerts": 825
+      },
+      {
+        "threshold": 0.06934130350977959,
+        "precision": 0.3711843711843712,
+        "recall": 0.2807017543859649,
+        "f1": 0.3196635120925342,
+        "alerts": 819
+      },
+      {
+        "threshold": 0.068714035690715,
+        "precision": 0.36778846153846156,
+        "recall": 0.28254847645429365,
+        "f1": 0.31958224543080943,
+        "alerts": 832
+      },
+      {
+        "threshold": 0.06891462823928371,
+        "precision": 0.3692493946731235,
+        "recall": 0.28162511542012925,
+        "f1": 0.31953902566788894,
+        "alerts": 826
+      }
+    ]
+  },
+  "validation": {
+    "rows": 1015920,
+    "positives": 1083,
+    "prevalence": 0.001066028821167021,
+    "alerts": 827,
+    "alert_rate": 0.0008140404756280022,
+    "tp": 306,
+    "fp": 521,
+    "fn": 777,
+    "tn": 1014316,
+    "precision": 0.37001209189842804,
+    "recall": 0.28254847645429365,
+    "f1": 0.3204188481675393,
+    "average_precision": 0.2536949441396421,
+    "roc_auc": 0.9506374298494458,
+    "fp_per_1000": 0.5128356563508938,
+    "precision_wilson_95": [
+      0.33777819011026633,
+      0.4034480116910094
+    ],
+    "recall_wilson_95": [
+      0.25653853356304906,
+      0.3100955912419883
+    ],
+    "precision_defined": true,
+    "score_quantiles": {
+      "0": 1.7262061318976618e-07,
+      "0.5": 3.2487788146270065e-05,
+      "0.9": 0.0012797221111472633,
+      "0.99": 0.007277184691617956,
+      "1": 0.9900660973600862
+    },
+    "scores_by_label": {
+      "0": {
+        "rows": 1014837,
+        "quantiles": {
+          "0": 1.7262061318976618e-07,
+          "0.5": 3.234943861528774e-05,
+          "0.9": 0.001272410929668807,
+          "0.99": 0.007000479245770922,
+          "1": 0.7127343151942066
+        }
+      },
+      "1": {
+        "rows": 1083,
+        "quantiles": {
+          "0": 9.46720740878898e-05,
+          "0.5": 0.007872333784087162,
+          "0.9": 0.3381489332732405,
+          "0.99": 0.8920595340235709,
+          "1": 0.9900660973600862
+        }
+      }
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "PairPriorCount_86400s",
+      "source_feature": "PairPriorCount_86400s",
+      "gain": 11002.500077605247
+    },
+    {
+      "feature": "LogReceivedAmount",
+      "source_feature": "LogReceivedAmount",
+      "gain": 10515.11461109668
+    },
+    {
+      "feature": "Sender_SecondsSinceOut_86400s",
+      "source_feature": "Sender_SecondsSinceOut_86400s",
+      "gain": 9161.326049521565
+    },
+    {
+      "feature": "Sender_OutCount_86400s",
+      "source_feature": "Sender_OutCount_86400s",
+      "gain": 8122.072529807687
+    },
+    {
+      "feature": "LogPaidAmount",
+      "source_feature": "LogPaidAmount",
+      "gain": 7769.363915555179
+    },
+    {
+      "feature": "Sender_OutAmountInCurrency_86400s",
+      "source_feature": "Sender_OutAmountInCurrency_86400s",
+      "gain": 5676.708651542664
+    },
+    {
+      "feature": "Sender_OutPeers_86400s",
+      "source_feature": "Sender_OutPeers_86400s",
+      "gain": 5374.478804111481
+    },
+    {
+      "feature": "Sender_InAmountInCurrency_86400s",
+      "source_feature": "Sender_InAmountInCurrency_86400s",
+      "gain": 5184.89809448272
+    },
+    {
+      "feature": "Receiver_InPeers_86400s",
+      "source_feature": "Receiver_InPeers_86400s",
+      "gain": 4934.807269528508
+    },
+    {
+      "feature": "Sender_SecondsSinceIn_86400s",
+      "source_feature": "Sender_SecondsSinceIn_86400s",
+      "gain": 4554.313559163362
+    },
+    {
+      "feature": "Receiver_InAmountInCurrency_86400s",
+      "source_feature": "Receiver_InAmountInCurrency_86400s",
+      "gain": 3539.63501252234
+    },
+    {
+      "feature": "Receiver_SecondsSinceIn_86400s",
+      "source_feature": "Receiver_SecondsSinceIn_86400s",
+      "gain": 3526.11196776852
+    },
+    {
+      "feature": "Receiver_InMeanInCurrency_86400s",
+      "source_feature": "Receiver_InMeanInCurrency_86400s",
+      "gain": 2743.0545850396156
+    },
+    {
+      "feature": "Sender_PassRatioInCurrency_86400s",
+      "source_feature": "Sender_PassRatioInCurrency_86400s",
+      "gain": 2628.420910976827
+    },
+    {
+      "feature": "PaymentCurrency=Saudi Riyal",
+      "source_feature": "PaymentCurrency",
+      "gain": 2565.74835562706
+    },
+    {
+      "feature": "Sender_OutInCountRatio_86400s",
+      "source_feature": "Sender_OutInCountRatio_86400s",
+      "gain": 2453.117346316576
+    },
+    {
+      "feature": "Sender_InMeanInCurrency_86400s",
+      "source_feature": "Sender_InMeanInCurrency_86400s",
+      "gain": 2363.150167822838
+    },
+    {
+      "feature": "Receiver_OutMeanInCurrency_86400s",
+      "source_feature": "Receiver_OutMeanInCurrency_86400s",
+      "gain": 1829.2754959650338
+    },
+    {
+      "feature": "Receiver_InCount_3600s",
+      "source_feature": "Receiver_InCount_3600s",
+      "gain": 1648.658770352602
+    },
+    {
+      "feature": "Receiver_PassRatioInCurrency_86400s",
+      "source_feature": "Receiver_PassRatioInCurrency_86400s",
+      "gain": 1578.5316529637203
+    },
+    {
+      "feature": "PairPriorCount_3600s",
+      "source_feature": "PairPriorCount_3600s",
+      "gain": 1439.89945602417
+    },
+    {
+      "feature": "Sender_SecondsSinceOut_3600s",
+      "source_feature": "Sender_SecondsSinceOut_3600s",
+      "gain": 1405.5210518687963
+    },
+    {
+      "feature": "Sender_LogPaidVsPriorCurrencyMean_86400s",
+      "source_feature": "Sender_LogPaidVsPriorCurrencyMean_86400s",
+      "gain": 1399.1545079816133
+    },
+    {
+      "feature": "Receiver_InMeanInCurrency_3600s",
+      "source_feature": "Receiver_InMeanInCurrency_3600s",
+      "gain": 1307.5638062804937
+    },
+    {
+      "feature": "Sender_OutMeanInCurrency_86400s",
+      "source_feature": "Sender_OutMeanInCurrency_86400s",
+      "gain": 1292.40845836699
+    },
+    {
+      "feature": "Receiver_OutAmountInCurrency_86400s",
+      "source_feature": "Receiver_OutAmountInCurrency_86400s",
+      "gain": 1176.2401307038963
+    },
+    {
+      "feature": "Receiver_InPeers_3600s",
+      "source_feature": "Receiver_InPeers_3600s",
+      "gain": 1065.9125034213066
+    },
+    {
+      "feature": "Sender_OutCount_3600s",
+      "source_feature": "Sender_OutCount_3600s",
+      "gain": 1035.6204282045364
+    },
+    {
+      "feature": "Sender_OutPeers_3600s",
+      "source_feature": "Sender_OutPeers_3600s",
+      "gain": 1035.347854733467
+    },
+    {
+      "feature": "SecondsSincePair_86400s",
+      "source_feature": "SecondsSincePair_86400s",
+      "gain": 928.6216060388833
+    },
+    {
+      "feature": "Receiver_SecondsSinceOut_86400s",
+      "source_feature": "Receiver_SecondsSinceOut_86400s",
+      "gain": 897.7969093769789
+    },
+    {
+      "feature": "Sender_OutAmountInCurrency_3600s",
+      "source_feature": "Sender_OutAmountInCurrency_3600s",
+      "gain": 816.9138286113739
+    },
+    {
+      "feature": "Sender_InCount_86400s",
+      "source_feature": "Sender_InCount_86400s",
+      "gain": 790.8662948086858
+    },
+    {
+      "feature": "Sender_InPeers_86400s",
+      "source_feature": "Sender_InPeers_86400s",
+      "gain": 701.7653066962957
+    },
+    {
+      "feature": "Receiver_OutInCountRatio_86400s",
+      "source_feature": "Receiver_OutInCountRatio_86400s",
+      "gain": 683.8855810258538
+    },
+    {
+      "feature": "Receiver_SecondsSinceIn_3600s",
+      "source_feature": "Receiver_SecondsSinceIn_3600s",
+      "gain": 653.7844864688814
+    },
+    {
+      "feature": "Receiver_InCount_86400s",
+      "source_feature": "Receiver_InCount_86400s",
+      "gain": 630.0588960498571
+    },
+    {
+      "feature": "ReceivingCurrency=US Dollar",
+      "source_feature": "ReceivingCurrency",
+      "gain": 627.5109121203423
+    },
+    {
+      "feature": "Receiver_InAmountInCurrency_3600s",
+      "source_feature": "Receiver_InAmountInCurrency_3600s",
+      "gain": 620.7254535853863
+    },
+    {
+      "feature": "Sender_LogPaidVsPriorCurrencyMean_3600s",
+      "source_feature": "Sender_LogPaidVsPriorCurrencyMean_3600s",
+      "gain": 489.41217793896794
+    },
+    {
+      "feature": "Sender_OutInCountRatio_3600s",
+      "source_feature": "Sender_OutInCountRatio_3600s",
+      "gain": 450.133953910321
+    },
+    {
+      "feature": "Sender_SecondsSinceIn_3600s",
+      "source_feature": "Sender_SecondsSinceIn_3600s",
+      "gain": 443.38644444942474
+    },
+    {
+      "feature": "Receiver_OutCount_86400s",
+      "source_feature": "Receiver_OutCount_86400s",
+      "gain": 428.1402610838413
+    },
+    {
+      "feature": "Sender_OutMeanInCurrency_3600s",
+      "source_feature": "Sender_OutMeanInCurrency_3600s",
+      "gain": 372.30103585124016
+    },
+    {
+      "feature": "PaymentCurrency=Euro",
+      "source_feature": "PaymentCurrency",
+      "gain": 352.7668203115463
+    },
+    {
+      "feature": "ReceivingCurrency=Saudi Riyal",
+      "source_feature": "ReceivingCurrency",
+      "gain": 317.04714846611023
+    },
+    {
+      "feature": "Sender_OutMeanInCurrency_86400s__missing",
+      "source_feature": "Sender_OutMeanInCurrency_86400s",
+      "gain": 297.7149963378906
+    },
+    {
+      "feature": "PaymentCurrency=Bitcoin",
+      "source_feature": "PaymentCurrency",
+      "gain": 245.32724058628082
+    },
+    {
+      "feature": "PaymentCurrency=US Dollar",
+      "source_feature": "PaymentCurrency",
+      "gain": 239.25631749629974
+    },
+    {
+      "feature": "Receiver_PassRatioInCurrency_3600s",
+      "source_feature": "Receiver_PassRatioInCurrency_3600s",
+      "gain": 226.7538824081421
+    },
+    {
+      "feature": "ReceivingCurrency=Shekel",
+      "source_feature": "ReceivingCurrency",
+      "gain": 212.1183910369873
+    },
+    {
+      "feature": "Sender_InMeanInCurrency_3600s",
+      "source_feature": "Sender_InMeanInCurrency_3600s",
+      "gain": 203.68270325660706
+    },
+    {
+      "feature": "Receiver_SecondsSinceOut_3600s",
+      "source_feature": "Receiver_SecondsSinceOut_3600s",
+      "gain": 202.38175284862518
+    },
+    {
+      "feature": "ReceivingCurrency=Euro",
+      "source_feature": "ReceivingCurrency",
+      "gain": 195.72671949863434
+    },
+    {
+      "feature": "SecondsSincePair_3600s",
+      "source_feature": "SecondsSincePair_3600s",
+      "gain": 178.40788305923343
+    },
+    {
+      "feature": "PaymentCurrency=Ruble",
+      "source_feature": "PaymentCurrency",
+      "gain": 148.59649896621704
+    },
+    {
+      "feature": "Sender_InAmountInCurrency_3600s",
+      "source_feature": "Sender_InAmountInCurrency_3600s",
+      "gain": 144.5067827180028
+    },
+    {
+      "feature": "ReceivingCurrency=Yen",
+      "source_feature": "ReceivingCurrency",
+      "gain": 143.0517098903656
+    },
+    {
+      "feature": "PaymentCurrency=Rupee",
+      "source_feature": "PaymentCurrency",
+      "gain": 138.77190363407135
+    },
+    {
+      "feature": "ReceivingCurrency=Mexican Peso",
+      "source_feature": "ReceivingCurrency",
+      "gain": 115.52410984039307
+    },
+    {
+      "feature": "PaymentCurrency=Yuan",
+      "source_feature": "PaymentCurrency",
+      "gain": 114.95387208461761
+    },
+    {
+      "feature": "ReceivingCurrency=Ruble",
+      "source_feature": "ReceivingCurrency",
+      "gain": 98.523029088974
+    },
+    {
+      "feature": "Sender_InCount_3600s",
+      "source_feature": "Sender_InCount_3600s",
+      "gain": 84.39830149710178
+    },
+    {
+      "feature": "Sender_FanOut3_86400s",
+      "source_feature": "Sender_FanOut3_86400s",
+      "gain": 80.69880056381226
+    },
+    {
+      "feature": "ReceivingCurrency=Rupee",
+      "source_feature": "ReceivingCurrency",
+      "gain": 79.03025960922241
+    },
+    {
+      "feature": "Receiver_OutPeers_86400s",
+      "source_feature": "Receiver_OutPeers_86400s",
+      "gain": 76.24800887703896
+    },
+    {
+      "feature": "Receiver_FanIn3_86400s",
+      "source_feature": "Receiver_FanIn3_86400s",
+      "gain": 59.35294008255005
+    },
+    {
+      "feature": "Sender_PassRatioInCurrency_3600s",
+      "source_feature": "Sender_PassRatioInCurrency_3600s",
+      "gain": 46.336994767189026
+    },
+    {
+      "feature": "PaymentCurrency=Canadian Dollar",
+      "source_feature": "PaymentCurrency",
+      "gain": 44.7932049036026
+    },
+    {
+      "feature": "PaymentCurrency=Yen",
+      "source_feature": "PaymentCurrency",
+      "gain": 43.61116981506348
+    },
+    {
+      "feature": "Receiver_OutAmountInCurrency_3600s",
+      "source_feature": "Receiver_OutAmountInCurrency_3600s",
+      "gain": 33.45429438352585
+    },
+    {
+      "feature": "Sender_NoInboundInCurrency_3600s",
+      "source_feature": "Sender_NoInboundInCurrency_3600s",
+      "gain": 33.18761968612671
+    },
+    {
+      "feature": "Receiver_OutInCountRatio_3600s",
+      "source_feature": "Receiver_OutInCountRatio_3600s",
+      "gain": 29.609000205993652
+    },
+    {
+      "feature": "PaymentCurrency=Mexican Peso",
+      "source_feature": "PaymentCurrency",
+      "gain": 28.606302738189697
+    },
+    {
+      "feature": "ReceivingCurrency=Canadian Dollar",
+      "source_feature": "ReceivingCurrency",
+      "gain": 28.552644908428192
+    },
+    {
+      "feature": "HasPriorPair_3600s",
+      "source_feature": "HasPriorPair_3600s",
+      "gain": 28.075990676879883
+    },
+    {
+      "feature": "Receiver_OutCount_3600s",
+      "source_feature": "Receiver_OutCount_3600s",
+      "gain": 27.593506693840027
+    },
+    {
+      "feature": "Receiver_OutMeanInCurrency_3600s",
+      "source_feature": "Receiver_OutMeanInCurrency_3600s",
+      "gain": 21.914030760526657
+    },
+    {
+      "feature": "PaymentCurrency=Shekel",
+      "source_feature": "PaymentCurrency",
+      "gain": 18.68900215625763
+    },
+    {
+      "feature": "PaymentCurrency=UK Pound",
+      "source_feature": "PaymentCurrency",
+      "gain": 18.151757955551147
+    },
+    {
+      "feature": "ReceivingCurrency=Yuan",
+      "source_feature": "ReceivingCurrency",
+      "gain": 17.30571210384369
+    },
+    {
+      "feature": "PaymentCurrency=Swiss Franc",
+      "source_feature": "PaymentCurrency",
+      "gain": 14.069471001625061
+    },
+    {
+      "feature": "Sender_FanIn3_86400s",
+      "source_feature": "Sender_FanIn3_86400s",
+      "gain": 13.882699966430664
+    },
+    {
+      "feature": "Sender_SecondsSinceIn_86400s__missing",
+      "source_feature": "Sender_SecondsSinceIn_86400s",
+      "gain": 12.895999908447266
+    },
+    {
+      "feature": "SecondsSincePair_3600s__missing",
+      "source_feature": "SecondsSincePair_3600s",
+      "gain": 10.58571982383728
+    },
+    {
+      "feature": "PaymentCurrency=Brazil Real",
+      "source_feature": "PaymentCurrency",
+      "gain": 10.413719892501831
+    },
+    {
+      "feature": "Sender_InPeers_3600s",
+      "source_feature": "Sender_InPeers_3600s",
+      "gain": 9.086679697036743
+    },
+    {
+      "feature": "ReceivingCurrency=UK Pound",
+      "source_feature": "ReceivingCurrency",
+      "gain": 8.122529983520508
+    },
+    {
+      "feature": "ReceivingCurrency=Bitcoin",
+      "source_feature": "ReceivingCurrency",
+      "gain": 7.897089958190918
+    },
+    {
+      "feature": "Receiver_NoInboundInCurrency_3600s",
+      "source_feature": "Receiver_NoInboundInCurrency_3600s",
+      "gain": 7.710820198059082
+    },
+    {
+      "feature": "ReceivingCurrency=Australian Dollar",
+      "source_feature": "ReceivingCurrency",
+      "gain": 6.850189924240112
+    },
+    {
+      "feature": "Receiver_SecondsSinceIn_3600s__missing",
+      "source_feature": "Receiver_SecondsSinceIn_3600s",
+      "gain": 4.985270023345947
+    },
+    {
+      "feature": "PaymentCurrency=Australian Dollar",
+      "source_feature": "PaymentCurrency",
+      "gain": 4.851484000682831
+    },
+    {
+      "feature": "Receiver_FanIn3_3600s",
+      "source_feature": "Receiver_FanIn3_3600s",
+      "gain": 4.516570091247559
+    },
+    {
+      "feature": "Sender_NoInboundInCurrency_86400s",
+      "source_feature": "Sender_NoInboundInCurrency_86400s",
+      "gain": 4.340700149536133
+    },
+    {
+      "feature": "Sender_InMeanInCurrency_86400s__missing",
+      "source_feature": "Sender_InMeanInCurrency_86400s",
+      "gain": 4.200739860534668
+    },
+    {
+      "feature": "ReceivingCurrency=Brazil Real",
+      "source_feature": "ReceivingCurrency",
+      "gain": 3.773430049419403
+    },
+    {
+      "feature": "Sender_RapidForwarding_3600s",
+      "source_feature": "Sender_RapidForwarding_3600s",
+      "gain": 2.5670910477638245
+    },
+    {
+      "feature": "ReceivingCurrency=Swiss Franc",
+      "source_feature": "ReceivingCurrency",
+      "gain": 0.6164529919624329
+    },
+    {
+      "feature": "Sender_LogPaidVsPriorCurrencyMean_86400s__missing",
+      "source_feature": "Sender_LogPaidVsPriorCurrencyMean_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_FanOut3_3600s",
+      "source_feature": "Sender_FanOut3_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "SecondsSincePair_86400s__missing",
+      "source_feature": "SecondsSincePair_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "PaymentCurrency=__UNKNOWN__",
+      "source_feature": "PaymentCurrency",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_OutInCountRatio_86400s__missing",
+      "source_feature": "Receiver_OutInCountRatio_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_RapidForwarding_86400s",
+      "source_feature": "Sender_RapidForwarding_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_OutMeanInCurrency_86400s__missing",
+      "source_feature": "Receiver_OutMeanInCurrency_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_FanIn3_3600s",
+      "source_feature": "Sender_FanIn3_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "HasPriorPair_86400s",
+      "source_feature": "HasPriorPair_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_FanOut3_86400s",
+      "source_feature": "Receiver_FanOut3_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_NoInboundInCurrency_86400s",
+      "source_feature": "Receiver_NoInboundInCurrency_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_HasPriorOut_86400s",
+      "source_feature": "Receiver_HasPriorOut_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_HasPriorIn_86400s",
+      "source_feature": "Receiver_HasPriorIn_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_SecondsSinceIn_3600s__missing",
+      "source_feature": "Sender_SecondsSinceIn_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_HasPriorIn_3600s",
+      "source_feature": "Sender_HasPriorIn_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_HasPriorOut_86400s",
+      "source_feature": "Sender_HasPriorOut_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_HasPriorIn_86400s",
+      "source_feature": "Sender_HasPriorIn_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_FanOut3_3600s",
+      "source_feature": "Receiver_FanOut3_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_HasPriorOut_3600s",
+      "source_feature": "Receiver_HasPriorOut_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_HasPriorIn_3600s",
+      "source_feature": "Receiver_HasPriorIn_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_OutPeers_3600s",
+      "source_feature": "Receiver_OutPeers_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_HasPriorOut_3600s",
+      "source_feature": "Sender_HasPriorOut_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_PassRatioInCurrency_86400s__missing",
+      "source_feature": "Receiver_PassRatioInCurrency_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_SecondsSinceOut_3600s__missing",
+      "source_feature": "Sender_SecondsSinceOut_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_OutMeanInCurrency_3600s__missing",
+      "source_feature": "Sender_OutMeanInCurrency_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_InMeanInCurrency_86400s__missing",
+      "source_feature": "Receiver_InMeanInCurrency_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_SecondsSinceOut_86400s__missing",
+      "source_feature": "Receiver_SecondsSinceOut_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_SecondsSinceIn_86400s__missing",
+      "source_feature": "Receiver_SecondsSinceIn_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_OutInCountRatio_86400s__missing",
+      "source_feature": "Sender_OutInCountRatio_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_PassRatioInCurrency_86400s__missing",
+      "source_feature": "Sender_PassRatioInCurrency_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_SecondsSinceOut_86400s__missing",
+      "source_feature": "Sender_SecondsSinceOut_86400s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_InMeanInCurrency_3600s__missing",
+      "source_feature": "Sender_InMeanInCurrency_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_LogPaidVsPriorCurrencyMean_3600s__missing",
+      "source_feature": "Sender_LogPaidVsPriorCurrencyMean_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_PassRatioInCurrency_3600s__missing",
+      "source_feature": "Receiver_PassRatioInCurrency_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_OutMeanInCurrency_3600s__missing",
+      "source_feature": "Receiver_OutMeanInCurrency_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_InMeanInCurrency_3600s__missing",
+      "source_feature": "Receiver_InMeanInCurrency_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_SecondsSinceOut_3600s__missing",
+      "source_feature": "Receiver_SecondsSinceOut_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_OutInCountRatio_3600s__missing",
+      "source_feature": "Sender_OutInCountRatio_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Sender_PassRatioInCurrency_3600s__missing",
+      "source_feature": "Sender_PassRatioInCurrency_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "Receiver_OutInCountRatio_3600s__missing",
+      "source_feature": "Receiver_OutInCountRatio_3600s",
+      "gain": 0.0
+    },
+    {
+      "feature": "ReceivingCurrency=__UNKNOWN__",
+      "source_feature": "ReceivingCurrency",
+      "gain": 0.0
+    }
+  ],
+  "historical_test_scored": true,
+  "historical_scoring_location": "reports/ml/phase6/model_comparison.json",
+  "timing_scope": "fit_seconds includes fit, validation prediction, threshold selection and persistence before JSON metrics; not a fit-only benchmark"
+}

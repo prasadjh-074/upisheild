@@ -1,0 +1,77 @@
+{
+  "prediction_reproduction": [
+    {
+      "method": "A_frozen",
+      "population": "validation",
+      "fixed_rows": 200,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "method": "A_frozen",
+      "population": "historical_test",
+      "fixed_rows": 200,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "method": "B_no_format",
+      "population": "validation",
+      "fixed_rows": 200,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "method": "B_no_format",
+      "population": "historical_test",
+      "fixed_rows": 200,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "method": "C_behaviour_graph",
+      "population": "validation",
+      "fixed_rows": 200,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "method": "C_behaviour_graph",
+      "population": "historical_test",
+      "fixed_rows": 200,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "method": "D_format_weighted",
+      "population": "validation",
+      "fixed_rows": 200,
+      "maximum_absolute_error": 0.0
+    },
+    {
+      "method": "D_format_weighted",
+      "population": "historical_test",
+      "fixed_rows": 200,
+      "maximum_absolute_error": 0.0
+    }
+  ],
+  "protected_file_count": 147,
+  "all_protected_hashes_unchanged": true,
+  "releases": {
+    "ml/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time_v2/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time_v3/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    }
+  },
+  "frozen_threshold": 0.09536953007773108,
+  "frozen_model_sha256": "6f898ce56aee84451e0f0c587a27f6a9d9caa59ea911427cfe84fc1c1f801164",
+  "production_application_modified": false,
+  "independent_validation_performed": false,
+  "review_pilot_run": false
+}

@@ -1,0 +1,20 @@
+=== RUN   TestStaleExpiryBoundariesAndIsolation
+--- PASS: TestStaleExpiryBoundariesAndIsolation (0.00s)
+=== RUN   TestCurrenciesAndCrossCurrencySettlement
+--- PASS: TestCurrenciesAndCrossCurrencySettlement (0.00s)
+=== RUN   TestFutureLabelInvarianceDeterminismAndSchema
+--- PASS: TestFutureLabelInvarianceDeterminismAndSchema (0.00s)
+=== RUN   TestFixedPointOverflowAndSelfTransfers
+--- PASS: TestFixedPointOverflowAndSelfTransfers (0.00s)
+=== RUN   TestHistoricalReferenceOracle
+--- PASS: TestHistoricalReferenceOracle (0.02s)
+=== RUN   TestZeroInboundMissingValuesAndDuplicatePositions
+--- PASS: TestZeroInboundMissingValuesAndDuplicatePositions (0.00s)
+PASS
+ok  	upishield/experimental/phase3	1.063s
+=== RUN   TestRawSourceIdentityCurrencyAndStableOrder
+--- PASS: TestRawSourceIdentityCurrencyAndStableOrder (0.00s)
+=== RUN   TestSplitManifestPopulationAndGroupGuards
+--- PASS: TestSplitManifestPopulationAndGroupGuards (0.00s)
+PASS
+ok  	upishield/experimental/phase3/cmd	1.615s

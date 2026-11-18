@@ -1,0 +1,169 @@
+{
+  "records": [
+    {
+      "method": "baseline",
+      "population": "train",
+      "raw_eligible_candidate_records": 97934,
+      "after_cooldown_candidate_records": 97934,
+      "raw_positive_candidate_records": 128,
+      "retained_positive_candidate_records": 128,
+      "suppressed_positive_candidate_records": 0
+    },
+    {
+      "method": "baseline",
+      "population": "validation",
+      "raw_eligible_candidate_records": 8648,
+      "after_cooldown_candidate_records": 8648,
+      "raw_positive_candidate_records": 18,
+      "retained_positive_candidate_records": 18,
+      "suppressed_positive_candidate_records": 0
+    },
+    {
+      "method": "baseline",
+      "population": "historical_test",
+      "raw_eligible_candidate_records": 72167,
+      "after_cooldown_candidate_records": 72167,
+      "raw_positive_candidate_records": 120,
+      "retained_positive_candidate_records": 120,
+      "suppressed_positive_candidate_records": 0
+    },
+    {
+      "method": "baseline",
+      "population": "all",
+      "raw_eligible_candidate_records": 178749,
+      "after_cooldown_candidate_records": 178749,
+      "raw_positive_candidate_records": 266,
+      "retained_positive_candidate_records": 266,
+      "suppressed_positive_candidate_records": 0
+    },
+    {
+      "method": "baseline",
+      "population": "historical_ordinary",
+      "raw_eligible_candidate_records": 72167,
+      "after_cooldown_candidate_records": 72167,
+      "raw_positive_candidate_records": 120,
+      "retained_positive_candidate_records": 120,
+      "suppressed_positive_candidate_records": 0
+    },
+    {
+      "method": "baseline",
+      "population": "historical_sparse_tail",
+      "raw_eligible_candidate_records": 0,
+      "after_cooldown_candidate_records": 0,
+      "raw_positive_candidate_records": 0,
+      "retained_positive_candidate_records": 0,
+      "suppressed_positive_candidate_records": 0
+    },
+    {
+      "method": "coverage",
+      "population": "train",
+      "raw_eligible_candidate_records": 1161180,
+      "after_cooldown_candidate_records": 127534,
+      "raw_positive_candidate_records": 942,
+      "retained_positive_candidate_records": 217,
+      "suppressed_positive_candidate_records": 725
+    },
+    {
+      "method": "coverage",
+      "population": "validation",
+      "raw_eligible_candidate_records": 520192,
+      "after_cooldown_candidate_records": 48877,
+      "raw_positive_candidate_records": 499,
+      "retained_positive_candidate_records": 105,
+      "suppressed_positive_candidate_records": 394
+    },
+    {
+      "method": "coverage",
+      "population": "historical_test",
+      "raw_eligible_candidate_records": 506479,
+      "after_cooldown_candidate_records": 52674,
+      "raw_positive_candidate_records": 671,
+      "retained_positive_candidate_records": 208,
+      "suppressed_positive_candidate_records": 463
+    },
+    {
+      "method": "coverage",
+      "population": "all",
+      "raw_eligible_candidate_records": 2187851,
+      "after_cooldown_candidate_records": 229085,
+      "raw_positive_candidate_records": 2112,
+      "retained_positive_candidate_records": 530,
+      "suppressed_positive_candidate_records": 1582
+    },
+    {
+      "method": "coverage",
+      "population": "historical_ordinary",
+      "raw_eligible_candidate_records": 506312,
+      "after_cooldown_candidate_records": 52600,
+      "raw_positive_candidate_records": 513,
+      "retained_positive_candidate_records": 136,
+      "suppressed_positive_candidate_records": 377
+    },
+    {
+      "method": "coverage",
+      "population": "historical_sparse_tail",
+      "raw_eligible_candidate_records": 167,
+      "after_cooldown_candidate_records": 74,
+      "raw_positive_candidate_records": 158,
+      "retained_positive_candidate_records": 72,
+      "suppressed_positive_candidate_records": 86
+    },
+    {
+      "method": "workload",
+      "population": "train",
+      "raw_eligible_candidate_records": 79883,
+      "after_cooldown_candidate_records": 1422,
+      "raw_positive_candidate_records": 108,
+      "retained_positive_candidate_records": 3,
+      "suppressed_positive_candidate_records": 105
+    },
+    {
+      "method": "workload",
+      "population": "validation",
+      "raw_eligible_candidate_records": 712,
+      "after_cooldown_candidate_records": 330,
+      "raw_positive_candidate_records": 8,
+      "retained_positive_candidate_records": 8,
+      "suppressed_positive_candidate_records": 0
+    },
+    {
+      "method": "workload",
+      "population": "historical_test",
+      "raw_eligible_candidate_records": 63917,
+      "after_cooldown_candidate_records": 960,
+      "raw_positive_candidate_records": 96,
+      "retained_positive_candidate_records": 7,
+      "suppressed_positive_candidate_records": 89
+    },
+    {
+      "method": "workload",
+      "population": "all",
+      "raw_eligible_candidate_records": 144512,
+      "after_cooldown_candidate_records": 2712,
+      "raw_positive_candidate_records": 212,
+      "retained_positive_candidate_records": 18,
+      "suppressed_positive_candidate_records": 194
+    },
+    {
+      "method": "workload",
+      "population": "historical_ordinary",
+      "raw_eligible_candidate_records": 63917,
+      "after_cooldown_candidate_records": 960,
+      "raw_positive_candidate_records": 96,
+      "retained_positive_candidate_records": 7,
+      "suppressed_positive_candidate_records": 89
+    },
+    {
+      "method": "workload",
+      "population": "historical_sparse_tail",
+      "raw_eligible_candidate_records": 0,
+      "after_cooldown_candidate_records": 0,
+      "raw_positive_candidate_records": 0,
+      "retained_positive_candidate_records": 0,
+      "suppressed_positive_candidate_records": 0
+    }
+  ],
+  "exact_duplicate_candidate_records": 0,
+  "key": "account+currency fixed-duration cooldown after last emission; rejected candidates do not refresh; carried over train/validation/test boundaries",
+  "limitations": "cooldown suppresses eligible new and repeated activity alike; does not prove no new fraud during cooldown"
+}

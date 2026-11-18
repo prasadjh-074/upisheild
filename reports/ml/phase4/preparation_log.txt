@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "parquet_bytes": 552080225,
+  "matrix_shape": [
+    5078345,
+    148
+  ],
+  "undersample_training_rows": 231997,
+  "elapsed_seconds": 51.85623674999806,
+  "peak_rss_bytes": 3363536896
+}

@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-11-17T10:57:17.057664+00:00",
+  "protected_files_checked": 1129,
+  "unchanged": 1129,
+  "differences": [],
+  "release_statuses": {
+    "ml/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time_v2/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time_v3/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    }
+  }
+}

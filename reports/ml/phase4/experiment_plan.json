@@ -1,0 +1,116 @@
+{
+  "seed": 42,
+  "runs": [
+    {
+      "group": "all",
+      "training": "under100",
+      "positive_weight": 1,
+      "name": "logreg_weighted_under100",
+      "family": "logreg"
+    },
+    {
+      "group": "all",
+      "training": "under100",
+      "positive_weight": 1,
+      "name": "rf_balanced_under100",
+      "family": "rf"
+    },
+    {
+      "group": "all",
+      "training": "original",
+      "positive_weight": 1,
+      "name": "xgb_original",
+      "family": "xgb"
+    },
+    {
+      "group": "all",
+      "training": "original",
+      "positive_weight": 10,
+      "name": "xgb_weight10",
+      "family": "xgb"
+    },
+    {
+      "group": "all",
+      "training": "original",
+      "positive_weight": 1,
+      "name": "lgb_original",
+      "family": "lgb"
+    },
+    {
+      "group": "all",
+      "training": "original",
+      "positive_weight": 10,
+      "name": "lgb_weight10",
+      "family": "lgb"
+    },
+    {
+      "group": "all",
+      "training": "under100",
+      "positive_weight": 1,
+      "name": "lgb_under100",
+      "family": "lgb"
+    },
+    {
+      "group": "all",
+      "training": "original",
+      "positive_weight": 1,
+      "name": "logistic_sgd_original",
+      "family": "sgd",
+      "balanced": false
+    },
+    {
+      "group": "all",
+      "training": "original",
+      "positive_weight": 1,
+      "name": "logistic_sgd_weighted_original",
+      "family": "sgd",
+      "balanced": true
+    },
+    {
+      "group": "basic",
+      "training": "original",
+      "positive_weight": 1,
+      "name": "lgb_ablation_basic",
+      "family": "lgb"
+    },
+    {
+      "group": "basic_temporal",
+      "training": "original",
+      "positive_weight": 1,
+      "name": "lgb_ablation_basic_temporal",
+      "family": "lgb"
+    },
+    {
+      "group": "basic_graph",
+      "training": "original",
+      "positive_weight": 1,
+      "name": "lgb_ablation_basic_graph",
+      "family": "lgb"
+    },
+    {
+      "group": "basic_currency",
+      "training": "original",
+      "positive_weight": 1,
+      "name": "lgb_ablation_basic_currency",
+      "family": "lgb"
+    }
+  ],
+  "threshold_policy": "validation maximum F1 with >=50 candidate transactions; ties higher recall then lower threshold; aspirational goals reported separately",
+  "selection_policy": "highest validation AP, then validation F1, then lower fit seconds; no historical-test inspection before lock",
+  "feature_version": "phase3-causal-currency-v1",
+  "threads": {
+    "lgb": 4,
+    "xgb": 2,
+    "rf": 2
+  },
+  "validation_and_test_rebalanced": false,
+  "goal_precision_recall_f1": [
+    0.2,
+    0.2,
+    0.2
+  ],
+  "stretch_precision_recall": [
+    0.4,
+    0.4
+  ]
+}

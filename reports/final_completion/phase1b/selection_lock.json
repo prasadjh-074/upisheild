@@ -1,0 +1,61 @@
+{
+  "selected": {
+    "configuration": {
+      "degree": 3,
+      "min_volume": 5000,
+      "ratio_low": 0.8,
+      "ratio_high": 1.2,
+      "hold_seconds": 0,
+      "cycle_min": 2,
+      "sender_only": false,
+      "union_motifs": false,
+      "repeat": "none",
+      "diverse": false,
+      "name": "ablation_single_signal",
+      "kind": "single_signal"
+    },
+    "cooldown_seconds": 86400,
+    "validation": {
+      "candidate_records": 48877,
+      "unique_flagged_transactions": 47941,
+      "transaction_tp": 104,
+      "transaction_fp": 47837,
+      "transaction_precision": 0.00216933313864959,
+      "transaction_recall": 0.09602954755309326,
+      "transaction_f1": 0.004242819843342037,
+      "population_rows": 1015920,
+      "population_positives": 1083,
+      "unique_accounts": 32479,
+      "accounts_with_positive_labeled_candidate": 101,
+      "candidate_record_tp": 105,
+      "candidate_record_fp": 48772,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    "train": {
+      "candidate_records": 127534,
+      "unique_flagged_transactions": 125872,
+      "transaction_tp": 212,
+      "transaction_fp": 125660,
+      "transaction_precision": 0.001684250667344604,
+      "transaction_recall": 0.09229429690901175,
+      "transaction_f1": 0.0033081322316628825,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 60734,
+      "accounts_with_positive_labeled_candidate": 193,
+      "candidate_record_tp": 217,
+      "candidate_record_fp": 127317,
+      "account_guilt_precision": null,
+      "case_precision": null
+    }
+  },
+  "pareto_improvement_on_validation": true,
+  "historical_already_examined": true,
+  "no_historical_phase1b_metrics_available_at_lock": true,
+  "experimental_only": true,
+  "production_replacement_approved": false,
+  "created_unix_time": 1794422546.490247,
+  "plan_sha256": "c22c573830663cd06c33d2a5a6c309d78d952fdb09d25b22304d23af70c83c66",
+  "probe_sha256": "7973fa8413657c07a67be18673bfef859b9f7740cf16ae60a30353b1ef8fab7b"
+}

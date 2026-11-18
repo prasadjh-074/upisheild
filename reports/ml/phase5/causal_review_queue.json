@@ -1,0 +1,494 @@
+{
+  "evaluation": "historical diagnostic only",
+  "queue_order": "event timestamp then source row; first K above fixed threshold per UTC day; no future-score sorting",
+  "prediction_boundary": "completed observed ledger transaction",
+  "rows": [
+    {
+      "daily_capacity": null,
+      "selected_alerts": 1356,
+      "tp": 907,
+      "fp": 449,
+      "precision": 0.6688790560471977,
+      "recall": 0.5047301057317752,
+      "alert_rate": 0.001335218656825173,
+      "false_positive_per_1000_transactions": 0.44211886203134415,
+      "delay": {
+        "incident_sender_accounts": 1089,
+        "accounts_with_correct_flag": 494,
+        "accounts_right_censored_without_correct_flag": 595,
+        "detected_fraction": 0.45362718089990817,
+        "median_seconds_detected_only": 0.0,
+        "p90_seconds_detected_only": 0.0,
+        "zero_delay_accounts": 479,
+        "interpretation": "optimistic simulated event-time delay after first labeled sender transaction, conditioned on correctly flagged incident accounts; not measured wall-clock or review completion delay"
+      }
+    },
+    {
+      "daily_capacity": 50,
+      "selected_alerts": 412,
+      "tp": 339,
+      "fp": 73,
+      "precision": 0.8228155339805825,
+      "recall": 0.18864774624373956,
+      "alert_rate": 0.0004056859045810998,
+      "false_positive_per_1000_transactions": 0.07188124037480652,
+      "delay": {
+        "incident_sender_accounts": 1089,
+        "accounts_with_correct_flag": 167,
+        "accounts_right_censored_without_correct_flag": 922,
+        "detected_fraction": 0.15335169880624427,
+        "median_seconds_detected_only": 0.0,
+        "p90_seconds_detected_only": 26832.000000000033,
+        "zero_delay_accounts": 148,
+        "interpretation": "optimistic simulated event-time delay after first labeled sender transaction, conditioned on correctly flagged incident accounts; not measured wall-clock or review completion delay"
+      }
+    },
+    {
+      "daily_capacity": 100,
+      "selected_alerts": 692,
+      "tp": 536,
+      "fp": 156,
+      "precision": 0.7745664739884393,
+      "recall": 0.29827490261547024,
+      "alert_rate": 0.0006813947717721385,
+      "false_positive_per_1000_transactions": 0.15360922600643584,
+      "delay": {
+        "incident_sender_accounts": 1089,
+        "accounts_with_correct_flag": 281,
+        "accounts_right_censored_without_correct_flag": 808,
+        "detected_fraction": 0.2580348943985308,
+        "median_seconds_detected_only": 0.0,
+        "p90_seconds_detected_only": 0.0,
+        "zero_delay_accounts": 262,
+        "interpretation": "optimistic simulated event-time delay after first labeled sender transaction, conditioned on correctly flagged incident accounts; not measured wall-clock or review completion delay"
+      }
+    },
+    {
+      "daily_capacity": 500,
+      "selected_alerts": 1351,
+      "tp": 906,
+      "fp": 445,
+      "precision": 0.6706143597335307,
+      "recall": 0.5041736227045075,
+      "alert_rate": 0.0013302952841967616,
+      "false_positive_per_1000_transactions": 0.43818016392861503,
+      "delay": {
+        "incident_sender_accounts": 1089,
+        "accounts_with_correct_flag": 493,
+        "accounts_right_censored_without_correct_flag": 596,
+        "detected_fraction": 0.4527089072543618,
+        "median_seconds_detected_only": 0.0,
+        "p90_seconds_detected_only": 0.0,
+        "zero_delay_accounts": 478,
+        "interpretation": "optimistic simulated event-time delay after first labeled sender transaction, conditioned on correctly flagged incident accounts; not measured wall-clock or review completion delay"
+      }
+    },
+    {
+      "daily_capacity": 1000,
+      "selected_alerts": 1356,
+      "tp": 907,
+      "fp": 449,
+      "precision": 0.6688790560471977,
+      "recall": 0.5047301057317752,
+      "alert_rate": 0.001335218656825173,
+      "false_positive_per_1000_transactions": 0.44211886203134415,
+      "delay": {
+        "incident_sender_accounts": 1089,
+        "accounts_with_correct_flag": 494,
+        "accounts_right_censored_without_correct_flag": 595,
+        "detected_fraction": 0.45362718089990817,
+        "median_seconds_detected_only": 0.0,
+        "p90_seconds_detected_only": 0.0,
+        "zero_delay_accounts": 479,
+        "interpretation": "optimistic simulated event-time delay after first labeled sender transaction, conditioned on correctly flagged incident accounts; not measured wall-clock or review completion delay"
+      }
+    }
+  ],
+  "daily": [
+    {
+      "daily_capacity": "unlimited",
+      "utc_date": "2022-09-08",
+      "selected_alerts": 116,
+      "tp": 61,
+      "fp": 55
+    },
+    {
+      "daily_capacity": "unlimited",
+      "utc_date": "2022-09-09",
+      "selected_alerts": 505,
+      "tp": 211,
+      "fp": 294
+    },
+    {
+      "daily_capacity": "unlimited",
+      "utc_date": "2022-09-10",
+      "selected_alerts": 279,
+      "tp": 208,
+      "fp": 71
+    },
+    {
+      "daily_capacity": "unlimited",
+      "utc_date": "2022-09-11",
+      "selected_alerts": 148,
+      "tp": 138,
+      "fp": 10
+    },
+    {
+      "daily_capacity": "unlimited",
+      "utc_date": "2022-09-12",
+      "selected_alerts": 116,
+      "tp": 110,
+      "fp": 6
+    },
+    {
+      "daily_capacity": "unlimited",
+      "utc_date": "2022-09-13",
+      "selected_alerts": 80,
+      "tp": 72,
+      "fp": 8
+    },
+    {
+      "daily_capacity": "unlimited",
+      "utc_date": "2022-09-14",
+      "selected_alerts": 50,
+      "tp": 46,
+      "fp": 4
+    },
+    {
+      "daily_capacity": "unlimited",
+      "utc_date": "2022-09-15",
+      "selected_alerts": 22,
+      "tp": 21,
+      "fp": 1
+    },
+    {
+      "daily_capacity": "unlimited",
+      "utc_date": "2022-09-16",
+      "selected_alerts": 25,
+      "tp": 25,
+      "fp": 0
+    },
+    {
+      "daily_capacity": "unlimited",
+      "utc_date": "2022-09-17",
+      "selected_alerts": 7,
+      "tp": 7,
+      "fp": 0
+    },
+    {
+      "daily_capacity": "unlimited",
+      "utc_date": "2022-09-18",
+      "selected_alerts": 8,
+      "tp": 8,
+      "fp": 0
+    },
+    {
+      "daily_capacity": 50,
+      "utc_date": "2022-09-08",
+      "selected_alerts": 50,
+      "tp": 34,
+      "fp": 16
+    },
+    {
+      "daily_capacity": 50,
+      "utc_date": "2022-09-09",
+      "selected_alerts": 50,
+      "tp": 18,
+      "fp": 32
+    },
+    {
+      "daily_capacity": 50,
+      "utc_date": "2022-09-10",
+      "selected_alerts": 50,
+      "tp": 37,
+      "fp": 13
+    },
+    {
+      "daily_capacity": 50,
+      "utc_date": "2022-09-11",
+      "selected_alerts": 50,
+      "tp": 49,
+      "fp": 1
+    },
+    {
+      "daily_capacity": 50,
+      "utc_date": "2022-09-12",
+      "selected_alerts": 50,
+      "tp": 48,
+      "fp": 2
+    },
+    {
+      "daily_capacity": 50,
+      "utc_date": "2022-09-13",
+      "selected_alerts": 50,
+      "tp": 46,
+      "fp": 4
+    },
+    {
+      "daily_capacity": 50,
+      "utc_date": "2022-09-14",
+      "selected_alerts": 50,
+      "tp": 46,
+      "fp": 4
+    },
+    {
+      "daily_capacity": 50,
+      "utc_date": "2022-09-15",
+      "selected_alerts": 22,
+      "tp": 21,
+      "fp": 1
+    },
+    {
+      "daily_capacity": 50,
+      "utc_date": "2022-09-16",
+      "selected_alerts": 25,
+      "tp": 25,
+      "fp": 0
+    },
+    {
+      "daily_capacity": 50,
+      "utc_date": "2022-09-17",
+      "selected_alerts": 7,
+      "tp": 7,
+      "fp": 0
+    },
+    {
+      "daily_capacity": 50,
+      "utc_date": "2022-09-18",
+      "selected_alerts": 8,
+      "tp": 8,
+      "fp": 0
+    },
+    {
+      "daily_capacity": 100,
+      "utc_date": "2022-09-08",
+      "selected_alerts": 100,
+      "tp": 54,
+      "fp": 46
+    },
+    {
+      "daily_capacity": 100,
+      "utc_date": "2022-09-09",
+      "selected_alerts": 100,
+      "tp": 40,
+      "fp": 60
+    },
+    {
+      "daily_capacity": 100,
+      "utc_date": "2022-09-10",
+      "selected_alerts": 100,
+      "tp": 74,
+      "fp": 26
+    },
+    {
+      "daily_capacity": 100,
+      "utc_date": "2022-09-11",
+      "selected_alerts": 100,
+      "tp": 93,
+      "fp": 7
+    },
+    {
+      "daily_capacity": 100,
+      "utc_date": "2022-09-12",
+      "selected_alerts": 100,
+      "tp": 96,
+      "fp": 4
+    },
+    {
+      "daily_capacity": 100,
+      "utc_date": "2022-09-13",
+      "selected_alerts": 80,
+      "tp": 72,
+      "fp": 8
+    },
+    {
+      "daily_capacity": 100,
+      "utc_date": "2022-09-14",
+      "selected_alerts": 50,
+      "tp": 46,
+      "fp": 4
+    },
+    {
+      "daily_capacity": 100,
+      "utc_date": "2022-09-15",
+      "selected_alerts": 22,
+      "tp": 21,
+      "fp": 1
+    },
+    {
+      "daily_capacity": 100,
+      "utc_date": "2022-09-16",
+      "selected_alerts": 25,
+      "tp": 25,
+      "fp": 0
+    },
+    {
+      "daily_capacity": 100,
+      "utc_date": "2022-09-17",
+      "selected_alerts": 7,
+      "tp": 7,
+      "fp": 0
+    },
+    {
+      "daily_capacity": 100,
+      "utc_date": "2022-09-18",
+      "selected_alerts": 8,
+      "tp": 8,
+      "fp": 0
+    },
+    {
+      "daily_capacity": 500,
+      "utc_date": "2022-09-08",
+      "selected_alerts": 116,
+      "tp": 61,
+      "fp": 55
+    },
+    {
+      "daily_capacity": 500,
+      "utc_date": "2022-09-09",
+      "selected_alerts": 500,
+      "tp": 210,
+      "fp": 290
+    },
+    {
+      "daily_capacity": 500,
+      "utc_date": "2022-09-10",
+      "selected_alerts": 279,
+      "tp": 208,
+      "fp": 71
+    },
+    {
+      "daily_capacity": 500,
+      "utc_date": "2022-09-11",
+      "selected_alerts": 148,
+      "tp": 138,
+      "fp": 10
+    },
+    {
+      "daily_capacity": 500,
+      "utc_date": "2022-09-12",
+      "selected_alerts": 116,
+      "tp": 110,
+      "fp": 6
+    },
+    {
+      "daily_capacity": 500,
+      "utc_date": "2022-09-13",
+      "selected_alerts": 80,
+      "tp": 72,
+      "fp": 8
+    },
+    {
+      "daily_capacity": 500,
+      "utc_date": "2022-09-14",
+      "selected_alerts": 50,
+      "tp": 46,
+      "fp": 4
+    },
+    {
+      "daily_capacity": 500,
+      "utc_date": "2022-09-15",
+      "selected_alerts": 22,
+      "tp": 21,
+      "fp": 1
+    },
+    {
+      "daily_capacity": 500,
+      "utc_date": "2022-09-16",
+      "selected_alerts": 25,
+      "tp": 25,
+      "fp": 0
+    },
+    {
+      "daily_capacity": 500,
+      "utc_date": "2022-09-17",
+      "selected_alerts": 7,
+      "tp": 7,
+      "fp": 0
+    },
+    {
+      "daily_capacity": 500,
+      "utc_date": "2022-09-18",
+      "selected_alerts": 8,
+      "tp": 8,
+      "fp": 0
+    },
+    {
+      "daily_capacity": 1000,
+      "utc_date": "2022-09-08",
+      "selected_alerts": 116,
+      "tp": 61,
+      "fp": 55
+    },
+    {
+      "daily_capacity": 1000,
+      "utc_date": "2022-09-09",
+      "selected_alerts": 505,
+      "tp": 211,
+      "fp": 294
+    },
+    {
+      "daily_capacity": 1000,
+      "utc_date": "2022-09-10",
+      "selected_alerts": 279,
+      "tp": 208,
+      "fp": 71
+    },
+    {
+      "daily_capacity": 1000,
+      "utc_date": "2022-09-11",
+      "selected_alerts": 148,
+      "tp": 138,
+      "fp": 10
+    },
+    {
+      "daily_capacity": 1000,
+      "utc_date": "2022-09-12",
+      "selected_alerts": 116,
+      "tp": 110,
+      "fp": 6
+    },
+    {
+      "daily_capacity": 1000,
+      "utc_date": "2022-09-13",
+      "selected_alerts": 80,
+      "tp": 72,
+      "fp": 8
+    },
+    {
+      "daily_capacity": 1000,
+      "utc_date": "2022-09-14",
+      "selected_alerts": 50,
+      "tp": 46,
+      "fp": 4
+    },
+    {
+      "daily_capacity": 1000,
+      "utc_date": "2022-09-15",
+      "selected_alerts": 22,
+      "tp": 21,
+      "fp": 1
+    },
+    {
+      "daily_capacity": 1000,
+      "utc_date": "2022-09-16",
+      "selected_alerts": 25,
+      "tp": 25,
+      "fp": 0
+    },
+    {
+      "daily_capacity": 1000,
+      "utc_date": "2022-09-17",
+      "selected_alerts": 7,
+      "tp": 7,
+      "fp": 0
+    },
+    {
+      "daily_capacity": 1000,
+      "utc_date": "2022-09-18",
+      "selected_alerts": 8,
+      "tp": 8,
+      "fp": 0
+    }
+  ]
+}

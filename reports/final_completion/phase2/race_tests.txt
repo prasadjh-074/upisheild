@@ -1,0 +1,4 @@
+ok  	upishield/cmd/api	3.731s
+?   	upishield/internal/api	[no test files]
+ok  	upishield/internal/flags	5.079s
+ok  	upishield/internal/replayer	2.864s

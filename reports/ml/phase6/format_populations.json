@@ -1,0 +1,149 @@
+[
+  {
+    "split": "train",
+    "format": "ACH",
+    "rows": 338654,
+    "positives": 1905,
+    "prevalence": 0.00562521039172725
+  },
+  {
+    "split": "train",
+    "format": "Bitcoin",
+    "rows": 87186,
+    "positives": 28,
+    "prevalence": 0.000321152478608951
+  },
+  {
+    "split": "train",
+    "format": "Cash",
+    "rows": 273461,
+    "positives": 59,
+    "prevalence": 0.00021575288615195587
+  },
+  {
+    "split": "train",
+    "format": "Cheque",
+    "rows": 1034265,
+    "positives": 194,
+    "prevalence": 0.00018757281741139844
+  },
+  {
+    "split": "train",
+    "format": "Credit Card",
+    "rows": 735295,
+    "positives": 111,
+    "prevalence": 0.00015095981884821738
+  },
+  {
+    "split": "train",
+    "format": "Reinvestment",
+    "rows": 481056,
+    "positives": 0,
+    "prevalence": 0.0
+  },
+  {
+    "split": "train",
+    "format": "Wire",
+    "rows": 96944,
+    "positives": 0,
+    "prevalence": 0.0
+  },
+  {
+    "split": "validation",
+    "format": "ACH",
+    "rows": 122934,
+    "positives": 925,
+    "prevalence": 0.0075243626661460625
+  },
+  {
+    "split": "validation",
+    "format": "Bitcoin",
+    "rows": 30126,
+    "positives": 15,
+    "prevalence": 0.0004979087831109341
+  },
+  {
+    "split": "validation",
+    "format": "Cash",
+    "rows": 108850,
+    "positives": 27,
+    "prevalence": 0.00024804777216352777
+  },
+  {
+    "split": "validation",
+    "format": "Cheque",
+    "rows": 418777,
+    "positives": 59,
+    "prevalence": 0.00014088643836695903
+  },
+  {
+    "split": "validation",
+    "format": "Credit Card",
+    "rows": 296572,
+    "positives": 57,
+    "prevalence": 0.00019219616147175055
+  },
+  {
+    "split": "validation",
+    "format": "Reinvestment",
+    "rows": 0,
+    "positives": 0,
+    "prevalence": null
+  },
+  {
+    "split": "validation",
+    "format": "Wire",
+    "rows": 38661,
+    "positives": 0,
+    "prevalence": 0.0
+  },
+  {
+    "split": "historical_test",
+    "format": "ACH",
+    "rows": 139209,
+    "positives": 1653,
+    "prevalence": 0.011874232269465336
+  },
+  {
+    "split": "historical_test",
+    "format": "Bitcoin",
+    "rows": 28779,
+    "positives": 13,
+    "prevalence": 0.0004517182667917579
+  },
+  {
+    "split": "historical_test",
+    "format": "Cash",
+    "rows": 108580,
+    "positives": 22,
+    "prevalence": 0.00020261558298029103
+  },
+  {
+    "split": "historical_test",
+    "format": "Cheque",
+    "rows": 411289,
+    "positives": 71,
+    "prevalence": 0.00017262800609790197
+  },
+  {
+    "split": "historical_test",
+    "format": "Credit Card",
+    "rows": 291457,
+    "positives": 38,
+    "prevalence": 0.00013037943847634472
+  },
+  {
+    "split": "historical_test",
+    "format": "Reinvestment",
+    "rows": 0,
+    "positives": 0,
+    "prevalence": null
+  },
+  {
+    "split": "historical_test",
+    "format": "Wire",
+    "rows": 36250,
+    "positives": 0,
+    "prevalence": 0.0
+  }
+]

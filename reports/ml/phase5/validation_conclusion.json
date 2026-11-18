@@ -1,0 +1,13 @@
+{
+  "independent_validation_performed": false,
+  "unseen_pattern_generalization_established": false,
+  "known_benchmark_reproduction_passed": true,
+  "material_format_dependence": true,
+  "release_recommendation": "retain development-only/manual-review-only; no promotion",
+  "frozen_model_sha256": "6f898ce56aee84451e0f0c587a27f6a9d9caa59ea911427cfe84fc1c1f801164",
+  "fixed_threshold": 0.09536953007773108,
+  "protected_hashes_unchanged": true,
+  "independent_dataset_sources_qualified": 0,
+  "test_pattern_types_unseen_in_training": [],
+  "phase5_regression_tests_passed": 4
+}

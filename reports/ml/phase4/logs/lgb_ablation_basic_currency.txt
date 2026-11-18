@@ -1,0 +1,11 @@
+{
+  "name": "lgb_ablation_basic_currency",
+  "fit_seconds": 48.104532124998514,
+  "validation_ap": 0.2953830028892875,
+  "precision": 0.40979955456570155,
+  "recall": 0.3397968605724838,
+  "f1": 0.37152953054013127,
+  "warnings": [
+    "The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead."
+  ]
+}

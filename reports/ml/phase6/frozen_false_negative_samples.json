@@ -1,0 +1,902 @@
+[
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3945752,
+    "source_row_position": 2655553,
+    "format": "ACH",
+    "score": 0.09275168916134642,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3315403,
+    "source_row_position": 2332836,
+    "format": "ACH",
+    "score": 0.09273377067173356,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3297917,
+    "source_row_position": 2860261,
+    "format": "ACH",
+    "score": 0.09264517361717763,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3605211,
+    "source_row_position": 3123427,
+    "format": "ACH",
+    "score": 0.0916349720312765,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3566461,
+    "source_row_position": 3035789,
+    "format": "ACH",
+    "score": 0.09077374467290505,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3202602,
+    "source_row_position": 3162459,
+    "format": "ACH",
+    "score": 0.08846541318705539,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3460680,
+    "source_row_position": 2192349,
+    "format": "ACH",
+    "score": 0.08596907934474309,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3460036,
+    "source_row_position": 2176402,
+    "format": "ACH",
+    "score": 0.08433745065571956,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3776143,
+    "source_row_position": 3780589,
+    "format": "ACH",
+    "score": 0.08421137469294232,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3982770,
+    "source_row_position": 3586652,
+    "format": "ACH",
+    "score": 0.08382434553858877,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3767651,
+    "source_row_position": 3459520,
+    "format": "ACH",
+    "score": 0.08314114760560287,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3166690,
+    "source_row_position": 3117673,
+    "format": "ACH",
+    "score": 0.08230306968066868,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3929499,
+    "source_row_position": 3785802,
+    "format": "ACH",
+    "score": 0.08229842353177289,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3481038,
+    "source_row_position": 695464,
+    "format": "ACH",
+    "score": 0.08217739533228868,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3055607,
+    "source_row_position": 2372762,
+    "format": "ACH",
+    "score": 0.08182798025154091,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3565480,
+    "source_row_position": 2160251,
+    "format": "ACH",
+    "score": 0.08055954121378393,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3138327,
+    "source_row_position": 2426930,
+    "format": "ACH",
+    "score": 0.07948851604878672,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3049446,
+    "source_row_position": 2012559,
+    "format": "ACH",
+    "score": 0.07573197283586926,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3737305,
+    "source_row_position": 2230413,
+    "format": "ACH",
+    "score": 0.075053028706773,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3928813,
+    "source_row_position": 2621966,
+    "format": "ACH",
+    "score": 0.07483597264890017,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3051174,
+    "source_row_position": 3050567,
+    "format": "ACH",
+    "score": 0.07383704773613065,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3980783,
+    "source_row_position": 2285046,
+    "format": "ACH",
+    "score": 0.07370227297656427,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3560605,
+    "source_row_position": 3411052,
+    "format": "ACH",
+    "score": 0.07328286024402644,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 4000877,
+    "source_row_position": 2860251,
+    "format": "ACH",
+    "score": 0.07252734720756843,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "ACH",
+    "event_time_position": 3514648,
+    "source_row_position": 2670329,
+    "format": "ACH",
+    "score": 0.07173336210200144,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3969304,
+    "source_row_position": 3971278,
+    "format": "Bitcoin",
+    "score": 0.00419242876158345,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3493016,
+    "source_row_position": 3498985,
+    "format": "Bitcoin",
+    "score": 0.0033975354126322683,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3911955,
+    "source_row_position": 3922107,
+    "format": "Bitcoin",
+    "score": 0.0032619038198114245,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3559143,
+    "source_row_position": 3562233,
+    "format": "Credit Card",
+    "score": 0.002816904932023372,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3856431,
+    "source_row_position": 3856976,
+    "format": "Credit Card",
+    "score": 0.0025765680219596286,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3927285,
+    "source_row_position": 3924474,
+    "format": "Credit Card",
+    "score": 0.002509221389150868,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3923616,
+    "source_row_position": 3924735,
+    "format": "Cash",
+    "score": 0.002450270588078466,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3307814,
+    "source_row_position": 3306431,
+    "format": "Cheque",
+    "score": 0.002417803727346961,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 4044461,
+    "source_row_position": 4044004,
+    "format": "Credit Card",
+    "score": 0.0023231542376485653,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3551805,
+    "source_row_position": 3549050,
+    "format": "Cheque",
+    "score": 0.0023116408883191463,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3545956,
+    "source_row_position": 3539350,
+    "format": "Credit Card",
+    "score": 0.002070824729222395,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3969750,
+    "source_row_position": 3965200,
+    "format": "Cheque",
+    "score": 0.00202638050082326,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3680284,
+    "source_row_position": 3683094,
+    "format": "Cheque",
+    "score": 0.0020019717580094572,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3933470,
+    "source_row_position": 3934249,
+    "format": "Cheque",
+    "score": 0.001920829434222054,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3079559,
+    "source_row_position": 3075907,
+    "format": "Credit Card",
+    "score": 0.001882987678305195,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3710264,
+    "source_row_position": 3713132,
+    "format": "Bitcoin",
+    "score": 0.0017695009774978648,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3180470,
+    "source_row_position": 3174662,
+    "format": "Credit Card",
+    "score": 0.0017249656285483772,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3243299,
+    "source_row_position": 3242501,
+    "format": "Cash",
+    "score": 0.001704460180285707,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3405222,
+    "source_row_position": 3408337,
+    "format": "Cheque",
+    "score": 0.0016751859479408526,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3488132,
+    "source_row_position": 3489312,
+    "format": "Cheque",
+    "score": 0.0016658096540115542,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3795199,
+    "source_row_position": 3805035,
+    "format": "Cheque",
+    "score": 0.0016602344331281401,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3533646,
+    "source_row_position": 3530593,
+    "format": "Cheque",
+    "score": 0.001627097185606784,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3331543,
+    "source_row_position": 3326582,
+    "format": "Cheque",
+    "score": 0.0016199899180634478,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3323730,
+    "source_row_position": 3324429,
+    "format": "Credit Card",
+    "score": 0.0016006942225597243,
+    "label": 1
+  },
+  {
+    "population": "validation",
+    "format_group": "non-ACH",
+    "event_time_position": 3897779,
+    "source_row_position": 3897098,
+    "format": "Cheque",
+    "score": 0.0015914417324450975,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 4893373,
+    "source_row_position": 4723750,
+    "format": "ACH",
+    "score": 0.09534367169899513,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5078179,
+    "source_row_position": 4958148,
+    "format": "ACH",
+    "score": 0.0952469363379299,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 4315136,
+    "source_row_position": 4315616,
+    "format": "ACH",
+    "score": 0.09518881359483775,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 4086500,
+    "source_row_position": 3332515,
+    "format": "ACH",
+    "score": 0.09506783552880743,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5077476,
+    "source_row_position": 4214963,
+    "format": "ACH",
+    "score": 0.09475121136024002,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5077442,
+    "source_row_position": 4389521,
+    "format": "ACH",
+    "score": 0.09430706577363304,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5078037,
+    "source_row_position": 5033987,
+    "format": "ACH",
+    "score": 0.09237133447287678,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5078114,
+    "source_row_position": 5011788,
+    "format": "ACH",
+    "score": 0.09164560871091289,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 4691945,
+    "source_row_position": 3625791,
+    "format": "ACH",
+    "score": 0.09135584983434397,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5077444,
+    "source_row_position": 4974363,
+    "format": "ACH",
+    "score": 0.09082526408333683,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5077954,
+    "source_row_position": 5034028,
+    "format": "ACH",
+    "score": 0.08986535607400553,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 4124511,
+    "source_row_position": 2548024,
+    "format": "ACH",
+    "score": 0.08961397794480556,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 4106826,
+    "source_row_position": 4102735,
+    "format": "ACH",
+    "score": 0.08903610328581421,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5078332,
+    "source_row_position": 4962228,
+    "format": "ACH",
+    "score": 0.08867215182624748,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5077565,
+    "source_row_position": 4510181,
+    "format": "ACH",
+    "score": 0.08837518296623757,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5077376,
+    "source_row_position": 5033923,
+    "format": "ACH",
+    "score": 0.08821905701891831,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5078112,
+    "source_row_position": 4974369,
+    "format": "ACH",
+    "score": 0.0881033649106156,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5077742,
+    "source_row_position": 4269469,
+    "format": "ACH",
+    "score": 0.08762692509269474,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 4890459,
+    "source_row_position": 2825568,
+    "format": "ACH",
+    "score": 0.08759825219152799,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5077775,
+    "source_row_position": 4529491,
+    "format": "ACH",
+    "score": 0.08757176209848698,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5077844,
+    "source_row_position": 5033940,
+    "format": "ACH",
+    "score": 0.08678716444707539,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5078192,
+    "source_row_position": 5011790,
+    "format": "ACH",
+    "score": 0.0866373649908423,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 4714239,
+    "source_row_position": 4723770,
+    "format": "ACH",
+    "score": 0.0858028549498736,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 5077403,
+    "source_row_position": 4790076,
+    "format": "ACH",
+    "score": 0.08522225481051988,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "ACH",
+    "event_time_position": 4124509,
+    "source_row_position": 2278946,
+    "format": "ACH",
+    "score": 0.0851093392171577,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4950590,
+    "source_row_position": 4951394,
+    "format": "Credit Card",
+    "score": 0.003923102486607437,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4982954,
+    "source_row_position": 4984928,
+    "format": "Cheque",
+    "score": 0.0034677719749998674,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4941650,
+    "source_row_position": 4942869,
+    "format": "Cheque",
+    "score": 0.0033247069192942997,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 5021838,
+    "source_row_position": 5024078,
+    "format": "Credit Card",
+    "score": 0.003305097616769638,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4975095,
+    "source_row_position": 4977104,
+    "format": "Credit Card",
+    "score": 0.0026846076475967435,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4819956,
+    "source_row_position": 4823245,
+    "format": "Credit Card",
+    "score": 0.0026634401157000004,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 5068729,
+    "source_row_position": 5070174,
+    "format": "Cash",
+    "score": 0.00258885775802441,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4157787,
+    "source_row_position": 4160692,
+    "format": "Credit Card",
+    "score": 0.0025832000790118183,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 5040131,
+    "source_row_position": 5039637,
+    "format": "Cheque",
+    "score": 0.0025069643954616907,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4171800,
+    "source_row_position": 4176251,
+    "format": "Credit Card",
+    "score": 0.0022369702675131883,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4116295,
+    "source_row_position": 4109631,
+    "format": "Credit Card",
+    "score": 0.0021423515351767113,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4080380,
+    "source_row_position": 4082106,
+    "format": "Credit Card",
+    "score": 0.0020944227956828437,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4402005,
+    "source_row_position": 4397101,
+    "format": "Cheque",
+    "score": 0.0019334596230950048,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4232727,
+    "source_row_position": 4231221,
+    "format": "Cheque",
+    "score": 0.0019256749479085197,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4404224,
+    "source_row_position": 4408885,
+    "format": "Cash",
+    "score": 0.0019243442156875843,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4575336,
+    "source_row_position": 4576535,
+    "format": "Cheque",
+    "score": 0.001902331957441402,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4668421,
+    "source_row_position": 4660449,
+    "format": "Credit Card",
+    "score": 0.0018752891469501624,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4644906,
+    "source_row_position": 4649869,
+    "format": "Cash",
+    "score": 0.0018352893930858878,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4624344,
+    "source_row_position": 4618615,
+    "format": "Cheque",
+    "score": 0.0018188707896141145,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4893309,
+    "source_row_position": 4894730,
+    "format": "Credit Card",
+    "score": 0.0017915927695604772,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4066976,
+    "source_row_position": 4065987,
+    "format": "Cheque",
+    "score": 0.0017536596023925012,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4339186,
+    "source_row_position": 4337607,
+    "format": "Cheque",
+    "score": 0.0017146037085011081,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4923533,
+    "source_row_position": 4925269,
+    "format": "Cheque",
+    "score": 0.0016913096628349373,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4650546,
+    "source_row_position": 4646837,
+    "format": "Cheque",
+    "score": 0.0016783317626256854,
+    "label": 1
+  },
+  {
+    "population": "historical_test",
+    "format_group": "non-ACH",
+    "event_time_position": 4591258,
+    "source_row_position": 4597087,
+    "format": "Credit Card",
+    "score": 0.001659748378645426,
+    "label": 1
+  }
+]

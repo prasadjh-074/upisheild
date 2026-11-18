@@ -1,0 +1,3 @@
+Expected refusal; exit code 1
+output directory already exists or cannot be inspected: reports/ml/phase3/generated_sample
+exit status 1

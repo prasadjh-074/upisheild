@@ -1,0 +1,48 @@
+{
+  "independent_evaluation_performed": false,
+  "available_qualifying_untouched_local_sources": 0,
+  "local_sources": [
+    {
+      "source": "HI-Small full known history",
+      "rows": 5078345,
+      "positives": 5177,
+      "prevalence": 0.0010194266045335635,
+      "accounts": 515088,
+      "schema": "11 raw fields; complete frozen 83-feature mapping",
+      "currency": "15 native currencies",
+      "time": "2022-09-01 through 2022-09-18; no supplied later extension",
+      "scenarios": "8 supplied types; every test type occurs in train",
+      "status": "already examined repeatedly; no independent confirmation"
+    },
+    {
+      "source": "LI-Small local raw/clean",
+      "rows": 6924049,
+      "positives": 3565,
+      "prevalence": 0.0005148721506736881,
+      "accounts": 705907,
+      "schema": "same 11 raw fields exist in Downloads; cleaned table alone loses context",
+      "currency": "raw currency fields exist; new frozen-model input mapping not executed",
+      "time": "2022-09-01 through 2022-09-17",
+      "scenarios": "same synthetic virtual-world family; overlap not independently cleared",
+      "status": "labels used in Nov5 confirmation/development; not untouched"
+    },
+    {
+      "source": "AMLSim bank_mixed v2.1 local benchmark",
+      "rows": 885744,
+      "positives": 807,
+      "prevalence": 0.0009110984663740314,
+      "accounts": 20000,
+      "schema": "local normalized table has 5 fields; currency/format/received-side contract not established",
+      "currency": "not present in normalized file; must not invent units/FX",
+      "time": "2017-01-01 to 2018-12-21 in prior normalization; coarse step convention",
+      "scenarios": "cycle, gather_scatter, scatter_gather; 100 configured attempts",
+      "status": "already used in Nov6 cross-generator study; not untouched"
+    }
+  ],
+  "reviewed_primary_sources": [
+    "https://github.com/IBM/AML-Data/blob/main/README.md",
+    "https://github.com/IBM/AMLSim/blob/master/paramFiles/schema.json",
+    "https://github.com/MITIBMxGraph/Elliptic2",
+    "https://arxiv.org/abs/2404.19109"
+  ]
+}

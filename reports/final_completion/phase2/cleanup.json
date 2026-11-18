@@ -1,0 +1,37 @@
+{
+  "test_API_processes_stopped": [
+    {
+      "pid": 99284,
+      "port": 28080
+    },
+    {
+      "pid": 1170,
+      "port": 28081
+    }
+  ],
+  "test_Redis_stopped": [
+    {
+      "port": 26379,
+      "pid": 99293,
+      "stopped": true
+    },
+    {
+      "port": 26380,
+      "already_stopped": true
+    }
+  ],
+  "existing_user_services": {
+    "16379": {
+      "listening_PIDs": [
+        "55697"
+      ],
+      "stopped_by_this_task": false
+    },
+    "18080": {
+      "listening_PIDs": [
+        "56453"
+      ],
+      "stopped_by_this_task": false
+    }
+  }
+}

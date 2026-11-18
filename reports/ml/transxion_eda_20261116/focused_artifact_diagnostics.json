@@ -1,0 +1,92 @@
+{
+  "amount_precision_CNY": [
+    {
+      "condition": "paid_off_0_01_native_grid",
+      "currency": "CNY",
+      "label": 0,
+      "population_rows": 2892256,
+      "rows_meeting_condition": 9280,
+      "fraction": 0.0032085679829171416
+    },
+    {
+      "condition": "paid_off_0_01_native_grid",
+      "currency": "CNY",
+      "label": 1,
+      "population_rows": 4641,
+      "rows_meeting_condition": 4641,
+      "fraction": 1.0
+    },
+    {
+      "condition": "received_off_0_01_native_grid",
+      "currency": "CNY",
+      "label": 0,
+      "population_rows": 2892256,
+      "rows_meeting_condition": 9280,
+      "fraction": 0.0032085679829171416
+    },
+    {
+      "condition": "received_off_0_01_native_grid",
+      "currency": "CNY",
+      "label": 1,
+      "population_rows": 4641,
+      "rows_meeting_condition": 4641,
+      "fraction": 1.0
+    }
+  ],
+  "endpoint_profile_kind": [
+    {
+      "side": "sender",
+      "profile_kind": "merchant",
+      "transactions": 5042,
+      "positive_labels": 1896,
+      "prevalence": 0.3760412534708449
+    },
+    {
+      "side": "sender",
+      "profile_kind": "person",
+      "transactions": 3024128,
+      "positive_labels": 2745,
+      "prevalence": 0.0009076996740878693
+    },
+    {
+      "side": "receiver",
+      "profile_kind": "merchant",
+      "transactions": 2263386,
+      "positive_labels": 1283,
+      "prevalence": 0.0005668498435529777
+    },
+    {
+      "side": "receiver",
+      "profile_kind": "person",
+      "transactions": 765784,
+      "positive_labels": 3358,
+      "prevalence": 0.004385048525432759
+    }
+  ],
+  "CNY_log_amount_pearson": {
+    "columns": [
+      "log1p paid CNY",
+      "log1p received CNY",
+      "Is Laundering"
+    ],
+    "matrix": [
+      [
+        1.0,
+        0.9959722945105672,
+        -0.0005666064482798097
+      ],
+      [
+        0.9959722945105672,
+        1.0,
+        -0.000381084308441729
+      ],
+      [
+        -0.0005666064482798099,
+        -0.000381084308441729,
+        0.9999999999999998
+      ]
+    ],
+    "rows": 2896897
+  },
+  "interpretation": "Post-EDA diagnostic; no model/feature selection. High merchant label prevalence and off-grid decimals may reflect generation or embedding mechanics, not real risk. Profile kind is static metadata, not an adjudicated label."
+}

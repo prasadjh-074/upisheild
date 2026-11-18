@@ -1,0 +1,5 @@
+work/
+__pycache__/
+*.joblib
+*.f32
+*.npy

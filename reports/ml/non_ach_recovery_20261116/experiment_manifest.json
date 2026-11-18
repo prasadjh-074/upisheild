@@ -1,0 +1,52 @@
+{
+  "created_unix": 1794852636.767549,
+  "branch": "experiment/non-ach-recovery-20261116",
+  "commit": "9db03188d86cbde2222172254ebded2060736443",
+  "splits": {
+    "train": [
+      0,
+      3046861
+    ],
+    "validation": [
+      3046861,
+      4062781
+    ],
+    "historical": [
+      4062781,
+      5078345
+    ]
+  },
+  "selection": "validation only; historical already examined, diagnostic only",
+  "thresholds": "per-format max validation F1 with>=20candidate support; separate precision10/50percent support20 audit; no-positive train/val formats ineligible",
+  "allocations": [
+    [
+      100,
+      0
+    ],
+    [
+      90,
+      10
+    ],
+    [
+      75,
+      25
+    ]
+  ],
+  "ACH_model": "frozen Phase4 cut0.09536953007773108",
+  "nonACH_controls": [
+    "frozen_Phase4",
+    "November16_ensemble"
+  ],
+  "queue": "first eligible arrivals; no unused-slot transfer;100individual alerts/day; interval starts empty,partial first day full quota",
+  "operational_gate": "validation nonACH>=3TP across>=2UTCdays; nonACH precision>=10%; totalTP>=100/0baseline; totalFP<=baseline; tie totalTP then fewerFP then lexical. Research gate only, not deployment permission.",
+  "max_new_fits": 2,
+  "training_gate": "only after audit establishes a supported missing representation signal; otherwise stop fits",
+  "prohibited": [
+    "production changes",
+    "review labels",
+    "review pilot",
+    "TransXion recreation",
+    "push",
+    "deploy"
+  ]
+}

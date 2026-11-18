@@ -1,0 +1,12 @@
+test_metric_population_and_confusion_counts_are_original (test_training.LeakageSafeTrainingTests.test_metric_population_and_confusion_counts_are_original) ... ok
+test_nonlinear_numeric_transform_does_not_learn_from_batch (test_training.LeakageSafeTrainingTests.test_nonlinear_numeric_transform_does_not_learn_from_batch) ... ok
+test_saved_categories_equal_training_vocabulary_with_unknown_buckets (test_training.LeakageSafeTrainingTests.test_saved_categories_equal_training_vocabulary_with_unknown_buckets) ... ok
+test_saved_preprocessing_excludes_identifiers_target_and_segments (test_training.LeakageSafeTrainingTests.test_saved_preprocessing_excludes_identifiers_target_and_segments) ... ok
+test_saved_scaler_matches_training_population_statistics (test_training.LeakageSafeTrainingTests.test_saved_scaler_matches_training_population_statistics) ... ok
+test_threshold_uses_validation_only_and_known_operating_point (test_training.LeakageSafeTrainingTests.test_threshold_uses_validation_only_and_known_operating_point) ... ok
+test_undersampling_stops_before_validation_and_keeps_every_train_positive (test_training.LeakageSafeTrainingTests.test_undersampling_stops_before_validation_and_keeps_every_train_positive) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.284s
+
+OK

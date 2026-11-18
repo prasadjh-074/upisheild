@@ -1,0 +1,29 @@
+{
+  "baseline": {
+    "elapsed_time_not_event_time": true,
+    "maximum_ms": 44.7285,
+    "p50_ms": 0.012666,
+    "p95_ms": 0.027959,
+    "p99_ms": 0.068667,
+    "samples": 178749,
+    "scope": "actual monotonic time from detector-call entry to candidate-object construction in instrumented Go experiment; includes snapshot/projection/DFS/predicate/cooldown/explanation; excludes pre-group expiration, raw/mapping I/O, graph insertion, CSV/API/Redis/browser and analyst work"
+  },
+  "coverage": {
+    "elapsed_time_not_event_time": true,
+    "maximum_ms": 26.244042,
+    "p50_ms": 0.004083,
+    "p95_ms": 0.0075,
+    "p99_ms": 0.014209,
+    "samples": 229085,
+    "scope": "actual monotonic time from detector-call entry to candidate-object construction in instrumented Go experiment; includes snapshot/projection/DFS/predicate/cooldown/explanation; excludes pre-group expiration, raw/mapping I/O, graph insertion, CSV/API/Redis/browser and analyst work"
+  },
+  "workload": {
+    "elapsed_time_not_event_time": true,
+    "maximum_ms": 6.103167,
+    "p50_ms": 0.024416,
+    "p95_ms": 0.062291,
+    "p99_ms": 0.198792,
+    "samples": 2712,
+    "scope": "actual monotonic time from detector-call entry to candidate-object construction in instrumented Go experiment; includes snapshot/projection/DFS/predicate/cooldown/explanation; excludes pre-group expiration, raw/mapping I/O, graph insertion, CSV/API/Redis/browser and analyst work"
+  }
+}

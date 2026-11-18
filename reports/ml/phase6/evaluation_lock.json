@@ -1,0 +1,32 @@
+{
+  "created_unix_time": 1794407673.5672388,
+  "all_experimental_thresholds_fixed_before_phase6_historical_scoring": true,
+  "historical_test_previously_examined": true,
+  "models": {
+    "B_no_format": {
+      "threshold": 0.06891379176057842,
+      "model_sha256": "712241993844cd7f457e532be8ff2a686f92f3f250f307f3f1714f6361b12d30"
+    },
+    "C_behaviour_graph": {
+      "threshold": 0.02802904545227848,
+      "model_sha256": "91e4b09a31796a9c86c8976909733d79276738f756ddb66fb7c10a7c80565d26"
+    },
+    "D_format_weighted": {
+      "threshold": 0.05501700493794496,
+      "model_sha256": "93fd2306abe4fcd81b97acf4347b20a3e0f683a8200e545fb3437048c1a5a808"
+    },
+    "E_ACH": {
+      "threshold": 0.10104651796604446,
+      "model_sha256": "8b22fdf93aba6661027e2828484fe15a6766337fb698d179774e0e77df043b61"
+    },
+    "E_Cheque": {
+      "threshold": 0.0002878751785254025,
+      "model_sha256": "e44f4a0ab4c8252f8af34bb5f574010e35de699f8a96b887b53dfa7e92d42d95"
+    },
+    "E_Credit_Card": {
+      "threshold": 0.0014901697614047268,
+      "model_sha256": "ab5a4e310c52c3e114fd6c6f13ea1fd8a8422614c98b56ed38f06e5c28399b33"
+    }
+  },
+  "frozen_threshold": 0.09536953007773108
+}

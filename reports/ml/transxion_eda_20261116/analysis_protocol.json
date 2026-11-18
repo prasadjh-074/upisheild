@@ -1,0 +1,20 @@
+{
+  "created_before_csv_download": true,
+  "recorded_utc": "2026-11-16T14:42:29.251831+00:00",
+  "dataset": "TransXion",
+  "pinned_commit": "d178307da56f28066ce043963e78cecc2026c625",
+  "purpose": "Full-label exploratory data analysis only; no model training, scoring, tuning or production edits",
+  "exposure_status": "Full downloaded ledger becomes development evidence; not an untouched external holdout",
+  "label_source": "Publisher-provided simulation labels only; no AI/reviewer outcomes added",
+  "ordering": "Retain raw source order; analytical views sort timestamp then original row; equal-time prior histories derived before group ingestion",
+  "currency_policy": "No pooled native-amount totals or invented FX; by-side currency summaries",
+  "EDA_scope": [
+    "schema/missing/duplicates/labels",
+    "class/format/currency/time",
+    "amount distributions",
+    "causal account activity/recency/repeated pairs",
+    "entity profiles and potential shortcuts",
+    "IBM row-overlap and contract compatibility"
+  ],
+  "benchmark_claim": "Publisher counts are hypotheses to reconcile, not assumed file facts"
+}

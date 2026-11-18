@@ -1,0 +1,12 @@
+{
+  "names": [
+    "ACH",
+    "Bitcoin",
+    "Cash",
+    "Cheque",
+    "Credit Card",
+    "Reinvestment",
+    "Wire"
+  ],
+  "ACH_code": 0
+}

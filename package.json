@@ -1,0 +1,20 @@
+{
+  "name": "upishield-console",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p frontend/tsconfig.json && node scripts/build-research-snapshot.mjs && node scripts/vendor-frontend.mjs",
+    "test": "node --test frontend/tests/*.test.mjs && node experimental/completionphase3/test_dashboard.mjs",
+    "test:browser": "playwright test -c frontend/playwright.config.mjs",
+    "check": "tsc -p frontend/tsconfig.json --noEmit && node --check internal/api/static/dashboard.js && node --check internal/api/static/app.js && node --check internal/api/static/views.js"
+  },
+  "dependencies": {
+    "cytoscape": "3.35.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "prettier": "3.10.1",
+    "typescript": "7.0.2"
+  }
+}

@@ -1,0 +1,8 @@
+test_default_drops_remain_in_denominator (test_evidence.EvidenceTests.test_default_drops_remain_in_denominator) ... ok
+test_fixture_warmup_and_id_safety_accounting (test_evidence.EvidenceTests.test_fixture_warmup_and_id_safety_accounting) ... ok
+test_semantic_versions_not_parsed_as_latency (test_evidence.EvidenceTests.test_semantic_versions_not_parsed_as_latency) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.012s
+
+OK

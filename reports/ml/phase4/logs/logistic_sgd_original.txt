@@ -1,0 +1,9 @@
+{
+  "name": "logistic_sgd_original",
+  "fit_seconds": 13.45677404201706,
+  "validation_ap": 0.2054916102028516,
+  "precision": 0.44041450777202074,
+  "recall": 0.23545706371191136,
+  "f1": 0.30685920577617326,
+  "warnings": []
+}

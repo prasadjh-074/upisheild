@@ -1,0 +1,117 @@
+{
+  "selected_model": "lgb_original",
+  "selection_policy": "highest validation AP, then validation F1, then lower fit seconds; no historical-test inspection before lock",
+  "validation_only": true,
+  "threshold_policy": "validation maximum F1 with >=50 candidate transactions; ties higher recall then lower threshold; aspirational goals reported separately",
+  "selected_threshold": 0.09536953007773108,
+  "evaluated_candidates": [
+    "logreg_weighted_under100",
+    "rf_balanced_under100",
+    "xgb_original",
+    "xgb_weight10",
+    "lgb_original",
+    "lgb_weight10",
+    "lgb_under100",
+    "logistic_sgd_original",
+    "logistic_sgd_weighted_original",
+    "lgb_ablation_basic",
+    "lgb_ablation_basic_temporal",
+    "lgb_ablation_basic_graph",
+    "lgb_ablation_basic_currency"
+  ],
+  "validation_ranking": [
+    {
+      "name": "lgb_original",
+      "fit_seconds": 126.69141479200334,
+      "worker_peak_rss_bytes": 3958882304,
+      "validation_ap": 0.46596636273759295,
+      "validation_f1": 0.5163434903047092
+    },
+    {
+      "name": "xgb_original",
+      "fit_seconds": 186.86311229201965,
+      "worker_peak_rss_bytes": 3626745856,
+      "validation_ap": 0.43773935243202783,
+      "validation_f1": 0.5060878771836951
+    },
+    {
+      "name": "lgb_weight10",
+      "fit_seconds": 133.40672245799215,
+      "worker_peak_rss_bytes": 3787653120,
+      "validation_ap": 0.4313813436868444,
+      "validation_f1": 0.496929089893914
+    },
+    {
+      "name": "lgb_under100",
+      "fit_seconds": 37.66417604201706,
+      "worker_peak_rss_bytes": 3018096640,
+      "validation_ap": 0.4201256151850924,
+      "validation_f1": 0.4896358543417367
+    },
+    {
+      "name": "xgb_weight10",
+      "fit_seconds": 180.90315641698544,
+      "worker_peak_rss_bytes": 3809001472,
+      "validation_ap": 0.406598706982917,
+      "validation_f1": 0.4751203852327448
+    },
+    {
+      "name": "lgb_ablation_basic_graph",
+      "fit_seconds": 44.397087584016845,
+      "worker_peak_rss_bytes": 4503879680,
+      "validation_ap": 0.3099376926732941,
+      "validation_f1": 0.35241413638626184
+    },
+    {
+      "name": "lgb_ablation_basic_currency",
+      "fit_seconds": 48.104532124998514,
+      "worker_peak_rss_bytes": 4436525056,
+      "validation_ap": 0.2953830028892875,
+      "validation_f1": 0.37152953054013127
+    },
+    {
+      "name": "rf_balanced_under100",
+      "fit_seconds": 14.317692874989007,
+      "worker_peak_rss_bytes": 2803220480,
+      "validation_ap": 0.250617323939046,
+      "validation_f1": 0.3562700964630225
+    },
+    {
+      "name": "lgb_ablation_basic_temporal",
+      "fit_seconds": 69.80384837501333,
+      "worker_peak_rss_bytes": 4346740736,
+      "validation_ap": 0.2087338680043368,
+      "validation_f1": 0.2836230558096981
+    },
+    {
+      "name": "logistic_sgd_original",
+      "fit_seconds": 13.45677404201706,
+      "worker_peak_rss_bytes": 2734604288,
+      "validation_ap": 0.2054916102028516,
+      "validation_f1": 0.30685920577617326
+    },
+    {
+      "name": "logreg_weighted_under100",
+      "fit_seconds": 55.22609862498939,
+      "worker_peak_rss_bytes": 2663596032,
+      "validation_ap": 0.15175414737696008,
+      "validation_f1": 0.24369747899159663
+    },
+    {
+      "name": "lgb_ablation_basic",
+      "fit_seconds": 6.665822374983691,
+      "worker_peak_rss_bytes": 4035690496,
+      "validation_ap": 0.05003709582164229,
+      "validation_f1": 0.14107883817427386
+    },
+    {
+      "name": "logistic_sgd_weighted_original",
+      "fit_seconds": 51.68570187501609,
+      "worker_peak_rss_bytes": 2687074304,
+      "validation_ap": 0.015773614797483942,
+      "validation_f1": 0.03364552180072407
+    }
+  ],
+  "historical_test_predictions_available_at_lock": false,
+  "created_unix_time": 1794404644.7487628
+}

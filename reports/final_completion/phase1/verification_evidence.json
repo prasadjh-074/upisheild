@@ -1,0 +1,80 @@
+{
+  "branch": "completion/core-phase1-20261111",
+  "synopsis_path": "/Users/prasadhemadri99/Downloads/UPIShield_Synopsis.pdf",
+  "synopsis_sha256": "47aeee15e5965670250d9c20b51ff4d205d0dd524046f81d88ea535700cabc03",
+  "rows": 5078345,
+  "timestamp_groups": 15018,
+  "semantic_replay_metrics_identical": true,
+  "byte_identical_flag_file_hashes": {
+    "streaming_flags.csv": "aa0eb101bc2ce8e2f4f01fe3d79379dfdb9a8cd9b8330ffcf134e24cd3a1d643",
+    "daily_batch_flags.csv": "3e1ab1751c82358866c2540ab1b9c1978b7d23f84e1756c7484793a7b739a814",
+    "weekly_batch_flags.csv": "0dbd701b7d366089905566aa5a917d01b53583ae4db709989d9eead8bdc09077"
+  },
+  "protected_file_count": 248,
+  "protected_hashes_unchanged": true,
+  "release_files": {
+    "ml/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time_v2/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time_v3/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    }
+  },
+  "go_test_cases": {
+    "run": 124,
+    "output": 260,
+    "pass": 120,
+    "skip": 4
+  },
+  "python_tests_passed": 49,
+  "race_tests_passed_packages": 4,
+  "native_resources": {
+    "1": {
+      "peak_os_rss_bytes": 1655308288,
+      "full_process_wall_seconds": 19.98,
+      "full_wall_rows_per_second": 254171.42142142143,
+      "scope": "native compiled batchsim process including raw loading, alignment, shared detector replay, 3 outputs/evaluators and hash verification; not live API latency"
+    },
+    "2": {
+      "peak_os_rss_bytes": 1649229824,
+      "full_process_wall_seconds": 19.2,
+      "full_wall_rows_per_second": 264497.1354166667,
+      "scope": "native compiled batchsim process including raw loading, alignment, shared detector replay, 3 outputs/evaluators and hash verification; not live API latency"
+    }
+  },
+  "binary_sha256": "38f32b6477ccab5cf501d4b9a40c3b28400e19822a23002871f70d711c4d8c57",
+  "source_hashes": {
+    "internal/graph/newgraph.go": "a391a219f7f0164887e58cdb8ecaeb9ea207b621e88a7ee7f816f3ec22591131",
+    "internal/detectors/cycles.go": "e110630deb750d603948f42b7453c8484ea28b834d49ef4393d40cfb82955f29",
+    "internal/detectors/rules.go": "1f15fc5711c1dbc7c22b0a13feb0bb90da2419d7247f82ab6b545c9bddc8fecc",
+    "internal/batchsim/simulator.go": "ee40f2f3f285ad31d5004c5dd5e48112af6c18452c4704eb27b9a37a45d876e7",
+    "internal/batchsim/currency.go": "4c0ab328f4b4fa977d4736ff4ab273347de6812f192f92d0db6ef5d5b3b298db",
+    "internal/batchsim/currency_test.go": "11c6c3a011728b245840eb021848fac187fdf75bb9d306c017cebfd7cb8e3f31",
+    "cmd/batchsim/main.go": "69299a765bb870af352e07513a8dad055041c03c74ad03461aeb9fe531b57652",
+    "cmd/replayer/main.go": "4fe9ae54d2959112515cad4c3ac9d8e3971a844597b92027ea7a628b12cea780",
+    "internal/replayer/replayer.go": "3593ba8febde8c5bc5b2327c6fb6c46410c4d9c960455210d5a68ee1764c11fe",
+    "internal/replayer/replayer_test.go": "2310257b127411c5435362e2c195e5ac1a9a946d29a32c302f05fcb84623e543",
+    "internal/graph/currency_zero_state_test.go": "f92165733647e1440ab2a7449cf0ce65777fabf18418568c8e516a72dc47482f"
+  },
+  "failed_attempts_preserved": [
+    "failed_run_float_alignment/console.txt"
+  ],
+  "intermediate_runs_not_final_evidence": [
+    "intermediate_run_before_edge_hardening/",
+    "pre_zero_reset_run1/",
+    "pre_zero_reset_run2/"
+  ],
+  "production_deployment": false,
+  "model_training": false,
+  "github_push": false
+}

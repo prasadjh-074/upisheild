@@ -1,0 +1,589 @@
+{
+  "selected_model": "lgb_original",
+  "selection_locked_before_analysis": true,
+  "context_groups": {
+    "PaymentFormat": [
+      {
+        "value": "ACH",
+        "rows": 139209,
+        "positives": 1653,
+        "prevalence": 0.011874232269465336,
+        "tp": 907,
+        "fp": 449,
+        "fn": 746,
+        "precision": 0.6688790560471977,
+        "recall": 0.5486993345432547
+      },
+      {
+        "value": "Bitcoin",
+        "rows": 28779,
+        "positives": 13,
+        "prevalence": 0.0004517182667917579,
+        "tp": 0,
+        "fp": 0,
+        "fn": 13,
+        "precision": null,
+        "recall": 0.0
+      },
+      {
+        "value": "Cash",
+        "rows": 108580,
+        "positives": 22,
+        "prevalence": 0.00020261558298029103,
+        "tp": 0,
+        "fp": 0,
+        "fn": 22,
+        "precision": null,
+        "recall": 0.0
+      },
+      {
+        "value": "Cheque",
+        "rows": 411289,
+        "positives": 71,
+        "prevalence": 0.00017262800609790197,
+        "tp": 0,
+        "fp": 0,
+        "fn": 71,
+        "precision": null,
+        "recall": 0.0
+      },
+      {
+        "value": "Credit Card",
+        "rows": 291457,
+        "positives": 38,
+        "prevalence": 0.00013037943847634472,
+        "tp": 0,
+        "fp": 0,
+        "fn": 38,
+        "precision": null,
+        "recall": 0.0
+      },
+      {
+        "value": "Wire",
+        "rows": 36250,
+        "positives": 0,
+        "prevalence": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null
+      }
+    ],
+    "PaymentCurrency": [
+      {
+        "value": "Australian Dollar",
+        "rows": 27285,
+        "positives": 46,
+        "prevalence": 0.0016859080080630384,
+        "tp": 24,
+        "fp": 5,
+        "fn": 22,
+        "precision": 0.8275862068965517,
+        "recall": 0.5217391304347826
+      },
+      {
+        "value": "Bitcoin",
+        "rows": 28773,
+        "positives": 13,
+        "prevalence": 0.0004518124630730198,
+        "tp": 0,
+        "fp": 0,
+        "fn": 13,
+        "precision": null,
+        "recall": 0.0
+      },
+      {
+        "value": "Brazil Real",
+        "rows": 14260,
+        "positives": 18,
+        "prevalence": 0.0012622720897615708,
+        "tp": 11,
+        "fp": 2,
+        "fn": 7,
+        "precision": 0.8461538461538461,
+        "recall": 0.6111111111111112
+      },
+      {
+        "value": "Canadian Dollar",
+        "rows": 28300,
+        "positives": 33,
+        "prevalence": 0.0011660777385159012,
+        "tp": 12,
+        "fp": 6,
+        "fn": 21,
+        "precision": 0.6666666666666666,
+        "recall": 0.36363636363636365
+      },
+      {
+        "value": "Euro",
+        "rows": 233268,
+        "positives": 477,
+        "prevalence": 0.002044858274602603,
+        "tp": 230,
+        "fp": 77,
+        "fn": 247,
+        "precision": 0.749185667752443,
+        "recall": 0.48218029350104824
+      },
+      {
+        "value": "Mexican Peso",
+        "rows": 21833,
+        "positives": 38,
+        "prevalence": 0.001740484587550955,
+        "tp": 17,
+        "fp": 8,
+        "fn": 21,
+        "precision": 0.68,
+        "recall": 0.4473684210526316
+      },
+      {
+        "value": "Ruble",
+        "rows": 31263,
+        "positives": 40,
+        "prevalence": 0.0012794677414195695,
+        "tp": 19,
+        "fp": 23,
+        "fn": 21,
+        "precision": 0.4523809523809524,
+        "recall": 0.475
+      },
+      {
+        "value": "Rupee",
+        "rows": 38101,
+        "positives": 43,
+        "prevalence": 0.001128579302380515,
+        "tp": 24,
+        "fp": 22,
+        "fn": 19,
+        "precision": 0.5217391304347826,
+        "recall": 0.5581395348837209
+      },
+      {
+        "value": "Saudi Riyal",
+        "rows": 17878,
+        "positives": 160,
+        "prevalence": 0.00894954692918671,
+        "tp": 99,
+        "fp": 59,
+        "fn": 61,
+        "precision": 0.6265822784810127,
+        "recall": 0.61875
+      },
+      {
+        "value": "Shekel",
+        "rows": 38424,
+        "positives": 23,
+        "prevalence": 0.0005985842181969603,
+        "tp": 8,
+        "fp": 15,
+        "fn": 15,
+        "precision": 0.34782608695652173,
+        "recall": 0.34782608695652173
+      },
+      {
+        "value": "Swiss Franc",
+        "rows": 46696,
+        "positives": 67,
+        "prevalence": 0.0014348124036320028,
+        "tp": 34,
+        "fp": 8,
+        "fn": 33,
+        "precision": 0.8095238095238095,
+        "recall": 0.5074626865671642
+      },
+      {
+        "value": "UK Pound",
+        "rows": 36276,
+        "positives": 37,
+        "prevalence": 0.001019958099018635,
+        "tp": 14,
+        "fp": 9,
+        "fn": 23,
+        "precision": 0.6086956521739131,
+        "recall": 0.3783783783783784
+      },
+      {
+        "value": "US Dollar",
+        "rows": 379733,
+        "positives": 672,
+        "prevalence": 0.0017696644747756977,
+        "tp": 341,
+        "fp": 157,
+        "fn": 331,
+        "precision": 0.6847389558232931,
+        "recall": 0.5074404761904762
+      },
+      {
+        "value": "Yen",
+        "rows": 30971,
+        "positives": 77,
+        "prevalence": 0.002486196764715379,
+        "tp": 45,
+        "fp": 26,
+        "fn": 32,
+        "precision": 0.6338028169014085,
+        "recall": 0.5844155844155844
+      },
+      {
+        "value": "Yuan",
+        "rows": 42503,
+        "positives": 53,
+        "prevalence": 0.001246970802061031,
+        "tp": 29,
+        "fp": 32,
+        "fn": 24,
+        "precision": 0.47540983606557374,
+        "recall": 0.5471698113207547
+      }
+    ]
+  },
+  "entity_generalization": [
+    {
+      "group": "both_endpoints_seen_in_train",
+      "rows": 1013445,
+      "positives": 1727,
+      "tp": 872,
+      "fp": 446,
+      "fn": 855,
+      "precision": 0.661608497723824,
+      "recall": 0.5049218297625941
+    },
+    {
+      "group": "at_least_one_endpoint_unseen_in_train",
+      "rows": 2119,
+      "positives": 70,
+      "tp": 35,
+      "fp": 3,
+      "fn": 35,
+      "precision": 0.9210526315789473,
+      "recall": 0.5
+    }
+  ],
+  "samples": {
+    "false_positive": [
+      {
+        "event_time_position": 4858337,
+        "source_row_position": 4862878,
+        "timestamp": 1662766560,
+        "score": 0.8627904762283373,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 5077622,
+        "source_row_position": 4888005,
+        "timestamp": 1662936120,
+        "score": 0.8266389955943675,
+        "label": 0,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 5078019,
+        "source_row_position": 4723779,
+        "timestamp": 1663073400,
+        "score": 0.7756736983917458,
+        "label": 0,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 4296461,
+        "source_row_position": 4297846,
+        "timestamp": 1662690660,
+        "score": 0.7333581108092286,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 5078169,
+        "source_row_position": 4510208,
+        "timestamp": 1663160640,
+        "score": 0.729900742457155,
+        "label": 0,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 4436050,
+        "source_row_position": 4442904,
+        "timestamp": 1662709500,
+        "score": 0.7133741176935272,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 4776574,
+        "source_row_position": 4781966,
+        "timestamp": 1662755400,
+        "score": 0.6954480022072771,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 4849041,
+        "source_row_position": 4852988,
+        "timestamp": 1662765300,
+        "score": 0.6936705652868251,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 4351975,
+        "source_row_position": 4352112,
+        "timestamp": 1662698220,
+        "score": 0.6933113318310294,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 4469556,
+        "source_row_position": 4474489,
+        "timestamp": 1662714000,
+        "score": 0.6812158951072297,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 5077860,
+        "source_row_position": 5033927,
+        "timestamp": 1663004580,
+        "score": 0.6587021806724537,
+        "label": 0,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 4805339,
+        "source_row_position": 4810613,
+        "timestamp": 1662759360,
+        "score": 0.6506985805717395,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 5021700,
+        "source_row_position": 5023581,
+        "timestamp": 1662829380,
+        "score": 0.6467074254871302,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 4858218,
+        "source_row_position": 4859742,
+        "timestamp": 1662766560,
+        "score": 0.6203958461714129,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 4260089,
+        "source_row_position": 4269384,
+        "timestamp": 1662685740,
+        "score": 0.5865696713894782,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 4538089,
+        "source_row_position": 4539303,
+        "timestamp": 1662723240,
+        "score": 0.5827801471578271,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 4807629,
+        "source_row_position": 4812632,
+        "timestamp": 1662759660,
+        "score": 0.5810624813390881,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 4070126,
+        "source_row_position": 4073880,
+        "timestamp": 1662654900,
+        "score": 0.5803754705950609,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 4777394,
+        "source_row_position": 4779333,
+        "timestamp": 1662755520,
+        "score": 0.5752747112082931,
+        "label": 0,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 4186587,
+        "source_row_position": 4188360,
+        "timestamp": 1662676440,
+        "score": 0.5727931019001522,
+        "label": 0,
+        "segment": "ordinary"
+      }
+    ],
+    "false_negative": [
+      {
+        "event_time_position": 4893373,
+        "source_row_position": 4723750,
+        "timestamp": 1662772380,
+        "score": 0.09534367169899513,
+        "label": 1,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 5078179,
+        "source_row_position": 4958148,
+        "timestamp": 1663165440,
+        "score": 0.0952469363379299,
+        "label": 1,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 4315136,
+        "source_row_position": 4315616,
+        "timestamp": 1662693180,
+        "score": 0.09518881359483775,
+        "label": 1,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 4086500,
+        "source_row_position": 3332515,
+        "timestamp": 1662657960,
+        "score": 0.09506783552880743,
+        "label": 1,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 5077476,
+        "source_row_position": 4214963,
+        "timestamp": 1662906180,
+        "score": 0.09475121136024002,
+        "label": 1,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 5077442,
+        "source_row_position": 4389521,
+        "timestamp": 1662903240,
+        "score": 0.09430706577363304,
+        "label": 1,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 5078037,
+        "source_row_position": 5033987,
+        "timestamp": 1663077060,
+        "score": 0.09237133447287678,
+        "label": 1,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 5078114,
+        "source_row_position": 5011788,
+        "timestamp": 1663130400,
+        "score": 0.09164560871091289,
+        "label": 1,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 4691945,
+        "source_row_position": 3625791,
+        "timestamp": 1662744060,
+        "score": 0.09135584983434397,
+        "label": 1,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 5077444,
+        "source_row_position": 4974363,
+        "timestamp": 1662903240,
+        "score": 0.09082526408333683,
+        "label": 1,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 5077954,
+        "source_row_position": 5034028,
+        "timestamp": 1663049760,
+        "score": 0.08986535607400553,
+        "label": 1,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 4124511,
+        "source_row_position": 2548024,
+        "timestamp": 1662664920,
+        "score": 0.08961397794480556,
+        "label": 1,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 4106826,
+        "source_row_position": 4102735,
+        "timestamp": 1662661620,
+        "score": 0.08903610328581421,
+        "label": 1,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 5078332,
+        "source_row_position": 4962228,
+        "timestamp": 1663438200,
+        "score": 0.08867215182624748,
+        "label": 1,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 5077565,
+        "source_row_position": 4510181,
+        "timestamp": 1662920040,
+        "score": 0.08837518296623757,
+        "label": 1,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 5077376,
+        "source_row_position": 5033923,
+        "timestamp": 1662895020,
+        "score": 0.08821905701891831,
+        "label": 1,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 5078112,
+        "source_row_position": 4974369,
+        "timestamp": 1663124520,
+        "score": 0.0881033649106156,
+        "label": 1,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 5077742,
+        "source_row_position": 4269469,
+        "timestamp": 1662980520,
+        "score": 0.08762692509269474,
+        "label": 1,
+        "segment": "sparse_tail"
+      },
+      {
+        "event_time_position": 4890459,
+        "source_row_position": 2825568,
+        "timestamp": 1662771120,
+        "score": 0.08759825219152799,
+        "label": 1,
+        "segment": "ordinary"
+      },
+      {
+        "event_time_position": 5077775,
+        "source_row_position": 4529491,
+        "timestamp": 1662986700,
+        "score": 0.08757176209848698,
+        "label": 1,
+        "segment": "sparse_tail"
+      }
+    ]
+  }
+}

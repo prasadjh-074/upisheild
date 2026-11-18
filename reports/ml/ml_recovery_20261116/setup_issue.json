@@ -1,0 +1,17 @@
+{
+  "issue": "Initial coordinator filename select.py shadowed the Python standard library select module during import",
+  "effect": "Coordinator exited before starting any additional fits; first independent worker continued",
+  "repair": "Renamed new experimental helper to selection_lock.py; existing production code unchanged",
+  "failed_model_fits_from_issue": 0,
+  "categorical_preflight_repair": {
+    "issue": "Native categorical vocabulary dictionary order differed from category-code column order",
+    "repair": "Use explicit category contract names; add order and malformed-contract regression tests",
+    "timing": "Before CatBoost fitting; no fitted results affected"
+  },
+  "preservation_check_repair": {
+    "issue": "Initial deletion checker classified retained aggregate EDA tables as deleted raw data",
+    "repair": "Match the three removed raw CSV filenames from the deletion record; retain authorized summary tables",
+    "raw_dataset_redownloaded": false,
+    "initial_evidence": "verification_initial_aggregate_misclassification.json"
+  }
+}

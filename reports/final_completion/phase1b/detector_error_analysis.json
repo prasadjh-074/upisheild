@@ -1,0 +1,3192 @@
+{
+  "populations": "training and validation only; historical labels not used for tuning",
+  "detectors": [
+    {
+      "candidate_records": 80115,
+      "unique_flagged_transactions": 80042,
+      "transaction_tp": 110,
+      "transaction_fp": 79932,
+      "transaction_precision": 0.0013742785037855127,
+      "transaction_recall": 0.047888550282977796,
+      "transaction_f1": 0.0026718808826922845,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 832,
+      "accounts_with_positive_labeled_candidate": 17,
+      "candidate_record_tp": 110,
+      "candidate_record_fp": 80005,
+      "account_guilt_precision": null,
+      "case_precision": null,
+      "population": "train",
+      "detector": "fan_in",
+      "unique_positive_transaction_contribution": 0
+    },
+    {
+      "candidate_records": 97225,
+      "unique_flagged_transactions": 96857,
+      "transaction_tp": 119,
+      "transaction_fp": 96738,
+      "transaction_precision": 0.0012286153814386157,
+      "transaction_recall": 0.05180670439703962,
+      "transaction_f1": 0.0024003065937834075,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 5565,
+      "accounts_with_positive_labeled_candidate": 26,
+      "candidate_record_tp": 119,
+      "candidate_record_fp": 97106,
+      "account_guilt_precision": null,
+      "case_precision": null,
+      "population": "train",
+      "detector": "fan_out",
+      "unique_positive_transaction_contribution": 0
+    },
+    {
+      "candidate_records": 17653,
+      "unique_flagged_transactions": 17609,
+      "transaction_tp": 14,
+      "transaction_fp": 17595,
+      "transaction_precision": 0.0007950479868249191,
+      "transaction_recall": 0.0060949063996517195,
+      "transaction_f1": 0.0014066110720385814,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 5165,
+      "accounts_with_positive_labeled_candidate": 12,
+      "candidate_record_tp": 14,
+      "candidate_record_fp": 17639,
+      "account_guilt_precision": null,
+      "case_precision": null,
+      "population": "train",
+      "detector": "pass_through",
+      "unique_positive_transaction_contribution": 0
+    },
+    {
+      "candidate_records": 468,
+      "unique_flagged_transactions": 468,
+      "transaction_tp": 3,
+      "transaction_fp": 465,
+      "transaction_precision": 0.00641025641025641,
+      "transaction_recall": 0.00130605137135394,
+      "transaction_f1": 0.00216998191681736,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 231,
+      "accounts_with_positive_labeled_candidate": 3,
+      "candidate_record_tp": 3,
+      "candidate_record_fp": 465,
+      "account_guilt_precision": null,
+      "case_precision": null,
+      "population": "train",
+      "detector": "chains",
+      "unique_positive_transaction_contribution": 3
+    },
+    {
+      "candidate_records": 11,
+      "unique_flagged_transactions": 11,
+      "transaction_tp": 4,
+      "transaction_fp": 7,
+      "transaction_precision": 0.36363636363636365,
+      "transaction_recall": 0.0017414018284719198,
+      "transaction_f1": 0.0034662045060658577,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 10,
+      "accounts_with_positive_labeled_candidate": 3,
+      "candidate_record_tp": 4,
+      "candidate_record_fp": 7,
+      "account_guilt_precision": null,
+      "case_precision": null,
+      "population": "train",
+      "detector": "cycles",
+      "unique_positive_transaction_contribution": 4
+    },
+    {
+      "candidate_records": 807,
+      "unique_flagged_transactions": 807,
+      "transaction_tp": 8,
+      "transaction_fp": 799,
+      "transaction_precision": 0.009913258983890954,
+      "transaction_recall": 0.007386888273314866,
+      "transaction_f1": 0.008465608465608466,
+      "population_rows": 1015920,
+      "population_positives": 1083,
+      "unique_accounts": 270,
+      "accounts_with_positive_labeled_candidate": 8,
+      "candidate_record_tp": 8,
+      "candidate_record_fp": 799,
+      "account_guilt_precision": null,
+      "case_precision": null,
+      "population": "validation",
+      "detector": "fan_in",
+      "unique_positive_transaction_contribution": 0
+    },
+    {
+      "candidate_records": 8329,
+      "unique_flagged_transactions": 8319,
+      "transaction_tp": 17,
+      "transaction_fp": 8302,
+      "transaction_precision": 0.002043514845534319,
+      "transaction_recall": 0.01569713758079409,
+      "transaction_f1": 0.003616251861306105,
+      "population_rows": 1015920,
+      "population_positives": 1083,
+      "unique_accounts": 2213,
+      "accounts_with_positive_labeled_candidate": 14,
+      "candidate_record_tp": 17,
+      "candidate_record_fp": 8312,
+      "account_guilt_precision": null,
+      "case_precision": null,
+      "population": "validation",
+      "detector": "fan_out",
+      "unique_positive_transaction_contribution": 0
+    },
+    {
+      "candidate_records": 7745,
+      "unique_flagged_transactions": 7735,
+      "transaction_tp": 9,
+      "transaction_fp": 7726,
+      "transaction_precision": 0.0011635423400129282,
+      "transaction_recall": 0.008310249307479225,
+      "transaction_f1": 0.0020412792016330232,
+      "population_rows": 1015920,
+      "population_positives": 1083,
+      "unique_accounts": 2104,
+      "accounts_with_positive_labeled_candidate": 8,
+      "candidate_record_tp": 9,
+      "candidate_record_fp": 7736,
+      "account_guilt_precision": null,
+      "case_precision": null,
+      "population": "validation",
+      "detector": "pass_through",
+      "unique_positive_transaction_contribution": 0
+    },
+    {
+      "candidate_records": 218,
+      "unique_flagged_transactions": 218,
+      "transaction_tp": 0,
+      "transaction_fp": 218,
+      "transaction_precision": 0.0,
+      "transaction_recall": 0.0,
+      "transaction_f1": 0.0,
+      "population_rows": 1015920,
+      "population_positives": 1083,
+      "unique_accounts": 98,
+      "accounts_with_positive_labeled_candidate": 0,
+      "candidate_record_tp": 0,
+      "candidate_record_fp": 218,
+      "account_guilt_precision": null,
+      "case_precision": null,
+      "population": "validation",
+      "detector": "chains",
+      "unique_positive_transaction_contribution": 0
+    },
+    {
+      "candidate_records": 7,
+      "unique_flagged_transactions": 7,
+      "transaction_tp": 2,
+      "transaction_fp": 5,
+      "transaction_precision": 0.2857142857142857,
+      "transaction_recall": 0.0018467220683287165,
+      "transaction_f1": 0.003669724770642202,
+      "population_rows": 1015920,
+      "population_positives": 1083,
+      "unique_accounts": 7,
+      "accounts_with_positive_labeled_candidate": 2,
+      "candidate_record_tp": 2,
+      "candidate_record_fp": 5,
+      "account_guilt_precision": null,
+      "case_precision": null,
+      "population": "validation",
+      "detector": "cycles",
+      "unique_positive_transaction_contribution": 1
+    }
+  ],
+  "overlaps": [
+    {
+      "population": "train",
+      "families": [
+        "fan_in",
+        "fan_out"
+      ],
+      "candidate_records": 79803,
+      "unique_flagged_transactions": 79743,
+      "transaction_tp": 107,
+      "transaction_fp": 79636,
+      "transaction_precision": 0.0013418105664447036,
+      "transaction_recall": 0.04658249891162386,
+      "transaction_f1": 0.0026084836665041444,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 671,
+      "accounts_with_positive_labeled_candidate": 15,
+      "candidate_record_tp": 107,
+      "candidate_record_fp": 79696,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    {
+      "population": "train",
+      "families": [
+        "fan_in",
+        "pass_through"
+      ],
+      "candidate_records": 232,
+      "unique_flagged_transactions": 232,
+      "transaction_tp": 2,
+      "transaction_fp": 230,
+      "transaction_precision": 0.008620689655172414,
+      "transaction_recall": 0.0008707009142359599,
+      "transaction_f1": 0.0015816528272044287,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 146,
+      "accounts_with_positive_labeled_candidate": 2,
+      "candidate_record_tp": 2,
+      "candidate_record_fp": 230,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    {
+      "population": "train",
+      "families": [
+        "fan_out",
+        "pass_through"
+      ],
+      "candidate_records": 17341,
+      "unique_flagged_transactions": 17298,
+      "transaction_tp": 11,
+      "transaction_fp": 17287,
+      "transaction_precision": 0.0006359116660885651,
+      "transaction_recall": 0.00478885502829778,
+      "transaction_f1": 0.0011227353916815515,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 5016,
+      "accounts_with_positive_labeled_candidate": 10,
+      "candidate_record_tp": 11,
+      "candidate_record_fp": 17330,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    {
+      "population": "train",
+      "families": [
+        "fan_in",
+        "fan_out",
+        "pass_through"
+      ],
+      "candidate_records": 79,
+      "unique_flagged_transactions": 79,
+      "transaction_tp": 1,
+      "transaction_fp": 78,
+      "transaction_precision": 0.012658227848101266,
+      "transaction_recall": 0.00043535045711797995,
+      "transaction_f1": 0.0008417508417508417,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 49,
+      "accounts_with_positive_labeled_candidate": 1,
+      "candidate_record_tp": 1,
+      "candidate_record_fp": 78,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    {
+      "population": "train",
+      "families": [
+        "chains"
+      ],
+      "candidate_records": 466,
+      "unique_flagged_transactions": 466,
+      "transaction_tp": 3,
+      "transaction_fp": 463,
+      "transaction_precision": 0.006437768240343348,
+      "transaction_recall": 0.00130605137135394,
+      "transaction_f1": 0.002171552660152009,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 229,
+      "accounts_with_positive_labeled_candidate": 3,
+      "candidate_record_tp": 3,
+      "candidate_record_fp": 463,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    {
+      "population": "train",
+      "families": [
+        "fan_in",
+        "fan_out",
+        "chains"
+      ],
+      "candidate_records": 1,
+      "unique_flagged_transactions": 1,
+      "transaction_tp": 0,
+      "transaction_fp": 1,
+      "transaction_precision": 0.0,
+      "transaction_recall": 0.0,
+      "transaction_f1": 0.0,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 1,
+      "accounts_with_positive_labeled_candidate": 0,
+      "candidate_record_tp": 0,
+      "candidate_record_fp": 1,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    {
+      "population": "train",
+      "families": [
+        "fan_out",
+        "pass_through",
+        "chains"
+      ],
+      "candidate_records": 1,
+      "unique_flagged_transactions": 1,
+      "transaction_tp": 0,
+      "transaction_fp": 1,
+      "transaction_precision": 0.0,
+      "transaction_recall": 0.0,
+      "transaction_f1": 0.0,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 1,
+      "accounts_with_positive_labeled_candidate": 0,
+      "candidate_record_tp": 0,
+      "candidate_record_fp": 1,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    {
+      "population": "train",
+      "families": [
+        "cycles"
+      ],
+      "candidate_records": 11,
+      "unique_flagged_transactions": 11,
+      "transaction_tp": 4,
+      "transaction_fp": 7,
+      "transaction_precision": 0.36363636363636365,
+      "transaction_recall": 0.0017414018284719198,
+      "transaction_f1": 0.0034662045060658577,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 10,
+      "accounts_with_positive_labeled_candidate": 3,
+      "candidate_record_tp": 4,
+      "candidate_record_fp": 7,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    {
+      "population": "validation",
+      "families": [
+        "fan_in",
+        "fan_out"
+      ],
+      "candidate_records": 679,
+      "unique_flagged_transactions": 679,
+      "transaction_tp": 8,
+      "transaction_fp": 671,
+      "transaction_precision": 0.011782032400589101,
+      "transaction_recall": 0.007386888273314866,
+      "transaction_f1": 0.009080590238365494,
+      "population_rows": 1015920,
+      "population_positives": 1083,
+      "unique_accounts": 206,
+      "accounts_with_positive_labeled_candidate": 8,
+      "candidate_record_tp": 8,
+      "candidate_record_fp": 671,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    {
+      "population": "validation",
+      "families": [
+        "fan_in",
+        "pass_through"
+      ],
+      "candidate_records": 95,
+      "unique_flagged_transactions": 95,
+      "transaction_tp": 0,
+      "transaction_fp": 95,
+      "transaction_precision": 0.0,
+      "transaction_recall": 0.0,
+      "transaction_f1": 0.0,
+      "population_rows": 1015920,
+      "population_positives": 1083,
+      "unique_accounts": 61,
+      "accounts_with_positive_labeled_candidate": 0,
+      "candidate_record_tp": 0,
+      "candidate_record_fp": 95,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    {
+      "population": "validation",
+      "families": [
+        "fan_out",
+        "pass_through"
+      ],
+      "candidate_records": 7616,
+      "unique_flagged_transactions": 7606,
+      "transaction_tp": 8,
+      "transaction_fp": 7598,
+      "transaction_precision": 0.001051801209571391,
+      "transaction_recall": 0.007386888273314866,
+      "transaction_f1": 0.0018414086776383934,
+      "population_rows": 1015920,
+      "population_positives": 1083,
+      "unique_accounts": 2046,
+      "accounts_with_positive_labeled_candidate": 8,
+      "candidate_record_tp": 8,
+      "candidate_record_fp": 7608,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    {
+      "population": "validation",
+      "families": [
+        "fan_in",
+        "fan_out",
+        "pass_through"
+      ],
+      "candidate_records": 33,
+      "unique_flagged_transactions": 33,
+      "transaction_tp": 0,
+      "transaction_fp": 33,
+      "transaction_precision": 0.0,
+      "transaction_recall": 0.0,
+      "transaction_f1": 0.0,
+      "population_rows": 1015920,
+      "population_positives": 1083,
+      "unique_accounts": 14,
+      "accounts_with_positive_labeled_candidate": 0,
+      "candidate_record_tp": 0,
+      "candidate_record_fp": 33,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    {
+      "population": "validation",
+      "families": [
+        "chains"
+      ],
+      "candidate_records": 218,
+      "unique_flagged_transactions": 218,
+      "transaction_tp": 0,
+      "transaction_fp": 218,
+      "transaction_precision": 0.0,
+      "transaction_recall": 0.0,
+      "transaction_f1": 0.0,
+      "population_rows": 1015920,
+      "population_positives": 1083,
+      "unique_accounts": 98,
+      "accounts_with_positive_labeled_candidate": 0,
+      "candidate_record_tp": 0,
+      "candidate_record_fp": 218,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    {
+      "population": "validation",
+      "families": [
+        "cycles"
+      ],
+      "candidate_records": 6,
+      "unique_flagged_transactions": 6,
+      "transaction_tp": 1,
+      "transaction_fp": 5,
+      "transaction_precision": 0.16666666666666666,
+      "transaction_recall": 0.0009233610341643582,
+      "transaction_f1": 0.0018365472910927456,
+      "population_rows": 1015920,
+      "population_positives": 1083,
+      "unique_accounts": 6,
+      "accounts_with_positive_labeled_candidate": 1,
+      "candidate_record_tp": 1,
+      "candidate_record_fp": 5,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    {
+      "population": "validation",
+      "families": [
+        "fan_out",
+        "pass_through",
+        "cycles"
+      ],
+      "candidate_records": 1,
+      "unique_flagged_transactions": 1,
+      "transaction_tp": 1,
+      "transaction_fp": 0,
+      "transaction_precision": 1.0,
+      "transaction_recall": 0.0009233610341643582,
+      "transaction_f1": 0.0018450184501845018,
+      "population_rows": 1015920,
+      "population_positives": 1083,
+      "unique_accounts": 1,
+      "accounts_with_positive_labeled_candidate": 1,
+      "candidate_record_tp": 1,
+      "candidate_record_fp": 0,
+      "account_guilt_precision": null,
+      "case_precision": null
+    }
+  ],
+  "feature_distributions": [
+    {
+      "population": "train",
+      "label": 0,
+      "feature": "FanIn6",
+      "records": 97806,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 3.0,
+        "0.5": 17.0,
+        "0.75": 93.0,
+        "0.9": 136.0,
+        "0.99": 152.0,
+        "1": 158.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "feature": "FanOut24",
+      "records": 97806,
+      "quantiles": {
+        "0": 1.0,
+        "0.25": 529.25,
+        "0.5": 1351.0,
+        "0.75": 9058.0,
+        "0.9": 10033.0,
+        "0.99": 12278.0,
+        "1": 12539.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "feature": "InCount6",
+      "records": 97806,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 4.0,
+        "0.5": 17.0,
+        "0.75": 93.0,
+        "0.9": 136.0,
+        "0.99": 152.0,
+        "1": 158.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "feature": "OutCount6",
+      "records": 97806,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 398.0,
+        "0.5": 870.0,
+        "0.75": 5873.0,
+        "0.9": 6585.0,
+        "0.99": 6753.0,
+        "1": 7138.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "feature": "OutPeers6",
+      "records": 97806,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 198.0,
+        "0.5": 436.0,
+        "0.75": 2846.0,
+        "0.9": 3324.0,
+        "0.99": 3408.0,
+        "1": 3469.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "feature": "AgeIn",
+      "records": 97806,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 120.0,
+        "0.5": 420.0,
+        "0.75": 3120.0,
+        "0.9": 15900.0,
+        "0.99": 67980.0,
+        "1": 86400.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "feature": "PairSample16",
+      "records": 97806,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 1.0,
+        "0.75": 2.0,
+        "0.9": 3.0,
+        "0.99": 6.0,
+        "1": 11.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "feature": "PairTruncated",
+      "records": 97806,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0,
+        "0.99": 1.0,
+        "1": 1.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "feature": "Role",
+      "records": 97806,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "0.9": 1.0,
+        "0.99": 1.0,
+        "1": 1.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "feature": "pass_ratio",
+      "records": 97806,
+      "quantiles": {
+        "0": 4.574232553223772e-05,
+        "0.5": 83262.72684247742,
+        "0.9": 588774.910395485,
+        "0.99": 66566823748.84279,
+        "1": 245015043292.04175
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 0,
+      "feature": "InAmount",
+      "records": 36443,
+      "quantiles": {
+        "0": 0.09999999999999999,
+        "0.5": 104800.29000000001,
+        "0.9": 216715.65000000005,
+        "0.99": 1009120.6300000412,
+        "1": 724165874.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 0,
+      "feature": "OutAmount",
+      "records": 36443,
+      "quantiles": {
+        "0": 121.81,
+        "0.5": 13707310290.22998,
+        "0.9": 15870623555.583952,
+        "0.99": 16537032111.584959,
+        "1": 16572056908.869951
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 0,
+      "feature": "CurrentAmount",
+      "records": 36443,
+      "quantiles": {
+        "0": 0.01,
+        "0.5": 1477.81,
+        "0.9": 42511.64200000024,
+        "0.99": 4086489.6902000364,
+        "1": 1114333783.63
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 1,
+      "feature": "InAmount",
+      "records": 2961,
+      "quantiles": {
+        "0": 42.999999999999986,
+        "0.5": 8411.650000000001,
+        "0.9": 20337.77,
+        "0.99": 1234632.77,
+        "1": 155937621.74
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 1,
+      "feature": "OutAmount",
+      "records": 2961,
+      "quantiles": {
+        "0": 1355.2,
+        "0.5": 757624643.9200062,
+        "0.9": 1241761155.9700038,
+        "0.99": 1290111083.1940029,
+        "1": 1290266793.700004
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 1,
+      "feature": "CurrentAmount",
+      "records": 2961,
+      "quantiles": {
+        "0": 0.03,
+        "0.5": 1250.2,
+        "0.9": 26450.65,
+        "0.99": 3572362.366000031,
+        "1": 271300857.06
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 2,
+      "feature": "InAmount",
+      "records": 24129,
+      "quantiles": {
+        "0": 0.07,
+        "0.5": 43811.03,
+        "0.9": 118492.62000000002,
+        "0.99": 498053.72160000063,
+        "1": 72784539.7
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 2,
+      "feature": "OutAmount",
+      "records": 24129,
+      "quantiles": {
+        "0": 334.4000000000174,
+        "0.5": 5834736656.510079,
+        "0.9": 7085989882.524069,
+        "0.99": 7456590362.39568,
+        "1": 7474895454.960086
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 2,
+      "feature": "CurrentAmount",
+      "records": 24129,
+      "quantiles": {
+        "0": 0.01,
+        "0.5": 1214.42,
+        "0.9": 33067.48200000004,
+        "0.99": 3301981.755200031,
+        "1": 454997877.9
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 3,
+      "feature": "InAmount",
+      "records": 3610,
+      "quantiles": {
+        "0": 2.38,
+        "0.5": 1036883.9299999999,
+        "0.9": 3089586.8399999994,
+        "0.99": 37828102.90299992,
+        "1": 1019470784.79
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 3,
+      "feature": "OutAmount",
+      "records": 3610,
+      "quantiles": {
+        "0": 56717.29999999996,
+        "0.5": 64008853541.98003,
+        "0.9": 88066532131.06816,
+        "0.99": 121826511964.72296,
+        "1": 121897647989.09024
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 3,
+      "feature": "CurrentAmount",
+      "records": 3610,
+      "quantiles": {
+        "0": 0.02,
+        "0.5": 131324.005,
+        "0.9": 3335504.5079999976,
+        "0.99": 387470041.1842954,
+        "1": 29844015196.94
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 4,
+      "feature": "InAmount",
+      "records": 3473,
+      "quantiles": {
+        "0": 4683.4,
+        "0.5": 90510.75,
+        "0.9": 155085.84,
+        "0.99": 6621397.759999999,
+        "1": 265380524.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 4,
+      "feature": "OutAmount",
+      "records": 3473,
+      "quantiles": {
+        "0": 4145.68,
+        "0.5": 3051741580.2600136,
+        "0.9": 7710206449.000007,
+        "0.99": 7876092888.788814,
+        "1": 7886762600.400013
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 4,
+      "feature": "CurrentAmount",
+      "records": 3473,
+      "quantiles": {
+        "0": 0.07,
+        "0.5": 7797.59,
+        "0.9": 198526.1440000001,
+        "0.99": 25292132.154799957,
+        "1": 1140425908.58
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 5,
+      "feature": "InAmount",
+      "records": 2427,
+      "quantiles": {
+        "0": 258.65,
+        "0.5": 15574.559999999994,
+        "0.9": 42095.15200000002,
+        "0.99": 609042.8155999752,
+        "1": 2719734.4699999997
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 5,
+      "feature": "OutAmount",
+      "records": 2427,
+      "quantiles": {
+        "0": 1546.12,
+        "0.5": 679549604.9500002,
+        "0.9": 1089738104.0039983,
+        "0.99": 1117546396.7695982,
+        "1": 1121908408.8099983
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 5,
+      "feature": "CurrentAmount",
+      "records": 2427,
+      "quantiles": {
+        "0": 0.02,
+        "0.5": 2121.81,
+        "0.9": 43203.77600000015,
+        "0.99": 4149769.751999933,
+        "1": 186487883.94
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 6,
+      "feature": "InAmount",
+      "records": 4164,
+      "quantiles": {
+        "0": 0.24000000000000002,
+        "0.5": 906082.1900000001,
+        "0.9": 5189856.489999999,
+        "0.99": 92791529.0527,
+        "1": 1156483260.26
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 6,
+      "feature": "OutAmount",
+      "records": 4164,
+      "quantiles": {
+        "0": 43023.92,
+        "0.5": 97333818017.7849,
+        "0.9": 132574955089.81895,
+        "0.99": 133112411911.61627,
+        "1": 136914232684.80998
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 6,
+      "feature": "CurrentAmount",
+      "records": 4164,
+      "quantiles": {
+        "0": 0.03,
+        "0.5": 94044.725,
+        "0.9": 3488489.3250000137,
+        "0.99": 260068380.30969942,
+        "1": 18384660018.58
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 7,
+      "feature": "InAmount",
+      "records": 3603,
+      "quantiles": {
+        "0": 1.9999999999906868,
+        "0.5": 1374642.77,
+        "0.9": 2021556.1599999997,
+        "0.99": 115974808.6832,
+        "1": 1576018315.37
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 7,
+      "feature": "OutAmount",
+      "records": 3603,
+      "quantiles": {
+        "0": 22696.94,
+        "0.5": 13474644537.170006,
+        "0.9": 24458565212.71798,
+        "0.99": 28046085160.919807,
+        "1": 28815610719.939995
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 7,
+      "feature": "CurrentAmount",
+      "records": 3603,
+      "quantiles": {
+        "0": 0.01,
+        "0.5": 107795.33,
+        "0.9": 2723524.9120000023,
+        "0.99": 209352900.61220017,
+        "1": 6703941753.3
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 8,
+      "feature": "InAmount",
+      "records": 2513,
+      "quantiles": {
+        "0": 392.20000000000005,
+        "0.5": 18941.5,
+        "0.9": 59443.46800000009,
+        "0.99": 1846667.3900000001,
+        "1": 32007836.490000002
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 8,
+      "feature": "OutAmount",
+      "records": 2513,
+      "quantiles": {
+        "0": 4294.19999999991,
+        "0.5": 739572480.0699991,
+        "0.9": 898956458.9799988,
+        "0.99": 914884761.9104002,
+        "1": 927264886.7699988
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 8,
+      "feature": "CurrentAmount",
+      "records": 2513,
+      "quantiles": {
+        "0": 0.03,
+        "0.5": 2286.89,
+        "0.9": 69651.98600000002,
+        "0.99": 6690540.938400014,
+        "1": 103506546.03
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 9,
+      "feature": "InAmount",
+      "records": 1729,
+      "quantiles": {
+        "0": 6344.5,
+        "0.5": 140390.17999999996,
+        "0.9": 385443.8720000001,
+        "0.99": 16218571.450800007,
+        "1": 781949176.85
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 9,
+      "feature": "OutAmount",
+      "records": 1729,
+      "quantiles": {
+        "0": 5642.83,
+        "0.5": 14305687047.810022,
+        "0.9": 16696204819.068012,
+        "0.99": 16801035124.35321,
+        "1": 16895520416.870012
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 9,
+      "feature": "CurrentAmount",
+      "records": 1729,
+      "quantiles": {
+        "0": 19.66,
+        "0.5": 33676.19,
+        "0.9": 718246.8480000002,
+        "0.99": 139463472.53040004,
+        "1": 6821552993.85
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 10,
+      "feature": "InAmount",
+      "records": 1234,
+      "quantiles": {
+        "0": 0.22000000000000003,
+        "0.5": 32857.89,
+        "0.9": 302568.05,
+        "0.99": 18836836.62,
+        "1": 330108945.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 10,
+      "feature": "OutAmount",
+      "records": 1234,
+      "quantiles": {
+        "0": 7363.089999999898,
+        "0.5": 889342503.9750001,
+        "0.9": 2822874387.967,
+        "0.99": 2977884309.964901,
+        "1": 2980810781.9800005
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 10,
+      "feature": "CurrentAmount",
+      "records": 1234,
+      "quantiles": {
+        "0": 0.17,
+        "0.5": 6549.705,
+        "0.9": 170846.49000000022,
+        "0.99": 22850166.257500567,
+        "1": 1536927825.62
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 11,
+      "feature": "InAmount",
+      "records": 4271,
+      "quantiles": {
+        "0": 86.32,
+        "0.5": 9249.520000000002,
+        "0.9": 27671.52,
+        "0.99": 491212.56000000006,
+        "1": 150379312.86
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 11,
+      "feature": "OutAmount",
+      "records": 4271,
+      "quantiles": {
+        "0": 2705.5,
+        "0.5": 1448918948.500003,
+        "0.9": 1709820434.8600025,
+        "0.99": 2838153393.441003,
+        "1": 2855278885.4000015
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 11,
+      "feature": "CurrentAmount",
+      "records": 4271,
+      "quantiles": {
+        "0": 0.07,
+        "0.5": 1273.29,
+        "0.9": 34332.84,
+        "0.99": 5398595.444000016,
+        "1": 707052529.48
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 12,
+      "feature": "InAmount",
+      "records": 3773,
+      "quantiles": {
+        "0": 232.6600000000018,
+        "0.5": 121388.86999999997,
+        "0.9": 169408.59999999998,
+        "0.99": 5234148.146,
+        "1": 12283692.160000002
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 12,
+      "feature": "OutAmount",
+      "records": 3773,
+      "quantiles": {
+        "0": 3580.4200000000137,
+        "0.5": 1109826438.5500042,
+        "0.9": 2899882441.364002,
+        "0.99": 4173955374.779604,
+        "1": 4176596841.100004
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 12,
+      "feature": "CurrentAmount",
+      "records": 3773,
+      "quantiles": {
+        "0": 1.39,
+        "0.5": 4773.15,
+        "0.9": 112351.52600000004,
+        "0.99": 9351899.015199792,
+        "1": 1297798949.57
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 13,
+      "feature": "InAmount",
+      "records": 1537,
+      "quantiles": {
+        "0": 1152.18,
+        "0.5": 15867.189999999999,
+        "0.9": 93624.14000000001,
+        "0.99": 1394446.2255999905,
+        "1": 4938398.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 13,
+      "feature": "OutAmount",
+      "records": 1537,
+      "quantiles": {
+        "0": 1945.23,
+        "0.5": 838232994.6399993,
+        "0.9": 885192988.174,
+        "0.99": 1312366061.0800002,
+        "1": 1316858069.5999997
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 13,
+      "feature": "CurrentAmount",
+      "records": 1537,
+      "quantiles": {
+        "0": 0.03,
+        "0.5": 5969.13,
+        "0.9": 128143.86800000058,
+        "0.99": 9270238.438799828,
+        "1": 516342138.42
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 14,
+      "feature": "InAmount",
+      "records": 1939,
+      "quantiles": {
+        "0": 0.000771,
+        "0.5": 0.18063600000000002,
+        "0.9": 0.261795,
+        "0.99": 8.336869999999998,
+        "1": 669.095846
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 14,
+      "feature": "OutAmount",
+      "records": 1939,
+      "quantiles": {
+        "0": 0.000799,
+        "0.5": 90188.08680599992,
+        "0.9": 110117.8515942,
+        "0.99": 113443.94955742,
+        "1": 113529.916464
+      }
+    },
+    {
+      "population": "train",
+      "label": 0,
+      "currency_id": 14,
+      "feature": "CurrentAmount",
+      "records": 1939,
+      "quantiles": {
+        "0": 2e-06,
+        "0.5": 0.0586,
+        "0.9": 2.3957212,
+        "0.99": 379.36997575999203,
+        "1": 26069.059247
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "feature": "FanIn6",
+      "records": 128,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 4.5,
+        "0.5": 28.5,
+        "0.75": 91.0,
+        "0.9": 136.6,
+        "0.99": 150.19,
+        "1": 158.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "feature": "FanOut24",
+      "records": 128,
+      "quantiles": {
+        "0": 1.0,
+        "0.25": 748.0,
+        "0.5": 5721.0,
+        "0.75": 8978.75,
+        "0.9": 9869.1,
+        "0.99": 11158.720000000003,
+        "1": 12207.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "feature": "InCount6",
+      "records": 128,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 5.0,
+        "0.5": 28.5,
+        "0.75": 91.0,
+        "0.9": 136.6,
+        "0.99": 150.19,
+        "1": 158.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "feature": "OutCount6",
+      "records": 128,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 486.75,
+        "0.5": 3419.0,
+        "0.75": 5450.25,
+        "0.9": 6602.2,
+        "0.99": 6713.19,
+        "1": 6760.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "feature": "OutPeers6",
+      "records": 128,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 246.75,
+        "0.5": 1657.0,
+        "0.75": 2648.75,
+        "0.9": 3321.1,
+        "0.99": 3383.6,
+        "1": 3420.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "feature": "AgeIn",
+      "records": 128,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 120.0,
+        "0.5": 300.0,
+        "0.75": 2010.0,
+        "0.9": 10518.0,
+        "0.99": 55518.60000000006,
+        "1": 72240.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "feature": "PairSample16",
+      "records": 128,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 1.0,
+        "0.75": 2.0,
+        "0.9": 3.0,
+        "0.99": 5.0,
+        "1": 5.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "feature": "PairTruncated",
+      "records": 128,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0,
+        "0.99": 0.0,
+        "1": 0.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "feature": "Role",
+      "records": 128,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "0.9": 1.0,
+        "0.99": 1.0,
+        "1": 1.0
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "feature": "pass_ratio",
+      "records": 128,
+      "quantiles": {
+        "0": 0.09082974795930288,
+        "0.5": 95794.16306121876,
+        "0.9": 1021459.7842062907,
+        "0.99": 52362464342.03286,
+        "1": 243241921431.3336
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 0,
+      "feature": "InAmount",
+      "records": 49,
+      "quantiles": {
+        "0": 697.87,
+        "0.5": 96939.08999999998,
+        "0.9": 173899.73600000003,
+        "0.99": 222456.1064,
+        "1": 235860.1400000002
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 0,
+      "feature": "OutAmount",
+      "records": 49,
+      "quantiles": {
+        "0": 6377.86,
+        "0.5": 13703864178.33999,
+        "0.9": 15965323686.310001,
+        "0.99": 16571928150.473557,
+        "1": 16571947992.199951
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 0,
+      "feature": "CurrentAmount",
+      "records": 49,
+      "quantiles": {
+        "0": 13.18,
+        "0.5": 4176.91,
+        "0.9": 18605.994000000002,
+        "0.99": 4133961.3859999757,
+        "1": 7082650.61
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 1,
+      "feature": "InAmount",
+      "records": 2,
+      "quantiles": {
+        "0": 891.91,
+        "0.5": 7287.665000000001,
+        "0.9": 12404.269000000002,
+        "0.99": 13555.504900000002,
+        "1": 13683.420000000002
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 1,
+      "feature": "OutAmount",
+      "records": 2,
+      "quantiles": {
+        "0": 991109201.420003,
+        "0.5": 1052790849.0900042,
+        "0.9": 1102136167.226005,
+        "0.99": 1113238863.806605,
+        "1": 1114472496.7600052
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 1,
+      "feature": "CurrentAmount",
+      "records": 2,
+      "quantiles": {
+        "0": 233.05,
+        "0.5": 849.535,
+        "0.9": 1342.723,
+        "0.99": 1453.6903,
+        "1": 1466.02
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 2,
+      "feature": "InAmount",
+      "records": 41,
+      "quantiles": {
+        "0": 0.07,
+        "0.5": 59832.50999999999,
+        "0.9": 115741.10000000005,
+        "0.99": 121942.42800000006,
+        "1": 123162.24000000005
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 2,
+      "feature": "OutAmount",
+      "records": 41,
+      "quantiles": {
+        "0": 3050.74,
+        "0.5": 6063331671.930037,
+        "0.9": 7323672296.200073,
+        "0.99": 7433123675.924076,
+        "1": 7443868945.1800785
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 2,
+      "feature": "CurrentAmount",
+      "records": 41,
+      "quantiles": {
+        "0": 7.38,
+        "0.5": 985.71,
+        "0.9": 17169.48,
+        "0.99": 7927056.892000019,
+        "1": 13133442.32
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 3,
+      "feature": "InAmount",
+      "records": 2,
+      "quantiles": {
+        "0": 2.38,
+        "0.5": 1576097.5899999996,
+        "0.9": 2836973.7579999994,
+        "0.99": 3120670.895799999,
+        "1": 3152192.7999999993
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 3,
+      "feature": "OutAmount",
+      "records": 2,
+      "quantiles": {
+        "0": 8386955505.759995,
+        "0.5": 35820082642.34003,
+        "0.9": 57766584351.60405,
+        "0.99": 62704547236.18845,
+        "1": 63253209778.92005
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 3,
+      "feature": "CurrentAmount",
+      "records": 2,
+      "quantiles": {
+        "0": 170985.24,
+        "0.5": 691726.795,
+        "0.9": 1108320.039,
+        "0.99": 1202053.5189,
+        "1": 1212468.35
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 4,
+      "feature": "InAmount",
+      "records": 3,
+      "quantiles": {
+        "0": 53231.5,
+        "0.5": 56450.5,
+        "0.9": 2100639.476,
+        "0.99": 2560581.9955999996,
+        "1": 2611686.7199999997
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 4,
+      "feature": "OutAmount",
+      "records": 3,
+      "quantiles": {
+        "0": 2762120.6,
+        "0.5": 2583616293.570013,
+        "0.9": 2981590321.3460126,
+        "0.99": 3071134477.5956125,
+        "1": 3081083828.2900124
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 4,
+      "feature": "CurrentAmount",
+      "records": 3,
+      "quantiles": {
+        "0": 5532.28,
+        "0.5": 26138.15,
+        "0.9": 101817.15,
+        "0.99": 118844.92499999999,
+        "1": 120736.9
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 5,
+      "feature": "InAmount",
+      "records": 1,
+      "quantiles": {
+        "0": 7523.079999999992,
+        "0.5": 7523.079999999992,
+        "0.9": 7523.079999999992,
+        "0.99": 7523.079999999992,
+        "1": 7523.079999999992
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 5,
+      "feature": "OutAmount",
+      "records": 1,
+      "quantiles": {
+        "0": 685871204.0000006,
+        "0.5": 685871204.0000006,
+        "0.9": 685871204.0000006,
+        "0.99": 685871204.0000006,
+        "1": 685871204.0000006
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 5,
+      "feature": "CurrentAmount",
+      "records": 1,
+      "quantiles": {
+        "0": 1845.48,
+        "0.5": 1845.48,
+        "0.9": 1845.48,
+        "0.99": 1845.48,
+        "1": 1845.48
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 6,
+      "feature": "InAmount",
+      "records": 4,
+      "quantiles": {
+        "0": 0.24000000000000002,
+        "0.5": 701308.03,
+        "0.9": 983592.385,
+        "0.99": 1013489.1745,
+        "1": 1016811.04
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 6,
+      "feature": "OutAmount",
+      "records": 4,
+      "quantiles": {
+        "0": 58378061143.520065,
+        "0.5": 124339082021.76006,
+        "0.9": 130066221183.64401,
+        "0.99": 132102028117.27638,
+        "1": 132328228887.67998
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 6,
+      "feature": "CurrentAmount",
+      "records": 4,
+      "quantiles": {
+        "0": 152.58,
+        "0.5": 125015.975,
+        "0.9": 301469.0,
+        "0.99": 333022.307,
+        "1": 336528.23
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 7,
+      "feature": "InAmount",
+      "records": 5,
+      "quantiles": {
+        "0": 51964.22999999999,
+        "0.5": 1374642.71,
+        "0.9": 1995323.9039999996,
+        "0.99": 2018932.9343999997,
+        "1": 2021556.1599999997
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 7,
+      "feature": "OutAmount",
+      "records": 5,
+      "quantiles": {
+        "0": 12231775318.689999,
+        "0.5": 13738817573.939997,
+        "0.9": 26347680796.049995,
+        "0.99": 27417579315.37199,
+        "1": 27536456928.62999
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 7,
+      "feature": "CurrentAmount",
+      "records": 5,
+      "quantiles": {
+        "0": 813.79,
+        "0.5": 79736.7,
+        "0.9": 9074884.356000002,
+        "0.99": 14432492.181599999,
+        "1": 15027781.94
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 8,
+      "feature": "InAmount",
+      "records": 4,
+      "quantiles": {
+        "0": 18840.74,
+        "0.5": 28234.895,
+        "0.9": 31829.73,
+        "0.99": 31829.73,
+        "1": 31829.73
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 8,
+      "feature": "OutAmount",
+      "records": 4,
+      "quantiles": {
+        "0": 21010.75,
+        "0.5": 774352281.4299991,
+        "0.9": 850215696.4579989,
+        "0.99": 877844591.2417989,
+        "1": 880914468.4399989
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 8,
+      "feature": "CurrentAmount",
+      "records": 4,
+      "quantiles": {
+        "0": 274.96,
+        "0.5": 339.14,
+        "0.9": 16829.852000000006,
+        "0.99": 23178.459199999994,
+        "1": 23883.86
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 9,
+      "feature": "InAmount",
+      "records": 1,
+      "quantiles": {
+        "0": 186300.93999999994,
+        "0.5": 186300.93999999994,
+        "0.9": 186300.93999999994,
+        "0.99": 186300.93999999994,
+        "1": 186300.93999999994
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 9,
+      "feature": "OutAmount",
+      "records": 1,
+      "quantiles": {
+        "0": 16680456290.630013,
+        "0.5": 16680456290.630013,
+        "0.9": 16680456290.630013,
+        "0.99": 16680456290.630013,
+        "1": 16680456290.630013
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 9,
+      "feature": "CurrentAmount",
+      "records": 1,
+      "quantiles": {
+        "0": 681.48,
+        "0.5": 681.48,
+        "0.9": 681.48,
+        "0.99": 681.48,
+        "1": 681.48
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 10,
+      "feature": "InAmount",
+      "records": 2,
+      "quantiles": {
+        "0": 0.22000000000000003,
+        "0.5": 3455.57,
+        "0.9": 6219.85,
+        "0.99": 6841.813,
+        "1": 6910.92
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 10,
+      "feature": "OutAmount",
+      "records": 2,
+      "quantiles": {
+        "0": 512985332.3299993,
+        "0.5": 703029588.4249997,
+        "0.9": 855064993.3009999,
+        "0.99": 889272959.3981,
+        "1": 893073844.52
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 10,
+      "feature": "CurrentAmount",
+      "records": 2,
+      "quantiles": {
+        "0": 118.71,
+        "0.5": 1070.665,
+        "0.9": 1832.229,
+        "0.99": 2003.5809,
+        "1": 2022.62
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 11,
+      "feature": "InAmount",
+      "records": 8,
+      "quantiles": {
+        "0": 887.69,
+        "0.5": 4912.260000000001,
+        "0.9": 21319.32600000001,
+        "0.99": 21737.02860000001,
+        "1": 21783.44000000001
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 11,
+      "feature": "OutAmount",
+      "records": 8,
+      "quantiles": {
+        "0": 1016517219.1300051,
+        "0.5": 1379490823.4100037,
+        "0.9": 2526692021.1060004,
+        "0.99": 2720007934.2726007,
+        "1": 2741487480.180001
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 11,
+      "feature": "CurrentAmount",
+      "records": 8,
+      "quantiles": {
+        "0": 267.27,
+        "0.5": 2412.355,
+        "0.9": 17098.756999999998,
+        "0.99": 29011.735699999997,
+        "1": 30335.4
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 12,
+      "feature": "InAmount",
+      "records": 1,
+      "quantiles": {
+        "0": 94265.36999999994,
+        "0.5": 94265.36999999994,
+        "0.9": 94265.36999999994,
+        "0.99": 94265.36999999994,
+        "1": 94265.36999999994
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 12,
+      "feature": "OutAmount",
+      "records": 1,
+      "quantiles": {
+        "0": 4048151956.2000055,
+        "0.5": 4048151956.2000055,
+        "0.9": 4048151956.2000055,
+        "0.99": 4048151956.2000055,
+        "1": 4048151956.2000055
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 12,
+      "feature": "CurrentAmount",
+      "records": 1,
+      "quantiles": {
+        "0": 7151.03,
+        "0.5": 7151.03,
+        "0.9": 7151.03,
+        "0.99": 7151.03,
+        "1": 7151.03
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 13,
+      "feature": "InAmount",
+      "records": 3,
+      "quantiles": {
+        "0": 33551.55,
+        "0.5": 43985.63000000528,
+        "0.9": 129283.97400000111,
+        "0.99": 148476.10140000016,
+        "1": 150608.56000000006
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 13,
+      "feature": "OutAmount",
+      "records": 3,
+      "quantiles": {
+        "0": 41207.67999999999,
+        "0.5": 45126.990000000005,
+        "0.9": 125469.902,
+        "0.99": 143547.0572,
+        "1": 145555.63
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 13,
+      "feature": "CurrentAmount",
+      "records": 3,
+      "quantiles": {
+        "0": 13335.95,
+        "0.5": 28482.42,
+        "0.9": 34246.844,
+        "0.99": 35543.8394,
+        "1": 35687.95
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 14,
+      "feature": "InAmount",
+      "records": 2,
+      "quantiles": {
+        "0": 0.101442,
+        "0.5": 0.14103900000000003,
+        "0.9": 0.17271660000000003,
+        "0.99": 0.17984406000000003,
+        "1": 0.18063600000000002
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 14,
+      "feature": "OutAmount",
+      "records": 2,
+      "quantiles": {
+        "0": 90183.45884899983,
+        "0.5": 90808.8858639999,
+        "0.9": 91309.22747599994,
+        "0.99": 91421.80433869995,
+        "1": 91434.31287899995
+      }
+    },
+    {
+      "population": "train",
+      "label": 1,
+      "currency_id": 14,
+      "feature": "CurrentAmount",
+      "records": 2,
+      "quantiles": {
+        "0": 0.027304,
+        "0.5": 0.5112924999999999,
+        "0.9": 0.8984833,
+        "0.99": 0.98560123,
+        "1": 0.995281
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "feature": "FanIn6",
+      "records": 8630,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "0.9": 2.0,
+        "0.99": 4.0,
+        "1": 20.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "feature": "FanOut24",
+      "records": 8630,
+      "quantiles": {
+        "0": 1.0,
+        "0.25": 3.0,
+        "0.5": 3.0,
+        "0.75": 4.0,
+        "0.9": 5.0,
+        "0.99": 8.0,
+        "1": 9.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "feature": "InCount6",
+      "records": 8630,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 1.0,
+        "0.75": 2.0,
+        "0.9": 4.0,
+        "0.99": 6.0,
+        "1": 20.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "feature": "OutCount6",
+      "records": 8630,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 2.0,
+        "0.5": 3.0,
+        "0.75": 4.0,
+        "0.9": 6.0,
+        "0.99": 10.0,
+        "1": 18.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "feature": "OutPeers6",
+      "records": 8630,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 1.0,
+        "0.5": 2.0,
+        "0.75": 2.0,
+        "0.9": 3.0,
+        "0.99": 4.0,
+        "1": 6.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "feature": "AgeIn",
+      "records": 8630,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 12840.0,
+        "0.75": 37980.0,
+        "0.9": 59346.00000000002,
+        "0.99": 81307.79999999984,
+        "1": 86400.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "feature": "PairSample16",
+      "records": 8630,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 1.0,
+        "0.5": 2.0,
+        "0.75": 3.0,
+        "0.9": 4.0,
+        "0.99": 7.0,
+        "1": 9.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "feature": "PairTruncated",
+      "records": 8630,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0,
+        "0.99": 0.0,
+        "1": 1.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "feature": "Role",
+      "records": 8630,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "0.9": 1.0,
+        "0.99": 1.0,
+        "1": 1.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "feature": "pass_ratio",
+      "records": 8630,
+      "quantiles": {
+        "0": 0.00019271407937017005,
+        "0.5": 1.000777680787285,
+        "0.9": 1.1882155732223345,
+        "0.99": 416.50296913679307,
+        "1": 461548.3309584188
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 0,
+      "feature": "InAmount",
+      "records": 3226,
+      "quantiles": {
+        "0": 48.82999999999512,
+        "0.5": 16126.1,
+        "0.9": 167333.59500000003,
+        "0.99": 3265550.5549999997,
+        "1": 15510344.32
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 0,
+      "feature": "OutAmount",
+      "records": 3226,
+      "quantiles": {
+        "0": 77.85,
+        "0.5": 16441.945000000018,
+        "0.9": 168599.44999999995,
+        "0.99": 3325065.8699999996,
+        "1": 22752225.770000007
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 0,
+      "feature": "CurrentAmount",
+      "records": 3226,
+      "quantiles": {
+        "0": 0.06,
+        "0.5": 1111.675,
+        "0.9": 14458.395,
+        "0.99": 284269.64,
+        "1": 11288621.75
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 1,
+      "feature": "InAmount",
+      "records": 218,
+      "quantiles": {
+        "0": 1002.4599999999999,
+        "0.5": 13125.18,
+        "0.9": 147474.76999999996,
+        "0.99": 1234711.8400000005,
+        "1": 1587070.65
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 1,
+      "feature": "OutAmount",
+      "records": 218,
+      "quantiles": {
+        "0": 2009.75,
+        "0.5": 19057.654999991966,
+        "0.9": 222402.80500000034,
+        "0.99": 1378633.7017,
+        "1": 1513127.2300000007
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 1,
+      "feature": "CurrentAmount",
+      "records": 218,
+      "quantiles": {
+        "0": 1.87,
+        "0.5": 845.7950000000001,
+        "0.9": 12454.103000000017,
+        "0.99": 339585.6829999985,
+        "1": 860470.47
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 2,
+      "feature": "InAmount",
+      "records": 1891,
+      "quantiles": {
+        "0": 76.28999999999999,
+        "0.5": 13055.48,
+        "0.9": 177435.09999999983,
+        "0.99": 1322745.7179999924,
+        "1": 17432613.180000007
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 2,
+      "feature": "OutAmount",
+      "records": 1891,
+      "quantiles": {
+        "0": 174.05,
+        "0.5": 14857.080000000005,
+        "0.9": 167609.3100000001,
+        "0.99": 1649736.5199999732,
+        "1": 114662451.85999998
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 2,
+      "feature": "CurrentAmount",
+      "records": 1891,
+      "quantiles": {
+        "0": 0.01,
+        "0.5": 1033.89,
+        "0.9": 12147.62,
+        "0.99": 243600.34999999643,
+        "1": 31022873.82
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 3,
+      "feature": "InAmount",
+      "records": 380,
+      "quantiles": {
+        "0": 54368.05,
+        "0.5": 1283751.7550000001,
+        "0.9": 6644618.441000024,
+        "0.99": 62742827.51669827,
+        "1": 338939064.92999995
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 3,
+      "feature": "OutAmount",
+      "records": 380,
+      "quantiles": {
+        "0": 54112.35999999999,
+        "0.5": 1255701.8399999999,
+        "0.9": 5974383.462999993,
+        "0.99": 87262395.61780089,
+        "1": 372946210.02
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 3,
+      "feature": "CurrentAmount",
+      "records": 380,
+      "quantiles": {
+        "0": 17.21,
+        "0.5": 53142.375,
+        "0.9": 778035.1370000002,
+        "0.99": 4867982.099399997,
+        "1": 65195690.73
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 4,
+      "feature": "InAmount",
+      "records": 393,
+      "quantiles": {
+        "0": 6360.5,
+        "0.5": 62914.74,
+        "0.9": 807388.7420000004,
+        "0.99": 23737200.939999998,
+        "1": 23737200.939999998
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 4,
+      "feature": "OutAmount",
+      "records": 393,
+      "quantiles": {
+        "0": 7922.779999999999,
+        "0.5": 66279.91,
+        "0.9": 852784.9020000001,
+        "0.99": 19559331.535599984,
+        "1": 21318212.190000016
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 4,
+      "feature": "CurrentAmount",
+      "records": 393,
+      "quantiles": {
+        "0": 2.51,
+        "0.5": 4173.4,
+        "0.9": 76045.85200000003,
+        "0.99": 1858751.3335999944,
+        "1": 13740034.04
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 5,
+      "feature": "InAmount",
+      "records": 251,
+      "quantiles": {
+        "0": 4548.580000000001,
+        "0.5": 32519.079999999998,
+        "0.9": 243435.60999999996,
+        "0.99": 983040.34,
+        "1": 983040.34
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 5,
+      "feature": "OutAmount",
+      "records": 251,
+      "quantiles": {
+        "0": 4524.58,
+        "0.5": 39807.04000000001,
+        "0.9": 259396.63999999978,
+        "0.99": 939451.68,
+        "1": 1045980.3200000001
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 5,
+      "feature": "CurrentAmount",
+      "records": 251,
+      "quantiles": {
+        "0": 0.9,
+        "0.5": 1610.11,
+        "0.9": 21639.18,
+        "0.99": 241742.095,
+        "1": 410464.07
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 6,
+      "feature": "InAmount",
+      "records": 333,
+      "quantiles": {
+        "0": 20573.04,
+        "0.5": 747089.14,
+        "0.9": 5428903.902000011,
+        "0.99": 66353846.31,
+        "1": 107644420.43
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 6,
+      "feature": "OutAmount",
+      "records": 333,
+      "quantiles": {
+        "0": 27322.46,
+        "0.5": 800093.9899997902,
+        "0.9": 5287681.52,
+        "0.99": 56023849.59079982,
+        "1": 126000582.09
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 6,
+      "feature": "CurrentAmount",
+      "records": 333,
+      "quantiles": {
+        "0": 368.52,
+        "0.5": 46571.72,
+        "0.9": 844261.0620000015,
+        "0.99": 3077396.058800001,
+        "1": 50729943.69
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 7,
+      "feature": "InAmount",
+      "records": 365,
+      "quantiles": {
+        "0": 9947.34,
+        "0.5": 833684.1699999998,
+        "0.9": 4884586.126000006,
+        "0.99": 174473604.77320004,
+        "1": 347393920.68
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 7,
+      "feature": "OutAmount",
+      "records": 365,
+      "quantiles": {
+        "0": 22696.94,
+        "0.5": 844987.9699999999,
+        "0.9": 6151936.765999878,
+        "0.99": 122105760.52000001,
+        "1": 244167231.32000002
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 7,
+      "feature": "CurrentAmount",
+      "records": 365,
+      "quantiles": {
+        "0": 9.84,
+        "0.5": 43528.95,
+        "0.9": 690921.1660000003,
+        "0.99": 15439174.074800216,
+        "1": 171613370.71
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 8,
+      "feature": "InAmount",
+      "records": 210,
+      "quantiles": {
+        "0": 1073.5200000000002,
+        "0.5": 24934.18,
+        "0.9": 644453.3139999993,
+        "0.99": 3618560.49,
+        "1": 3618560.49
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 8,
+      "feature": "OutAmount",
+      "records": 210,
+      "quantiles": {
+        "0": 4574.429999999912,
+        "0.5": 34743.58,
+        "0.9": 786529.2159999992,
+        "0.99": 3153932.0500000003,
+        "1": 3165677.9200000004
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 8,
+      "feature": "CurrentAmount",
+      "records": 210,
+      "quantiles": {
+        "0": 9.85,
+        "0.5": 2344.48,
+        "0.9": 57568.32099999996,
+        "0.99": 847257.7282999997,
+        "1": 1914398.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 9,
+      "feature": "InAmount",
+      "records": 168,
+      "quantiles": {
+        "0": 15169.349999999999,
+        "0.5": 242666.685,
+        "0.9": 3663300.272000012,
+        "0.99": 12950643.32,
+        "1": 12950643.320000002
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 9,
+      "feature": "OutAmount",
+      "records": 168,
+      "quantiles": {
+        "0": 15927.710000000006,
+        "0.5": 246605.3200010681,
+        "0.9": 4195261.699999999,
+        "0.99": 13210616.564799998,
+        "1": 13220568.549999997
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 9,
+      "feature": "CurrentAmount",
+      "records": 168,
+      "quantiles": {
+        "0": 0.36,
+        "0.5": 7539.7,
+        "0.9": 187374.9860000002,
+        "0.99": 4193334.1205000035,
+        "1": 4780170.83
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 10,
+      "feature": "InAmount",
+      "records": 118,
+      "quantiles": {
+        "0": 1418.1100000012666,
+        "0.5": 72591.07,
+        "0.9": 8279503.33,
+        "0.99": 16556317.67,
+        "1": 16559006.66
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 10,
+      "feature": "OutAmount",
+      "records": 118,
+      "quantiles": {
+        "0": 7945.620000000001,
+        "0.5": 80542.505,
+        "0.9": 540175573.0810001,
+        "0.99": 1080312189.7238998,
+        "1": 1080334417.2299998
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 10,
+      "feature": "CurrentAmount",
+      "records": 118,
+      "quantiles": {
+        "0": 0.81,
+        "0.5": 1766.54,
+        "0.9": 155552.90899999993,
+        "0.99": 84200812.62079991,
+        "1": 405711517.81
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 11,
+      "feature": "InAmount",
+      "records": 355,
+      "quantiles": {
+        "0": 307.06,
+        "0.5": 17870.76,
+        "0.9": 90309.8,
+        "0.99": 261135.64,
+        "1": 261135.64
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 11,
+      "feature": "OutAmount",
+      "records": 355,
+      "quantiles": {
+        "0": 2896.74,
+        "0.5": 17274.04,
+        "0.9": 102283.9320000001,
+        "0.99": 65619576.849999994,
+        "1": 128742198.92999998
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 11,
+      "feature": "CurrentAmount",
+      "records": 355,
+      "quantiles": {
+        "0": 0.96,
+        "0.5": 1159.84,
+        "0.9": 14840.905999999999,
+        "0.99": 66977.70759999994,
+        "1": 44208647.04
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 12,
+      "feature": "InAmount",
+      "records": 349,
+      "quantiles": {
+        "0": 437.92999999999995,
+        "0.5": 36574.500000000015,
+        "0.9": 165391.22000000015,
+        "0.99": 668618.4072000001,
+        "1": 1112608.1199999996
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 12,
+      "feature": "OutAmount",
+      "records": 349,
+      "quantiles": {
+        "0": 7760.529999999989,
+        "0.5": 36589.60999999997,
+        "0.9": 233535.9079999999,
+        "0.99": 4213018.512,
+        "1": 8422308.85
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 12,
+      "feature": "CurrentAmount",
+      "records": 349,
+      "quantiles": {
+        "0": 3.81,
+        "0.5": 2653.6,
+        "0.9": 23299.926,
+        "0.99": 393451.3931999969,
+        "1": 4125735.02
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 13,
+      "feature": "InAmount",
+      "records": 165,
+      "quantiles": {
+        "0": 61.53000000000043,
+        "0.5": 30811.020000000022,
+        "0.9": 774474.1599999999,
+        "0.99": 9112794.569599718,
+        "1": 21476023.960000005
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 13,
+      "feature": "OutAmount",
+      "records": 165,
+      "quantiles": {
+        "0": 3292.75,
+        "0.5": 34177.94999999997,
+        "0.9": 686420.8300000003,
+        "0.99": 1482502.2635999874,
+        "1": 2021265.11
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 13,
+      "feature": "CurrentAmount",
+      "records": 165,
+      "quantiles": {
+        "0": 0.79,
+        "0.5": 2414.26,
+        "0.9": 62087.237999999925,
+        "0.99": 469617.19399999926,
+        "1": 653735.44
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 14,
+      "feature": "InAmount",
+      "records": 208,
+      "quantiles": {
+        "0": 0.001117,
+        "0.5": 0.046514,
+        "0.9": 0.2988806000000001,
+        "0.99": 0.6439694000000001,
+        "1": 6.626152
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 14,
+      "feature": "OutAmount",
+      "records": 208,
+      "quantiles": {
+        "0": 0.004724,
+        "0.5": 0.210739,
+        "0.9": 24.771907500000005,
+        "0.99": 71.93280514000008,
+        "1": 73.46979300000001
+      }
+    },
+    {
+      "population": "validation",
+      "label": 0,
+      "currency_id": 14,
+      "feature": "CurrentAmount",
+      "records": 208,
+      "quantiles": {
+        "0": 0.000223,
+        "0.5": 0.010585,
+        "0.9": 0.029184700000000004,
+        "0.99": 0.10877976000000011,
+        "1": 0.135499
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "feature": "FanIn6",
+      "records": 18,
+      "quantiles": {
+        "0": 1.0,
+        "0.25": 1.0,
+        "0.5": 2.0,
+        "0.75": 3.0,
+        "0.9": 3.0,
+        "0.99": 3.0,
+        "1": 3.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "feature": "FanOut24",
+      "records": 18,
+      "quantiles": {
+        "0": 1.0,
+        "0.25": 3.0,
+        "0.5": 3.0,
+        "0.75": 4.0,
+        "0.9": 5.0,
+        "0.99": 6.659999999999997,
+        "1": 7.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "feature": "InCount6",
+      "records": 18,
+      "quantiles": {
+        "0": 1.0,
+        "0.25": 2.0,
+        "0.5": 3.0,
+        "0.75": 4.0,
+        "0.9": 6.0,
+        "0.99": 6.0,
+        "1": 6.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "feature": "OutCount6",
+      "records": 18,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 2.0,
+        "0.75": 2.0,
+        "0.9": 4.900000000000002,
+        "0.99": 7.0,
+        "1": 7.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "feature": "OutPeers6",
+      "records": 18,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 1.0,
+        "0.75": 2.0,
+        "0.9": 2.3000000000000007,
+        "0.99": 3.0,
+        "1": 3.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "feature": "AgeIn",
+      "records": 18,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 6930.0,
+        "0.9": 13122.000000000002,
+        "0.99": 14439.6,
+        "1": 14460.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "feature": "PairSample16",
+      "records": 18,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.3000000000000007,
+        "0.99": 1.0,
+        "1": 1.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "feature": "PairTruncated",
+      "records": 18,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0,
+        "0.99": 0.0,
+        "1": 0.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "feature": "Role",
+      "records": 18,
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 0.75,
+        "0.9": 1.0,
+        "0.99": 1.0,
+        "1": 1.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "feature": "pass_ratio",
+      "records": 18,
+      "quantiles": {
+        "0": 0.001197268568185834,
+        "0.5": 0.8998026286480758,
+        "0.9": 1.9718975934717284,
+        "0.99": 3.2717056261170816,
+        "1": 3.3286445522229213
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "currency_id": 0,
+      "feature": "InAmount",
+      "records": 5,
+      "quantiles": {
+        "0": 9473.23,
+        "0.5": 18656.17,
+        "0.9": 73683.634,
+        "0.99": 92903.7604,
+        "1": 95039.33
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "currency_id": 0,
+      "feature": "OutAmount",
+      "records": 5,
+      "quantiles": {
+        "0": 9201.59,
+        "0.5": 18094.410000000014,
+        "0.9": 35488.750000000015,
+        "0.99": 35488.750000000015,
+        "1": 35488.750000000015
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "currency_id": 0,
+      "feature": "CurrentAmount",
+      "records": 5,
+      "quantiles": {
+        "0": 5472.94,
+        "0.5": 10775.67,
+        "0.9": 16398.568,
+        "0.99": 18179.246799999997,
+        "1": 18377.1
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "currency_id": 2,
+      "feature": "InAmount",
+      "records": 8,
+      "quantiles": {
+        "0": 8785.51,
+        "0.5": 14296.445,
+        "0.9": 724235.7469999996,
+        "0.99": 1983581.6746999994,
+        "1": 2123509.0
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "currency_id": 2,
+      "feature": "OutAmount",
+      "records": 8,
+      "quantiles": {
+        "0": 2022.830000001228,
+        "0.5": 10658.199999999973,
+        "0.9": 39807.01400000001,
+        "0.99": 61989.67940000004,
+        "1": 64454.42000000005
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "currency_id": 2,
+      "feature": "CurrentAmount",
+      "records": 8,
+      "quantiles": {
+        "0": 590.93,
+        "0.5": 6806.355,
+        "0.9": 12492.670999999998,
+        "0.99": 15410.497099999999,
+        "1": 15734.7
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "currency_id": 9,
+      "feature": "InAmount",
+      "records": 1,
+      "quantiles": {
+        "0": 338827.02,
+        "0.5": 338827.02,
+        "0.9": 338827.02,
+        "0.99": 338827.02,
+        "1": 338827.02
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "currency_id": 9,
+      "feature": "OutAmount",
+      "records": 1,
+      "quantiles": {
+        "0": 311410.4999999963,
+        "0.5": 311410.4999999963,
+        "0.9": 311410.4999999963,
+        "0.99": 311410.4999999963,
+        "1": 311410.4999999963
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "currency_id": 9,
+      "feature": "CurrentAmount",
+      "records": 1,
+      "quantiles": {
+        "0": 338827.02,
+        "0.5": 338827.02,
+        "0.9": 338827.02,
+        "0.99": 338827.02,
+        "1": 338827.02
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "currency_id": 13,
+      "feature": "InAmount",
+      "records": 4,
+      "quantiles": {
+        "0": 84771.55000000357,
+        "0.5": 112830.91500000178,
+        "0.9": 15081471.719000008,
+        "0.99": 20844267.416899998,
+        "1": 21484578.050000004
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "currency_id": 13,
+      "feature": "OutAmount",
+      "records": 4,
+      "quantiles": {
+        "0": 25722.8100000003,
+        "0.5": 71690.43500000029,
+        "0.9": 131784.75900000008,
+        "0.99": 153825.09389999998,
+        "1": 156274.02
+      }
+    },
+    {
+      "population": "validation",
+      "label": 1,
+      "currency_id": 13,
+      "feature": "CurrentAmount",
+      "records": 4,
+      "quantiles": {
+        "0": 5905.43,
+        "0.5": 57975.055,
+        "0.9": 68971.43100000001,
+        "0.99": 70644.3321,
+        "1": 70830.21
+      }
+    }
+  ],
+  "scalar_model_score": "none; unranked binary rule decisions",
+  "account_and_case_limitations": "account guilt and adjudicated case labels unavailable; only transaction labels and positive-candidate account counts reported"
+}

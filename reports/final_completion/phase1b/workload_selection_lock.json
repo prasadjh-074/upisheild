@@ -1,0 +1,60 @@
+{
+  "selected": {
+    "configuration": {
+      "degree": 3,
+      "min_volume": 5000,
+      "ratio_low": 0.8,
+      "ratio_high": 1.2,
+      "hold_seconds": 0,
+      "cycle_min": 2,
+      "sender_only": false,
+      "union_motifs": false,
+      "repeat": "none",
+      "diverse": false,
+      "name": "ablation_fan_pair",
+      "kind": "fan_pair"
+    },
+    "cooldown_seconds": 3600,
+    "validation": {
+      "candidate_records": 330,
+      "unique_flagged_transactions": 330,
+      "transaction_tp": 8,
+      "transaction_fp": 322,
+      "transaction_precision": 0.024242424242424242,
+      "transaction_recall": 0.007386888273314866,
+      "transaction_f1": 0.01132342533616419,
+      "population_rows": 1015920,
+      "population_positives": 1083,
+      "unique_accounts": 210,
+      "accounts_with_positive_labeled_candidate": 8,
+      "candidate_record_tp": 8,
+      "candidate_record_fp": 322,
+      "account_guilt_precision": null,
+      "case_precision": null
+    },
+    "train": {
+      "candidate_records": 1422,
+      "unique_flagged_transactions": 1421,
+      "transaction_tp": 3,
+      "transaction_fp": 1418,
+      "transaction_precision": 0.00211118930330753,
+      "transaction_recall": 0.00130605137135394,
+      "transaction_f1": 0.0016137708445400753,
+      "population_rows": 3046861,
+      "population_positives": 2297,
+      "unique_accounts": 693,
+      "accounts_with_positive_labeled_candidate": 3,
+      "candidate_record_tp": 3,
+      "candidate_record_fp": 1419,
+      "account_guilt_precision": null,
+      "case_precision": null
+    }
+  },
+  "selection_policy": "validation-only secondary workload finalist: lower absolute FP than baseline; at least25 unique candidates/5 TP; maximize transaction F1; same deterministic tie breakers",
+  "reason_for_amendment": "original precision/recall Pareto winner raises false-positive volume from8620 to47837 on validation; no configuration reduces FP while preserving both baseline precision and recall",
+  "primary_selection_lock_unchanged": true,
+  "historical_phase1b_results_inspected_for_amendment": false,
+  "selection_basis": "original train/validation experiment table only",
+  "created_unix_time": 1794422743.281746,
+  "production_replacement_approved": false
+}

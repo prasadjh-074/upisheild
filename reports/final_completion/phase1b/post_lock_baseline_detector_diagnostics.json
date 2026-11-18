@@ -1,0 +1,379 @@
+{
+  "selection_influenced": false,
+  "rows": [
+    {
+      "population": "all",
+      "detector": "fan_out",
+      "candidate_records": 177372,
+      "unique_accounts": 7095,
+      "record_tp": 251,
+      "record_fp": 177121,
+      "unique_transaction_tp": 250,
+      "unique_transaction_fp": 176520,
+      "precision": 0.0014142671267749053,
+      "recall_contribution": 0.04829051574270813,
+      "exclusive_positive_transactions": 0
+    },
+    {
+      "population": "all",
+      "detector": "pass_through",
+      "candidate_records": 33441,
+      "unique_accounts": 6550,
+      "record_tp": 43,
+      "record_fp": 33398,
+      "unique_transaction_tp": 43,
+      "unique_transaction_fp": 33326,
+      "precision": 0.0012886211753423836,
+      "recall_contribution": 0.008305968707745798,
+      "exclusive_positive_transactions": 0
+    },
+    {
+      "population": "all",
+      "detector": "fan_in",
+      "candidate_records": 144939,
+      "unique_accounts": 1369,
+      "record_tp": 215,
+      "record_fp": 144724,
+      "unique_transaction_tp": 215,
+      "unique_transaction_fp": 144601,
+      "precision": 0.001484642580930284,
+      "recall_contribution": 0.041529843538728996,
+      "exclusive_positive_transactions": 0
+    },
+    {
+      "population": "all",
+      "detector": "chains",
+      "candidate_records": 932,
+      "unique_accounts": 301,
+      "record_tp": 4,
+      "record_fp": 928,
+      "unique_transaction_tp": 4,
+      "unique_transaction_fp": 928,
+      "precision": 0.004291845493562232,
+      "recall_contribution": 0.0007726482518833301,
+      "exclusive_positive_transactions": 4
+    },
+    {
+      "population": "all",
+      "detector": "cycles",
+      "candidate_records": 22,
+      "unique_accounts": 19,
+      "record_tp": 9,
+      "record_fp": 13,
+      "unique_transaction_tp": 9,
+      "unique_transaction_fp": 13,
+      "precision": 0.4090909090909091,
+      "recall_contribution": 0.0017384585667374927,
+      "exclusive_positive_transactions": 7
+    },
+    {
+      "population": "historical_test",
+      "detector": "chains",
+      "candidate_records": 246,
+      "unique_accounts": 143,
+      "record_tp": 1,
+      "record_fp": 245,
+      "unique_transaction_tp": 1,
+      "unique_transaction_fp": 245,
+      "precision": 0.0040650406504065045,
+      "recall_contribution": 0.0005564830272676684,
+      "exclusive_positive_transactions": 1
+    },
+    {
+      "population": "historical_test",
+      "detector": "fan_out",
+      "candidate_records": 71818,
+      "unique_accounts": 2928,
+      "record_tp": 115,
+      "record_fp": 71703,
+      "unique_transaction_tp": 114,
+      "unique_transaction_fp": 71480,
+      "precision": 0.0015923122049333743,
+      "recall_contribution": 0.06343906510851419,
+      "exclusive_positive_transactions": 0
+    },
+    {
+      "population": "historical_test",
+      "detector": "pass_through",
+      "candidate_records": 8043,
+      "unique_accounts": 2638,
+      "record_tp": 20,
+      "record_fp": 8023,
+      "unique_transaction_tp": 20,
+      "unique_transaction_fp": 8005,
+      "precision": 0.0024922118380062306,
+      "recall_contribution": 0.011129660545353366,
+      "exclusive_positive_transactions": 0
+    },
+    {
+      "population": "historical_test",
+      "detector": "fan_in",
+      "candidate_records": 64017,
+      "unique_accounts": 495,
+      "record_tp": 97,
+      "record_fp": 63920,
+      "unique_transaction_tp": 97,
+      "unique_transaction_fp": 63870,
+      "precision": 0.0015164068973064237,
+      "recall_contribution": 0.053978853644963826,
+      "exclusive_positive_transactions": 0
+    },
+    {
+      "population": "historical_test",
+      "detector": "cycles",
+      "candidate_records": 4,
+      "unique_accounts": 4,
+      "record_tp": 3,
+      "record_fp": 1,
+      "unique_transaction_tp": 3,
+      "unique_transaction_fp": 1,
+      "precision": 0.75,
+      "recall_contribution": 0.001669449081803005,
+      "exclusive_positive_transactions": 2
+    }
+  ],
+  "overlap_records": [
+    {
+      "population": "all",
+      "families": [
+        "fan_out",
+        "pass_through"
+      ],
+      "label": 0,
+      "records": 32820
+    },
+    {
+      "population": "all",
+      "families": [
+        "fan_in",
+        "fan_out"
+      ],
+      "label": 0,
+      "records": 144145
+    },
+    {
+      "population": "all",
+      "families": [
+        "fan_in",
+        "pass_through"
+      ],
+      "label": 0,
+      "records": 424
+    },
+    {
+      "population": "all",
+      "families": [
+        "fan_in",
+        "fan_out"
+      ],
+      "label": 1,
+      "records": 211
+    },
+    {
+      "population": "all",
+      "families": [
+        "fan_in",
+        "fan_out",
+        "pass_through"
+      ],
+      "label": 0,
+      "records": 153
+    },
+    {
+      "population": "all",
+      "families": [
+        "chains"
+      ],
+      "label": 0,
+      "records": 925
+    },
+    {
+      "population": "all",
+      "families": [
+        "fan_out",
+        "pass_through"
+      ],
+      "label": 1,
+      "records": 38
+    },
+    {
+      "population": "all",
+      "families": [
+        "cycles"
+      ],
+      "label": 1,
+      "records": 8
+    },
+    {
+      "population": "all",
+      "families": [
+        "fan_in",
+        "pass_through"
+      ],
+      "label": 1,
+      "records": 3
+    },
+    {
+      "population": "all",
+      "families": [
+        "chains"
+      ],
+      "label": 1,
+      "records": 4
+    },
+    {
+      "population": "all",
+      "families": [
+        "fan_in",
+        "fan_out",
+        "chains"
+      ],
+      "label": 0,
+      "records": 2
+    },
+    {
+      "population": "all",
+      "families": [
+        "cycles"
+      ],
+      "label": 0,
+      "records": 13
+    },
+    {
+      "population": "all",
+      "families": [
+        "fan_out",
+        "pass_through",
+        "chains"
+      ],
+      "label": 0,
+      "records": 1
+    },
+    {
+      "population": "all",
+      "families": [
+        "fan_in",
+        "fan_out",
+        "pass_through"
+      ],
+      "label": 1,
+      "records": 1
+    },
+    {
+      "population": "all",
+      "families": [
+        "fan_out",
+        "pass_through",
+        "cycles"
+      ],
+      "label": 1,
+      "records": 1
+    },
+    {
+      "population": "historical_test",
+      "families": [
+        "chains"
+      ],
+      "label": 0,
+      "records": 244
+    },
+    {
+      "population": "historical_test",
+      "families": [
+        "fan_out",
+        "pass_through"
+      ],
+      "label": 0,
+      "records": 7882
+    },
+    {
+      "population": "historical_test",
+      "families": [
+        "fan_out",
+        "pass_through"
+      ],
+      "label": 1,
+      "records": 19
+    },
+    {
+      "population": "historical_test",
+      "families": [
+        "fan_in",
+        "pass_through"
+      ],
+      "label": 0,
+      "records": 99
+    },
+    {
+      "population": "historical_test",
+      "families": [
+        "fan_in",
+        "fan_out"
+      ],
+      "label": 0,
+      "records": 63778
+    },
+    {
+      "population": "historical_test",
+      "families": [
+        "fan_in",
+        "fan_out"
+      ],
+      "label": 1,
+      "records": 96
+    },
+    {
+      "population": "historical_test",
+      "families": [
+        "fan_in",
+        "fan_out",
+        "pass_through"
+      ],
+      "label": 0,
+      "records": 42
+    },
+    {
+      "population": "historical_test",
+      "families": [
+        "fan_in",
+        "pass_through"
+      ],
+      "label": 1,
+      "records": 1
+    },
+    {
+      "population": "historical_test",
+      "families": [
+        "cycles"
+      ],
+      "label": 1,
+      "records": 3
+    },
+    {
+      "population": "historical_test",
+      "families": [
+        "fan_in",
+        "fan_out",
+        "chains"
+      ],
+      "label": 0,
+      "records": 1
+    },
+    {
+      "population": "historical_test",
+      "families": [
+        "chains"
+      ],
+      "label": 1,
+      "records": 1
+    },
+    {
+      "population": "historical_test",
+      "families": [
+        "cycles"
+      ],
+      "label": 0,
+      "records": 1
+    }
+  ]
+}

@@ -1,0 +1,3682 @@
+{
+  "purpose": "Development EDA, no model training/evaluation",
+  "source": {
+    "dataset": "TransXion",
+    "publisher_repository": "https://github.com/chaos-max/TransXion",
+    "commit": "d178307da56f28066ce043963e78cecc2026c625",
+    "commit_date": "2026-11-03T07:36:07Z",
+    "retrieved_utc": "2026-11-16T14:43:21.917545+00:00",
+    "license_paths_in_repository": [
+      "aml-terraformer/LICENSE",
+      "txsim/LICENSE"
+    ],
+    "software_license": "MIT in two component directories; root README directs to these",
+    "data_license_scope": "No separate data/ license found; repository distribution suggests intended research access, but CSV-specific reuse/redistribution terms not explicitly verified. Local academic EDA only; no dataset redistribution or commercial-use claim.",
+    "publisher_code_executed": false,
+    "files": [
+      {
+        "file": "tx.csv",
+        "url": "https://media.githubusercontent.com/media/chaos-max/TransXion/d178307da56f28066ce043963e78cecc2026c625/data/tx.csv",
+        "sha256": "d6c345f07a8d8e26123dba5fe4f6572ef198e04fb94f9b53facb3fef6d197a35",
+        "bytes": 245159741,
+        "expected_lfs_sha256": "d6c345f07a8d8e26123dba5fe4f6572ef198e04fb94f9b53facb3fef6d197a35",
+        "expected_lfs_bytes": 245159741,
+        "lfs_integrity_verified": true,
+        "download_seconds": 48.59115891599504
+      },
+      {
+        "file": "person.csv",
+        "url": "https://raw.githubusercontent.com/chaos-max/TransXion/d178307da56f28066ce043963e78cecc2026c625/data/person.csv",
+        "sha256": "7144f32a5cc6be43f764653252a59edad1a4606e4e920020110e2cab2a1a4434",
+        "bytes": 3171850,
+        "expected_lfs_sha256": null,
+        "expected_lfs_bytes": null,
+        "lfs_integrity_verified": false,
+        "download_seconds": 1.8794215000016266
+      },
+      {
+        "file": "merchant.csv",
+        "url": "https://raw.githubusercontent.com/chaos-max/TransXion/d178307da56f28066ce043963e78cecc2026c625/data/merchant.csv",
+        "sha256": "bc76ec3904042fad8f6aebc496070621482b72c4bdce7dfa7a2414b7ff622504",
+        "bytes": 198493,
+        "expected_lfs_sha256": null,
+        "expected_lfs_bytes": null,
+        "lfs_integrity_verified": false,
+        "download_seconds": 1.9999699160034652
+      }
+    ],
+    "documentation": {
+      "README.md": {
+        "sha256": "1416bc06abe360850f6a0b62a7aa6840baf1fcee154c570a026905729a74e41e",
+        "path": "reports/ml/transxion_eda_20261116/raw/README.upstream.md"
+      },
+      "txsim/LICENSE": {
+        "sha256": "d9f086ae9e3ea2bae83ca9055c3b362d57f36033354b17458c1b583c457537c8",
+        "path": "reports/ml/transxion_eda_20261116/raw/txsim.LICENSE"
+      },
+      "aml-terraformer/LICENSE": {
+        "sha256": "ee050cc395fec223d10922ea149007301288563d69488bfc19f1d6fb1208b51d",
+        "path": "reports/ml/transxion_eda_20261116/raw/aml-terraformer.LICENSE"
+      }
+    },
+    "raw_files_unchanged_after_download": true
+  },
+  "rows": 3029170,
+  "columns": 11,
+  "positives": 4641,
+  "negatives": 3024529,
+  "positive_percent": 0.15321028532568326,
+  "negative_to_positive_ratio": 651.6976944624004,
+  "raw_column_quality": [
+    {
+      "column": "Timestamp",
+      "raw_dtype": "String",
+      "nulls": 0,
+      "blank_strings": 0,
+      "unique": 2840274,
+      "top_value": "2025-03-04 15:21:02",
+      "top_count": 5,
+      "top_fraction": 1.650617165758277e-06,
+      "constant": false,
+      "near_constant_over99pct": false
+    },
+    {
+      "column": "From Bank",
+      "raw_dtype": "String",
+      "nulls": 0,
+      "blank_strings": 0,
+      "unique": 30,
+      "top_value": "3468205",
+      "top_count": 106534,
+      "top_fraction": 0.035169369827378456,
+      "constant": false,
+      "near_constant_over99pct": false
+    },
+    {
+      "column": "From Account",
+      "raw_dtype": "String",
+      "nulls": 0,
+      "blank_strings": 0,
+      "unique": 47057,
+      "top_value": "A010186",
+      "top_count": 580,
+      "top_fraction": 0.00019147159122796014,
+      "constant": false,
+      "near_constant_over99pct": false
+    },
+    {
+      "column": "To Bank",
+      "raw_dtype": "String",
+      "nulls": 0,
+      "blank_strings": 0,
+      "unique": 30,
+      "top_value": "3186407",
+      "top_count": 125990,
+      "top_fraction": 0.04159225134277707,
+      "constant": false,
+      "near_constant_over99pct": false
+    },
+    {
+      "column": "To Account",
+      "raw_dtype": "String",
+      "nulls": 0,
+      "blank_strings": 0,
+      "unique": 46897,
+      "top_value": "A010300",
+      "top_count": 5411,
+      "top_fraction": 0.0017862978967836073,
+      "constant": false,
+      "near_constant_over99pct": false
+    },
+    {
+      "column": "Amount Received",
+      "raw_dtype": "String",
+      "nulls": 0,
+      "blank_strings": 0,
+      "unique": 252020,
+      "top_value": "1.02",
+      "top_count": 502,
+      "top_fraction": 0.000165721963442131,
+      "constant": false,
+      "near_constant_over99pct": false
+    },
+    {
+      "column": "Receiving Currency",
+      "raw_dtype": "String",
+      "nulls": 0,
+      "blank_strings": 0,
+      "unique": 8,
+      "top_value": "CNY",
+      "top_count": 2897013,
+      "top_fraction": 0.9563718774449766,
+      "constant": false,
+      "near_constant_over99pct": false
+    },
+    {
+      "column": "Amount Paid",
+      "raw_dtype": "String",
+      "nulls": 0,
+      "blank_strings": 0,
+      "unique": 252467,
+      "top_value": "1.16",
+      "top_count": 476,
+      "top_fraction": 0.00015713875418018797,
+      "constant": false,
+      "near_constant_over99pct": false
+    },
+    {
+      "column": "Payment Currency",
+      "raw_dtype": "String",
+      "nulls": 0,
+      "blank_strings": 0,
+      "unique": 8,
+      "top_value": "CNY",
+      "top_count": 2896897,
+      "top_fraction": 0.9563335831267311,
+      "constant": false,
+      "near_constant_over99pct": false
+    },
+    {
+      "column": "Payment Format",
+      "raw_dtype": "String",
+      "nulls": 0,
+      "blank_strings": 0,
+      "unique": 4,
+      "top_value": "Mobile",
+      "top_count": 901404,
+      "top_fraction": 0.29757458313663476,
+      "constant": false,
+      "near_constant_over99pct": false
+    },
+    {
+      "column": "Is Laundering",
+      "raw_dtype": "String",
+      "nulls": 0,
+      "blank_strings": 0,
+      "unique": 2,
+      "top_value": "0",
+      "top_count": 3024529,
+      "top_fraction": 0.9984678971467432,
+      "constant": false,
+      "near_constant_over99pct": true
+    }
+  ],
+  "critical_parse_failures": {
+    "ts": 0,
+    "Amount Paid": 0,
+    "Amount Received": 0,
+    "Is Laundering": 0
+  },
+  "critical_amount_quality": {
+    "nonpositive_paid": 0,
+    "nonpositive_received": 0,
+    "nonfinite_paid": 0,
+    "nonfinite_received": 0
+  },
+  "exact_duplicate_excess": 0,
+  "conflicting_label_feature_groups": 0,
+  "unique_bank_account_keys": 47526,
+  "self_transfers": 39,
+  "self_transfers_positive": 18,
+  "source_adjacent_timestamp_inversions": 0,
+  "first_timestamp": "2025-01-01 00:00:29",
+  "last_timestamp": "2025-12-31 22:59:18",
+  "timestamp_groups": 2840274,
+  "currency_values": [
+    "AUD",
+    "CAD",
+    "CHF",
+    "CNY",
+    "EUR",
+    "GBP",
+    "JPY",
+    "USD"
+  ],
+  "source_timezone": "Not specified in CSV; calendar summaries use recorded naive timestamps, not a verified UTC claim",
+  "no_rows_removed": true,
+  "format": [
+    {
+      "Payment Format": "Card",
+      "transactions": 792619,
+      "positives": 1245,
+      "prevalence": 0.001570742058921121
+    },
+    {
+      "Payment Format": "Cash",
+      "transactions": 665588,
+      "positives": 1050,
+      "prevalence": 0.0015775524799124985
+    },
+    {
+      "Payment Format": "Mobile",
+      "transactions": 901404,
+      "positives": 1419,
+      "prevalence": 0.0015742108976663073
+    },
+    {
+      "Payment Format": "Transfer",
+      "transactions": 669559,
+      "positives": 927,
+      "prevalence": 0.0013844933754904348
+    }
+  ],
+  "paid_currency": [
+    {
+      "Payment Currency": "AUD",
+      "transactions": 19000,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Currency": "CAD",
+      "transactions": 19002,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Currency": "CHF",
+      "transactions": 18738,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Currency": "CNY",
+      "transactions": 2896897,
+      "positives": 4641,
+      "prevalence": 0.0016020590307491084
+    },
+    {
+      "Payment Currency": "EUR",
+      "transactions": 18834,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Currency": "GBP",
+      "transactions": 18819,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Currency": "JPY",
+      "transactions": 19079,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Currency": "USD",
+      "transactions": 18801,
+      "positives": 0,
+      "prevalence": 0.0
+    }
+  ],
+  "received_currency": [
+    {
+      "Receiving Currency": "AUD",
+      "transactions": 18898,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Receiving Currency": "CAD",
+      "transactions": 18916,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Receiving Currency": "CHF",
+      "transactions": 19131,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Receiving Currency": "CNY",
+      "transactions": 2897013,
+      "positives": 4641,
+      "prevalence": 0.0016019948823149913
+    },
+    {
+      "Receiving Currency": "EUR",
+      "transactions": 18728,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Receiving Currency": "GBP",
+      "transactions": 19118,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Receiving Currency": "JPY",
+      "transactions": 18671,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Receiving Currency": "USD",
+      "transactions": 18695,
+      "positives": 0,
+      "prevalence": 0.0
+    }
+  ],
+  "format_currency": [
+    {
+      "Payment Format": "Card",
+      "Payment Currency": "AUD",
+      "transactions": 4953,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Card",
+      "Payment Currency": "CAD",
+      "transactions": 4865,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Card",
+      "Payment Currency": "CHF",
+      "transactions": 4873,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Card",
+      "Payment Currency": "CNY",
+      "transactions": 758146,
+      "positives": 1245,
+      "prevalence": 0.0016421639103813778
+    },
+    {
+      "Payment Format": "Card",
+      "Payment Currency": "EUR",
+      "transactions": 4944,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Card",
+      "Payment Currency": "GBP",
+      "transactions": 4959,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Card",
+      "Payment Currency": "JPY",
+      "transactions": 5078,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Card",
+      "Payment Currency": "USD",
+      "transactions": 4801,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Cash",
+      "Payment Currency": "AUD",
+      "transactions": 4218,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Cash",
+      "Payment Currency": "CAD",
+      "transactions": 4251,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Cash",
+      "Payment Currency": "CHF",
+      "transactions": 4127,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Cash",
+      "Payment Currency": "CNY",
+      "transactions": 636332,
+      "positives": 1050,
+      "prevalence": 0.0016500820326496232
+    },
+    {
+      "Payment Format": "Cash",
+      "Payment Currency": "EUR",
+      "transactions": 4137,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Cash",
+      "Payment Currency": "GBP",
+      "transactions": 4190,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Cash",
+      "Payment Currency": "JPY",
+      "transactions": 4129,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Cash",
+      "Payment Currency": "USD",
+      "transactions": 4204,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Mobile",
+      "Payment Currency": "AUD",
+      "transactions": 5649,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Mobile",
+      "Payment Currency": "CAD",
+      "transactions": 5600,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Mobile",
+      "Payment Currency": "CHF",
+      "transactions": 5534,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Mobile",
+      "Payment Currency": "CNY",
+      "transactions": 862096,
+      "positives": 1419,
+      "prevalence": 0.0016459883818043465
+    },
+    {
+      "Payment Format": "Mobile",
+      "Payment Currency": "EUR",
+      "transactions": 5586,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Mobile",
+      "Payment Currency": "GBP",
+      "transactions": 5588,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Mobile",
+      "Payment Currency": "JPY",
+      "transactions": 5710,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Mobile",
+      "Payment Currency": "USD",
+      "transactions": 5641,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Transfer",
+      "Payment Currency": "AUD",
+      "transactions": 4180,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Transfer",
+      "Payment Currency": "CAD",
+      "transactions": 4286,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Transfer",
+      "Payment Currency": "CHF",
+      "transactions": 4204,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Transfer",
+      "Payment Currency": "CNY",
+      "transactions": 640323,
+      "positives": 927,
+      "prevalence": 0.0014477068604438698
+    },
+    {
+      "Payment Format": "Transfer",
+      "Payment Currency": "EUR",
+      "transactions": 4167,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Transfer",
+      "Payment Currency": "GBP",
+      "transactions": 4082,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Transfer",
+      "Payment Currency": "JPY",
+      "transactions": 4162,
+      "positives": 0,
+      "prevalence": 0.0
+    },
+    {
+      "Payment Format": "Transfer",
+      "Payment Currency": "USD",
+      "transactions": 4155,
+      "positives": 0,
+      "prevalence": 0.0
+    }
+  ],
+  "day": [
+    {
+      "day": "2025-01-01",
+      "transactions": 10007,
+      "positives": 7,
+      "prevalence": 0.0006995103427600679
+    },
+    {
+      "day": "2025-01-02",
+      "transactions": 7694,
+      "positives": 6,
+      "prevalence": 0.0007798284377436964
+    },
+    {
+      "day": "2025-01-03",
+      "transactions": 8278,
+      "positives": 7,
+      "prevalence": 0.0008456148828219377
+    },
+    {
+      "day": "2025-01-04",
+      "transactions": 8767,
+      "positives": 6,
+      "prevalence": 0.0006843846241587772
+    },
+    {
+      "day": "2025-01-05",
+      "transactions": 8829,
+      "positives": 9,
+      "prevalence": 0.0010193679918450561
+    },
+    {
+      "day": "2025-01-06",
+      "transactions": 6843,
+      "positives": 1,
+      "prevalence": 0.00014613473622680112
+    },
+    {
+      "day": "2025-01-07",
+      "transactions": 8125,
+      "positives": 7,
+      "prevalence": 0.0008615384615384615
+    },
+    {
+      "day": "2025-01-08",
+      "transactions": 8263,
+      "positives": 5,
+      "prevalence": 0.0006051071039574004
+    },
+    {
+      "day": "2025-01-09",
+      "transactions": 9032,
+      "positives": 5,
+      "prevalence": 0.0005535872453498672
+    },
+    {
+      "day": "2025-01-10",
+      "transactions": 8672,
+      "positives": 7,
+      "prevalence": 0.0008071955719557196
+    },
+    {
+      "day": "2025-01-11",
+      "transactions": 9450,
+      "positives": 7,
+      "prevalence": 0.0007407407407407407
+    },
+    {
+      "day": "2025-01-12",
+      "transactions": 9949,
+      "positives": 9,
+      "prevalence": 0.0009046135289978892
+    },
+    {
+      "day": "2025-01-13",
+      "transactions": 8950,
+      "positives": 9,
+      "prevalence": 0.001005586592178771
+    },
+    {
+      "day": "2025-01-14",
+      "transactions": 9036,
+      "positives": 7,
+      "prevalence": 0.0007746790615316512
+    },
+    {
+      "day": "2025-01-15",
+      "transactions": 8970,
+      "positives": 6,
+      "prevalence": 0.0006688963210702341
+    },
+    {
+      "day": "2025-01-16",
+      "transactions": 8156,
+      "positives": 7,
+      "prevalence": 0.0008582638548307994
+    },
+    {
+      "day": "2025-01-17",
+      "transactions": 9246,
+      "positives": 6,
+      "prevalence": 0.0006489292667099286
+    },
+    {
+      "day": "2025-01-18",
+      "transactions": 9914,
+      "positives": 11,
+      "prevalence": 0.0011095420617308856
+    },
+    {
+      "day": "2025-01-19",
+      "transactions": 10020,
+      "positives": 8,
+      "prevalence": 0.0007984031936127744
+    },
+    {
+      "day": "2025-01-20",
+      "transactions": 8945,
+      "positives": 7,
+      "prevalence": 0.0007825600894354388
+    },
+    {
+      "day": "2025-01-21",
+      "transactions": 9392,
+      "positives": 5,
+      "prevalence": 0.0005323679727427598
+    },
+    {
+      "day": "2025-01-22",
+      "transactions": 9993,
+      "positives": 5,
+      "prevalence": 0.0005003502451716201
+    },
+    {
+      "day": "2025-01-23",
+      "transactions": 9611,
+      "positives": 5,
+      "prevalence": 0.0005202372281760483
+    },
+    {
+      "day": "2025-01-24",
+      "transactions": 10055,
+      "positives": 5,
+      "prevalence": 0.0004972650422675286
+    },
+    {
+      "day": "2025-01-25",
+      "transactions": 9098,
+      "positives": 11,
+      "prevalence": 0.0012090569355902396
+    },
+    {
+      "day": "2025-01-26",
+      "transactions": 9121,
+      "positives": 2,
+      "prevalence": 0.0002192742023900888
+    },
+    {
+      "day": "2025-01-27",
+      "transactions": 9242,
+      "positives": 12,
+      "prevalence": 0.0012984202553559835
+    },
+    {
+      "day": "2025-01-28",
+      "transactions": 9779,
+      "positives": 11,
+      "prevalence": 0.0011248593925759281
+    },
+    {
+      "day": "2025-01-29",
+      "transactions": 9739,
+      "positives": 12,
+      "prevalence": 0.0012321593592771332
+    },
+    {
+      "day": "2025-01-30",
+      "transactions": 10238,
+      "positives": 14,
+      "prevalence": 0.0013674545809728462
+    },
+    {
+      "day": "2025-01-31",
+      "transactions": 9240,
+      "positives": 4,
+      "prevalence": 0.0004329004329004329
+    },
+    {
+      "day": "2025-02-01",
+      "transactions": 9099,
+      "positives": 7,
+      "prevalence": 0.0007693153093746566
+    },
+    {
+      "day": "2025-02-02",
+      "transactions": 9166,
+      "positives": 10,
+      "prevalence": 0.0010909884355225835
+    },
+    {
+      "day": "2025-02-03",
+      "transactions": 9215,
+      "positives": 12,
+      "prevalence": 0.0013022246337493217
+    },
+    {
+      "day": "2025-02-04",
+      "transactions": 9066,
+      "positives": 13,
+      "prevalence": 0.0014339289653651005
+    },
+    {
+      "day": "2025-02-05",
+      "transactions": 7722,
+      "positives": 21,
+      "prevalence": 0.0027195027195027195
+    },
+    {
+      "day": "2025-02-06",
+      "transactions": 5668,
+      "positives": 13,
+      "prevalence": 0.0022935779816513763
+    },
+    {
+      "day": "2025-02-07",
+      "transactions": 7124,
+      "positives": 10,
+      "prevalence": 0.001403705783267827
+    },
+    {
+      "day": "2025-02-08",
+      "transactions": 9074,
+      "positives": 13,
+      "prevalence": 0.0014326647564469914
+    },
+    {
+      "day": "2025-02-09",
+      "transactions": 8975,
+      "positives": 10,
+      "prevalence": 0.0011142061281337048
+    },
+    {
+      "day": "2025-02-10",
+      "transactions": 8495,
+      "positives": 11,
+      "prevalence": 0.0012948793407886992
+    },
+    {
+      "day": "2025-02-11",
+      "transactions": 9461,
+      "positives": 13,
+      "prevalence": 0.001374061938484304
+    },
+    {
+      "day": "2025-02-12",
+      "transactions": 9324,
+      "positives": 12,
+      "prevalence": 0.001287001287001287
+    },
+    {
+      "day": "2025-02-13",
+      "transactions": 10582,
+      "positives": 9,
+      "prevalence": 0.0008505008505008505
+    },
+    {
+      "day": "2025-02-14",
+      "transactions": 9667,
+      "positives": 7,
+      "prevalence": 0.000724112961622013
+    },
+    {
+      "day": "2025-02-15",
+      "transactions": 8305,
+      "positives": 14,
+      "prevalence": 0.0016857314870559904
+    },
+    {
+      "day": "2025-02-16",
+      "transactions": 8850,
+      "positives": 20,
+      "prevalence": 0.0022598870056497176
+    },
+    {
+      "day": "2025-02-17",
+      "transactions": 5272,
+      "positives": 16,
+      "prevalence": 0.0030349013657056147
+    },
+    {
+      "day": "2025-02-18",
+      "transactions": 5744,
+      "positives": 11,
+      "prevalence": 0.001915041782729805
+    },
+    {
+      "day": "2025-02-19",
+      "transactions": 6116,
+      "positives": 13,
+      "prevalence": 0.0021255722694571615
+    },
+    {
+      "day": "2025-02-20",
+      "transactions": 5513,
+      "positives": 16,
+      "prevalence": 0.002902231090150553
+    },
+    {
+      "day": "2025-02-21",
+      "transactions": 8338,
+      "positives": 22,
+      "prevalence": 0.002638522427440633
+    },
+    {
+      "day": "2025-02-22",
+      "transactions": 8839,
+      "positives": 19,
+      "prevalence": 0.002149564430365426
+    },
+    {
+      "day": "2025-02-23",
+      "transactions": 8896,
+      "positives": 20,
+      "prevalence": 0.0022482014388489208
+    },
+    {
+      "day": "2025-02-24",
+      "transactions": 5595,
+      "positives": 21,
+      "prevalence": 0.0037533512064343165
+    },
+    {
+      "day": "2025-02-25",
+      "transactions": 8359,
+      "positives": 22,
+      "prevalence": 0.002631893767197033
+    },
+    {
+      "day": "2025-02-26",
+      "transactions": 9294,
+      "positives": 23,
+      "prevalence": 0.0024747148698084785
+    },
+    {
+      "day": "2025-02-27",
+      "transactions": 8256,
+      "positives": 23,
+      "prevalence": 0.0027858527131782948
+    },
+    {
+      "day": "2025-02-28",
+      "transactions": 8277,
+      "positives": 29,
+      "prevalence": 0.003503684909991543
+    },
+    {
+      "day": "2025-03-01",
+      "transactions": 9002,
+      "positives": 15,
+      "prevalence": 0.0016662963785825371
+    },
+    {
+      "day": "2025-03-02",
+      "transactions": 8881,
+      "positives": 15,
+      "prevalence": 0.001688998986600608
+    },
+    {
+      "day": "2025-03-03",
+      "transactions": 8096,
+      "positives": 19,
+      "prevalence": 0.0023468379446640315
+    },
+    {
+      "day": "2025-03-04",
+      "transactions": 9394,
+      "positives": 7,
+      "prevalence": 0.0007451564828614009
+    },
+    {
+      "day": "2025-03-05",
+      "transactions": 9681,
+      "positives": 16,
+      "prevalence": 0.001652721826257618
+    },
+    {
+      "day": "2025-03-06",
+      "transactions": 10021,
+      "positives": 18,
+      "prevalence": 0.0017962279213651331
+    },
+    {
+      "day": "2025-03-07",
+      "transactions": 9506,
+      "positives": 17,
+      "prevalence": 0.0017883442036608459
+    },
+    {
+      "day": "2025-03-08",
+      "transactions": 10038,
+      "positives": 14,
+      "prevalence": 0.001394700139470014
+    },
+    {
+      "day": "2025-03-09",
+      "transactions": 10461,
+      "positives": 16,
+      "prevalence": 0.0015294904884810248
+    },
+    {
+      "day": "2025-03-10",
+      "transactions": 5575,
+      "positives": 20,
+      "prevalence": 0.003587443946188341
+    },
+    {
+      "day": "2025-03-11",
+      "transactions": 6237,
+      "positives": 13,
+      "prevalence": 0.002084335417668751
+    },
+    {
+      "day": "2025-03-12",
+      "transactions": 6101,
+      "positives": 15,
+      "prevalence": 0.0024586133420750698
+    },
+    {
+      "day": "2025-03-13",
+      "transactions": 5576,
+      "positives": 20,
+      "prevalence": 0.003586800573888092
+    },
+    {
+      "day": "2025-03-14",
+      "transactions": 8033,
+      "positives": 29,
+      "prevalence": 0.0036101083032490976
+    },
+    {
+      "day": "2025-03-15",
+      "transactions": 7934,
+      "positives": 21,
+      "prevalence": 0.0026468364003024956
+    },
+    {
+      "day": "2025-03-16",
+      "transactions": 8286,
+      "positives": 10,
+      "prevalence": 0.0012068549360366883
+    },
+    {
+      "day": "2025-03-17",
+      "transactions": 5478,
+      "positives": 6,
+      "prevalence": 0.001095290251916758
+    },
+    {
+      "day": "2025-03-18",
+      "transactions": 5786,
+      "positives": 6,
+      "prevalence": 0.0010369858278603526
+    },
+    {
+      "day": "2025-03-19",
+      "transactions": 5926,
+      "positives": 8,
+      "prevalence": 0.0013499831252109348
+    },
+    {
+      "day": "2025-03-20",
+      "transactions": 6057,
+      "positives": 11,
+      "prevalence": 0.0018160805679379231
+    },
+    {
+      "day": "2025-03-21",
+      "transactions": 9115,
+      "positives": 12,
+      "prevalence": 0.0013165112452002193
+    },
+    {
+      "day": "2025-03-22",
+      "transactions": 8220,
+      "positives": 6,
+      "prevalence": 0.00072992700729927
+    },
+    {
+      "day": "2025-03-23",
+      "transactions": 8725,
+      "positives": 9,
+      "prevalence": 0.0010315186246418338
+    },
+    {
+      "day": "2025-03-24",
+      "transactions": 5288,
+      "positives": 12,
+      "prevalence": 0.0022692889561270802
+    },
+    {
+      "day": "2025-03-25",
+      "transactions": 7569,
+      "positives": 13,
+      "prevalence": 0.0017175320385784119
+    },
+    {
+      "day": "2025-03-26",
+      "transactions": 7574,
+      "positives": 12,
+      "prevalence": 0.0015843675732770002
+    },
+    {
+      "day": "2025-03-27",
+      "transactions": 8434,
+      "positives": 17,
+      "prevalence": 0.002015650936684847
+    },
+    {
+      "day": "2025-03-28",
+      "transactions": 8435,
+      "positives": 18,
+      "prevalence": 0.0021339656194427977
+    },
+    {
+      "day": "2025-03-29",
+      "transactions": 9891,
+      "positives": 19,
+      "prevalence": 0.0019209382266707107
+    },
+    {
+      "day": "2025-03-30",
+      "transactions": 9020,
+      "positives": 27,
+      "prevalence": 0.002993348115299335
+    },
+    {
+      "day": "2025-03-31",
+      "transactions": 7714,
+      "positives": 25,
+      "prevalence": 0.0032408607726212083
+    },
+    {
+      "day": "2025-04-01",
+      "transactions": 5852,
+      "positives": 37,
+      "prevalence": 0.0063226247436773755
+    },
+    {
+      "day": "2025-04-02",
+      "transactions": 6140,
+      "positives": 17,
+      "prevalence": 0.002768729641693811
+    },
+    {
+      "day": "2025-04-03",
+      "transactions": 6919,
+      "positives": 18,
+      "prevalence": 0.0026015320132967193
+    },
+    {
+      "day": "2025-04-04",
+      "transactions": 8060,
+      "positives": 22,
+      "prevalence": 0.002729528535980149
+    },
+    {
+      "day": "2025-04-05",
+      "transactions": 8632,
+      "positives": 22,
+      "prevalence": 0.0025486561631139944
+    },
+    {
+      "day": "2025-04-06",
+      "transactions": 9210,
+      "positives": 17,
+      "prevalence": 0.0018458197611292075
+    },
+    {
+      "day": "2025-04-07",
+      "transactions": 8033,
+      "positives": 15,
+      "prevalence": 0.0018672973982322917
+    },
+    {
+      "day": "2025-04-08",
+      "transactions": 6208,
+      "positives": 10,
+      "prevalence": 0.0016108247422680412
+    },
+    {
+      "day": "2025-04-09",
+      "transactions": 5587,
+      "positives": 17,
+      "prevalence": 0.0030427778772149634
+    },
+    {
+      "day": "2025-04-10",
+      "transactions": 6233,
+      "positives": 12,
+      "prevalence": 0.0019252366436707845
+    },
+    {
+      "day": "2025-04-11",
+      "transactions": 8172,
+      "positives": 19,
+      "prevalence": 0.00232501223690651
+    },
+    {
+      "day": "2025-04-12",
+      "transactions": 8160,
+      "positives": 15,
+      "prevalence": 0.001838235294117647
+    },
+    {
+      "day": "2025-04-13",
+      "transactions": 5540,
+      "positives": 7,
+      "prevalence": 0.001263537906137184
+    },
+    {
+      "day": "2025-04-14",
+      "transactions": 5503,
+      "positives": 11,
+      "prevalence": 0.001998909685626022
+    },
+    {
+      "day": "2025-04-15",
+      "transactions": 5774,
+      "positives": 12,
+      "prevalence": 0.0020782819535850364
+    },
+    {
+      "day": "2025-04-16",
+      "transactions": 5617,
+      "positives": 12,
+      "prevalence": 0.0021363717286807904
+    },
+    {
+      "day": "2025-04-17",
+      "transactions": 5802,
+      "positives": 22,
+      "prevalence": 0.003791795932437091
+    },
+    {
+      "day": "2025-04-18",
+      "transactions": 8287,
+      "positives": 19,
+      "prevalence": 0.00229274767708459
+    },
+    {
+      "day": "2025-04-19",
+      "transactions": 8649,
+      "positives": 7,
+      "prevalence": 0.0008093421204763557
+    },
+    {
+      "day": "2025-04-20",
+      "transactions": 8631,
+      "positives": 11,
+      "prevalence": 0.0012744757270304716
+    },
+    {
+      "day": "2025-04-21",
+      "transactions": 5572,
+      "positives": 11,
+      "prevalence": 0.001974156496769562
+    },
+    {
+      "day": "2025-04-22",
+      "transactions": 5554,
+      "positives": 18,
+      "prevalence": 0.0032409074540871445
+    },
+    {
+      "day": "2025-04-23",
+      "transactions": 5573,
+      "positives": 9,
+      "prevalence": 0.0016149291225551767
+    },
+    {
+      "day": "2025-04-24",
+      "transactions": 5563,
+      "positives": 8,
+      "prevalence": 0.0014380729822038468
+    },
+    {
+      "day": "2025-04-25",
+      "transactions": 7603,
+      "positives": 12,
+      "prevalence": 0.0015783243456530317
+    },
+    {
+      "day": "2025-04-26",
+      "transactions": 8364,
+      "positives": 5,
+      "prevalence": 0.0005978000956480153
+    },
+    {
+      "day": "2025-04-27",
+      "transactions": 8323,
+      "positives": 6,
+      "prevalence": 0.0007208939084464737
+    },
+    {
+      "day": "2025-04-28",
+      "transactions": 8410,
+      "positives": 8,
+      "prevalence": 0.0009512485136741974
+    },
+    {
+      "day": "2025-04-29",
+      "transactions": 9125,
+      "positives": 14,
+      "prevalence": 0.0015342465753424657
+    },
+    {
+      "day": "2025-04-30",
+      "transactions": 8566,
+      "positives": 10,
+      "prevalence": 0.0011674060238150829
+    },
+    {
+      "day": "2025-05-01",
+      "transactions": 10377,
+      "positives": 12,
+      "prevalence": 0.0011564035848511131
+    },
+    {
+      "day": "2025-05-02",
+      "transactions": 9634,
+      "positives": 14,
+      "prevalence": 0.0014531866306829978
+    },
+    {
+      "day": "2025-05-03",
+      "transactions": 9870,
+      "positives": 12,
+      "prevalence": 0.0012158054711246201
+    },
+    {
+      "day": "2025-05-04",
+      "transactions": 8000,
+      "positives": 16,
+      "prevalence": 0.002
+    },
+    {
+      "day": "2025-05-05",
+      "transactions": 5255,
+      "positives": 22,
+      "prevalence": 0.0041864890580399616
+    },
+    {
+      "day": "2025-05-06",
+      "transactions": 6248,
+      "positives": 38,
+      "prevalence": 0.006081946222791294
+    },
+    {
+      "day": "2025-05-07",
+      "transactions": 6168,
+      "positives": 24,
+      "prevalence": 0.0038910505836575876
+    },
+    {
+      "day": "2025-05-08",
+      "transactions": 8200,
+      "positives": 31,
+      "prevalence": 0.0037804878048780487
+    },
+    {
+      "day": "2025-05-09",
+      "transactions": 8437,
+      "positives": 19,
+      "prevalence": 0.0022519853028327604
+    },
+    {
+      "day": "2025-05-10",
+      "transactions": 9153,
+      "positives": 16,
+      "prevalence": 0.0017480607451108925
+    },
+    {
+      "day": "2025-05-11",
+      "transactions": 9280,
+      "positives": 17,
+      "prevalence": 0.001831896551724138
+    },
+    {
+      "day": "2025-05-12",
+      "transactions": 5685,
+      "positives": 14,
+      "prevalence": 0.0024626209322779246
+    },
+    {
+      "day": "2025-05-13",
+      "transactions": 5282,
+      "positives": 12,
+      "prevalence": 0.002271866717152594
+    },
+    {
+      "day": "2025-05-14",
+      "transactions": 5519,
+      "positives": 25,
+      "prevalence": 0.00452980612429788
+    },
+    {
+      "day": "2025-05-15",
+      "transactions": 6234,
+      "positives": 15,
+      "prevalence": 0.002406159769008662
+    },
+    {
+      "day": "2025-05-16",
+      "transactions": 7561,
+      "positives": 15,
+      "prevalence": 0.0019838645681788123
+    },
+    {
+      "day": "2025-05-17",
+      "transactions": 9210,
+      "positives": 23,
+      "prevalence": 0.00249728555917481
+    },
+    {
+      "day": "2025-05-18",
+      "transactions": 8464,
+      "positives": 23,
+      "prevalence": 0.002717391304347826
+    },
+    {
+      "day": "2025-05-19",
+      "transactions": 6116,
+      "positives": 31,
+      "prevalence": 0.005068672334859386
+    },
+    {
+      "day": "2025-05-20",
+      "transactions": 10112,
+      "positives": 27,
+      "prevalence": 0.0026700949367088607
+    },
+    {
+      "day": "2025-05-21",
+      "transactions": 6821,
+      "positives": 31,
+      "prevalence": 0.004544788154229585
+    },
+    {
+      "day": "2025-05-22",
+      "transactions": 8993,
+      "positives": 33,
+      "prevalence": 0.0036695207383520517
+    },
+    {
+      "day": "2025-05-23",
+      "transactions": 7515,
+      "positives": 25,
+      "prevalence": 0.00332667997338656
+    },
+    {
+      "day": "2025-05-24",
+      "transactions": 9060,
+      "positives": 27,
+      "prevalence": 0.002980132450331126
+    },
+    {
+      "day": "2025-05-25",
+      "transactions": 9074,
+      "positives": 20,
+      "prevalence": 0.002204099625303064
+    },
+    {
+      "day": "2025-05-26",
+      "transactions": 8258,
+      "positives": 14,
+      "prevalence": 0.0016953257447323807
+    },
+    {
+      "day": "2025-05-27",
+      "transactions": 7283,
+      "positives": 21,
+      "prevalence": 0.002883427159137718
+    },
+    {
+      "day": "2025-05-28",
+      "transactions": 7488,
+      "positives": 18,
+      "prevalence": 0.002403846153846154
+    },
+    {
+      "day": "2025-05-29",
+      "transactions": 8180,
+      "positives": 22,
+      "prevalence": 0.0026894865525672372
+    },
+    {
+      "day": "2025-05-30",
+      "transactions": 9132,
+      "positives": 26,
+      "prevalence": 0.0028471309680245293
+    },
+    {
+      "day": "2025-05-31",
+      "transactions": 8930,
+      "positives": 19,
+      "prevalence": 0.002127659574468085
+    },
+    {
+      "day": "2025-06-01",
+      "transactions": 10289,
+      "positives": 18,
+      "prevalence": 0.0017494411507435125
+    },
+    {
+      "day": "2025-06-02",
+      "transactions": 7535,
+      "positives": 15,
+      "prevalence": 0.0019907100199071004
+    },
+    {
+      "day": "2025-06-03",
+      "transactions": 6933,
+      "positives": 25,
+      "prevalence": 0.003605942593393913
+    },
+    {
+      "day": "2025-06-04",
+      "transactions": 8336,
+      "positives": 20,
+      "prevalence": 0.0023992322456813818
+    },
+    {
+      "day": "2025-06-05",
+      "transactions": 9754,
+      "positives": 43,
+      "prevalence": 0.0044084478162805
+    },
+    {
+      "day": "2025-06-06",
+      "transactions": 8221,
+      "positives": 25,
+      "prevalence": 0.0030409925799781048
+    },
+    {
+      "day": "2025-06-07",
+      "transactions": 9414,
+      "positives": 18,
+      "prevalence": 0.0019120458891013384
+    },
+    {
+      "day": "2025-06-08",
+      "transactions": 9442,
+      "positives": 16,
+      "prevalence": 0.0016945562380851515
+    },
+    {
+      "day": "2025-06-09",
+      "transactions": 9065,
+      "positives": 14,
+      "prevalence": 0.0015444015444015444
+    },
+    {
+      "day": "2025-06-10",
+      "transactions": 8214,
+      "positives": 15,
+      "prevalence": 0.0018261504747991235
+    },
+    {
+      "day": "2025-06-11",
+      "transactions": 8225,
+      "positives": 8,
+      "prevalence": 0.0009726443768996961
+    },
+    {
+      "day": "2025-06-12",
+      "transactions": 6967,
+      "positives": 12,
+      "prevalence": 0.0017224056265250467
+    },
+    {
+      "day": "2025-06-13",
+      "transactions": 10429,
+      "positives": 11,
+      "prevalence": 0.0010547511746092626
+    },
+    {
+      "day": "2025-06-14",
+      "transactions": 9946,
+      "positives": 10,
+      "prevalence": 0.0010054293183189222
+    },
+    {
+      "day": "2025-06-15",
+      "transactions": 9531,
+      "positives": 6,
+      "prevalence": 0.0006295247088448222
+    },
+    {
+      "day": "2025-06-16",
+      "transactions": 10208,
+      "positives": 11,
+      "prevalence": 0.0010775862068965517
+    },
+    {
+      "day": "2025-06-17",
+      "transactions": 10617,
+      "positives": 8,
+      "prevalence": 0.0007535085240651785
+    },
+    {
+      "day": "2025-06-18",
+      "transactions": 9725,
+      "positives": 9,
+      "prevalence": 0.0009254498714652956
+    },
+    {
+      "day": "2025-06-19",
+      "transactions": 4816,
+      "positives": 12,
+      "prevalence": 0.0024916943521594683
+    },
+    {
+      "day": "2025-06-20",
+      "transactions": 8891,
+      "positives": 7,
+      "prevalence": 0.0007873130131593746
+    },
+    {
+      "day": "2025-06-21",
+      "transactions": 10466,
+      "positives": 7,
+      "prevalence": 0.0006688324097076247
+    },
+    {
+      "day": "2025-06-22",
+      "transactions": 8249,
+      "positives": 3,
+      "prevalence": 0.0003636804461146806
+    },
+    {
+      "day": "2025-06-23",
+      "transactions": 9104,
+      "positives": 6,
+      "prevalence": 0.0006590509666080844
+    },
+    {
+      "day": "2025-06-24",
+      "transactions": 8006,
+      "positives": 4,
+      "prevalence": 0.0004996252810392206
+    },
+    {
+      "day": "2025-06-25",
+      "transactions": 7489,
+      "positives": 10,
+      "prevalence": 0.001335291761249833
+    },
+    {
+      "day": "2025-06-26",
+      "transactions": 7287,
+      "positives": 11,
+      "prevalence": 0.0015095375325922876
+    },
+    {
+      "day": "2025-06-27",
+      "transactions": 9113,
+      "positives": 19,
+      "prevalence": 0.0020849336113244817
+    },
+    {
+      "day": "2025-06-28",
+      "transactions": 9313,
+      "positives": 6,
+      "prevalence": 0.0006442607108343176
+    },
+    {
+      "day": "2025-06-29",
+      "transactions": 8093,
+      "positives": 4,
+      "prevalence": 0.0004942542938341777
+    },
+    {
+      "day": "2025-06-30",
+      "transactions": 7765,
+      "positives": 7,
+      "prevalence": 0.0009014810045074051
+    },
+    {
+      "day": "2025-07-01",
+      "transactions": 8080,
+      "positives": 9,
+      "prevalence": 0.0011138613861386138
+    },
+    {
+      "day": "2025-07-02",
+      "transactions": 7569,
+      "positives": 3,
+      "prevalence": 0.00039635354736424893
+    },
+    {
+      "day": "2025-07-03",
+      "transactions": 7795,
+      "positives": 6,
+      "prevalence": 0.0007697241821680564
+    },
+    {
+      "day": "2025-07-04",
+      "transactions": 8694,
+      "positives": 7,
+      "prevalence": 0.0008051529790660225
+    },
+    {
+      "day": "2025-07-05",
+      "transactions": 8919,
+      "positives": 9,
+      "prevalence": 0.0010090817356205853
+    },
+    {
+      "day": "2025-07-06",
+      "transactions": 8182,
+      "positives": 15,
+      "prevalence": 0.0018332925934979223
+    },
+    {
+      "day": "2025-07-07",
+      "transactions": 8657,
+      "positives": 10,
+      "prevalence": 0.0011551345731777751
+    },
+    {
+      "day": "2025-07-08",
+      "transactions": 7531,
+      "positives": 3,
+      "prevalence": 0.00039835347231443366
+    },
+    {
+      "day": "2025-07-09",
+      "transactions": 8787,
+      "positives": 7,
+      "prevalence": 0.0007966313872766587
+    },
+    {
+      "day": "2025-07-10",
+      "transactions": 6906,
+      "positives": 14,
+      "prevalence": 0.002027222704894295
+    },
+    {
+      "day": "2025-07-11",
+      "transactions": 7378,
+      "positives": 7,
+      "prevalence": 0.0009487666034155598
+    },
+    {
+      "day": "2025-07-12",
+      "transactions": 9067,
+      "positives": 5,
+      "prevalence": 0.0005514503143266791
+    },
+    {
+      "day": "2025-07-13",
+      "transactions": 8297,
+      "positives": 5,
+      "prevalence": 0.000602627455706882
+    },
+    {
+      "day": "2025-07-14",
+      "transactions": 7664,
+      "positives": 14,
+      "prevalence": 0.0018267223382045928
+    },
+    {
+      "day": "2025-07-15",
+      "transactions": 8292,
+      "positives": 2,
+      "prevalence": 0.000241196333815726
+    },
+    {
+      "day": "2025-07-16",
+      "transactions": 8196,
+      "positives": 7,
+      "prevalence": 0.000854075158613958
+    },
+    {
+      "day": "2025-07-17",
+      "transactions": 7736,
+      "positives": 9,
+      "prevalence": 0.0011633919338159256
+    },
+    {
+      "day": "2025-07-18",
+      "transactions": 8954,
+      "positives": 8,
+      "prevalence": 0.0008934554389099843
+    },
+    {
+      "day": "2025-07-19",
+      "transactions": 9473,
+      "positives": 8,
+      "prevalence": 0.0008445054365037475
+    },
+    {
+      "day": "2025-07-20",
+      "transactions": 8346,
+      "positives": 3,
+      "prevalence": 0.0003594536304816679
+    },
+    {
+      "day": "2025-07-21",
+      "transactions": 8142,
+      "positives": 2,
+      "prevalence": 0.00024563989191844754
+    },
+    {
+      "day": "2025-07-22",
+      "transactions": 7845,
+      "positives": 5,
+      "prevalence": 0.0006373486297004461
+    },
+    {
+      "day": "2025-07-23",
+      "transactions": 8189,
+      "positives": 14,
+      "prevalence": 0.00170961045304677
+    },
+    {
+      "day": "2025-07-24",
+      "transactions": 8226,
+      "positives": 7,
+      "prevalence": 0.0008509603695599319
+    },
+    {
+      "day": "2025-07-25",
+      "transactions": 9160,
+      "positives": 6,
+      "prevalence": 0.0006550218340611354
+    },
+    {
+      "day": "2025-07-26",
+      "transactions": 9998,
+      "positives": 9,
+      "prevalence": 0.0009001800360072014
+    },
+    {
+      "day": "2025-07-27",
+      "transactions": 8312,
+      "positives": 8,
+      "prevalence": 0.0009624639076034649
+    },
+    {
+      "day": "2025-07-28",
+      "transactions": 7451,
+      "positives": 8,
+      "prevalence": 0.0010736813850489868
+    },
+    {
+      "day": "2025-07-29",
+      "transactions": 7878,
+      "positives": 19,
+      "prevalence": 0.0024117796395024117
+    },
+    {
+      "day": "2025-07-30",
+      "transactions": 9398,
+      "positives": 20,
+      "prevalence": 0.0021281123643328366
+    },
+    {
+      "day": "2025-07-31",
+      "transactions": 8986,
+      "positives": 17,
+      "prevalence": 0.0018918317382595148
+    },
+    {
+      "day": "2025-08-01",
+      "transactions": 9215,
+      "positives": 12,
+      "prevalence": 0.0013022246337493217
+    },
+    {
+      "day": "2025-08-02",
+      "transactions": 9473,
+      "positives": 15,
+      "prevalence": 0.0015834476934445266
+    },
+    {
+      "day": "2025-08-03",
+      "transactions": 9130,
+      "positives": 14,
+      "prevalence": 0.0015334063526834612
+    },
+    {
+      "day": "2025-08-04",
+      "transactions": 6781,
+      "positives": 5,
+      "prevalence": 0.000737354372511429
+    },
+    {
+      "day": "2025-08-05",
+      "transactions": 8526,
+      "positives": 8,
+      "prevalence": 0.0009383063570255688
+    },
+    {
+      "day": "2025-08-06",
+      "transactions": 7522,
+      "positives": 11,
+      "prevalence": 0.0014623770273863334
+    },
+    {
+      "day": "2025-08-07",
+      "transactions": 8215,
+      "positives": 15,
+      "prevalence": 0.0018259281801582471
+    },
+    {
+      "day": "2025-08-08",
+      "transactions": 8235,
+      "positives": 11,
+      "prevalence": 0.0013357619914996963
+    },
+    {
+      "day": "2025-08-09",
+      "transactions": 9286,
+      "positives": 11,
+      "prevalence": 0.0011845789360327374
+    },
+    {
+      "day": "2025-08-10",
+      "transactions": 9431,
+      "positives": 12,
+      "prevalence": 0.0012723995334535045
+    },
+    {
+      "day": "2025-08-11",
+      "transactions": 8373,
+      "positives": 22,
+      "prevalence": 0.002627493132688403
+    },
+    {
+      "day": "2025-08-12",
+      "transactions": 8391,
+      "positives": 12,
+      "prevalence": 0.0014301036825169824
+    },
+    {
+      "day": "2025-08-13",
+      "transactions": 8165,
+      "positives": 15,
+      "prevalence": 0.001837109614206981
+    },
+    {
+      "day": "2025-08-14",
+      "transactions": 9933,
+      "positives": 16,
+      "prevalence": 0.001610792308466727
+    },
+    {
+      "day": "2025-08-15",
+      "transactions": 9444,
+      "positives": 13,
+      "prevalence": 0.0013765353663701822
+    },
+    {
+      "day": "2025-08-16",
+      "transactions": 9464,
+      "positives": 18,
+      "prevalence": 0.0019019442096365174
+    },
+    {
+      "day": "2025-08-17",
+      "transactions": 9053,
+      "positives": 12,
+      "prevalence": 0.0013255274494642659
+    },
+    {
+      "day": "2025-08-18",
+      "transactions": 9261,
+      "positives": 13,
+      "prevalence": 0.0014037360976136485
+    },
+    {
+      "day": "2025-08-19",
+      "transactions": 7463,
+      "positives": 10,
+      "prevalence": 0.0013399437223636608
+    },
+    {
+      "day": "2025-08-20",
+      "transactions": 7795,
+      "positives": 18,
+      "prevalence": 0.002309172546504169
+    },
+    {
+      "day": "2025-08-21",
+      "transactions": 9575,
+      "positives": 16,
+      "prevalence": 0.001671018276762402
+    },
+    {
+      "day": "2025-08-22",
+      "transactions": 9311,
+      "positives": 14,
+      "prevalence": 0.001503597894962947
+    },
+    {
+      "day": "2025-08-23",
+      "transactions": 9825,
+      "positives": 10,
+      "prevalence": 0.0010178117048346056
+    },
+    {
+      "day": "2025-08-24",
+      "transactions": 9544,
+      "positives": 5,
+      "prevalence": 0.0005238893545683152
+    },
+    {
+      "day": "2025-08-25",
+      "transactions": 8919,
+      "positives": 12,
+      "prevalence": 0.0013454423141607804
+    },
+    {
+      "day": "2025-08-26",
+      "transactions": 8217,
+      "positives": 10,
+      "prevalence": 0.0012169891687963978
+    },
+    {
+      "day": "2025-08-27",
+      "transactions": 9235,
+      "positives": 15,
+      "prevalence": 0.0016242555495397943
+    },
+    {
+      "day": "2025-08-28",
+      "transactions": 9026,
+      "positives": 8,
+      "prevalence": 0.0008863283846665189
+    },
+    {
+      "day": "2025-08-29",
+      "transactions": 9793,
+      "positives": 10,
+      "prevalence": 0.0010211375472276116
+    },
+    {
+      "day": "2025-08-30",
+      "transactions": 8614,
+      "positives": 12,
+      "prevalence": 0.0013930810308799629
+    },
+    {
+      "day": "2025-08-31",
+      "transactions": 9094,
+      "positives": 12,
+      "prevalence": 0.0013195513525401364
+    },
+    {
+      "day": "2025-09-01",
+      "transactions": 7498,
+      "positives": 10,
+      "prevalence": 0.0013336889837289945
+    },
+    {
+      "day": "2025-09-02",
+      "transactions": 8915,
+      "positives": 9,
+      "prevalence": 0.0010095344924284913
+    },
+    {
+      "day": "2025-09-03",
+      "transactions": 8527,
+      "positives": 7,
+      "prevalence": 0.0008209217778820218
+    },
+    {
+      "day": "2025-09-04",
+      "transactions": 8383,
+      "positives": 9,
+      "prevalence": 0.0010736013360372182
+    },
+    {
+      "day": "2025-09-05",
+      "transactions": 8483,
+      "positives": 12,
+      "prevalence": 0.0014145938936696923
+    },
+    {
+      "day": "2025-09-06",
+      "transactions": 8126,
+      "positives": 9,
+      "prevalence": 0.0011075559931085406
+    },
+    {
+      "day": "2025-09-07",
+      "transactions": 8745,
+      "positives": 6,
+      "prevalence": 0.0006861063464837049
+    },
+    {
+      "day": "2025-09-08",
+      "transactions": 9616,
+      "positives": 8,
+      "prevalence": 0.0008319467554076539
+    },
+    {
+      "day": "2025-09-09",
+      "transactions": 10112,
+      "positives": 9,
+      "prevalence": 0.0008900316455696202
+    },
+    {
+      "day": "2025-09-10",
+      "transactions": 9638,
+      "positives": 8,
+      "prevalence": 0.0008300477277443454
+    },
+    {
+      "day": "2025-09-11",
+      "transactions": 8998,
+      "positives": 6,
+      "prevalence": 0.0006668148477439431
+    },
+    {
+      "day": "2025-09-12",
+      "transactions": 8377,
+      "positives": 10,
+      "prevalence": 0.001193744777366599
+    },
+    {
+      "day": "2025-09-13",
+      "transactions": 8777,
+      "positives": 9,
+      "prevalence": 0.0010254073145721772
+    },
+    {
+      "day": "2025-09-14",
+      "transactions": 8295,
+      "positives": 8,
+      "prevalence": 0.0009644364074743822
+    },
+    {
+      "day": "2025-09-15",
+      "transactions": 10460,
+      "positives": 6,
+      "prevalence": 0.0005736137667304016
+    },
+    {
+      "day": "2025-09-16",
+      "transactions": 6117,
+      "positives": 10,
+      "prevalence": 0.0016347882949158084
+    },
+    {
+      "day": "2025-09-17",
+      "transactions": 6189,
+      "positives": 2,
+      "prevalence": 0.0003231539828728389
+    },
+    {
+      "day": "2025-09-18",
+      "transactions": 5862,
+      "positives": 11,
+      "prevalence": 0.0018764926646195838
+    },
+    {
+      "day": "2025-09-19",
+      "transactions": 7863,
+      "positives": 6,
+      "prevalence": 0.0007630675314765357
+    },
+    {
+      "day": "2025-09-20",
+      "transactions": 9537,
+      "positives": 7,
+      "prevalence": 0.0007339834329453706
+    },
+    {
+      "day": "2025-09-21",
+      "transactions": 8262,
+      "positives": 16,
+      "prevalence": 0.0019365770999757927
+    },
+    {
+      "day": "2025-09-22",
+      "transactions": 8927,
+      "positives": 7,
+      "prevalence": 0.0007841380082894589
+    },
+    {
+      "day": "2025-09-23",
+      "transactions": 9077,
+      "positives": 12,
+      "prevalence": 0.001322022694722926
+    },
+    {
+      "day": "2025-09-24",
+      "transactions": 7621,
+      "positives": 15,
+      "prevalence": 0.0019682456370555047
+    },
+    {
+      "day": "2025-09-25",
+      "transactions": 9039,
+      "positives": 22,
+      "prevalence": 0.002433897555039274
+    },
+    {
+      "day": "2025-09-26",
+      "transactions": 9039,
+      "positives": 17,
+      "prevalence": 0.0018807390198030756
+    },
+    {
+      "day": "2025-09-27",
+      "transactions": 9420,
+      "positives": 19,
+      "prevalence": 0.0020169851380042463
+    },
+    {
+      "day": "2025-09-28",
+      "transactions": 8290,
+      "positives": 16,
+      "prevalence": 0.0019300361881785283
+    },
+    {
+      "day": "2025-09-29",
+      "transactions": 8197,
+      "positives": 13,
+      "prevalence": 0.0015859460778333537
+    },
+    {
+      "day": "2025-09-30",
+      "transactions": 10299,
+      "positives": 22,
+      "prevalence": 0.002136129721332168
+    },
+    {
+      "day": "2025-10-01",
+      "transactions": 9955,
+      "positives": 21,
+      "prevalence": 0.002109492717227524
+    },
+    {
+      "day": "2025-10-02",
+      "transactions": 10190,
+      "positives": 14,
+      "prevalence": 0.0013738959764474975
+    },
+    {
+      "day": "2025-10-03",
+      "transactions": 10409,
+      "positives": 12,
+      "prevalence": 0.0011528484964934192
+    },
+    {
+      "day": "2025-10-04",
+      "transactions": 9671,
+      "positives": 8,
+      "prevalence": 0.0008272153862061834
+    },
+    {
+      "day": "2025-10-05",
+      "transactions": 9759,
+      "positives": 2,
+      "prevalence": 0.00020493903063838507
+    },
+    {
+      "day": "2025-10-06",
+      "transactions": 9936,
+      "positives": 2,
+      "prevalence": 0.00020128824476650564
+    },
+    {
+      "day": "2025-10-07",
+      "transactions": 9815,
+      "positives": 4,
+      "prevalence": 0.0004075394803871625
+    },
+    {
+      "day": "2025-10-08",
+      "transactions": 4854,
+      "positives": 9,
+      "prevalence": 0.001854140914709518
+    },
+    {
+      "day": "2025-10-09",
+      "transactions": 6191,
+      "positives": 3,
+      "prevalence": 0.00048457438216766274
+    },
+    {
+      "day": "2025-10-10",
+      "transactions": 6918,
+      "positives": 3,
+      "prevalence": 0.0004336513443191674
+    },
+    {
+      "day": "2025-10-11",
+      "transactions": 9414,
+      "positives": 6,
+      "prevalence": 0.0006373486297004461
+    },
+    {
+      "day": "2025-10-12",
+      "transactions": 8271,
+      "positives": 6,
+      "prevalence": 0.0007254261878853826
+    },
+    {
+      "day": "2025-10-13",
+      "transactions": 4858,
+      "positives": 13,
+      "prevalence": 0.0026759983532317825
+    },
+    {
+      "day": "2025-10-14",
+      "transactions": 5460,
+      "positives": 9,
+      "prevalence": 0.0016483516483516484
+    },
+    {
+      "day": "2025-10-15",
+      "transactions": 6055,
+      "positives": 8,
+      "prevalence": 0.0013212221304706854
+    },
+    {
+      "day": "2025-10-16",
+      "transactions": 6349,
+      "positives": 17,
+      "prevalence": 0.0026775870215782014
+    },
+    {
+      "day": "2025-10-17",
+      "transactions": 8310,
+      "positives": 7,
+      "prevalence": 0.0008423586040914561
+    },
+    {
+      "day": "2025-10-18",
+      "transactions": 8315,
+      "positives": 11,
+      "prevalence": 0.00132291040288635
+    },
+    {
+      "day": "2025-10-19",
+      "transactions": 8783,
+      "positives": 21,
+      "prevalence": 0.00239098257998406
+    },
+    {
+      "day": "2025-10-20",
+      "transactions": 6189,
+      "positives": 14,
+      "prevalence": 0.0022620778801098725
+    },
+    {
+      "day": "2025-10-21",
+      "transactions": 6177,
+      "positives": 5,
+      "prevalence": 0.0008094544277157196
+    },
+    {
+      "day": "2025-10-22",
+      "transactions": 5489,
+      "positives": 12,
+      "prevalence": 0.00218619056294407
+    },
+    {
+      "day": "2025-10-23",
+      "transactions": 5881,
+      "positives": 11,
+      "prevalence": 0.0018704301989457576
+    },
+    {
+      "day": "2025-10-24",
+      "transactions": 9873,
+      "positives": 16,
+      "prevalence": 0.0016205813835713562
+    },
+    {
+      "day": "2025-10-25",
+      "transactions": 8045,
+      "positives": 12,
+      "prevalence": 0.0014916096954630206
+    },
+    {
+      "day": "2025-10-26",
+      "transactions": 10414,
+      "positives": 18,
+      "prevalence": 0.0017284424812752065
+    },
+    {
+      "day": "2025-10-27",
+      "transactions": 8364,
+      "positives": 17,
+      "prevalence": 0.0020325203252032522
+    },
+    {
+      "day": "2025-10-28",
+      "transactions": 8615,
+      "positives": 14,
+      "prevalence": 0.0016250725478816018
+    },
+    {
+      "day": "2025-10-29",
+      "transactions": 7667,
+      "positives": 18,
+      "prevalence": 0.0023477240119994785
+    },
+    {
+      "day": "2025-10-30",
+      "transactions": 8143,
+      "positives": 18,
+      "prevalence": 0.0022104875353063983
+    },
+    {
+      "day": "2025-10-31",
+      "transactions": 9568,
+      "positives": 19,
+      "prevalence": 0.0019857859531772575
+    },
+    {
+      "day": "2025-11-01",
+      "transactions": 9777,
+      "positives": 16,
+      "prevalence": 0.0016364938120077735
+    },
+    {
+      "day": "2025-11-02",
+      "transactions": 7627,
+      "positives": 5,
+      "prevalence": 0.0006555657532450505
+    },
+    {
+      "day": "2025-11-03",
+      "transactions": 5840,
+      "positives": 16,
+      "prevalence": 0.0027397260273972603
+    },
+    {
+      "day": "2025-11-04",
+      "transactions": 6829,
+      "positives": 11,
+      "prevalence": 0.0016107775662615317
+    },
+    {
+      "day": "2025-11-05",
+      "transactions": 6767,
+      "positives": 9,
+      "prevalence": 0.0013299837446431211
+    },
+    {
+      "day": "2025-11-06",
+      "transactions": 9735,
+      "positives": 17,
+      "prevalence": 0.001746276322547509
+    },
+    {
+      "day": "2025-11-07",
+      "transactions": 8183,
+      "positives": 6,
+      "prevalence": 0.0007332274227056092
+    },
+    {
+      "day": "2025-11-08",
+      "transactions": 9593,
+      "positives": 12,
+      "prevalence": 0.0012509121234233296
+    },
+    {
+      "day": "2025-11-09",
+      "transactions": 9092,
+      "positives": 10,
+      "prevalence": 0.0010998680158380994
+    },
+    {
+      "day": "2025-11-10",
+      "transactions": 10868,
+      "positives": 25,
+      "prevalence": 0.0023003312476996686
+    },
+    {
+      "day": "2025-11-11",
+      "transactions": 10517,
+      "positives": 12,
+      "prevalence": 0.0011410097936673956
+    },
+    {
+      "day": "2025-11-12",
+      "transactions": 11188,
+      "positives": 10,
+      "prevalence": 0.000893814801573114
+    },
+    {
+      "day": "2025-11-13",
+      "transactions": 5056,
+      "positives": 24,
+      "prevalence": 0.004746835443037975
+    },
+    {
+      "day": "2025-11-14",
+      "transactions": 8335,
+      "positives": 15,
+      "prevalence": 0.001799640071985603
+    },
+    {
+      "day": "2025-11-15",
+      "transactions": 8257,
+      "positives": 12,
+      "prevalence": 0.0014533123410439626
+    },
+    {
+      "day": "2025-11-16",
+      "transactions": 8843,
+      "positives": 11,
+      "prevalence": 0.0012439217460137961
+    },
+    {
+      "day": "2025-11-17",
+      "transactions": 4609,
+      "positives": 11,
+      "prevalence": 0.002386634844868735
+    },
+    {
+      "day": "2025-11-18",
+      "transactions": 6059,
+      "positives": 15,
+      "prevalence": 0.002475656048852946
+    },
+    {
+      "day": "2025-11-19",
+      "transactions": 5411,
+      "positives": 6,
+      "prevalence": 0.0011088523378303455
+    },
+    {
+      "day": "2025-11-20",
+      "transactions": 7471,
+      "positives": 20,
+      "prevalence": 0.0026770178021683845
+    },
+    {
+      "day": "2025-11-21",
+      "transactions": 8595,
+      "positives": 12,
+      "prevalence": 0.0013961605584642235
+    },
+    {
+      "day": "2025-11-22",
+      "transactions": 8464,
+      "positives": 5,
+      "prevalence": 0.0005907372400756144
+    },
+    {
+      "day": "2025-11-23",
+      "transactions": 9159,
+      "positives": 8,
+      "prevalence": 0.0008734578010699859
+    },
+    {
+      "day": "2025-11-24",
+      "transactions": 5543,
+      "positives": 9,
+      "prevalence": 0.0016236694930543028
+    },
+    {
+      "day": "2025-11-25",
+      "transactions": 8235,
+      "positives": 8,
+      "prevalence": 0.0009714632665452338
+    },
+    {
+      "day": "2025-11-26",
+      "transactions": 8317,
+      "positives": 5,
+      "prevalence": 0.0006011783094865938
+    },
+    {
+      "day": "2025-11-27",
+      "transactions": 8138,
+      "positives": 15,
+      "prevalence": 0.0018432047186040796
+    },
+    {
+      "day": "2025-11-28",
+      "transactions": 9129,
+      "positives": 14,
+      "prevalence": 0.0015335743235841822
+    },
+    {
+      "day": "2025-11-29",
+      "transactions": 8547,
+      "positives": 6,
+      "prevalence": 0.000702000702000702
+    },
+    {
+      "day": "2025-11-30",
+      "transactions": 8610,
+      "positives": 20,
+      "prevalence": 0.0023228803716608595
+    },
+    {
+      "day": "2025-12-01",
+      "transactions": 5013,
+      "positives": 20,
+      "prevalence": 0.003989626969878316
+    },
+    {
+      "day": "2025-12-02",
+      "transactions": 5031,
+      "positives": 39,
+      "prevalence": 0.007751937984496124
+    },
+    {
+      "day": "2025-12-03",
+      "transactions": 5385,
+      "positives": 25,
+      "prevalence": 0.004642525533890436
+    },
+    {
+      "day": "2025-12-04",
+      "transactions": 8484,
+      "positives": 29,
+      "prevalence": 0.003418198962753418
+    },
+    {
+      "day": "2025-12-05",
+      "transactions": 9787,
+      "positives": 12,
+      "prevalence": 0.0012261162766935732
+    },
+    {
+      "day": "2025-12-06",
+      "transactions": 8341,
+      "positives": 14,
+      "prevalence": 0.0016784558206450065
+    },
+    {
+      "day": "2025-12-07",
+      "transactions": 10047,
+      "positives": 12,
+      "prevalence": 0.0011943863839952225
+    },
+    {
+      "day": "2025-12-08",
+      "transactions": 8292,
+      "positives": 9,
+      "prevalence": 0.001085383502170767
+    },
+    {
+      "day": "2025-12-09",
+      "transactions": 9345,
+      "positives": 10,
+      "prevalence": 0.001070090957731407
+    },
+    {
+      "day": "2025-12-10",
+      "transactions": 8868,
+      "positives": 7,
+      "prevalence": 0.0007893549842129003
+    },
+    {
+      "day": "2025-12-11",
+      "transactions": 10334,
+      "positives": 5,
+      "prevalence": 0.00048383975227404683
+    },
+    {
+      "day": "2025-12-12",
+      "transactions": 9800,
+      "positives": 6,
+      "prevalence": 0.0006122448979591836
+    },
+    {
+      "day": "2025-12-13",
+      "transactions": 10870,
+      "positives": 11,
+      "prevalence": 0.0010119595216191352
+    },
+    {
+      "day": "2025-12-14",
+      "transactions": 9496,
+      "positives": 8,
+      "prevalence": 0.0008424599831508003
+    },
+    {
+      "day": "2025-12-15",
+      "transactions": 9084,
+      "positives": 7,
+      "prevalence": 0.0007705856450902686
+    },
+    {
+      "day": "2025-12-16",
+      "transactions": 8224,
+      "positives": 20,
+      "prevalence": 0.0024319066147859923
+    },
+    {
+      "day": "2025-12-17",
+      "transactions": 8601,
+      "positives": 24,
+      "prevalence": 0.0027903732124171608
+    },
+    {
+      "day": "2025-12-18",
+      "transactions": 9357,
+      "positives": 17,
+      "prevalence": 0.0018168216308645934
+    },
+    {
+      "day": "2025-12-19",
+      "transactions": 9204,
+      "positives": 9,
+      "prevalence": 0.0009778357235984355
+    },
+    {
+      "day": "2025-12-20",
+      "transactions": 10422,
+      "positives": 12,
+      "prevalence": 0.0011514104778353484
+    },
+    {
+      "day": "2025-12-21",
+      "transactions": 10078,
+      "positives": 7,
+      "prevalence": 0.0006945822583846001
+    },
+    {
+      "day": "2025-12-22",
+      "transactions": 8303,
+      "positives": 7,
+      "prevalence": 0.0008430687703239793
+    },
+    {
+      "day": "2025-12-23",
+      "transactions": 7777,
+      "positives": 9,
+      "prevalence": 0.0011572585830011573
+    },
+    {
+      "day": "2025-12-24",
+      "transactions": 9577,
+      "positives": 7,
+      "prevalence": 0.0007309178239532213
+    },
+    {
+      "day": "2025-12-25",
+      "transactions": 8594,
+      "positives": 6,
+      "prevalence": 0.0006981615080288574
+    },
+    {
+      "day": "2025-12-26",
+      "transactions": 8034,
+      "positives": 7,
+      "prevalence": 0.0008712969878018422
+    },
+    {
+      "day": "2025-12-27",
+      "transactions": 9017,
+      "positives": 14,
+      "prevalence": 0.0015526228235555064
+    },
+    {
+      "day": "2025-12-28",
+      "transactions": 8270,
+      "positives": 4,
+      "prevalence": 0.0004836759371221282
+    },
+    {
+      "day": "2025-12-29",
+      "transactions": 9533,
+      "positives": 7,
+      "prevalence": 0.0007342914087905172
+    },
+    {
+      "day": "2025-12-30",
+      "transactions": 8773,
+      "positives": 2,
+      "prevalence": 0.00022797218739313804
+    },
+    {
+      "day": "2025-12-31",
+      "transactions": 9747,
+      "positives": 2,
+      "prevalence": 0.00020519134092541295
+    }
+  ],
+  "month": [
+    {
+      "month": "2025-01",
+      "transactions": 282654,
+      "positives": 223,
+      "prevalence": 0.0007889504482512188
+    },
+    {
+      "month": "2025-02",
+      "transactions": 228292,
+      "positives": 430,
+      "prevalence": 0.0018835526431061973
+    },
+    {
+      "month": "2025-03",
+      "transactions": 246054,
+      "positives": 466,
+      "prevalence": 0.001893893210433482
+    },
+    {
+      "month": "2025-04",
+      "transactions": 213662,
+      "positives": 423,
+      "prevalence": 0.001979762428508579
+    },
+    {
+      "month": "2025-05",
+      "transactions": 245539,
+      "positives": 662,
+      "prevalence": 0.0026961093756999906
+    },
+    {
+      "month": "2025-06",
+      "transactions": 261443,
+      "positives": 380,
+      "prevalence": 0.0014534716936387664
+    },
+    {
+      "month": "2025-07",
+      "transactions": 258108,
+      "positives": 266,
+      "prevalence": 0.0010305763478853814
+    },
+    {
+      "month": "2025-08",
+      "transactions": 274309,
+      "positives": 387,
+      "prevalence": 0.0014108177274533464
+    },
+    {
+      "month": "2025-09",
+      "transactions": 256689,
+      "positives": 321,
+      "prevalence": 0.0012505405373818123
+    },
+    {
+      "month": "2025-10",
+      "transactions": 247938,
+      "positives": 350,
+      "prevalence": 0.0014116432333889923
+    },
+    {
+      "month": "2025-11",
+      "transactions": 242794,
+      "positives": 365,
+      "prevalence": 0.0015033320428017166
+    },
+    {
+      "month": "2025-12",
+      "transactions": 271688,
+      "positives": 368,
+      "prevalence": 0.0013544948617531874
+    }
+  ],
+  "hour": [
+    {
+      "hour": 0,
+      "transactions": 46753,
+      "positives": 124,
+      "prevalence": 0.0026522362201356064
+    },
+    {
+      "hour": 1,
+      "transactions": 46798,
+      "positives": 139,
+      "prevalence": 0.0029702124022394118
+    },
+    {
+      "hour": 2,
+      "transactions": 46353,
+      "positives": 125,
+      "prevalence": 0.00269669708540979
+    },
+    {
+      "hour": 3,
+      "transactions": 32916,
+      "positives": 148,
+      "prevalence": 0.004496293595819662
+    },
+    {
+      "hour": 4,
+      "transactions": 32800,
+      "positives": 122,
+      "prevalence": 0.003719512195121951
+    },
+    {
+      "hour": 5,
+      "transactions": 32735,
+      "positives": 135,
+      "prevalence": 0.004124026271574767
+    },
+    {
+      "hour": 6,
+      "transactions": 107889,
+      "positives": 147,
+      "prevalence": 0.0013625114701220698
+    },
+    {
+      "hour": 7,
+      "transactions": 108593,
+      "positives": 164,
+      "prevalence": 0.0015102262576777508
+    },
+    {
+      "hour": 8,
+      "transactions": 108645,
+      "positives": 177,
+      "prevalence": 0.0016291591881816927
+    },
+    {
+      "hour": 9,
+      "transactions": 190645,
+      "positives": 183,
+      "prevalence": 0.0009598992892548979
+    },
+    {
+      "hour": 10,
+      "transactions": 191335,
+      "positives": 213,
+      "prevalence": 0.001113230720986751
+    },
+    {
+      "hour": 11,
+      "transactions": 190874,
+      "positives": 205,
+      "prevalence": 0.0010740069365130923
+    },
+    {
+      "hour": 12,
+      "transactions": 210636,
+      "positives": 269,
+      "prevalence": 0.0012770846389031315
+    },
+    {
+      "hour": 13,
+      "transactions": 210420,
+      "positives": 274,
+      "prevalence": 0.0013021575895827394
+    },
+    {
+      "hour": 14,
+      "transactions": 211330,
+      "positives": 261,
+      "prevalence": 0.0012350352529219705
+    },
+    {
+      "hour": 15,
+      "transactions": 216772,
+      "positives": 230,
+      "prevalence": 0.001061022641300537
+    },
+    {
+      "hour": 16,
+      "transactions": 216096,
+      "positives": 255,
+      "prevalence": 0.0011800310972900933
+    },
+    {
+      "hour": 17,
+      "transactions": 215118,
+      "positives": 259,
+      "prevalence": 0.0012039903680770554
+    },
+    {
+      "hour": 18,
+      "transactions": 149586,
+      "positives": 253,
+      "prevalence": 0.0016913347505782626
+    },
+    {
+      "hour": 19,
+      "transactions": 149640,
+      "positives": 237,
+      "prevalence": 0.0015838011226944667
+    },
+    {
+      "hour": 20,
+      "transactions": 149119,
+      "positives": 238,
+      "prevalence": 0.0015960407459813975
+    },
+    {
+      "hour": 21,
+      "transactions": 54854,
+      "positives": 170,
+      "prevalence": 0.003099135887993583
+    },
+    {
+      "hour": 22,
+      "transactions": 55149,
+      "positives": 160,
+      "prevalence": 0.0029012312099947414
+    },
+    {
+      "hour": 23,
+      "transactions": 54114,
+      "positives": 153,
+      "prevalence": 0.0028273644528218206
+    }
+  ],
+  "weekday": [
+    {
+      "weekday": 1,
+      "transactions": 397595,
+      "positives": 637,
+      "prevalence": 0.0016021328236019065
+    },
+    {
+      "weekday": 2,
+      "transactions": 410756,
+      "positives": 667,
+      "prevalence": 0.0016238350748376165
+    },
+    {
+      "weekday": 3,
+      "transactions": 414676,
+      "positives": 670,
+      "prevalence": 0.0016157192603381918
+    },
+    {
+      "weekday": 4,
+      "transactions": 412766,
+      "positives": 767,
+      "prevalence": 0.0018581956847220943
+    },
+    {
+      "weekday": 5,
+      "transactions": 455132,
+      "positives": 677,
+      "prevalence": 0.0014874805550917096
+    },
+    {
+      "weekday": 6,
+      "transactions": 475510,
+      "positives": 630,
+      "prevalence": 0.001324893272486383
+    },
+    {
+      "weekday": 7,
+      "transactions": 462735,
+      "positives": 593,
+      "prevalence": 0.0012815110160242903
+    }
+  ],
+  "descriptive_time_segments": [
+    {
+      "segment": "early60",
+      "start_event_row": 0,
+      "end_event_row_exclusive": 1817503,
+      "rows": 1817503,
+      "positives": 2960,
+      "prevalence": 0.0016286080408120373,
+      "first_timestamp": "2025-01-01 00:00:29",
+      "last_timestamp": "2025-08-10 14:52:01"
+    },
+    {
+      "segment": "middle20",
+      "start_event_row": 1817503,
+      "end_event_row_exclusive": 2423336,
+      "rows": 605833,
+      "positives": 779,
+      "prevalence": 0.0012858328945435458,
+      "first_timestamp": "2025-08-10 14:52:32",
+      "last_timestamp": "2025-10-20 13:46:01"
+    },
+    {
+      "segment": "late20",
+      "start_event_row": 2423336,
+      "end_event_row_exclusive": 3029170,
+      "rows": 605834,
+      "positives": 902,
+      "prevalence": 0.001488856683513966,
+      "first_timestamp": "2025-10-20 13:46:02",
+      "last_timestamp": "2025-12-31 22:59:18"
+    }
+  ],
+  "all_segments_are_EDA_exposed_not_untouched_holdouts": true,
+  "amount_statistics": [
+    {
+      "side": "paid",
+      "currency": "AUD",
+      "label": 0,
+      "n": 19000,
+      "mean": 323.11617,
+      "std_population": 1877.803470218122,
+      "min": 0.04,
+      "q01": 0.27,
+      "q25": 4.63,
+      "median": 11.66,
+      "q75": 28.48,
+      "q95": 530.077499999993,
+      "q99": 8774.085699999945,
+      "q999": 25871.604520000066,
+      "max": 59870.4,
+      "skewness": 10.637319273851991,
+      "iqr_outliers": 2045,
+      "round_100_fraction": 0.00010526315789473685
+    },
+    {
+      "side": "paid",
+      "currency": "AUD",
+      "label": 1,
+      "n": 0,
+      "round_100_fraction": null
+    },
+    {
+      "side": "paid",
+      "currency": "CAD",
+      "label": 0,
+      "n": 19002,
+      "mean": 277.70278286496153,
+      "std_population": 1621.1590741419952,
+      "min": 0.04,
+      "q01": 0.23,
+      "q25": 4.35,
+      "median": 10.55,
+      "q75": 25.01,
+      "q95": 255.93100000000376,
+      "q99": 8173.864400000005,
+      "q999": 21115.99354999979,
+      "max": 35922.67,
+      "skewness": 9.745851385849766,
+      "iqr_outliers": 1994,
+      "round_100_fraction": 0.0
+    },
+    {
+      "side": "paid",
+      "currency": "CAD",
+      "label": 1,
+      "n": 0,
+      "round_100_fraction": null
+    },
+    {
+      "side": "paid",
+      "currency": "CHF",
+      "label": 0,
+      "n": 18738,
+      "mean": 180.4910646813961,
+      "std_population": 1007.8278079741299,
+      "min": 0.02,
+      "q01": 0.15,
+      "q25": 2.6,
+      "median": 6.485,
+      "q75": 15.67,
+      "q95": 472.9324999999892,
+      "q99": 5053.346300000003,
+      "q999": 12911.574829999881,
+      "max": 19318.93,
+      "skewness": 8.930274457463414,
+      "iqr_outliers": 2028,
+      "round_100_fraction": 0.0
+    },
+    {
+      "side": "paid",
+      "currency": "CHF",
+      "label": 1,
+      "n": 0,
+      "round_100_fraction": null
+    },
+    {
+      "side": "paid",
+      "currency": "CNY",
+      "label": 0,
+      "n": 2892256,
+      "mean": 1450.9167274088468,
+      "std_population": 9710.368894878922,
+      "min": 0.08293678481860259,
+      "q01": 1.18,
+      "q25": 21.56,
+      "median": 53.72,
+      "q75": 128.55,
+      "q95": 1559.1975,
+      "q99": 40683.71750000003,
+      "q999": 109103.24325000054,
+      "max": 6054168.076851376,
+      "skewness": 164.56964143725747,
+      "iqr_outliers": 310772,
+      "round_100_fraction": 4.460186096943009e-05
+    },
+    {
+      "side": "paid",
+      "currency": "CNY",
+      "label": 1,
+      "n": 4641,
+      "mean": 2502.4348203509458,
+      "std_population": 73376.10173370659,
+      "min": 0.09860104375681276,
+      "q01": 0.9242430887223096,
+      "q25": 19.801007675826998,
+      "median": 52.713609362411844,
+      "q75": 134.1588674163871,
+      "q95": 2054.476788596348,
+      "q99": 39359.01484189819,
+      "q999": 96568.75566591421,
+      "max": 4967291.151017043,
+      "skewness": 66.76238657647527,
+      "iqr_outliers": 530,
+      "round_100_fraction": 0.0
+    },
+    {
+      "side": "paid",
+      "currency": "EUR",
+      "label": 0,
+      "n": 18834,
+      "mean": 177.94295104598066,
+      "std_population": 1022.6878212726594,
+      "min": 0.03,
+      "q01": 0.15,
+      "q25": 2.72,
+      "median": 6.83,
+      "q75": 16.23,
+      "q95": 139.40999999999795,
+      "q99": 5146.454699999996,
+      "q999": 13445.583620000283,
+      "max": 22185.92,
+      "skewness": 9.292360673793937,
+      "iqr_outliers": 2048,
+      "round_100_fraction": 5.309546564723373e-05
+    },
+    {
+      "side": "paid",
+      "currency": "EUR",
+      "label": 1,
+      "n": 0,
+      "round_100_fraction": null
+    },
+    {
+      "side": "paid",
+      "currency": "GBP",
+      "label": 0,
+      "n": 18819,
+      "mean": 159.9005457250651,
+      "std_population": 907.647021340511,
+      "min": 0.02,
+      "q01": 0.13,
+      "q25": 2.37,
+      "median": 5.96,
+      "q75": 14.08,
+      "q95": 364.9679999999807,
+      "q99": 4383.3217999999915,
+      "q999": 11904.152080000029,
+      "max": 24098.41,
+      "skewness": 9.927308513246517,
+      "iqr_outliers": 2058,
+      "round_100_fraction": 0.0
+    },
+    {
+      "side": "paid",
+      "currency": "GBP",
+      "label": 1,
+      "n": 0,
+      "round_100_fraction": null
+    },
+    {
+      "side": "paid",
+      "currency": "JPY",
+      "label": 0,
+      "n": 19079,
+      "mean": 29237.47420042979,
+      "std_population": 170013.0169360401,
+      "min": 4.66,
+      "q01": 23.1346,
+      "q25": 450.52,
+      "median": 1103.93,
+      "q75": 2587.5150000000003,
+      "q95": 27701.330999999464,
+      "q99": 822459.5074000044,
+      "q999": 2321206.779099995,
+      "max": 3720293.1,
+      "skewness": 9.856800792688462,
+      "iqr_outliers": 2132,
+      "round_100_fraction": 0.0001572409455422192
+    },
+    {
+      "side": "paid",
+      "currency": "JPY",
+      "label": 1,
+      "n": 0,
+      "round_100_fraction": null
+    },
+    {
+      "side": "paid",
+      "currency": "USD",
+      "label": 0,
+      "n": 18801,
+      "mean": 193.73636402319025,
+      "std_population": 1126.8017029891007,
+      "min": 0.03,
+      "q01": 0.17,
+      "q25": 2.98,
+      "median": 7.41,
+      "q75": 18.11,
+      "q95": 172.72,
+      "q99": 5501.89,
+      "q999": 13946.560000000038,
+      "max": 30515.02,
+      "skewness": 10.008432725829767,
+      "iqr_outliers": 1993,
+      "round_100_fraction": 5.318866017765012e-05
+    },
+    {
+      "side": "paid",
+      "currency": "USD",
+      "label": 1,
+      "n": 0,
+      "round_100_fraction": null
+    },
+    {
+      "side": "received",
+      "currency": "AUD",
+      "label": 0,
+      "n": 18898,
+      "mean": 318.77036617631495,
+      "std_population": 1797.8103876829557,
+      "min": 0.05,
+      "q01": 0.24,
+      "q25": 4.73,
+      "median": 11.51,
+      "q75": 27.375,
+      "q95": 446.5284999999848,
+      "q99": 9154.43169999999,
+      "q999": 23375.45030999998,
+      "max": 47253.07,
+      "skewness": 9.162081524289075,
+      "iqr_outliers": 2029,
+      "round_100_fraction": 0.0
+    },
+    {
+      "side": "received",
+      "currency": "AUD",
+      "label": 1,
+      "n": 0,
+      "round_100_fraction": null
+    },
+    {
+      "side": "received",
+      "currency": "CAD",
+      "label": 0,
+      "n": 18916,
+      "mean": 283.326692218228,
+      "std_population": 1593.0296358409462,
+      "min": 0.04,
+      "q01": 0.22,
+      "q25": 4.06,
+      "median": 10.4,
+      "q75": 24.71,
+      "q95": 537.0125,
+      "q99": 7876.343499999973,
+      "q999": 20360.07434999973,
+      "max": 34632.48,
+      "skewness": 9.295620850502289,
+      "iqr_outliers": 2077,
+      "round_100_fraction": 0.0
+    },
+    {
+      "side": "received",
+      "currency": "CAD",
+      "label": 1,
+      "n": 0,
+      "round_100_fraction": null
+    },
+    {
+      "side": "received",
+      "currency": "CHF",
+      "label": 0,
+      "n": 19131,
+      "mean": 169.88980241492862,
+      "std_population": 1018.1233541769993,
+      "min": 0.03,
+      "q01": 0.15,
+      "q25": 2.59,
+      "median": 6.35,
+      "q75": 15.0,
+      "q95": 112.9,
+      "q99": 4763.198000000001,
+      "q999": 13598.368199999968,
+      "max": 26308.93,
+      "skewness": 10.306156730621538,
+      "iqr_outliers": 2028,
+      "round_100_fraction": 0.0
+    },
+    {
+      "side": "received",
+      "currency": "CHF",
+      "label": 1,
+      "n": 0,
+      "round_100_fraction": null
+    },
+    {
+      "side": "received",
+      "currency": "CNY",
+      "label": 0,
+      "n": 2892372,
+      "mean": 1448.8587121223002,
+      "std_population": 9700.782927218974,
+      "min": 0.08293678481860259,
+      "q01": 1.18,
+      "q25": 21.53,
+      "median": 53.66,
+      "q75": 128.44,
+      "q95": 1552.9784999999638,
+      "q99": 40628.645500000035,
+      "q999": 109005.41884000303,
+      "max": 6054168.076851376,
+      "skewness": 165.0279546890668,
+      "iqr_outliers": 310700,
+      "round_100_fraction": 4.4600072189884285e-05
+    },
+    {
+      "side": "received",
+      "currency": "CNY",
+      "label": 1,
+      "n": 4641,
+      "mean": 2502.4348203509458,
+      "std_population": 73376.10173370659,
+      "min": 0.09860104375681276,
+      "q01": 0.9242430887223096,
+      "q25": 19.801007675826998,
+      "median": 52.713609362411844,
+      "q75": 134.1588674163871,
+      "q95": 2054.476788596348,
+      "q99": 39359.01484189819,
+      "q999": 96568.75566591421,
+      "max": 4967291.151017043,
+      "skewness": 66.76238657647527,
+      "iqr_outliers": 530,
+      "round_100_fraction": 0.0
+    },
+    {
+      "side": "received",
+      "currency": "EUR",
+      "label": 0,
+      "n": 18728,
+      "mean": 177.37925352413498,
+      "std_population": 1069.7427043475222,
+      "min": 0.03,
+      "q01": 0.15,
+      "q25": 2.66,
+      "median": 6.61,
+      "q75": 15.76,
+      "q95": 176.816999999983,
+      "q99": 4948.866199999999,
+      "q999": 15345.971010000567,
+      "max": 25787.38,
+      "skewness": 10.786071775009018,
+      "iqr_outliers": 2041,
+      "round_100_fraction": 5.339598462195643e-05
+    },
+    {
+      "side": "received",
+      "currency": "EUR",
+      "label": 1,
+      "n": 0,
+      "round_100_fraction": null
+    },
+    {
+      "side": "received",
+      "currency": "GBP",
+      "label": 0,
+      "n": 19118,
+      "mean": 152.71416204623915,
+      "std_population": 870.7572731363018,
+      "min": 0.02,
+      "q01": 0.12,
+      "q25": 2.29,
+      "median": 5.67,
+      "q75": 13.7875,
+      "q95": 290.911499999996,
+      "q99": 4309.048499999989,
+      "q999": 10726.805730000317,
+      "max": 29338.74,
+      "skewness": 10.298114585979786,
+      "iqr_outliers": 2074,
+      "round_100_fraction": 0.0
+    },
+    {
+      "side": "received",
+      "currency": "GBP",
+      "label": 1,
+      "n": 0,
+      "round_100_fraction": null
+    },
+    {
+      "side": "received",
+      "currency": "JPY",
+      "label": 0,
+      "n": 18671,
+      "mean": 29579.745463017513,
+      "std_population": 161830.87936530862,
+      "min": 4.05,
+      "q01": 25.309000000000005,
+      "q25": 436.40999999999997,
+      "median": 1088.9,
+      "q75": 2624.34,
+      "q95": 78373.15,
+      "q99": 825879.2439999984,
+      "q999": 1966955.1922000044,
+      "max": 3496176.85,
+      "skewness": 8.776331598875684,
+      "iqr_outliers": 2089,
+      "round_100_fraction": 5.355899523324943e-05
+    },
+    {
+      "side": "received",
+      "currency": "JPY",
+      "label": 1,
+      "n": 0,
+      "round_100_fraction": null
+    },
+    {
+      "side": "received",
+      "currency": "USD",
+      "label": 0,
+      "n": 18695,
+      "mean": 194.3988258892752,
+      "std_population": 1119.4233005175984,
+      "min": 0.03,
+      "q01": 0.16,
+      "q25": 2.94,
+      "median": 7.4,
+      "q75": 17.35,
+      "q95": 223.05999999999892,
+      "q99": 5377.769200000093,
+      "q999": 14951.35626000015,
+      "max": 23666.04,
+      "skewness": 9.448218095641458,
+      "iqr_outliers": 2023,
+      "round_100_fraction": 0.0
+    },
+    {
+      "side": "received",
+      "currency": "USD",
+      "label": 1,
+      "n": 0,
+      "round_100_fraction": null
+    }
+  ],
+  "currency_flow_groups": [
+    {
+      "label": 0,
+      "transactions": 3024529,
+      "cross_currency": 151119,
+      "same_currency": 2873410,
+      "same_currency_equal_amount": 253962,
+      "same_currency_received_less": 2619448,
+      "same_currency_received_more": 0
+    },
+    {
+      "label": 1,
+      "transactions": 4641,
+      "cross_currency": 0,
+      "same_currency": 4641,
+      "same_currency_equal_amount": 4641,
+      "same_currency_received_less": 0,
+      "same_currency_received_more": 0
+    }
+  ],
+  "profiles": {
+    "person.csv": {
+      "rows": 46400,
+      "columns": [
+        "person_id",
+        "bank_account_number",
+        "bank",
+        "person_age",
+        "person_education",
+        "person_gender",
+        "person_marital_status",
+        "person_occupation",
+        "accountkey"
+      ],
+      "null_counts": {
+        "person_id": 0,
+        "bank_account_number": 0,
+        "bank": 0,
+        "person_age": 0,
+        "person_education": 0,
+        "person_gender": 0,
+        "person_marital_status": 0,
+        "person_occupation": 0,
+        "accountkey": 0
+      },
+      "unique_keys": 46400,
+      "duplicate_key_excess": 0,
+      "schema": {
+        "person_id": "String",
+        "bank_account_number": "String",
+        "bank": "String",
+        "person_age": "Int64",
+        "person_education": "String",
+        "person_gender": "String",
+        "person_marital_status": "String",
+        "person_occupation": "String",
+        "accountkey": "String"
+      }
+    },
+    "merchant.csv": {
+      "rows": 1330,
+      "columns": [
+        "merchant_id",
+        "bank_account_number",
+        "bank",
+        "description",
+        "type",
+        "registered_capital",
+        "industry",
+        "operating_status",
+        "establishment_date",
+        "legal_representative_id",
+        "accountkey"
+      ],
+      "null_counts": {
+        "merchant_id": 0,
+        "bank_account_number": 0,
+        "bank": 0,
+        "description": 0,
+        "type": 0,
+        "registered_capital": 0,
+        "industry": 0,
+        "operating_status": 0,
+        "establishment_date": 0,
+        "legal_representative_id": 0,
+        "accountkey": 0
+      },
+      "unique_keys": 1330,
+      "duplicate_key_excess": 0,
+      "schema": {
+        "merchant_id": "String",
+        "bank_account_number": "String",
+        "bank": "String",
+        "description": "String",
+        "type": "String",
+        "registered_capital": "Float64",
+        "industry": "String",
+        "operating_status": "String",
+        "establishment_date": "String",
+        "legal_representative_id": "String",
+        "accountkey": "String"
+      }
+    }
+  },
+  "profile_join": {
+    "transaction_accounts": 47526,
+    "unique_profile_accounts": 47730,
+    "person_merchant_key_overlap": 0,
+    "unmatched_transaction_account_keys": 0,
+    "sender_rows_without_profile": 0,
+    "receiver_rows_without_profile": 0
+  },
+  "sender_profile_age": [
+    {
+      "age_group": "25to44",
+      "transactions": 1396481,
+      "positives": 1410,
+      "prevalence": 0.0010096807618578413
+    },
+    {
+      "age_group": "45to64",
+      "transactions": 704068,
+      "positives": 772,
+      "prevalence": 0.001096484998608089
+    },
+    {
+      "age_group": "65plus",
+      "transactions": 148112,
+      "positives": 153,
+      "prevalence": 0.0010330020525008102
+    },
+    {
+      "age_group": "no person profile",
+      "transactions": 5042,
+      "positives": 1896,
+      "prevalence": 0.3760412534708449
+    },
+    {
+      "age_group": "under25",
+      "transactions": 775467,
+      "positives": 410,
+      "prevalence": 0.000528713665442888
+    }
+  ]
+}

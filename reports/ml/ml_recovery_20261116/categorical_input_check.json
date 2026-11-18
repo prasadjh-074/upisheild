@@ -1,0 +1,16 @@
+{
+  "training_rows_checked": 128,
+  "raw_vs_decoded_matches": {
+    "PaymentFormat": true,
+    "PaymentCurrency": true,
+    "ReceivingCurrency": true
+  },
+  "pool_rows": 128,
+  "pool_columns": 111,
+  "cat_column_indices": [
+    108,
+    109,
+    110
+  ],
+  "passed": true
+}

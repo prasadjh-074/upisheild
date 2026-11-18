@@ -1,0 +1,42 @@
+[
+  {
+    "file": "01_class_distribution.png",
+    "caption": "Whole downloaded ledger; labels are synthetic benchmark annotations, not verified real-world guilt."
+  },
+  {
+    "file": "02_payment_formats.png",
+    "caption": "Payment taxonomy differs from the frozen IBM preprocessing vocabulary; equal-looking prevalence is not evidence of cross-format model performance."
+  },
+  {
+    "file": "03_currency_coverage.png",
+    "caption": "Other currencies are present in benign rows but have no positive labels. Cross-currency laundering generalization cannot be assessed here."
+  },
+  {
+    "file": "04_native_amount_boxplots.png",
+    "caption": "No cross-currency native amount pooling or FX conversion; tails outside displayed whiskers remain included in descriptive statistics."
+  },
+  {
+    "file": "05_CNY_amount_distributions.png",
+    "caption": "Class-normalized frequency; no class resampling, model fitting or threshold optimization."
+  },
+  {
+    "file": "06_daily_activity.png",
+    "caption": "Source timestamp timezone is unspecified; calendar dates are used as recorded, not asserted as UTC. Counts are not detection performance."
+  },
+  {
+    "file": "07_temporal_class_profiles.png",
+    "caption": "Whole-ledger descriptive patterns; no future-window feature selection or independent performance claim."
+  },
+  {
+    "file": "08_causal_prior_state.png",
+    "caption": "Counts/recency use only prior event-time state. Missing recency (-1) is excluded from plots and reported separately. Charts can truncate extreme values; histogram metadata records their counts."
+  },
+  {
+    "file": "09_correlation_heatmap.png",
+    "caption": "Correlations do not establish predictive or causal value. Native amounts from different currencies are excluded; recency retains -1 missing sentinel."
+  },
+  {
+    "file": "10_generation_signatures.png",
+    "caption": "The first two groups use all class rows; the precision group uses CNY class rows only. All positive rows are CNY with equal paid/received amounts and off-grid precision. These associations may reflect synthesis mechanics; EDA does not establish their cause or validate them as genuine laundering signals."
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "exact_unique_joins": 3209,
+  "cache_matches_new_exact_raw_joins": true,
+  "cached_annotation_sha256": "7e500b72f139dfc3b6c0a52991645327c16b189d5d93013e821da12e27118f1f",
+  "raw_sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040",
+  "pattern_source_sha256": "2c546b5ce6009e73851f0139af053cf845f08bf92f3bc82fe1eb937dec2ef39b",
+  "used_for_tuning": false
+}

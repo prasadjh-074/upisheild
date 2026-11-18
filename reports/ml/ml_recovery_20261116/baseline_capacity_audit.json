@@ -1,0 +1,105 @@
+{
+  "frozen_model_best_iteration": 594,
+  "configured_max_iterations": 600,
+  "best_iteration_fraction_of_cap": 0.99,
+  "training_diagnostic_sample": "seed20261116 uniform250000rows; no balanced resampling",
+  "training_sample": {
+    "rows": 250000,
+    "positives": 166,
+    "prevalence": 0.000664,
+    "threshold": 0.09536953007773108,
+    "tp": 57,
+    "fp": 89,
+    "fn": 109,
+    "alerts": 146,
+    "precision": 0.3904109589041096,
+    "recall": 0.3433734939759036,
+    "f1": 0.36538461538461536,
+    "precision_wilson95": [
+      0.3150590581912338,
+      0.4713818891149958
+    ],
+    "recall_wilson95": [
+      0.27541663305844466,
+      0.41841548331016376
+    ],
+    "fp_per1000": 0.356,
+    "alert_rate": 0.000584,
+    "average_precision": 0.32286045187483037
+  },
+  "training_sample_positive_labels": 166,
+  "validation_operating_points": {
+    "f1": {
+      "status": "selected",
+      "threshold": 0.09536953007773108,
+      "alerts": 722,
+      "tp": 466,
+      "fp": 256,
+      "precision": 0.6454293628808865,
+      "recall": 0.43028624192059095,
+      "f1": 0.5163434903047092,
+      "precision_wilson95": [
+        0.6098492799250538,
+        0.6794700989117465
+      ]
+    },
+    "precision0.5": {
+      "status": "selected",
+      "threshold": 0.059971380439770204,
+      "alerts": 1010,
+      "tp": 505,
+      "fp": 505,
+      "precision": 0.5,
+      "recall": 0.4662973222530009,
+      "f1": 0.482560917343526,
+      "precision_wilson95": [
+        0.46922251899334455,
+        0.5307774810066554
+      ]
+    },
+    "precision0.75": {
+      "status": "selected",
+      "threshold": 0.1540056436451675,
+      "alerts": 538,
+      "tp": 404,
+      "fp": 134,
+      "precision": 0.7509293680297398,
+      "recall": 0.37303785780240073,
+      "f1": 0.4984577421344849,
+      "precision_wilson95": [
+        0.7126925717987017,
+        0.7856081683987152
+      ]
+    },
+    "precision0.9": {
+      "status": "selected",
+      "threshold": 0.38331845084780575,
+      "alerts": 314,
+      "tp": 283,
+      "fp": 31,
+      "precision": 0.9012738853503185,
+      "recall": 0.2613111726685134,
+      "f1": 0.4051539012168933,
+      "precision_wilson95": [
+        0.8632739142469642,
+        0.929574196049945
+      ]
+    },
+    "wilson90": {
+      "status": "selected",
+      "threshold": 0.5098784050028998,
+      "alerts": 233,
+      "tp": 219,
+      "fp": 14,
+      "precision": 0.9399141630901288,
+      "recall": 0.20221606648199447,
+      "f1": 0.33282674772036475,
+      "precision_wilson95": [
+        0.9016836526954993,
+        0.9638742653343834
+      ]
+    }
+  },
+  "hypothesis": "Model selection was close to600-tree ceiling; extending cap is a controlled budget experiment, not proof of underfitting. Deeper/motif/native-model controls are separately predeclared.",
+  "historical_used_for_this_diagnostic": false
+}

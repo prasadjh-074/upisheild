@@ -1,0 +1,5 @@
+--- FAIL: TestLastExpiredMonetaryEdgeLeavesExactlyZero (0.00s)
+    currency_zero_state_test.go:11: empty window retains rounded historical money: from={InAmountWindow:0 OutAmountWindow:9.765624999999792e-06 LastInTimestamp:0 InDegree:0 OutDegree:0 InTxCount:0 OutTxCount:0 inPeerRefs:map[] outPeerRefs:map[] inHead:<nil> outHead:<nil>} to={InAmountWindow:9.765624999999792e-06 OutAmountWindow:0 LastInTimestamp:0 InDegree:0 OutDegree:0 InTxCount:0 OutTxCount:0 inPeerRefs:map[] outPeerRefs:map[] inHead:<nil> outHead:<nil>}
+FAIL
+FAIL	upishield/internal/graph	0.681s
+FAIL

@@ -1,0 +1,77 @@
+[
+  {
+    "name": "lgb_budget1800",
+    "stage": "train",
+    "exit_code": 0,
+    "completed_before_runner": true
+  },
+  {
+    "name": "lgb_depth6",
+    "stage": "train",
+    "exit_code": 0
+  },
+  {
+    "name": "lgb_depth8",
+    "stage": "train",
+    "exit_code": 0
+  },
+  {
+    "name": "lgb_context_motifs",
+    "stage": "train",
+    "exit_code": 0
+  },
+  {
+    "name": "lgb_depth6_weight3",
+    "stage": "train",
+    "exit_code": 0
+  },
+  {
+    "name": "cat_native",
+    "stage": "train",
+    "exit_code": 0
+  },
+  {
+    "name": "xgb_depth6",
+    "stage": "train",
+    "exit_code": 0
+  },
+  {
+    "stage": "lock",
+    "exit_code": 0
+  },
+  {
+    "name": "lgb_budget1800",
+    "stage": "historical",
+    "exit_code": 0
+  },
+  {
+    "name": "lgb_depth6",
+    "stage": "historical",
+    "exit_code": 0
+  },
+  {
+    "name": "lgb_depth8",
+    "stage": "historical",
+    "exit_code": 0
+  },
+  {
+    "name": "lgb_context_motifs",
+    "stage": "historical",
+    "exit_code": 0
+  },
+  {
+    "name": "lgb_depth6_weight3",
+    "stage": "historical",
+    "exit_code": 0
+  },
+  {
+    "name": "cat_native",
+    "stage": "historical",
+    "exit_code": 0
+  },
+  {
+    "name": "xgb_depth6",
+    "stage": "historical",
+    "exit_code": 0
+  }
+]

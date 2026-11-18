@@ -1,51 +1,189 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="UPIShield live manual review candidate console">
-  <title>UPIShield | Live review console</title>
-  <link rel="stylesheet" href="/static/style.css">
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to candidates</a>
-  <header class="topbar">
-    <div class="brand-lockup">
-      <span class="brand-mark" aria-hidden="true">U</span>
-      <div><p class="eyebrow">UPIShield</p><h1>Live review console</h1></div>
-    </div>
-    <div class="status-cluster" aria-live="polite">
-      <span id="status-dot" class="status-dot connecting" aria-hidden="true"></span>
-      <span id="connection-status">Connecting</span>
-    </div>
-  </header>
-
-  <main id="main" class="shell">
-    <section class="hero-grid" aria-labelledby="page-title">
-      <div>
-        <p class="eyebrow accent">REAL-TIME SIGNALS</p>
-        <h2 id="page-title">Review candidates as they arrive.</h2>
-        <p class="lede">A focused stream for analysts. Every item stays a candidate until a human review is completed.</p>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="UPIShield financial crime research and manual candidate investigation workspace"
+    />
+    <meta name="color-scheme" content="dark light" />
+    <title>UPIShield · Intelligence workspace</title>
+    <link rel="icon" href="/static/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to workspace</a>
+    <button
+      id="nav-scrim"
+      class="nav-scrim"
+      aria-label="Close navigation"
+      hidden
+    ></button>
+    <aside id="sidebar" class="sidebar" aria-label="Workspace navigation">
+      <a class="brand" href="#overview" aria-label="UPIShield overview"
+        ><img src="/static/mark.svg" alt="" width="34" height="38" /><span
+          class="brand-text"
+          >UPI<span>Shield</span><small>INTELLIGENCE WORKSPACE</small></span
+        ></a
+      >
+      <div class="nav-label">WORKSPACE</div>
+      <nav id="navigation"></nav>
+      <div class="sidebar-bottom">
+        <div class="policy-lock">
+          <span class="lock-dot"></span>
+          <div>
+            <strong>Manual review only</strong
+            ><span>Human judgment required</span>
+          </div>
+        </div>
+        <button
+          id="collapse-nav"
+          class="text-button"
+          aria-label="Collapse sidebar"
+          aria-expanded="true"
+        >
+          Collapse navigation
+        </button>
+        <p class="sidebar-caption">
+          Academic research prototype<br />Observed signals, considered
+          decisions.
+        </p>
       </div>
-      <div class="manual-card">
-        <span class="manual-icon" aria-hidden="true">!</span>
-        <div><strong>Manual review only</strong><p>Automated actions are disabled for this release.</p></div>
-      </div>
-    </section>
-
-    <section class="stats-grid" aria-label="Session summary">
-      <article class="stat-card"><span class="stat-label">Session candidates</span><strong id="session-count">0</strong><span class="stat-note">received in this browser</span></article>
-      <article class="stat-card"><span class="stat-label">Visible queue</span><strong id="queue-count">0</strong><span class="stat-note">most recent items</span></article>
-      <article class="stat-card"><span class="stat-label">Release state</span><strong class="state-value">Manual review</strong><span class="stat-note">review before any action</span></article>
-    </section>
-
-    <section class="queue-section" aria-labelledby="queue-title">
-      <div class="section-heading"><div><p class="eyebrow">INBOX</p><h2 id="queue-title">Latest candidates</h2></div><span id="queue-note" class="muted">Waiting for the first signal…</span></div>
-      <div id="empty-state" class="empty-state"><div class="empty-pulse" aria-hidden="true"></div><h3>No candidates yet</h3><p>Keep this page open while the local replay sends review candidates.</p></div>
-      <div id="candidate-list" class="candidate-list" aria-live="polite" aria-relevant="additions"></div>
-    </section>
-  </main>
-  <footer class="footer"><span id="backend-status" aria-live="polite">Checking candidate store…</span><span>Candidate signals are not human decisions</span></footer>
-  <script src="/static/app.js" defer></script>
-</body>
+    </aside>
+    <div class="app-shell">
+      <header class="topbar">
+        <button
+          id="menu-toggle"
+          class="icon-button mobile-menu"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="sidebar"
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+        <div class="breadcrumb">
+          <span>Workspace</span><span aria-hidden="true">/</span
+          ><strong id="breadcrumb-current">Overview</strong>
+        </div>
+        <form id="global-search" class="global-search" role="search">
+          <label class="sr-only" for="global-query"
+            >Search retained candidates by account, ID or reason</label
+          ><span id="search-icon" aria-hidden="true"></span
+          ><input
+            id="global-query"
+            autocomplete="off"
+            placeholder="Search account, candidate or reason…"
+          /><kbd aria-hidden="true">/</kbd>
+        </form>
+        <div class="connection">
+          <span
+            id="status-dot"
+            class="status-dot connecting"
+            aria-hidden="true"
+          ></span
+          ><span id="connection-status" role="status">Connecting</span>
+        </div>
+        <button
+          id="theme-toggle"
+          class="icon-button"
+          aria-label="Switch to light theme"
+          title="Switch theme"
+        ></button>
+      </header>
+      <main id="main" tabindex="-1">
+        <div id="demo-banner" class="notice amber" hidden>
+          Demonstration workspace · sample candidates posted to an isolated API.
+          These are not research results or actual financial incidents.
+        </div>
+        <div id="gap-banner" class="notice amber" role="status" hidden></div>
+        <div id="safety-banner" class="notice danger" role="alert" hidden></div>
+        <div class="page-heading">
+          <div>
+            <div class="eyebrow" id="page-eyebrow">MONITORING WORKSPACE</div>
+            <h1 id="page-title">Monitoring overview</h1>
+            <p id="page-description">
+              A bounded view of candidate evidence and system connectivity.
+            </p>
+          </div>
+          <div class="page-heading-actions">
+            <span class="badge manual">Manual review only</span
+            ><button id="refresh-workspace" class="button secondary">
+              Refresh data
+            </button>
+          </div>
+        </div>
+        <div id="page-error" class="notice danger" role="alert" hidden></div>
+        <div id="view"></div>
+        <section id="live-panel" hidden aria-label="Live Candidate Feed">
+          <div class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>Live Candidate Feed</h2>
+                <p>Candidate arrivals, not every processed transaction.</p>
+              </div>
+              <div class="button-group">
+                <button
+                  id="pause-feed"
+                  class="button secondary"
+                  aria-pressed="false"
+                  disabled
+                >
+                  Pause display</button
+                ><label class="compact-label" for="live-limit"
+                  >Visible rows<select id="live-limit">
+                    <option>25</option>
+                    <option selected>50</option>
+                    <option>100</option>
+                    <option>250</option>
+                  </select></label
+                >
+              </div>
+            </div>
+            <div id="live-filter-host"></div>
+            <div id="pause-note" class="inline-note" role="status"></div>
+            <div id="queue-note" class="inline-note">Waiting for the API…</div>
+            <div id="empty-state" class="empty-state">
+              <div class="empty-symbol" aria-hidden="true">⌁</div>
+              <h3>No candidates yet</h3>
+              <p>The feed stays quiet until a producer submits a candidate.</p>
+            </div>
+            <div id="candidate-list" class="candidate-list"></div>
+          </div>
+          <p class="scope-note">
+            The browser retains at most 1,000 active candidate records. Pausing
+            freezes this display while ingestion continues; the live snapshot
+            remains bounded.
+          </p>
+        </section>
+        <noscript
+          ><div class="notice danger">
+            JavaScript is required for live streaming and investigation. The
+            JSON API remains available.
+          </div></noscript
+        >
+      </main>
+      <footer class="footer">
+        <span id="backend-status" role="status">Checking candidate store…</span
+        ><span class="footer-counters"
+          >Session arrivals <strong id="session-count">0</strong
+          ><span aria-hidden="true">·</span>Retained in browser
+          <strong id="queue-count">0</strong></span
+        ><span id="last-update">Awaiting first successful update</span>
+      </footer>
+    </div>
+    <dialog
+      id="detail-dialog"
+      class="detail-dialog"
+      aria-labelledby="drawer-title"
+    >
+      <div id="detail-content"></div>
+    </dialog>
+    <div id="toast" class="toast" role="status" hidden></div>
+    <script src="/static/core.js" defer></script>
+    <script src="/static/components.js" defer></script>
+    <script src="/static/views.js" defer></script>
+    <script src="/static/dashboard.js" defer></script>
+    <script src="/static/app.js" defer></script>
+  </body>
 </html>

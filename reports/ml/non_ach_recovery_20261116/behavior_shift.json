@@ -1,0 +1,2370 @@
+{
+  "scope": "train/validation only",
+  "history_definition": "latest strictly earlier inbound timestamp, all retained earlier history; equal-time group observed only after every query",
+  "groups": [
+    {
+      "split": "train",
+      "format": "ACH",
+      "label": 0,
+      "rows": 336749,
+      "no_earlier_inbound": 52948,
+      "inbound_older_than24h": 77263,
+      "inbound_within24h": 206538,
+      "unique_senders": 137091,
+      "sender_equals_receiver": 39280,
+      "positive_or_negative_UTC_days": 6,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.6133292155284796,
+        "Sender_FanIn3_86400s": 0.06968394857891189,
+        "Sender_FanOut3_86400s": 0.25736676278177517,
+        "Sender_RapidForwarding_86400s": 0.04428223988786901,
+        "PairPriorCount_86400s": 1.3481495119510378,
+        "Receiver_HasPriorIn_86400s": 0.8325162064326843,
+        "Sender_InCount_86400s": 1.990429073286038,
+        "Sender_OutCount_86400s": 4.131599499924276
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Euro",
+          "len": 79467
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 10181
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 9302
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 9444
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 12360
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 8515
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 14538
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 11652
+        },
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 134350
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 12333
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 18107
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 6865
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 4387
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 5229
+        },
+        {
+          "PaymentCurrency": "Bitcoin",
+          "len": 19
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "format": "ACH",
+      "label": 1,
+      "rows": 1905,
+      "no_earlier_inbound": 114,
+      "inbound_older_than24h": 707,
+      "inbound_within24h": 1084,
+      "unique_senders": 1539,
+      "sender_equals_receiver": 5,
+      "positive_or_negative_UTC_days": 6,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.5690288713910762,
+        "Sender_FanIn3_86400s": 0.06929133858267716,
+        "Sender_FanOut3_86400s": 0.15275590551181104,
+        "Sender_RapidForwarding_86400s": 0.01627296587926509,
+        "PairPriorCount_86400s": 0.06929133858267716,
+        "Receiver_HasPriorIn_86400s": 0.6640419947506562,
+        "Sender_InCount_86400s": 1.699737532808399,
+        "Sender_OutCount_86400s": 2.0498687664041997
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 85
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 72
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 30
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 55
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 21
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 134
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 457
+        },
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 728
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 42
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 64
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 57
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 40
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 79
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 41
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "format": "Bitcoin",
+      "label": 0,
+      "rows": 87158,
+      "no_earlier_inbound": 18880,
+      "inbound_older_than24h": 18018,
+      "inbound_within24h": 50260,
+      "unique_senders": 13187,
+      "sender_equals_receiver": 20594,
+      "positive_or_negative_UTC_days": 6,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.576653892930081,
+        "Sender_FanIn3_86400s": 0.05640331352256821,
+        "Sender_FanOut3_86400s": 0.2832212763028064,
+        "Sender_RapidForwarding_86400s": 0.07743408522453475,
+        "PairPriorCount_86400s": 1.191124165308979,
+        "Receiver_HasPriorIn_86400s": 0.7483765116225705,
+        "Sender_InCount_86400s": 1.8196608458202346,
+        "Sender_OutCount_86400s": 108.56118772803414
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Bitcoin",
+          "len": 87115
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 6
+        },
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 14
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 19
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 3
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 1
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "format": "Bitcoin",
+      "label": 1,
+      "rows": 28,
+      "no_earlier_inbound": 4,
+      "inbound_older_than24h": 12,
+      "inbound_within24h": 12,
+      "unique_senders": 19,
+      "sender_equals_receiver": 0,
+      "positive_or_negative_UTC_days": 6,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.42857142857142855,
+        "Sender_FanIn3_86400s": 0.21428571428571427,
+        "Sender_FanOut3_86400s": 0.39285714285714285,
+        "Sender_RapidForwarding_86400s": 0.07142857142857142,
+        "PairPriorCount_86400s": 0.2857142857142857,
+        "Receiver_HasPriorIn_86400s": 0.7142857142857143,
+        "Sender_InCount_86400s": 1.75,
+        "Sender_OutCount_86400s": 472.42857142857144
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Bitcoin",
+          "len": 28
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "format": "Cash",
+      "label": 0,
+      "rows": 273402,
+      "no_earlier_inbound": 23145,
+      "inbound_older_than24h": 62746,
+      "inbound_within24h": 187511,
+      "unique_senders": 62790,
+      "sender_equals_receiver": 815,
+      "positive_or_negative_UTC_days": 6,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.6858435563748619,
+        "Sender_FanIn3_86400s": 0.15556579688517275,
+        "Sender_FanOut3_86400s": 0.448189844990161,
+        "Sender_RapidForwarding_86400s": 0.08337173831939781,
+        "PairPriorCount_86400s": 1.6659644040643449,
+        "Receiver_HasPriorIn_86400s": 0.8662555504348908,
+        "Sender_InCount_86400s": 12.349357356566522,
+        "Sender_OutCount_86400s": 1645.3275616125704
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 11392
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 8824
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 8775
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 10380
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 7771
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 7588
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 6111
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 13253
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 11015
+        },
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 104616
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 63610
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 10814
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 3995
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 5258
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "format": "Cash",
+      "label": 1,
+      "rows": 59,
+      "no_earlier_inbound": 1,
+      "inbound_older_than24h": 15,
+      "inbound_within24h": 43,
+      "unique_senders": 13,
+      "sender_equals_receiver": 0,
+      "positive_or_negative_UTC_days": 6,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.7288135593220338,
+        "Sender_FanIn3_86400s": 0.6101694915254238,
+        "Sender_FanOut3_86400s": 1.0,
+        "Sender_RapidForwarding_86400s": 0.1864406779661017,
+        "PairPriorCount_86400s": 1.3559322033898304,
+        "Receiver_HasPriorIn_86400s": 0.864406779661017,
+        "Sender_InCount_86400s": 68.64406779661017,
+        "Sender_OutCount_86400s": 9824.796610169491
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 26
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 2
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 2
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 14
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 3
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 2
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 3
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 2
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 1
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "format": "Cheque",
+      "label": 0,
+      "rows": 1034071,
+      "no_earlier_inbound": 106037,
+      "inbound_older_than24h": 258356,
+      "inbound_within24h": 669678,
+      "unique_senders": 171281,
+      "sender_equals_receiver": 3373,
+      "positive_or_negative_UTC_days": 6,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.6476131716294142,
+        "Sender_FanIn3_86400s": 0.11759830804654613,
+        "Sender_FanOut3_86400s": 0.4050592270743498,
+        "Sender_RapidForwarding_86400s": 0.06683100096608453,
+        "PairPriorCount_86400s": 1.1689187686338753,
+        "Receiver_HasPriorIn_86400s": 0.810034320660767,
+        "Sender_InCount_86400s": 8.326773500078815,
+        "Sender_OutCount_86400s": 1042.6416174517997
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Euro",
+          "len": 244380
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 43630
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 33070
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 33566
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 38085
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 29472
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 29259
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 23811
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 15178
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 49671
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 41221
+        },
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 392619
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 41031
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 19078
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "format": "Cheque",
+      "label": 1,
+      "rows": 194,
+      "no_earlier_inbound": 7,
+      "inbound_older_than24h": 68,
+      "inbound_within24h": 119,
+      "unique_senders": 29,
+      "sender_equals_receiver": 0,
+      "positive_or_negative_UTC_days": 6,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.6134020618556701,
+        "Sender_FanIn3_86400s": 0.5103092783505154,
+        "Sender_FanOut3_86400s": 0.9278350515463918,
+        "Sender_RapidForwarding_86400s": 0.1958762886597938,
+        "PairPriorCount_86400s": 1.134020618556701,
+        "Receiver_HasPriorIn_86400s": 0.845360824742268,
+        "Sender_InCount_86400s": 55.98969072164948,
+        "Sender_OutCount_86400s": 8140.654639175258
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 12
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 5
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 3
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 5
+        },
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 65
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 9
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 8
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 58
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 9
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 4
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 8
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 3
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 4
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "format": "Credit Card",
+      "label": 0,
+      "rows": 735184,
+      "no_earlier_inbound": 71041,
+      "inbound_older_than24h": 219221,
+      "inbound_within24h": 444922,
+      "unique_senders": 126342,
+      "sender_equals_receiver": 2316,
+      "positive_or_negative_UTC_days": 6,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.6051845524385732,
+        "Sender_FanIn3_86400s": 0.10609180830921239,
+        "Sender_FanOut3_86400s": 0.3890468236523102,
+        "Sender_RapidForwarding_86400s": 0.07197109839169515,
+        "PairPriorCount_86400s": 1.254589327297656,
+        "Receiver_HasPriorIn_86400s": 0.8295542340420902,
+        "Sender_InCount_86400s": 7.487934993144573,
+        "Sender_OutCount_86400s": 928.8623147402556
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 26814
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 175422
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 30842
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 23480
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 28722
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 13223
+        },
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 281360
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 23099
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 21122
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 27885
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 20875
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 16336
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 10532
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 35472
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "format": "Credit Card",
+      "label": 1,
+      "rows": 111,
+      "no_earlier_inbound": 3,
+      "inbound_older_than24h": 43,
+      "inbound_within24h": 65,
+      "unique_senders": 13,
+      "sender_equals_receiver": 0,
+      "positive_or_negative_UTC_days": 6,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.5855855855855856,
+        "Sender_FanIn3_86400s": 0.4864864864864865,
+        "Sender_FanOut3_86400s": 1.0,
+        "Sender_RapidForwarding_86400s": 0.24324324324324326,
+        "PairPriorCount_86400s": 1.3603603603603605,
+        "Receiver_HasPriorIn_86400s": 0.8018018018018018,
+        "Sender_InCount_86400s": 64.64864864864865,
+        "Sender_OutCount_86400s": 10463.675675675675
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 2
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 4
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 3
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 3
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 4
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 2
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 28
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 6
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 50
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 5
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 2
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "format": "Reinvestment",
+      "label": 0,
+      "rows": 481056,
+      "no_earlier_inbound": 299206,
+      "inbound_older_than24h": 0,
+      "inbound_within24h": 181850,
+      "unique_senders": 354249,
+      "sender_equals_receiver": 481056,
+      "positive_or_negative_UTC_days": 1,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.3780225171289829,
+        "Sender_FanIn3_86400s": 0.024032545067518125,
+        "Sender_FanOut3_86400s": 0.02257741302467904,
+        "Sender_RapidForwarding_86400s": 0.05758788997538748,
+        "PairPriorCount_86400s": 0.26985423734450875,
+        "Receiver_HasPriorIn_86400s": 0.3780225171289829,
+        "Sender_InCount_86400s": 0.740897109692011,
+        "Sender_OutCount_86400s": 0.6395014301869221
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 186391
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 6716
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 116658
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 18175
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 13270
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 12796
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 23196
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 18683
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 14424
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 20181
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 14860
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 16779
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 10843
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 8084
+        }
+      ]
+    },
+    {
+      "split": "train",
+      "format": "Wire",
+      "label": 0,
+      "rows": 96944,
+      "no_earlier_inbound": 7754,
+      "inbound_older_than24h": 19175,
+      "inbound_within24h": 70015,
+      "unique_senders": 30493,
+      "sender_equals_receiver": 436,
+      "positive_or_negative_UTC_days": 6,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.7222210760851626,
+        "Sender_FanIn3_86400s": 0.08134593167189305,
+        "Sender_FanOut3_86400s": 0.34294025416735435,
+        "Sender_RapidForwarding_86400s": 0.06309828354513947,
+        "PairPriorCount_86400s": 2.161701600924245,
+        "Receiver_HasPriorIn_86400s": 0.8905450569400891,
+        "Sender_InCount_86400s": 2.355225697309787,
+        "Sender_OutCount_86400s": 5.735166694173956
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 4045
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 3121
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 3762
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 3714
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 2794
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 4748
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 3761
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 1978
+        },
+        {
+          "PaymentCurrency": "Bitcoin",
+          "len": 11
+        },
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 36886
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 22548
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 3124
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 2739
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 2263
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 1450
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "format": "ACH",
+      "label": 0,
+      "rows": 122009,
+      "no_earlier_inbound": 2812,
+      "inbound_older_than24h": 39130,
+      "inbound_within24h": 80067,
+      "unique_senders": 55709,
+      "sender_equals_receiver": 16106,
+      "positive_or_negative_UTC_days": 3,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.6562384742109189,
+        "Sender_FanIn3_86400s": 0.03164520650115975,
+        "Sender_FanOut3_86400s": 0.2934209771410306,
+        "Sender_RapidForwarding_86400s": 0.037456253227220945,
+        "PairPriorCount_86400s": 1.9674204361973298,
+        "Receiver_HasPriorIn_86400s": 0.8664934554008311,
+        "Sender_InCount_86400s": 2.2344335253956675,
+        "Sender_OutCount_86400s": 5.294994631543575
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 49020
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 28433
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 4418
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 6726
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 3881
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 2432
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 5399
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 3462
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 2969
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 1610
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 4032
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 1921
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 3312
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 4388
+        },
+        {
+          "PaymentCurrency": "Bitcoin",
+          "len": 6
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "format": "ACH",
+      "label": 1,
+      "rows": 925,
+      "no_earlier_inbound": 23,
+      "inbound_older_than24h": 344,
+      "inbound_within24h": 558,
+      "unique_senders": 743,
+      "sender_equals_receiver": 1,
+      "positive_or_negative_UTC_days": 3,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.6032432432432432,
+        "Sender_FanIn3_86400s": 0.07243243243243243,
+        "Sender_FanOut3_86400s": 0.22594594594594594,
+        "Sender_RapidForwarding_86400s": 0.015135135135135135,
+        "PairPriorCount_86400s": 0.07027027027027027,
+        "Receiver_HasPriorIn_86400s": 0.6410810810810811,
+        "Sender_InCount_86400s": 2.155675675675676,
+        "Sender_OutCount_86400s": 2.9567567567567568
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 23
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 19
+        },
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 316
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 20
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 20
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 72
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 15
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 18
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 31
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 26
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 308
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 26
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 6
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 25
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "format": "Bitcoin",
+      "label": 0,
+      "rows": 30111,
+      "no_earlier_inbound": 1582,
+      "inbound_older_than24h": 11343,
+      "inbound_within24h": 17186,
+      "unique_senders": 4531,
+      "sender_equals_receiver": 2946,
+      "positive_or_negative_UTC_days": 3,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.5707548736342201,
+        "Sender_FanIn3_86400s": 0.013782338680216532,
+        "Sender_FanOut3_86400s": 0.34007505562751156,
+        "Sender_RapidForwarding_86400s": 0.06426222974992528,
+        "PairPriorCount_86400s": 1.7611504101491149,
+        "Receiver_HasPriorIn_86400s": 0.8266746371757829,
+        "Sender_InCount_86400s": 1.738932615987513,
+        "Sender_OutCount_86400s": 148.99345754043372
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Bitcoin",
+          "len": 30095
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 9
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 4
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 2
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "format": "Bitcoin",
+      "label": 1,
+      "rows": 15,
+      "no_earlier_inbound": 1,
+      "inbound_older_than24h": 11,
+      "inbound_within24h": 3,
+      "unique_senders": 11,
+      "sender_equals_receiver": 0,
+      "positive_or_negative_UTC_days": 3,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.2,
+        "Sender_FanIn3_86400s": 0.0,
+        "Sender_FanOut3_86400s": 0.3333333333333333,
+        "Sender_RapidForwarding_86400s": 0.06666666666666667,
+        "PairPriorCount_86400s": 0.5333333333333333,
+        "Receiver_HasPriorIn_86400s": 0.4666666666666667,
+        "Sender_InCount_86400s": 0.6,
+        "Sender_OutCount_86400s": 485.06666666666666
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Bitcoin",
+          "len": 15
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "format": "Cash",
+      "label": 0,
+      "rows": 108823,
+      "no_earlier_inbound": 1058,
+      "inbound_older_than24h": 42271,
+      "inbound_within24h": 65494,
+      "unique_senders": 34768,
+      "sender_equals_receiver": 323,
+      "positive_or_negative_UTC_days": 3,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.6018396846254928,
+        "Sender_FanIn3_86400s": 0.017542247502825688,
+        "Sender_FanOut3_86400s": 0.4564935721308914,
+        "Sender_RapidForwarding_86400s": 0.036573150896409765,
+        "PairPriorCount_86400s": 2.2635380388337025,
+        "Receiver_HasPriorIn_86400s": 0.8613804067154921,
+        "Sender_InCount_86400s": 1.9185741984690736,
+        "Sender_OutCount_86400s": 1921.5457210332374
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 41565
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 4560
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 4303
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 3472
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 4144
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 3052
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 5363
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 2465
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 3057
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 25049
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 3564
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 2137
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 4438
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 1654
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "format": "Cash",
+      "label": 1,
+      "rows": 27,
+      "no_earlier_inbound": 0,
+      "inbound_older_than24h": 27,
+      "inbound_within24h": 0,
+      "unique_senders": 11,
+      "sender_equals_receiver": 0,
+      "positive_or_negative_UTC_days": 3,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.0,
+        "Sender_FanIn3_86400s": 0.0,
+        "Sender_FanOut3_86400s": 1.0,
+        "Sender_RapidForwarding_86400s": 0.0,
+        "PairPriorCount_86400s": 1.8518518518518519,
+        "Receiver_HasPriorIn_86400s": 0.9259259259259259,
+        "Sender_InCount_86400s": 0.0,
+        "Sender_OutCount_86400s": 7688.037037037037
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 3
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 3
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 2
+        },
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 7
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 2
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 5
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 1
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "format": "Cheque",
+      "label": 0,
+      "rows": 418718,
+      "no_earlier_inbound": 4962,
+      "inbound_older_than24h": 164819,
+      "inbound_within24h": 248937,
+      "unique_senders": 98527,
+      "sender_equals_receiver": 1374,
+      "positive_or_negative_UTC_days": 3,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.5945218500279424,
+        "Sender_FanIn3_86400s": 0.01696607263122197,
+        "Sender_FanOut3_86400s": 0.4323530395158555,
+        "Sender_RapidForwarding_86400s": 0.03360017959581389,
+        "PairPriorCount_86400s": 1.624795208230838,
+        "Receiver_HasPriorIn_86400s": 0.8136980019965705,
+        "Sender_InCount_86400s": 1.8772539035818856,
+        "Sender_OutCount_86400s": 1250.69398497318
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 159278
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 99076
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 17539
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 13071
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 15422
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 9598
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 16515
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 13403
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 11933
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 11919
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 6089
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 20217
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 16840
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 7818
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "format": "Cheque",
+      "label": 1,
+      "rows": 59,
+      "no_earlier_inbound": 0,
+      "inbound_older_than24h": 59,
+      "inbound_within24h": 0,
+      "unique_senders": 14,
+      "sender_equals_receiver": 0,
+      "positive_or_negative_UTC_days": 3,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.0,
+        "Sender_FanIn3_86400s": 0.0,
+        "Sender_FanOut3_86400s": 0.9491525423728814,
+        "Sender_RapidForwarding_86400s": 0.0,
+        "PairPriorCount_86400s": 1.576271186440678,
+        "Receiver_HasPriorIn_86400s": 0.7966101694915254,
+        "Sender_InCount_86400s": 0.0,
+        "Sender_OutCount_86400s": 10141.016949152543
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 13
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 3
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 4
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 5
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 3
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 2
+        },
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 24
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 1
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "format": "Credit Card",
+      "label": 0,
+      "rows": 296515,
+      "no_earlier_inbound": 3343,
+      "inbound_older_than24h": 130885,
+      "inbound_within24h": 162287,
+      "unique_senders": 83280,
+      "sender_equals_receiver": 957,
+      "positive_or_negative_UTC_days": 3,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.5473146383825439,
+        "Sender_FanIn3_86400s": 0.015567509232247947,
+        "Sender_FanOut3_86400s": 0.414946967269784,
+        "Sender_RapidForwarding_86400s": 0.03426133585147463,
+        "PairPriorCount_86400s": 1.7249447751378513,
+        "Receiver_HasPriorIn_86400s": 0.8439438139723117,
+        "Sender_InCount_86400s": 1.7277911741395882,
+        "Sender_OutCount_86400s": 1120.6545672225689
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 113422
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 70574
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 12476
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 9524
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 10762
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 8457
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 14240
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 9309
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 11273
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 8527
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 6635
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 4211
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 11732
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 5373
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "format": "Credit Card",
+      "label": 1,
+      "rows": 57,
+      "no_earlier_inbound": 0,
+      "inbound_older_than24h": 57,
+      "inbound_within24h": 0,
+      "unique_senders": 12,
+      "sender_equals_receiver": 0,
+      "positive_or_negative_UTC_days": 3,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.0,
+        "Sender_FanIn3_86400s": 0.0,
+        "Sender_FanOut3_86400s": 1.0,
+        "Sender_RapidForwarding_86400s": 0.0,
+        "PairPriorCount_86400s": 1.7894736842105263,
+        "Receiver_HasPriorIn_86400s": 0.8245614035087719,
+        "Sender_InCount_86400s": 0.0,
+        "Sender_OutCount_86400s": 10801.491228070176
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 2
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 2
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 2
+        },
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 24
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 4
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 12
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 3
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 1
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 4
+        }
+      ]
+    },
+    {
+      "split": "validation",
+      "format": "Wire",
+      "label": 0,
+      "rows": 38661,
+      "no_earlier_inbound": 518,
+      "inbound_older_than24h": 9645,
+      "inbound_within24h": 28498,
+      "unique_senders": 16742,
+      "sender_equals_receiver": 192,
+      "positive_or_negative_UTC_days": 3,
+      "means": {
+        "Sender_HasPriorIn_86400s": 0.7371252683582938,
+        "Sender_FanIn3_86400s": 0.021623858668942862,
+        "Sender_FanOut3_86400s": 0.341765603579835,
+        "Sender_RapidForwarding_86400s": 0.05059362147900986,
+        "PairPriorCount_86400s": 2.8789736426890147,
+        "Receiver_HasPriorIn_86400s": 0.8886992059181087,
+        "Sender_InCount_86400s": 2.370088719898606,
+        "Sender_OutCount_86400s": 6.729184449445177
+      },
+      "payment_currencies": [
+        {
+          "PaymentCurrency": "US Dollar",
+          "len": 14674
+        },
+        {
+          "PaymentCurrency": "UK Pound",
+          "len": 1489
+        },
+        {
+          "PaymentCurrency": "Canadian Dollar",
+          "len": 1067
+        },
+        {
+          "PaymentCurrency": "Mexican Peso",
+          "len": 913
+        },
+        {
+          "PaymentCurrency": "Ruble",
+          "len": 1298
+        },
+        {
+          "PaymentCurrency": "Rupee",
+          "len": 1491
+        },
+        {
+          "PaymentCurrency": "Saudi Riyal",
+          "len": 823
+        },
+        {
+          "PaymentCurrency": "Shekel",
+          "len": 1592
+        },
+        {
+          "PaymentCurrency": "Bitcoin",
+          "len": 4
+        },
+        {
+          "PaymentCurrency": "Euro",
+          "len": 8889
+        },
+        {
+          "PaymentCurrency": "Swiss Franc",
+          "len": 1936
+        },
+        {
+          "PaymentCurrency": "Yuan",
+          "len": 1619
+        },
+        {
+          "PaymentCurrency": "Yen",
+          "len": 1180
+        },
+        {
+          "PaymentCurrency": "Australian Dollar",
+          "len": 1104
+        },
+        {
+          "PaymentCurrency": "Brazil Real",
+          "len": 582
+        }
+      ]
+    }
+  ],
+  "same_format_day_comparisons": [
+    {
+      "UTC_day": 19236,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 0,
+      "rows": 86328,
+      "prior_inbound_fraction": 0.683659994439811,
+      "fanout_fraction": 0.23458205912334354
+    },
+    {
+      "UTC_day": 19236,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 1,
+      "rows": 216,
+      "prior_inbound_fraction": 0.7870370370370371,
+      "fanout_fraction": 0.11574074074074074
+    },
+    {
+      "UTC_day": 19236,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 0,
+      "rows": 31447,
+      "prior_inbound_fraction": 0.5341368016026966,
+      "fanout_fraction": 0.18593188539447325
+    },
+    {
+      "UTC_day": 19236,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 1,
+      "rows": 2,
+      "prior_inbound_fraction": 0.5,
+      "fanout_fraction": 0.5
+    },
+    {
+      "UTC_day": 19236,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 0,
+      "rows": 66917,
+      "prior_inbound_fraction": 0.7988254105832598,
+      "fanout_fraction": 0.44976612818865164
+    },
+    {
+      "UTC_day": 19236,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 1,
+      "rows": 19,
+      "prior_inbound_fraction": 0.9473684210526315,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19236,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 0,
+      "rows": 256657,
+      "prior_inbound_fraction": 0.7489840526461387,
+      "fanout_fraction": 0.3748115188753862
+    },
+    {
+      "UTC_day": 19236,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 1,
+      "rows": 59,
+      "prior_inbound_fraction": 0.9152542372881356,
+      "fanout_fraction": 0.9491525423728814
+    },
+    {
+      "UTC_day": 19236,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 0,
+      "rows": 166794,
+      "prior_inbound_fraction": 0.7413935753084643,
+      "fanout_fraction": 0.3820880847032867
+    },
+    {
+      "UTC_day": 19236,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 1,
+      "rows": 26,
+      "prior_inbound_fraction": 0.9230769230769231,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19236,
+      "PaymentFormat": "Reinvestment",
+      "Is_Laundering": 0,
+      "rows": 481056,
+      "prior_inbound_fraction": 0.3780225171289829,
+      "fanout_fraction": 0.02257741302467904
+    },
+    {
+      "UTC_day": 19236,
+      "PaymentFormat": "Wire",
+      "Is_Laundering": 0,
+      "rows": 25400,
+      "prior_inbound_fraction": 0.7386614173228346,
+      "fanout_fraction": 0.32051181102362203
+    },
+    {
+      "UTC_day": 19237,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 0,
+      "rows": 101231,
+      "prior_inbound_fraction": 0.6768381227094468,
+      "fanout_fraction": 0.3445881202398475
+    },
+    {
+      "UTC_day": 19237,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 1,
+      "rows": 305,
+      "prior_inbound_fraction": 0.6983606557377049,
+      "fanout_fraction": 0.17704918032786884
+    },
+    {
+      "UTC_day": 19237,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 0,
+      "rows": 21154,
+      "prior_inbound_fraction": 0.7696416753332703,
+      "fanout_fraction": 0.42956414862437364
+    },
+    {
+      "UTC_day": 19237,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 1,
+      "rows": 8,
+      "prior_inbound_fraction": 0.5,
+      "fanout_fraction": 0.5
+    },
+    {
+      "UTC_day": 19237,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 0,
+      "rows": 84952,
+      "prior_inbound_fraction": 0.8155193521047179,
+      "fanout_fraction": 0.5211766644693474
+    },
+    {
+      "UTC_day": 19237,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 1,
+      "rows": 16,
+      "prior_inbound_fraction": 1.0,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19237,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 0,
+      "rows": 307475,
+      "prior_inbound_fraction": 0.7628977965688267,
+      "fanout_fraction": 0.49319131636718433
+    },
+    {
+      "UTC_day": 19237,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 1,
+      "rows": 49,
+      "prior_inbound_fraction": 0.9591836734693877,
+      "fanout_fraction": 0.9387755102040817
+    },
+    {
+      "UTC_day": 19237,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 0,
+      "rows": 210922,
+      "prior_inbound_fraction": 0.7670608092090915,
+      "fanout_fraction": 0.4852884004513517
+    },
+    {
+      "UTC_day": 19237,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 1,
+      "rows": 30,
+      "prior_inbound_fraction": 0.9666666666666667,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19237,
+      "PaymentFormat": "Wire",
+      "Is_Laundering": 0,
+      "rows": 28307,
+      "prior_inbound_fraction": 0.8720811106793372,
+      "fanout_fraction": 0.4829194192249267
+    },
+    {
+      "UTC_day": 19238,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 0,
+      "rows": 29114,
+      "prior_inbound_fraction": 0.5560555059421584,
+      "fanout_fraction": 0.22700419042385106
+    },
+    {
+      "UTC_day": 19238,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 1,
+      "rows": 344,
+      "prior_inbound_fraction": 0.6046511627906976,
+      "fanout_fraction": 0.15406976744186046
+    },
+    {
+      "UTC_day": 19238,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 0,
+      "rows": 6138,
+      "prior_inbound_fraction": 0.5967741935483871,
+      "fanout_fraction": 0.335940045617465
+    },
+    {
+      "UTC_day": 19238,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 1,
+      "rows": 6,
+      "prior_inbound_fraction": 0.5,
+      "fanout_fraction": 0.5
+    },
+    {
+      "UTC_day": 19238,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 0,
+      "rows": 20258,
+      "prior_inbound_fraction": 0.7430644683581795,
+      "fanout_fraction": 0.4509329647546648
+    },
+    {
+      "UTC_day": 19238,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 1,
+      "rows": 9,
+      "prior_inbound_fraction": 1.0,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19238,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 0,
+      "rows": 79411,
+      "prior_inbound_fraction": 0.6717960987772474,
+      "fanout_fraction": 0.42349296696931155
+    },
+    {
+      "UTC_day": 19238,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 1,
+      "rows": 19,
+      "prior_inbound_fraction": 0.8947368421052632,
+      "fanout_fraction": 0.8947368421052632
+    },
+    {
+      "UTC_day": 19238,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 0,
+      "rows": 64822,
+      "prior_inbound_fraction": 0.546496559809941,
+      "fanout_fraction": 0.398228996328407
+    },
+    {
+      "UTC_day": 19238,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 1,
+      "rows": 13,
+      "prior_inbound_fraction": 0.9230769230769231,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19238,
+      "PaymentFormat": "Wire",
+      "Is_Laundering": 0,
+      "rows": 7248,
+      "prior_inbound_fraction": 0.6818432671081678,
+      "fanout_fraction": 0.32740066225165565
+    },
+    {
+      "UTC_day": 19239,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 0,
+      "rows": 29167,
+      "prior_inbound_fraction": 0.3289676689409264,
+      "fanout_fraction": 0.0964788973840299
+    },
+    {
+      "UTC_day": 19239,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 1,
+      "rows": 381,
+      "prior_inbound_fraction": 0.4041994750656168,
+      "fanout_fraction": 0.14435695538057744
+    },
+    {
+      "UTC_day": 19239,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 0,
+      "rows": 6134,
+      "prior_inbound_fraction": 0.32148679491359633,
+      "fanout_fraction": 0.1690577111183567
+    },
+    {
+      "UTC_day": 19239,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 1,
+      "rows": 3,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 0.0
+    },
+    {
+      "UTC_day": 19239,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 0,
+      "rows": 20266,
+      "prior_inbound_fraction": 0.3239909207539722,
+      "fanout_fraction": 0.2813085956774894
+    },
+    {
+      "UTC_day": 19239,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 1,
+      "rows": 1,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19239,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 0,
+      "rows": 79371,
+      "prior_inbound_fraction": 0.3204066976603545,
+      "fanout_fraction": 0.2451147144423026
+    },
+    {
+      "UTC_day": 19239,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 1,
+      "rows": 15,
+      "prior_inbound_fraction": 0.06666666666666667,
+      "fanout_fraction": 0.8
+    },
+    {
+      "UTC_day": 19239,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 0,
+      "rows": 64828,
+      "prior_inbound_fraction": 0.2598722774109952,
+      "fanout_fraction": 0.2083359042389091
+    },
+    {
+      "UTC_day": 19239,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 1,
+      "rows": 7,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19239,
+      "PaymentFormat": "Wire",
+      "Is_Laundering": 0,
+      "rows": 7257,
+      "prior_inbound_fraction": 0.40002755959762987,
+      "fanout_fraction": 0.12346699738183822
+    },
+    {
+      "UTC_day": 19240,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 0,
+      "rows": 58099,
+      "prior_inbound_fraction": 0.5478751785745022,
+      "fanout_fraction": 0.2086438665037264
+    },
+    {
+      "UTC_day": 19240,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 1,
+      "rows": 393,
+      "prior_inbound_fraction": 0.5063613231552163,
+      "fanout_fraction": 0.15776081424936386
+    },
+    {
+      "UTC_day": 19240,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 0,
+      "rows": 14142,
+      "prior_inbound_fraction": 0.4809786451704144,
+      "fanout_fraction": 0.2624098430207891
+    },
+    {
+      "UTC_day": 19240,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 1,
+      "rows": 7,
+      "prior_inbound_fraction": 0.42857142857142855,
+      "fanout_fraction": 0.2857142857142857
+    },
+    {
+      "UTC_day": 19240,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 0,
+      "rows": 51668,
+      "prior_inbound_fraction": 0.49645815591855696,
+      "fanout_fraction": 0.37750638693195016
+    },
+    {
+      "UTC_day": 19240,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 1,
+      "rows": 12,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19240,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 0,
+      "rows": 198543,
+      "prior_inbound_fraction": 0.4911077197382935,
+      "fanout_fraction": 0.33954357494346316
+    },
+    {
+      "UTC_day": 19240,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 1,
+      "rows": 39,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 0.9487179487179487
+    },
+    {
+      "UTC_day": 19240,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 0,
+      "rows": 141389,
+      "prior_inbound_fraction": 0.4490801971864855,
+      "fanout_fraction": 0.3185254864239792
+    },
+    {
+      "UTC_day": 19240,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 1,
+      "rows": 20,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19240,
+      "PaymentFormat": "Wire",
+      "Is_Laundering": 0,
+      "rows": 18338,
+      "prior_inbound_fraction": 0.6067182898898462,
+      "fanout_fraction": 0.246646308212455
+    },
+    {
+      "UTC_day": 19241,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 0,
+      "rows": 57541,
+      "prior_inbound_fraction": 0.6604508089883735,
+      "fanout_fraction": 0.29667541405258857
+    },
+    {
+      "UTC_day": 19241,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 1,
+      "rows": 465,
+      "prior_inbound_fraction": 0.5376344086021505,
+      "fanout_fraction": 0.16559139784946236
+    },
+    {
+      "UTC_day": 19241,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 0,
+      "rows": 14070,
+      "prior_inbound_fraction": 0.5850746268656717,
+      "fanout_fraction": 0.3518834399431414
+    },
+    {
+      "UTC_day": 19241,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 1,
+      "rows": 8,
+      "prior_inbound_fraction": 0.25,
+      "fanout_fraction": 0.5
+    },
+    {
+      "UTC_day": 19241,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 0,
+      "rows": 51672,
+      "prior_inbound_fraction": 0.6023958817154358,
+      "fanout_fraction": 0.4591655054962068
+    },
+    {
+      "UTC_day": 19241,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 1,
+      "rows": 7,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19241,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 0,
+      "rows": 198553,
+      "prior_inbound_fraction": 0.5964906095601679,
+      "fanout_fraction": 0.43364743922277676
+    },
+    {
+      "UTC_day": 19241,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 1,
+      "rows": 24,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 0.9583333333333334
+    },
+    {
+      "UTC_day": 19241,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 0,
+      "rows": 141382,
+      "prior_inbound_fraction": 0.5459535160062808,
+      "fanout_fraction": 0.41542770649729105
+    },
+    {
+      "UTC_day": 19241,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 1,
+      "rows": 27,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19241,
+      "PaymentFormat": "Wire",
+      "Is_Laundering": 0,
+      "rows": 18340,
+      "prior_inbound_fraction": 0.7393675027262814,
+      "fanout_fraction": 0.34411123227917123
+    },
+    {
+      "UTC_day": 19242,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 0,
+      "rows": 58046,
+      "prior_inbound_fraction": 0.6551700375564208,
+      "fanout_fraction": 0.2938014678013989
+    },
+    {
+      "UTC_day": 19242,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 1,
+      "rows": 425,
+      "prior_inbound_fraction": 0.6070588235294118,
+      "fanout_fraction": 0.2211764705882353
+    },
+    {
+      "UTC_day": 19242,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 0,
+      "rows": 14293,
+      "prior_inbound_fraction": 0.5688099069474568,
+      "fanout_fraction": 0.3418456587140558
+    },
+    {
+      "UTC_day": 19242,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 1,
+      "rows": 3,
+      "prior_inbound_fraction": 0.3333333333333333,
+      "fanout_fraction": 0.3333333333333333
+    },
+    {
+      "UTC_day": 19242,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 0,
+      "rows": 51665,
+      "prior_inbound_fraction": 0.6034259169650634,
+      "fanout_fraction": 0.4596728926739572
+    },
+    {
+      "UTC_day": 19242,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 1,
+      "rows": 14,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19242,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 0,
+      "rows": 198520,
+      "prior_inbound_fraction": 0.5966602861172677,
+      "fanout_fraction": 0.434601047753375
+    },
+    {
+      "UTC_day": 19242,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 1,
+      "rows": 29,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 0.9310344827586207
+    },
+    {
+      "UTC_day": 19242,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 0,
+      "rows": 141384,
+      "prior_inbound_fraction": 0.5470703898602388,
+      "fanout_fraction": 0.41501159961523226
+    },
+    {
+      "UTC_day": 19242,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 1,
+      "rows": 26,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19242,
+      "PaymentFormat": "Wire",
+      "Is_Laundering": 0,
+      "rows": 18346,
+      "prior_inbound_fraction": 0.7350376103782841,
+      "fanout_fraction": 0.3442167229913878
+    },
+    {
+      "UTC_day": 19243,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 0,
+      "rows": 39232,
+      "prior_inbound_fraction": 0.6479659461663948,
+      "fanout_fraction": 0.2973083197389886
+    },
+    {
+      "UTC_day": 19243,
+      "PaymentFormat": "ACH",
+      "Is_Laundering": 1,
+      "rows": 301,
+      "prior_inbound_fraction": 0.6312292358803987,
+      "fanout_fraction": 0.26578073089701
+    },
+    {
+      "UTC_day": 19243,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 0,
+      "rows": 9891,
+      "prior_inbound_fraction": 0.5630371044383783,
+      "fanout_fraction": 0.3380851278940451
+    },
+    {
+      "UTC_day": 19243,
+      "PaymentFormat": "Bitcoin",
+      "Is_Laundering": 1,
+      "rows": 6,
+      "prior_inbound_fraction": 0.16666666666666666,
+      "fanout_fraction": 0.16666666666666666
+    },
+    {
+      "UTC_day": 19243,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 0,
+      "rows": 34827,
+      "prior_inbound_fraction": 0.5942802997674218,
+      "fanout_fraction": 0.460131507163982
+    },
+    {
+      "UTC_day": 19243,
+      "PaymentFormat": "Cash",
+      "Is_Laundering": 1,
+      "rows": 8,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19243,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 0,
+      "rows": 134259,
+      "prior_inbound_fraction": 0.5857484414452663,
+      "fanout_fraction": 0.44074512695610724
+    },
+    {
+      "UTC_day": 19243,
+      "PaymentFormat": "Cheque",
+      "Is_Laundering": 1,
+      "rows": 19,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 0.9473684210526315
+    },
+    {
+      "UTC_day": 19243,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 0,
+      "rows": 100178,
+      "prior_inbound_fraction": 0.5136556928666973,
+      "fanout_fraction": 0.4113178542194893
+    },
+    {
+      "UTC_day": 19243,
+      "PaymentFormat": "Credit Card",
+      "Is_Laundering": 1,
+      "rows": 19,
+      "prior_inbound_fraction": 0.0,
+      "fanout_fraction": 1.0
+    },
+    {
+      "UTC_day": 19243,
+      "PaymentFormat": "Wire",
+      "Is_Laundering": 0,
+      "rows": 12369,
+      "prior_inbound_fraction": 0.73158703209637,
+      "fanout_fraction": 0.34198399223866116
+    }
+  ],
+  "provenance": "all3209 supplied structured-pattern transactions ACH; nonACH positives have no exhaustive supplied scenario membership",
+  "causal_explanation_established": false
+}

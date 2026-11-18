@@ -1,0 +1,402 @@
+{
+  "purpose": "descriptive distributions of previously examined files only; no independent scores",
+  "HI_Small": {
+    "rows": 5078345,
+    "profiles": {
+      "PaymentCurrency": [
+        {
+          "value": "US Dollar",
+          "rows": 1895172,
+          "share": 0.3731869339322161
+        },
+        {
+          "value": "Euro",
+          "rows": 1168297,
+          "share": 0.2300546733236911
+        },
+        {
+          "value": "Swiss Franc",
+          "rows": 234860,
+          "share": 0.04624735026864067
+        },
+        {
+          "value": "Yuan",
+          "rows": 213752,
+          "share": 0.042090878032114795
+        },
+        {
+          "value": "Shekel",
+          "rows": 192184,
+          "share": 0.03784382510443855
+        },
+        {
+          "value": "Rupee",
+          "rows": 190202,
+          "share": 0.037453540474308065
+        },
+        {
+          "value": "UK Pound",
+          "rows": 180738,
+          "share": 0.035589941211162296
+        },
+        {
+          "value": "Yen",
+          "rows": 155209,
+          "share": 0.030562909766863024
+        },
+        {
+          "value": "Ruble",
+          "rows": 155178,
+          "share": 0.030556805415937673
+        },
+        {
+          "value": "Bitcoin",
+          "rows": 146066,
+          "share": 0.02876252007297653
+        },
+        {
+          "value": "Canadian Dollar",
+          "rows": 140042,
+          "share": 0.027576306847998708
+        },
+        {
+          "value": "Australian Dollar",
+          "rows": 136769,
+          "share": 0.026931805539009264
+        },
+        {
+          "value": "Mexican Peso",
+          "rows": 110159,
+          "share": 0.021691909470506632
+        },
+        {
+          "value": "Saudi Riyal",
+          "rows": 89014,
+          "share": 0.01752815139577953
+        },
+        {
+          "value": "Brazil Real",
+          "rows": 70703,
+          "share": 0.01392244914435707
+        }
+      ],
+      "ReceivingCurrency": [
+        {
+          "value": "US Dollar",
+          "rows": 1879341,
+          "share": 0.3700695797548217
+        },
+        {
+          "value": "Euro",
+          "rows": 1172017,
+          "share": 0.23078719543473317
+        },
+        {
+          "value": "Swiss Franc",
+          "rows": 237884,
+          "share": 0.04684281985568133
+        },
+        {
+          "value": "Yuan",
+          "rows": 206551,
+          "share": 0.04067289638651962
+        },
+        {
+          "value": "Shekel",
+          "rows": 194988,
+          "share": 0.03839597349136382
+        },
+        {
+          "value": "Rupee",
+          "rows": 192065,
+          "share": 0.03782039227346704
+        },
+        {
+          "value": "UK Pound",
+          "rows": 181255,
+          "share": 0.03569174603143347
+        },
+        {
+          "value": "Ruble",
+          "rows": 157361,
+          "share": 0.030986669869809948
+        },
+        {
+          "value": "Yen",
+          "rows": 156319,
+          "share": 0.030781484912899774
+        },
+        {
+          "value": "Bitcoin",
+          "rows": 148151,
+          "share": 0.02917308690134286
+        },
+        {
+          "value": "Canadian Dollar",
+          "rows": 141357,
+          "share": 0.027835249475961166
+        },
+        {
+          "value": "Australian Dollar",
+          "rows": 138511,
+          "share": 0.027274830678104777
+        },
+        {
+          "value": "Mexican Peso",
+          "rows": 111030,
+          "share": 0.021863422040054387
+        },
+        {
+          "value": "Saudi Riyal",
+          "rows": 89971,
+          "share": 0.017716598616281484
+        },
+        {
+          "value": "Brazil Real",
+          "rows": 71544,
+          "share": 0.014088054277525453
+        }
+      ],
+      "PaymentFormat": [
+        {
+          "value": "Cheque",
+          "rows": 1864331,
+          "share": 0.36711389241967607
+        },
+        {
+          "value": "Credit Card",
+          "rows": 1323324,
+          "share": 0.2605817446431859
+        },
+        {
+          "value": "ACH",
+          "rows": 600797,
+          "share": 0.11830566848057783
+        },
+        {
+          "value": "Cash",
+          "rows": 490891,
+          "share": 0.0966635783902039
+        },
+        {
+          "value": "Reinvestment",
+          "rows": 481056,
+          "share": 0.0947269238304999
+        },
+        {
+          "value": "Wire",
+          "rows": 171855,
+          "share": 0.03384074929923036
+        },
+        {
+          "value": "Bitcoin",
+          "rows": 146091,
+          "share": 0.028767442936626007
+        }
+      ]
+    },
+    "source_sha256": "b19d39f515523373f991b689c07e11e7b0b95c17a2c27a87d91584ae16c5b040"
+  },
+  "LI_Small": {
+    "rows": 6924049,
+    "profiles": {
+      "PaymentCurrency": [
+        {
+          "value": "US Dollar",
+          "rows": 2553887,
+          "share": 0.36884299923354097
+        },
+        {
+          "value": "Euro",
+          "rows": 1595859,
+          "share": 0.23048060462888117
+        },
+        {
+          "value": "Yuan",
+          "rows": 483603,
+          "share": 0.06984395979866694
+        },
+        {
+          "value": "Rupee",
+          "rows": 340641,
+          "share": 0.049196792223740765
+        },
+        {
+          "value": "Bitcoin",
+          "rows": 309240,
+          "share": 0.044661728997007384
+        },
+        {
+          "value": "Saudi Riyal",
+          "rows": 257948,
+          "share": 0.0372539246905965
+        },
+        {
+          "value": "Australian Dollar",
+          "rows": 211155,
+          "share": 0.030495884705610835
+        },
+        {
+          "value": "Yen",
+          "rows": 210125,
+          "share": 0.03034712781495336
+        },
+        {
+          "value": "Brazil Real",
+          "rows": 199840,
+          "share": 0.028861725270863912
+        },
+        {
+          "value": "Canadian Dollar",
+          "rows": 176069,
+          "share": 0.025428618428321347
+        },
+        {
+          "value": "Shekel",
+          "rows": 174530,
+          "share": 0.025206349637329255
+        },
+        {
+          "value": "Swiss Franc",
+          "rows": 138251,
+          "share": 0.019966785330375336
+        },
+        {
+          "value": "UK Pound",
+          "rows": 99668,
+          "share": 0.014394467745678865
+        },
+        {
+          "value": "Ruble",
+          "rows": 88492,
+          "share": 0.012780383269962416
+        },
+        {
+          "value": "Mexican Peso",
+          "rows": 84741,
+          "share": 0.01223864822447097
+        }
+      ],
+      "ReceivingCurrency": [
+        {
+          "value": "US Dollar",
+          "rows": 2537242,
+          "share": 0.366439058995683
+        },
+        {
+          "value": "Euro",
+          "rows": 1596407,
+          "share": 0.23055974907167756
+        },
+        {
+          "value": "Yuan",
+          "rows": 474978,
+          "share": 0.06859830136961768
+        },
+        {
+          "value": "Rupee",
+          "rows": 344237,
+          "share": 0.04971614152355074
+        },
+        {
+          "value": "Bitcoin",
+          "rows": 313196,
+          "share": 0.04523307099646464
+        },
+        {
+          "value": "Saudi Riyal",
+          "rows": 261882,
+          "share": 0.03782208935840864
+        },
+        {
+          "value": "Australian Dollar",
+          "rows": 213905,
+          "share": 0.030893051161249727
+        },
+        {
+          "value": "Yen",
+          "rows": 211631,
+          "share": 0.030564630608477784
+        },
+        {
+          "value": "Brazil Real",
+          "rows": 202717,
+          "share": 0.029277233595545033
+        },
+        {
+          "value": "Canadian Dollar",
+          "rows": 177966,
+          "share": 0.02570259107062934
+        },
+        {
+          "value": "Shekel",
+          "rows": 177298,
+          "share": 0.02560611572795051
+        },
+        {
+          "value": "Swiss Franc",
+          "rows": 140076,
+          "share": 0.02023035943275387
+        },
+        {
+          "value": "UK Pound",
+          "rows": 98000,
+          "share": 0.014153568237313167
+        },
+        {
+          "value": "Ruble",
+          "rows": 89140,
+          "share": 0.012873970129327507
+        },
+        {
+          "value": "Mexican Peso",
+          "rows": 85374,
+          "share": 0.012330068721350758
+        }
+      ],
+      "PaymentFormat": [
+        {
+          "value": "Cheque",
+          "rows": 2503158,
+          "share": 0.3615165057324118
+        },
+        {
+          "value": "Credit Card",
+          "rows": 1780389,
+          "share": 0.2571311959230791
+        },
+        {
+          "value": "ACH",
+          "rows": 796581,
+          "share": 0.11504554632701183
+        },
+        {
+          "value": "Cash",
+          "rows": 655688,
+          "share": 0.0946971923508918
+        },
+        {
+          "value": "Reinvestment",
+          "rows": 650458,
+          "share": 0.09394185396434947
+        },
+        {
+          "value": "Bitcoin",
+          "rows": 309208,
+          "share": 0.044657107423705406
+        },
+        {
+          "value": "Wire",
+          "rows": 228567,
+          "share": 0.0330105982785506
+        }
+      ]
+    },
+    "source_sha256_before": "f7a9940339c78b5d1476071505b5867c0f5319640b9c4279d13f531bf965319d",
+    "source_sha256_after": "f7a9940339c78b5d1476071505b5867c0f5319640b9c4279d13f531bf965319d",
+    "already_used_in_confirmation_20261105": true
+  },
+  "AMLSim_normalized": {
+    "currency_and_format_distribution": "unavailable in local normalized five-field file; no invented units"
+  }
+}

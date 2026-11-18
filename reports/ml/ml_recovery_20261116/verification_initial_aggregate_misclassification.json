@@ -1,0 +1,129 @@
+{
+  "created_utc": "2026-11-16T17:47:11.401514+00:00",
+  "protected_files_checked": 958,
+  "protected_mismatches": [],
+  "release_files": {
+    "ml/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time_v2/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    },
+    "event_time_v3/release_status.json": {
+      "release_status": "manual_review_only",
+      "automated_actions_allowed": false
+    }
+  },
+  "manual_only_all_four": true,
+  "deleted_dataset_absent": false,
+  "unexpected_TransXion_csvs": [
+    "reports/ml/transxion_eda_20261116/tables/prior_native_flow_statistics.csv",
+    "reports/ml/transxion_eda_20261116/tables/weekday_distribution.csv",
+    "reports/ml/transxion_eda_20261116/tables/hour_distribution.csv",
+    "reports/ml/transxion_eda_20261116/tables/column_quality.csv",
+    "reports/ml/transxion_eda_20261116/tables/month_distribution.csv",
+    "reports/ml/transxion_eda_20261116/tables/format_currency_distribution.csv",
+    "reports/ml/transxion_eda_20261116/tables/prior_state_statistics.csv",
+    "reports/ml/transxion_eda_20261116/tables/day_distribution.csv",
+    "reports/ml/transxion_eda_20261116/tables/paid_currency_distribution.csv",
+    "reports/ml/transxion_eda_20261116/tables/received_currency_distribution.csv",
+    "reports/ml/transxion_eda_20261116/tables/native_amount_statistics.csv",
+    "reports/ml/transxion_eda_20261116/tables/format_distribution.csv"
+  ],
+  "prior_deletion_record": {
+    "dataset": "TransXion",
+    "deleted_at_utc": "2026-11-16T16:05:39.544377+00:00",
+    "reason": "User requested deletion of the downloaded dataset",
+    "removed_files": [
+      {
+        "file": "tx.csv",
+        "bytes": 245159741
+      },
+      {
+        "file": "person.csv",
+        "bytes": 3171850
+      },
+      {
+        "file": "merchant.csv",
+        "bytes": 198493
+      }
+    ],
+    "bytes_removed": 248530084,
+    "EDA_report_and_10_figures_retained": true,
+    "download_metadata_and_license_records_retained": true,
+    "production_models_and_original_datasets_untouched": true
+  },
+  "tracked_file_changes": [],
+  "git_status_short": "?? experimental/completionphase2/\n?? experimental/mlrecovery/\n?? experimental/phase1b/\n?? experimental/phase4/\n?? experimental/phase5/\n?? experimental/phase6/\n?? experimental/transxioneda/\n?? ml/blinded_review_workflow.md\n?? ml/build_blinded_review_tasks.py\n?? ml/requirements-review-tools.txt\n?? ml/reviewer_outcome.schema.json\n?? ml/test_blinded_review_tasks.py\n?? reports/final/teacher_dashboard_demo.md\n?? reports/final_completion/phase1/\n?? reports/final_completion/phase1b/\n?? reports/final_completion/phase2/\n?? reports/ml/\n",
+  "selection_lock_sha256": "32f4636c908e29410558553c9878d261c47c9fa39249d78e5379b63197df1462",
+  "model_fits_completed": 7,
+  "stage_errors": [],
+  "selected": "ensemble_xgb_depth6_lgb0.5",
+  "input_contract_valid": true,
+  "python_saved_weight_reload_checks": {
+    "lgb_budget1800": {
+      "rows": 256,
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-12,
+      "scope": "Python saved-weight reload, not Go serving parity"
+    },
+    "lgb_depth6": {
+      "rows": 256,
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-12,
+      "scope": "Python saved-weight reload, not Go serving parity"
+    },
+    "lgb_depth8": {
+      "rows": 256,
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-12,
+      "scope": "Python saved-weight reload, not Go serving parity"
+    },
+    "lgb_context_motifs": {
+      "rows": 256,
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-12,
+      "scope": "Python saved-weight reload, not Go serving parity"
+    },
+    "lgb_depth6_weight3": {
+      "rows": 256,
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-12,
+      "scope": "Python saved-weight reload, not Go serving parity"
+    },
+    "cat_native": {
+      "rows": 256,
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-12,
+      "scope": "Python saved-weight reload, not Go serving parity"
+    },
+    "xgb_depth6": {
+      "rows": 256,
+      "max_absolute_error": 0.0,
+      "tolerance": 1e-12,
+      "scope": "Python saved-weight reload, not Go serving parity"
+    }
+  },
+  "historical_diagnostic_only": true,
+  "independent_validation": false,
+  "new_recovery_tests": {
+    "count": 9,
+    "passed": true,
+    "evidence": "tests.txt",
+    "sha256": "6d4d42068084a452275cd71d90bd34dcc97328458450b4a03d78d6c1520d341d"
+  },
+  "existing_regression_tests": {
+    "count": 59,
+    "passed": true,
+    "evidence": "existing_python_tests.txt",
+    "sha256": "a46e6cd61a422dcde6a5cecc440338d81e11627840267469524f0931ed1d62f1"
+  },
+  "application_code_modified": false,
+  "push_merge_deploy_performed": false
+}

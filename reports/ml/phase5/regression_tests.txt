@@ -1,0 +1,9 @@
+test_group_permutation_preserves_strata_and_is_deterministic (test_validation.FrozenValidationTests.test_group_permutation_preserves_strata_and_is_deterministic) ... ok
+test_metrics_keep_original_population (test_validation.FrozenValidationTests.test_metrics_keep_original_population) ... ok
+test_queue_does_not_credit_prelabel_or_false_candidates (test_validation.FrozenValidationTests.test_queue_does_not_credit_prelabel_or_false_candidates) ... ok
+test_queue_is_chronological_and_future_independent (test_validation.FrozenValidationTests.test_queue_is_chronological_and_future_independent) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.006s
+
+OK

@@ -1,0 +1,1 @@
+Currency/format source inventory complete; LI source hash unchanged.
