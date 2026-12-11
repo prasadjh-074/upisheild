@@ -17,17 +17,18 @@ GitHub. Supply the authorized source data and generated artifacts locally to
 run the full replay, training, or scoring workflows; small Go parity fixtures
 remain in the repository.
 
-The consolidated verification record is `reports/verification_20261103.md`.
+For the current academic report, slides, benchmark evidence, and classroom
+demo, start with the [final submission](reports/final_completion/submission/README.md).
 
 The exact supplied synopsis is the source of truth for the worked example and
 targets. It identifies Dr. Ambedkar Institute of Technology, the ISE Programme,
 course ISM606, team Prasad Jagadish Hemadri, Rida Fatima, and Shibi Skandhan,
 and guide Dr. Girija S.
 
-## Current verified status
+## Historical replay evidence
 
 The full ordered event-time dataset contains 5,078,345 rows and 15,018
-timestamp groups. The official final-detector M6 run is in
+timestamp groups. The November 4 detector run is in
 `event_time/m6_final_20261103/weekly_batch_metrics.json`. All three modes
 produce identical detector results and 591,590 candidates. Candidate
 availability differs by policy: streaming is immediate, daily closes at the
@@ -209,8 +210,10 @@ go run ./cmd/deliverybench \
   -samples 1000 -warmup 20 -timeout 5s
 ```
 
-The latest local POST-to-SSE p99 was 0.864 ms. It excludes detector processing
-and browser rendering; the full transaction-to-browser p99 is still not measured.
+The November 4 local POST-to-SSE p99 was 0.864 ms. That measurement excludes
+detector processing and browser rendering. The later
+[final benchmark report](reports/final_completion/submission/benchmark_results.md)
+includes the repaired queue and the scope of its live measurements.
 
 ## Dashboard demo
 
@@ -225,14 +228,26 @@ go run ./cmd/dashboarddemo \
 
 Open `http://127.0.0.1:8080/`. This local demo is manual-review-only.
 
-## Charts, diagrams, and final deliverables
+## Academic submission and evidence
 
-Charts are in `reports/charts/`, with generator source in
-`reports/charts/generate_charts.py`. Architecture and UML sources are in
-`reports/diagrams/`. The VTU-format engineering report and presentation are in
-`reports/final/`; the report uses the exact synopsis metadata, presents the
-official final-detector M6 results, and labels the preserved prior-detector
-M6 outputs as historical baseline figures.
+- [Final submission](reports/final_completion/submission/README.md) includes the
+  corrected synopsis, technical report, presentation, requirements matrix,
+  measured benchmarks, and reproduction instructions.
+- [Classroom demo guide](reports/final_completion/submission/demo_guide.md) walks
+  through the six-transfer example and its explanation on the dashboard.
+- [Final streaming vs. batch comparison](reports/final_completion/submission/streaming_vs_batch.md)
+  gives results for the corrected rules, with the same eligible information in
+  all three replay modes.
+- [Historical verification record](reports/verification_20261103.md) preserves
+  earlier benchmark and dashboard evidence. The charts and editable UML sources
+  for those runs are in [charts](reports/charts/) and [diagrams](reports/diagrams/).
+  The [legacy ML dashboard example](reports/final/teacher_dashboard_demo.md)
+  explains the score on a historical review candidate.
+
+Earlier report and slide versions are available in the
+[pre-cleanup Git snapshot](https://github.com/prasadjh-074/upisheild/tree/1bdb0b1961ca22d85073464c6ea156d35646d311).
+Use that snapshot to resolve retired report paths in the historical evidence
+or to check their original SHA-256 ledgers.
 
 ## Protected evidence and delivery limitations
 
@@ -240,18 +255,16 @@ The release status remains `manual_review_only`. No model was retrained and no
 threshold or feature was tuned. Protected source data and prior M6/review
 outputs remain unchanged; the verification record identifies their hashes.
 
-The project is published as a private GitHub repository at
-`https://github.com/prasadjh-074/upisheild` on the `main` branch. The latest
-verified source and report updates are pushed with the project history.
 Large transaction/feature CSVs, model artifacts, review workbooks, local agent
 tooling, virtual environments, and generated QA/build outputs are excluded by
-`.gitignore`. The private repository `https://github.com/prasadjh-074/upisheild` is published on `main`; the latest verified commit is recorded in the repository history.
+`.gitignore`. GitHub hosts the private [UPIShield repository](https://github.com/prasadjh-074/upisheild).
 
 ## Redesigned investigation console — 17 November 2026
 
-The current frontend work is on `experiment/frontend-redesign-20261117`; it has
-not been pushed or deployed. The ten views reuse the existing Go API and SSE:
-Overview, Live Monitor, Transaction Explorer, Network Intelligence, Risk & Alerts,
+The redesigned frontend is available on
+[experiment/frontend-redesign-20261117](https://github.com/prasadjh-074/upisheild/tree/experiment/frontend-redesign-20261117).
+Its ten views use the Go API and SSE. They include Overview, Live Monitor,
+Transaction Explorer, Network Intelligence, Risk & Alerts,
 Account Investigation, Detection Analytics, ML Research, System Health and
 About / Methodology. All candidates remain **manual review only**.
 

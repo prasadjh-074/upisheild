@@ -31,7 +31,7 @@ node_modules/
 *.xlsx
 *.bak
 /reports/final/UPIShield_VTU_Presentation*.pptx
-!/reports/final/UPIShield_VTU_Presentation_m6_final_20261104.pptx
+/reports/final/UPIShield_VTU_Final_Report.docx
 /reports/final/build_deck.mjs
 /reports/final/qa*/
 /reports/final/deck_qa*/
