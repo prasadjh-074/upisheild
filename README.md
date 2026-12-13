@@ -74,22 +74,34 @@ PYTHONDONTWRITEBYTECODE=1 venv/bin/python ml/evaluate_pattern_recall.py
 
 ## Build and tests
 
-```sh
-GOCACHE=/tmp/upisheild-go-cache go test ./...
-```
-
-Relevant Python checks can be run with the project environment:
+Use the Go version in `go.mod`, Python 3.14, and Node.js 24. From the repository
+root, install the test dependencies and run the regression suite.
 
 ```sh
-PYTHONPATH=ml venv/bin/python -m unittest \
-  ml.test_threshold_policy \
-  ml.test_evaluate_locked_threshold \
-  ml.test_event_time_v2 \
-  ml.test_feedback_workflow \
-  ml.test_analyze_event_time_failure \
-  ml.test_train_event_time_lgbm \
-  ml.test_pattern_recall
+python3.14 -m venv .venv
+.venv/bin/python -m pip install -r ml/requirements-lgbm-v4.txt
+npm ci
+UPISHIELD_PYTHON=.venv/bin/python bash scripts/check.sh all
 ```
+
+The individual groups are `go`, `race`, `python`, and `dashboard`. The
+`all` group runs Go tests and vet, Python tests, and dashboard checks. CI also
+runs the Go race tests.
+
+For the same strict integration checks as CI, use an isolated Redis test
+instance. Set the address to that instance and allow local loopback listeners.
+
+```sh
+export UPISHIELD_REDIS_TEST_ADDR=127.0.0.1:16379
+export UPISHIELD_REQUIRE_INTEGRATION=1
+bash scripts/check.sh go
+bash scripts/check.sh race
+```
+
+Strict mode fails when Redis is missing or a loopback listener is blocked.
+Without strict mode, local runs can skip checks for those unavailable
+dependencies. A configured Redis endpoint must be reachable in either mode.
+Checks that use private historical model weights or evidence require local copies.
 
 ## Event-time replay
 

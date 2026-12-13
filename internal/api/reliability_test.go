@@ -9,14 +9,15 @@ import (
 	"strings"
 	"testing"
 	"time"
+
 	"upishield/internal/flags"
+	"upishield/internal/testsupport"
 )
 
 func TestHTTPReconnectReplayStableIDsAndExplicitGap(t *testing.T) {
 	h := flags.NewHubWithRetention(4, 2, time.Hour)
 	s := NewServer(nil, h)
-	srv := httptest.NewServer(s.Handler())
-	defer srv.Close()
+	srv := testsupport.StartHTTPServer(t, s.Handler())
 	input := flags.IncomingFlag{AccountID: "42", EventTimestamp: 1700000000, DetectionTimestamp: 1700000000, Amount: 5, ReasonCodes: []string{"FANIN_3"}}
 	s.Ingest(input)
 	cursor := h.Cursor()
@@ -76,7 +77,9 @@ func TestSnapshotCursorAndExpiredFlags(t *testing.T) {
 		Flags  []flags.Candidate `json:"flags"`
 		Cursor string            `json:"cursor"`
 	}
-	json.Unmarshal(rec.Body.Bytes(), &snapshot)
+	if err := json.Unmarshal(rec.Body.Bytes(), &snapshot); err != nil {
+		t.Fatal(err)
+	}
 	if len(snapshot.Flags) != 0 || snapshot.Cursor == "" {
 		t.Fatal("bad expiry snapshot")
 	}
@@ -88,22 +91,22 @@ func TestExpiredRetainedEventIsNotReplayedAsActive(t *testing.T) {
 	cursor := h.Cursor()
 	h.Publish(flags.Candidate{ID: 1, AccountID: "41", ExpiresAt: time.Now().Add(-time.Second)})
 	s.Ingest(flags.IncomingFlag{AccountID: "42", DetectionTimestamp: 1, ReasonCodes: []string{"RULE"}})
-	server := httptest.NewServer(s.Handler())
-	defer server.Close()
-	ctx, cancel := context.WithTimeout(context.Background(), time.Second)
-	defer cancel()
-	request, _ := http.NewRequestWithContext(ctx, "GET", server.URL+"/events", nil)
+	ctx, cancel := context.WithCancel(context.Background())
+	cancel() // The handler writes retained events before waiting for live events.
+	request := httptest.NewRequestWithContext(ctx, http.MethodGet, "/events", nil)
 	request.Header.Set("Last-Event-ID", cursor)
-	response, err := http.DefaultClient.Do(request)
-	if err != nil {
-		t.Fatal(err)
+	response := httptest.NewRecorder()
+	s.Handler().ServeHTTP(response, request)
+	if response.Code != http.StatusOK {
+		t.Fatalf("status=%d body=%s", response.Code, response.Body.String())
 	}
-	defer response.Body.Close()
 	scanner := bufio.NewScanner(response.Body)
 	for scanner.Scan() {
 		if strings.HasPrefix(scanner.Text(), "data: ") {
 			var e flags.Event
-			json.Unmarshal([]byte(strings.TrimPrefix(scanner.Text(), "data: ")), &e)
+			if err := json.Unmarshal([]byte(strings.TrimPrefix(scanner.Text(), "data: ")), &e); err != nil {
+				t.Fatal(err)
+			}
 			if e.Flag.AccountID != "42" {
 				t.Fatal("expired retained event shown active")
 			}

@@ -4,24 +4,21 @@ import (
 	"context"
 	"encoding/json"
 	"fmt"
-	"os"
 	"strings"
 	"testing"
 	"time"
 
 	"upishield/internal/api"
 	"upishield/internal/flags"
+	"upishield/internal/testsupport"
 )
 
 func TestRedisBackedRiskAndCompatibleRoutes(t *testing.T) {
-	addr := os.Getenv("UPISHIELD_REDIS_TEST_ADDR")
-	if addr == "" {
-		t.Skip("UPISHIELD_REDIS_TEST_ADDR is not configured")
-	}
+	addr := testsupport.RedisAddr(t)
 	prefix := fmt.Sprintf("upishield:api-test:%d", time.Now().UnixNano())
 	redisStore, err := flags.NewRedisStoreWithPrefix(context.Background(), addr, time.Minute, 8, prefix)
 	if err != nil {
-		t.Skipf("Redis integration instance unavailable: %v", err)
+		t.Fatalf("Redis integration instance unavailable: %v", err)
 	}
 	defer redisStore.Close()
 	server := api.NewServer(flags.NewResilientStore(redisStore, flags.NewStore(8)), flags.NewHub(8))
