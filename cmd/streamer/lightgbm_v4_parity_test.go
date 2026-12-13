@@ -8,6 +8,7 @@ import (
 	"testing"
 
 	"github.com/dmitryikh/leaves"
+	"upishield/internal/lightgbm"
 )
 
 const lightGBMPredictionTolerance = 1e-12
@@ -54,7 +55,7 @@ func TestLightGBM4PredictionsMatchPython(t *testing.T) {
 	}
 	maxDelta := 0.0
 	for i, sample := range fixture.Samples {
-		got, err := predictProbability(model, sample.Features)
+		got, err := lightgbm.PredictProbability(model, sample.Features)
 		if err != nil {
 			t.Fatalf("Go prediction for fixed sample %d: %v", i, err)
 		}
@@ -115,7 +116,7 @@ func TestTrainedModelPredictionsMatchPython(t *testing.T) {
 	}
 	maxDelta := 0.0
 	for i, sample := range fixture.Samples {
-		got, err := predictProbability(model, sample.Features)
+		got, err := lightgbm.PredictProbability(model, sample.Features)
 		if err != nil {
 			t.Fatalf("Go prediction for trained-model sample %d: %v", i, err)
 		}

@@ -19,12 +19,13 @@ import (
 	"upishield/internal/detectors"
 	"upishield/internal/eventtime"
 	"upishield/internal/graph"
+	"upishield/internal/lightgbm"
 
 	"github.com/dmitryikh/leaves"
 )
 
 const (
-	modelFeatureCount      = 12
+	modelFeatureCount      = lightgbm.FeatureCount
 	manualReviewOnly       = "manual_review_only"
 	defaultGraphWindowSecs = int64(7 * 24 * 60 * 60)
 	correctedV3GraphWindow = int64(24 * 60 * 60)
@@ -34,9 +35,6 @@ const (
 	defaultLatenessSeconds = int64(300)
 	defaultBufferEvents    = 250000
 )
-
-var transactionHeader = []string{"timestamp", "from_id", "to_id", "amount", "is_laundering"}
-var mappingHeader = []string{"EventTimePosition", "SourceRowPosition", "Timestamp", "FromID", "ToID", "Amount", "Is_Laundering"}
 
 type replaySummary struct {
 	Pipeline             string                `json:"pipeline"`
@@ -120,12 +118,6 @@ type csvOutputs struct {
 	lateWriter    *csv.Writer
 }
 
-type scoredTransaction struct {
-	tx             eventtime.Transaction
-	modelFeatures  []float64
-	eventTimeIndex int64
-}
-
 func main() {
 	if err := run(); err != nil {
 		fmt.Fprintln(os.Stderr, "eventtime:", err)
@@ -191,17 +183,6 @@ func createExclusive(path string) (*os.File, error) {
 		return nil, fmt.Errorf("create new artifact %q without overwriting: %w", path, err)
 	}
 	return file, nil
-}
-
-func featureHeaders(schema string) ([]string, error) {
-	switch schema {
-	case legacyFeatureSchema, "":
-		return detectors.GetFeatureHeaders(), nil
-	case correctedFeatureSchema:
-		return detectors.GetEventTimeV3FeatureHeaders(), nil
-	default:
-		return nil, fmt.Errorf("unknown feature schema %q", schema)
-	}
 }
 
 func createCSVOutputs(outDir string) (*csvOutputs, error) {
@@ -473,89 +454,6 @@ func buildWatermark(inputPath, outDir string, graphWindow, allowedLateness int64
 	})
 }
 
-func openTransactionReader(path string) (*os.File, *csv.Reader, error) {
-	file, err := os.Open(path)
-	if err != nil {
-		return nil, nil, fmt.Errorf("open transaction CSV %q: %w", path, err)
-	}
-	reader := csv.NewReader(bufio.NewReaderSize(file, 4*1024*1024))
-	header, err := reader.Read()
-	if err != nil {
-		_ = file.Close()
-		return nil, nil, fmt.Errorf("read transaction CSV header: %w", err)
-	}
-	if !sameStrings(header, transactionHeader) {
-		_ = file.Close()
-		return nil, nil, fmt.Errorf("unexpected transaction header: %v", header)
-	}
-	return file, reader, nil
-}
-
-func readTransactions(path string) ([]eventtime.Transaction, uint32, error) {
-	file, reader, err := openTransactionReader(path)
-	if err != nil {
-		return nil, 0, err
-	}
-	defer file.Close()
-	transactions := make([]eventtime.Transaction, 0, 5_100_000)
-	var maxAccount uint32
-	for sourceRow := int64(0); ; sourceRow++ {
-		record, readErr := reader.Read()
-		if readErr == io.EOF {
-			break
-		}
-		if readErr != nil {
-			return nil, 0, fmt.Errorf("read source row %d: %w", sourceRow, readErr)
-		}
-		tx, err := parseTransaction(record, sourceRow)
-		if err != nil {
-			return nil, 0, err
-		}
-		if tx.FromID > maxAccount {
-			maxAccount = tx.FromID
-		}
-		if tx.ToID > maxAccount {
-			maxAccount = tx.ToID
-		}
-		transactions = append(transactions, tx)
-	}
-	return transactions, maxAccount, nil
-}
-
-func parseTransaction(record []string, sourceRow int64) (eventtime.Transaction, error) {
-	if len(record) != 5 {
-		return eventtime.Transaction{}, fmt.Errorf("source row %d has %d columns, want 5", sourceRow, len(record))
-	}
-	timestamp, err := strconv.ParseInt(record[0], 10, 64)
-	if err != nil {
-		return eventtime.Transaction{}, fmt.Errorf("parse timestamp at source row %d: %w", sourceRow, err)
-	}
-	fromID, err := strconv.ParseUint(record[1], 10, 32)
-	if err != nil {
-		return eventtime.Transaction{}, fmt.Errorf("parse sender ID at source row %d: %w", sourceRow, err)
-	}
-	toID, err := strconv.ParseUint(record[2], 10, 32)
-	if err != nil {
-		return eventtime.Transaction{}, fmt.Errorf("parse receiver ID at source row %d: %w", sourceRow, err)
-	}
-	amount, err := strconv.ParseFloat(record[3], 64)
-	if err != nil || math.IsInf(amount, 0) || math.IsNaN(amount) {
-		return eventtime.Transaction{}, fmt.Errorf("invalid amount at source row %d: %q", sourceRow, record[3])
-	}
-	label, err := strconv.ParseInt(record[4], 10, 8)
-	if err != nil || (label != 0 && label != 1) {
-		return eventtime.Transaction{}, fmt.Errorf("invalid label at source row %d: %q", sourceRow, record[4])
-	}
-	return eventtime.Transaction{
-		Timestamp:         timestamp,
-		FromID:            uint32(fromID),
-		ToID:              uint32(toID),
-		Amount:            amount,
-		Label:             int8(label),
-		SourceRowPosition: sourceRow,
-	}, nil
-}
-
 func emitFeatureBatches(transactions []eventtime.Transaction, g *graph.SlidingGraph, basePosition int64, outputs *csvOutputs, processed *int64) error {
 	return emitFeatureBatchesWithSchema(transactions, g, basePosition, outputs, processed, legacyFeatureSchema)
 }
@@ -745,185 +643,6 @@ func scoreArtifacts(outDir, modelPath, thresholdPath, featurePath, mappingPath, 
 	return nil
 }
 
-func scoreAlignedFiles(featurePath, mappingPath string, alertWriter *csv.Writer, model *leaves.Ensemble, threshold float64, graphWindow int64, graphAccountCount int, releaseStatus, featureSchema string) (int64, int64, detectors.TemporalSearchStats, uint64, error) {
-	featureFile, err := os.Open(featurePath)
-	if err != nil {
-		return 0, 0, detectors.TemporalSearchStats{}, 0, err
-	}
-	defer featureFile.Close()
-	mappingFile, err := os.Open(mappingPath)
-	if err != nil {
-		return 0, 0, detectors.TemporalSearchStats{}, 0, err
-	}
-	defer mappingFile.Close()
-	featureReader := csv.NewReader(bufio.NewReaderSize(featureFile, 4*1024*1024))
-	mappingReader := csv.NewReader(bufio.NewReaderSize(mappingFile, 4*1024*1024))
-	featureColumns, err := featureReader.Read()
-	wantFeatureColumns, schemaErr := featureHeaders(featureSchema)
-	if schemaErr != nil {
-		return 0, 0, detectors.TemporalSearchStats{}, 0, schemaErr
-	}
-	if err != nil || !sameStrings(featureColumns, wantFeatureColumns) {
-		return 0, 0, detectors.TemporalSearchStats{}, 0, fmt.Errorf("unexpected event-time feature header: %v", featureColumns)
-	}
-	mappingColumns, err := mappingReader.Read()
-	if err != nil || !sameStrings(mappingColumns, mappingHeader) {
-		return 0, 0, detectors.TemporalSearchStats{}, 0, fmt.Errorf("unexpected ordered mapping header: %v", mappingColumns)
-	}
-	graphState := graph.NewSlidingGraph(graphAccountCount, graphWindow)
-	modelInput := make([]float64, modelFeatureCount)
-	group := make([]scoredTransaction, 0, 256)
-	var rows, alerts int64
-	var searchStats detectors.TemporalSearchStats
-	var maxWork uint64
-	var previousTimestamp int64
-	var previousSourceRow int64
-	havePrevious := false
-
-	processGroup := func() error {
-		if len(group) == 0 {
-			return nil
-		}
-		if featureSchema == correctedFeatureSchema {
-			graphState.AdvanceTime(group[0].tx.Timestamp)
-		}
-		for i := range group {
-			item := &group[i]
-			probability, err := predictEventProbability(model, item.modelFeatures)
-			if err != nil {
-				return fmt.Errorf("predict event-time row %d: %w", item.eventTimeIndex, err)
-			}
-			if probability < threshold {
-				continue
-			}
-			codes, stats := detectors.DetectTemporalPatternsWithStats(graphState, compact(item.tx))
-			addSearchStats(&searchStats, stats)
-			if stats.EdgesExamined > maxWork {
-				maxWork = stats.EdgesExamined
-			}
-			reasons := detectors.ExplainMLCandidate(item.modelFeatures, &graphState.Nodes[item.tx.FromID], &graphState.Nodes[item.tx.ToID], codes)
-			decision := "manual_review_candidate"
-			if releaseStatus == "high_precision" {
-				decision = "high_precision_candidate"
-			}
-			if err := alertWriter.Write([]string{
-				strconv.FormatInt(item.eventTimeIndex, 10),
-				strconv.FormatInt(item.tx.SourceRowPosition, 10),
-				strconv.FormatInt(item.tx.Timestamp, 10),
-				strconv.FormatUint(uint64(item.tx.FromID), 10),
-				strconv.FormatUint(uint64(item.tx.ToID), 10),
-				strconv.FormatFloat(item.tx.Amount, 'f', -1, 64),
-				strconv.FormatFloat(probability, 'g', -1, 64),
-				strings.Join(reasons, ","),
-				decision,
-				releaseStatus,
-			}); err != nil {
-				return fmt.Errorf("write event-time alert for position %d: %w", item.eventTimeIndex, err)
-			}
-			alerts++
-		}
-		for i := range group {
-			graphState.Ingest(compact(group[i].tx))
-		}
-		group = group[:0]
-		return nil
-	}
-
-	for {
-		mappingRow, mappingErr := mappingReader.Read()
-		featureRow, featureErr := featureReader.Read()
-		if mappingErr == io.EOF && featureErr == io.EOF {
-			break
-		}
-		if mappingErr == io.EOF || featureErr == io.EOF {
-			return rows, alerts, searchStats, maxWork, fmt.Errorf("event-time mapping/feature row count mismatch at position %d", rows)
-		}
-		if mappingErr != nil || featureErr != nil {
-			return rows, alerts, searchStats, maxWork, fmt.Errorf("read aligned event-time row %d: mapping=%v feature=%v", rows, mappingErr, featureErr)
-		}
-		item, err := parseAlignedRow(mappingRow, featureRow, rows, modelInput)
-		if err != nil {
-			return rows, alerts, searchStats, maxWork, err
-		}
-		if havePrevious && (item.tx.Timestamp < previousTimestamp || (item.tx.Timestamp == previousTimestamp && item.tx.SourceRowPosition < previousSourceRow)) {
-			return rows, alerts, searchStats, maxWork, fmt.Errorf("ordered mapping is not timestamp/source-row sorted at event-time position %d", rows)
-		}
-		if len(group) > 0 && item.tx.Timestamp != group[0].tx.Timestamp {
-			if err := processGroup(); err != nil {
-				return rows, alerts, searchStats, maxWork, err
-			}
-		}
-		item.modelFeatures = append([]float64(nil), modelInput...)
-		group = append(group, item)
-		previousTimestamp, previousSourceRow, havePrevious = item.tx.Timestamp, item.tx.SourceRowPosition, true
-		rows++
-	}
-	if err := processGroup(); err != nil {
-		return rows, alerts, searchStats, maxWork, err
-	}
-	return rows, alerts, searchStats, maxWork, nil
-}
-
-func parseAlignedRow(mappingRow, featureRow []string, eventPosition int64, dst []float64) (scoredTransaction, error) {
-	if len(mappingRow) != len(mappingHeader) || len(featureRow) != len(detectors.GetFeatureHeaders()) {
-		return scoredTransaction{}, fmt.Errorf("event-time position %d has mapping/feature widths %d/%d", eventPosition, len(mappingRow), len(featureRow))
-	}
-	parseInt := func(value, field string) (int64, error) {
-		parsed, err := strconv.ParseInt(value, 10, 64)
-		if err != nil {
-			return 0, fmt.Errorf("parse %s at event-time position %d: %w", field, eventPosition, err)
-		}
-		return parsed, nil
-	}
-	mappingPosition, err := parseInt(mappingRow[0], "EventTimePosition")
-	if err != nil || mappingPosition != eventPosition {
-		return scoredTransaction{}, fmt.Errorf("mapping position %q does not match expected %d", mappingRow[0], eventPosition)
-	}
-	sourcePosition, err := parseInt(mappingRow[1], "SourceRowPosition")
-	if err != nil {
-		return scoredTransaction{}, err
-	}
-	timestamp, err := parseInt(mappingRow[2], "Timestamp")
-	if err != nil {
-		return scoredTransaction{}, err
-	}
-	featureTimestamp, err := parseInt(featureRow[0], "feature Timestamp")
-	if err != nil || timestamp != featureTimestamp {
-		return scoredTransaction{}, fmt.Errorf("timestamp mismatch at event-time position %d: mapping=%d feature=%q", eventPosition, timestamp, featureRow[0])
-	}
-	from, err := strconv.ParseUint(mappingRow[3], 10, 32)
-	if err != nil {
-		return scoredTransaction{}, fmt.Errorf("parse sender at event-time position %d: %w", eventPosition, err)
-	}
-	to, err := strconv.ParseUint(mappingRow[4], 10, 32)
-	if err != nil {
-		return scoredTransaction{}, fmt.Errorf("parse receiver at event-time position %d: %w", eventPosition, err)
-	}
-	amount, err := strconv.ParseFloat(mappingRow[5], 64)
-	if err != nil || math.IsNaN(amount) || math.IsInf(amount, 0) {
-		return scoredTransaction{}, fmt.Errorf("invalid amount at event-time position %d", eventPosition)
-	}
-	label, err := strconv.ParseInt(mappingRow[6], 10, 8)
-	if err != nil || (label != 0 && label != 1) || featureRow[len(featureRow)-1] != strconv.FormatInt(label, 10) {
-		return scoredTransaction{}, fmt.Errorf("label mismatch at event-time position %d", eventPosition)
-	}
-	if featureRow[1] != strconv.FormatFloat(amount, 'f', 2, 64) {
-		return scoredTransaction{}, fmt.Errorf("amount mismatch at event-time position %d", eventPosition)
-	}
-	if len(dst) != modelFeatureCount {
-		return scoredTransaction{}, fmt.Errorf("model feature buffer has %d values, want %d", len(dst), modelFeatureCount)
-	}
-	for i := 0; i < modelFeatureCount; i++ {
-		value, err := strconv.ParseFloat(featureRow[i+1], 64)
-		if err != nil || math.IsNaN(value) || math.IsInf(value, 0) {
-			return scoredTransaction{}, fmt.Errorf("invalid feature %d at event-time position %d", i, eventPosition)
-		}
-		dst[i] = value
-	}
-	tx := eventtime.Transaction{Timestamp: timestamp, FromID: uint32(from), ToID: uint32(to), Amount: amount, Label: int8(label), SourceRowPosition: sourcePosition}
-	return scoredTransaction{tx: tx, eventTimeIndex: eventPosition}, nil
-}
-
 func resolveEventTimeReleaseStatus(path, modelHash, thresholdHash string) string {
 	data, err := os.ReadFile(path)
 	if err != nil {
@@ -940,43 +659,6 @@ func resolveEventTimeReleaseStatus(path, modelHash, thresholdHash string) string
 		return manualReviewOnly
 	}
 	return "high_precision"
-}
-
-func predictEventProbability(model *leaves.Ensemble, features []float64) (float64, error) {
-	if len(features) != modelFeatureCount {
-		return 0, fmt.Errorf("got %d features, want %d", len(features), modelFeatureCount)
-	}
-	var modelInput [modelFeatureCount]float64
-	for i, value := range features {
-		if math.IsNaN(value) || math.IsInf(value, 0) {
-			return 0, fmt.Errorf("feature %d is not finite", i)
-		}
-		modelInput[i] = float64(float32(value))
-		if math.IsInf(modelInput[i], 0) {
-			return 0, fmt.Errorf("feature %d exceeds Float32 range", i)
-		}
-	}
-	var prediction [1]float64
-	if err := model.Predict(modelInput[:], 0, prediction[:]); err != nil {
-		return 0, err
-	}
-	if math.IsNaN(prediction[0]) || math.IsInf(prediction[0], 0) || prediction[0] < 0 || prediction[0] > 1 {
-		return 0, fmt.Errorf("invalid LightGBM probability %v", prediction[0])
-	}
-	return prediction[0], nil
-}
-
-func compact(tx eventtime.Transaction) graph.CompactTx {
-	return graph.CompactTx{Timestamp: tx.Timestamp, FromID: tx.FromID, ToID: tx.ToID, Amount: tx.Amount}
-}
-
-func addSearchStats(dst *detectors.TemporalSearchStats, value detectors.TemporalSearchStats) {
-	dst.SearchesPerformed += value.SearchesPerformed
-	dst.EdgesExamined += value.EdgesExamined
-	dst.BranchingLimitHits += value.BranchingLimitHits
-	dst.WorkBudgetExhaustions += value.WorkBudgetExhaustions
-	dst.PathsRejectedByTimestamp += value.PathsRejectedByTimestamp
-	dst.PathsRejectedByAmount += value.PathsRejectedByAmount
 }
 
 func writeJSONReplace(path string, value any) error {
@@ -1018,18 +700,6 @@ func sha256File(path string) (string, error) {
 func mustHash(path string) string {
 	hash, _ := sha256File(path)
 	return hash
-}
-
-func sameStrings(left, right []string) bool {
-	if len(left) != len(right) {
-		return false
-	}
-	for i := range left {
-		if left[i] != right[i] {
-			return false
-		}
-	}
-	return true
 }
 
 func withinDirectory(directory, path string) bool {
