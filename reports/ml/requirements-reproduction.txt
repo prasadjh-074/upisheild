@@ -1,0 +1,5 @@
+# Runtime for the shared-graph transfer and December offline experiments.
+lightgbm==4.7.0
+numpy==2.5.5
+scipy==1.18.1
+narwhals==2.31.0

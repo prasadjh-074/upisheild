@@ -12,6 +12,7 @@ import (
 
 	"github.com/dmitryikh/leaves"
 	"upishield/internal/detectors"
+	"upishield/internal/lightgbm"
 )
 
 func writeTestCSV(t *testing.T, path string, rows [][]string) {
@@ -87,7 +88,7 @@ func TestPrecomputedScoringMatchesExistingInferencePath(t *testing.T) {
 		if err := parseModelFeatures(featureRow[:modelFeatureCount+1], modelFeatures); err != nil {
 			t.Fatalf("parse existing inference features for sample %d: %v", i, err)
 		}
-		probability, err := predictProbability(model, modelFeatures)
+		probability, err := lightgbm.PredictProbability(model, modelFeatures)
 		if err != nil {
 			t.Fatalf("existing inference path for sample %d: %v", i, err)
 		}
