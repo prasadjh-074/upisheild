@@ -5,7 +5,6 @@ import (
 	"encoding/csv"
 	"fmt"
 	"net/http"
-	"net/http/httptest"
 	"os"
 	"path/filepath"
 	"strings"
@@ -14,6 +13,7 @@ import (
 	"time"
 
 	"upishield/internal/flags"
+	"upishield/internal/testsupport"
 )
 
 type fakeClock struct {
@@ -146,22 +146,7 @@ func TestHTTPDelivery(t *testing.T) {
 		mu.Unlock()
 		w.WriteHeader(http.StatusAccepted)
 	})
-	// Some restricted CI sandboxes deny TCP listeners. Keep the real httptest
-	// coverage for normal environments while making that environmental limit
-	// explicit rather than reporting a false product failure.
-	var srv *httptest.Server
-	func() {
-		defer func() {
-			if r := recover(); r != nil {
-				t.Skipf("TCP listeners unavailable in this sandbox: %v", r)
-			}
-		}()
-		srv = httptest.NewServer(handler)
-	}()
-	if srv == nil {
-		return
-	}
-	defer srv.Close()
+	srv := testsupport.StartHTTPServer(t, handler)
 	p := writeMapping(t, [][]string{
 		row(0, 100, 2, 3, 10), row(1, 101, 3, 1, 10), row(2, 102, 1, 2, 10),
 	})

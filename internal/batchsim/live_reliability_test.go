@@ -6,8 +6,6 @@ import (
 	"encoding/json"
 	"fmt"
 	"net/http"
-	"net/http/httptest"
-	"os"
 	"strconv"
 	"strings"
 	"testing"
@@ -16,22 +14,19 @@ import (
 	"upishield/internal/eventtime"
 	"upishield/internal/flags"
 	"upishield/internal/replayer"
+	"upishield/internal/testsupport"
 )
 
 // Engineering fixture only: no laundering precision/generalization claim.
 func TestCurrencyAwareDetectorThroughRedisAPIAndSSE(t *testing.T) {
-	addr := os.Getenv("UPISHIELD_REDIS_TEST_ADDR")
-	if addr == "" {
-		t.Skip("Redis endpoint not configured")
-	}
+	addr := testsupport.RedisAddr(t)
 	redisStore, err := flags.NewRedisStoreWithPrefix(context.Background(), addr, time.Second, 8, fmt.Sprintf("upishield:phase3:currency:%d", time.Now().UnixNano()))
 	if err != nil {
 		t.Fatal(err)
 	}
 	defer redisStore.Close()
 	server := api.NewServer(flags.NewResilientStore(redisStore, flags.NewStore(8)), nil)
-	httpServer := httptest.NewServer(server.Handler())
-	defer httpServer.Close()
+	httpServer := testsupport.StartHTTPServer(t, server.Handler())
 	ctx, cancel := context.WithTimeout(context.Background(), 3*time.Second)
 	defer cancel()
 	request, _ := http.NewRequestWithContext(ctx, "GET", httpServer.URL+"/events", nil)

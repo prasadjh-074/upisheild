@@ -3,22 +3,20 @@ package flags
 import (
 	"context"
 	"fmt"
-	"os"
 	"sync"
 	"testing"
 	"time"
+
+	"upishield/internal/testsupport"
 )
 
 func newIntegrationRedisStore(t *testing.T, ttl time.Duration) *RedisStore {
 	t.Helper()
-	addr := os.Getenv("UPISHIELD_REDIS_TEST_ADDR")
-	if addr == "" {
-		t.Skip("UPISHIELD_REDIS_TEST_ADDR is not configured")
-	}
+	addr := testsupport.RedisAddr(t)
 	prefix := fmt.Sprintf("upishield:test:%d", time.Now().UnixNano())
 	store, err := NewRedisStoreWithPrefix(context.Background(), addr, ttl, 8, prefix)
 	if err != nil {
-		t.Skipf("Redis integration instance unavailable: %v", err)
+		t.Fatalf("Redis integration instance unavailable: %v", err)
 	}
 	t.Cleanup(func() {
 		keys, _ := store.client.Keys(context.Background(), prefix+":*").Result()
