@@ -61,3 +61,64 @@ go run ./cmd/riskbench -api-url http://127.0.0.1:8080 \
 The command reports sample count, successful requests, errors, p50, p95, p99,
 Redis version, and machine details. It does not claim the synopsis p99 target
 unless the measured p99 is below 10ms.
+
+## Public synthetic demo on Render
+
+Use a small synthetic candidate workload for the free demo. This API does not
+load the research CSVs, graph state, model weights, or experimental thresholds.
+All candidates remain `manual_review_only`, and automated actions stay disabled.
+
+On Render, `RENDER=true` enables protected public-demo mode automatically.
+Outside Render, select it explicitly with `-public-demo`. A missing or invalid
+ingestion token prevents public-demo startup. The existing local development
+handler keeps its prior behavior when public-demo mode is off.
+
+Create a free Go web service from the branch containing this change. Use:
+
+| Render field | Value |
+| --- | --- |
+| Root directory | Empty (repository root) |
+| Build command | `go build -trimpath -o upishield-api ./cmd/api` |
+| Start command | `./upishield-api -addr "0.0.0.0:$PORT" -public-demo` |
+| Instance type | Free |
+| Health check | `/health` |
+
+Set these server-side environment variables in Render:
+
+| Variable | Value |
+| --- | --- |
+| `UPISHIELD_REDIS_ADDR` | Private `rediss://default:PASSWORD@HOST:PORT` TCP connection URL from the Redis provider |
+| `UPISHIELD_CANDIDATE_TTL` | `24h` |
+| `UPISHIELD_INGEST_TOKEN` | A randomly generated secret with 32 to 256 printable ASCII characters and no spaces |
+| `UPISHIELD_ALLOWED_ORIGIN` | Optional exact HTTPS frontend origin, e.g. `https://upishield-engineering.vercel.app` (no trailing slash) |
+
+To generate the ingestion secret on macOS without displaying it, open Terminal
+and run `openssl rand -hex 32 | pbcopy`, then paste it directly into the Render
+secret field. Do not place this value in Git, browser bundles, URLs, screenshots,
+or public example commands. The Redis URL also contains a credential. Startup
+fallback messages intentionally omit Redis URLs and raw connection errors.
+
+Only a trusted producer with `Authorization: Bearer <server-side secret>` can
+submit `POST /api/flags`. Browser submissions are disabled, including from the
+allowed frontend origin. Public GET/HEAD requests expose only the synthetic
+demo's read endpoints. The server also permits its own HTTPS origin so the
+embedded dashboard can read its SSE feed. Allowed-origin CORS permits GET/HEAD
+and SSE cursor headers; it does not enable credentialed browser requests or cross-origin POST.
+The middleware preserves streaming response interfaces used by SSE.
+
+After deployment, inspect `/health` and confirm `store` is `redis` and
+`automated_actions_allowed` is `false`. `store: memory` means fallback is active,
+not a successful Redis verification. Anonymous candidate submission must return
+401 and leave the store unchanged. A trusted producer submission must return
+202, retain the manual-review decision, and arrive through `/events`.
+
+The hosted engineering console currently uses a browser-only replay and a
+`connect-src 'none'` policy. This backend preparation does not connect that
+frontend automatically. Its hosted read adapter and exact API allowlist still
+need to be configured and tested separately before claiming a live Vercel flow.
+The embedded Go dashboard at `/` can use the same-origin read endpoints.
+
+This is a single-instance educational demo. The SSE history and memory fallback
+are process-local and bounded. Restarts, free-service sleep, provider command
+limits and candidate TTL can remove or interrupt demo state. No sustained cloud
+performance, production readiness, or independent ML validation is claimed.
