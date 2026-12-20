@@ -25,6 +25,18 @@ targets. It identifies Dr. Ambedkar Institute of Technology, the ISE Programme,
 course ISM606, team Prasad Jagadish Hemadri, Rida Fatima, and Shibi Skandhan,
 and guide Dr. Girija S.
 
+## Main research model
+
+**XGBoost with account history** is UPIShield’s main research model. In an
+offline replay of previously examined SAML-D v2 transactions, it achieved
+**96.09% precision and 89.64% recall** under a cap of 100 alerts per UTC day.
+It caught 2,214 labelled positives and emitted 90 false alerts. The December
+12 LightGBM baseline caught 353 positives and emitted 1,718 false alerts.
+
+This benchmark uses synthetic data. Performance on a fresh dataset remains
+unverified. The live application continues to use its existing manual-review-only
+pipeline. [Read the benchmark and evidence](reports/ml/generalization_recovery_20261220/README.md).
+
 ## Historical replay evidence
 
 The full ordered event-time dataset contains 5,078,345 rows and 15,018
