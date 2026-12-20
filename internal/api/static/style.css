@@ -1339,6 +1339,42 @@ label.field,
   flex-wrap: wrap;
   margin-bottom: 20px;
 }
+.research-nav {
+  position: sticky;
+  top: 75px;
+  z-index: 18;
+  display: flex;
+  gap: 7px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  padding: 7px;
+  margin: 0 0 18px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--sidebar);
+  scrollbar-width: thin;
+}
+.research-nav button {
+  flex: 0 0 auto;
+  min-height: 40px;
+  padding: 0 13px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--panel);
+  color: var(--text);
+  font: 600 12px var(--sans);
+  white-space: nowrap;
+  cursor: pointer;
+}
+.research-nav button:hover,
+.research-nav button:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+  outline: none;
+}
+.research-anchor {
+  scroll-margin-top: 145px;
+}
 .research-table td:first-child {
   white-space: normal;
   min-width: 180px;

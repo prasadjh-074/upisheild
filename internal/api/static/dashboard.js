@@ -1095,6 +1095,19 @@
   document.addEventListener("click", (event) => {
     const button = event.target.closest("button,[data-source]");
     if (!button) return;
+    if (button.dataset.jumpTo) {
+      const target = document.getElementById(button.dataset.jumpTo);
+      if (target) {
+        target.scrollIntoView({
+          behavior: matchMedia("(prefers-reduced-motion: reduce)").matches
+            ? "instant"
+            : "smooth",
+          block: "start",
+        });
+        target.focus({ preventScroll: true });
+      }
+      return;
+    }
     if (button.matches("[data-close-dialog]")) {
       $("detail-dialog").close();
       return;
