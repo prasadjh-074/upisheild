@@ -62,6 +62,12 @@
       "path": "reports/ml/non_ach_recovery_20261116/pattern_provenance_check.json",
       "sha256": "f57f53605afaa0dbceedca6ced9c93b1aebd4bffb57b8f2b171f7daa539aa65c",
       "scope": "Corrected mapping:3208ACH and1Bitcoin; incomplete pattern membership"
+    },
+    {
+      "id": "source-10",
+      "path": "reports/ml/generalization_recovery_20261220_public_summary.md",
+      "sha256": "70d59f81f50ed8ccabc2d148784ba9061757198f4072e71c31b247e399421012",
+      "scope": "Aggregate retrospective SAML-D v2 development comparison; no row-level scores or model weights"
     }
   ],
   "dataset": {
@@ -4170,5 +4176,73 @@
       "Bitcoin": 1,
       "nonACH_unassigned": 693
     }
+  },
+  "latestResearch": {
+    "source": "source-10",
+    "date": "2026-12-20",
+    "dataset": "SAML-D v2",
+    "status": "Retrospective development · previously examined synthetic data · not independent confirmation",
+    "transactions": 2132926,
+    "positives": 2470,
+    "utc_days": 73,
+    "daily_cap": 100,
+    "models": [
+      {
+        "key": "amount",
+        "label": "Matched graph + same-currency amount LightGBM",
+        "alerts": 1935,
+        "tp": 341,
+        "fp": 1594,
+        "precision": 0.17622739018087855,
+        "recall": 0.1380566801619433,
+        "f1": 0.15482406356413167,
+        "average_precision": 0.06969985824187463,
+        "card_recall": 0.10583941605839416,
+        "cheque_recall": 0.10569105691056911,
+        "alerts_per_day": 26.506849315068493
+      },
+      {
+        "key": "personal",
+        "label": "LightGBM with personal history",
+        "alerts": 2276,
+        "tp": 1894,
+        "fp": 382,
+        "precision": 0.8321616871704746,
+        "recall": 0.7668016194331984,
+        "f1": 0.7981458069953645,
+        "average_precision": 0.8626365165983161,
+        "card_recall": 0.8102189781021898,
+        "cheque_recall": 0.7317073170731707,
+        "alerts_per_day": 31.17808219178082
+      },
+      {
+        "key": "xgb",
+        "label": "XGBoost with history",
+        "alerts": 2304,
+        "tp": 2214,
+        "fp": 90,
+        "precision": 0.9609375,
+        "recall": 0.8963562753036437,
+        "f1": 0.9275240888144114,
+        "average_precision": 0.9401901653020408,
+        "card_recall": 0.9087591240875912,
+        "cheque_recall": 0.8780487804878049,
+        "alerts_per_day": 31.561643835616437
+      }
+    ],
+    "primary_comparison": {
+      "challenger": "personal",
+      "reference": "amount",
+      "tp_delta": 1553,
+      "fp_delta": -1212
+    },
+    "caveats": [
+      "The full SAML-D v2 ledger was already examined.",
+      "XGBoost is a retrospective comparison without a prespecified promotion test.",
+      "Synthetic scenario and format shortcuts remain possible.",
+      "Independent validation is unavailable.",
+      "Account-level early warning is unmeasured.",
+      "The existing application model and threshold remain unchanged."
+    ]
   }
 }
